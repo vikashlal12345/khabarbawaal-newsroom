@@ -53,6 +53,7 @@ jobs:
       PUSH_VAPID_KEY: ${{ secrets.PUSH_VAPID_KEY }}   # 🔔 phone alerts (push.py)
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # 🎬 free stock videos/photos
       TIMED: ${{ github.event_name == 'schedule' || inputs.chain }}
+      SANATAN_REEL: "0"   # 🔱 Sanatan Vigyan Reel switched OFF (owner 2 Dec 2026, photo step unreliable): the 6 AM slot is the God Reel only. Set "1" (or delete this line) to switch it on
     steps:
       - uses: actions/checkout@v4
         with:
