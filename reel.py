@@ -7187,7 +7187,19 @@ def _make(kind: str, state: dict, feed: list, attempt: int = 1, tries: int = 1) 
             elif kind == "reel_politics":
                 make_politics_reel(state, feed, today, tmp)
             elif kind == "reel_devotion":
-                make_devotion_reel(state, feed, today, tmp)
+                import sanatan
+                from datetime import date as _date
+                if sanatan.ON and sanatan.wanted(_date.fromisoformat(today)):   # 🔱 days without a festival: Sanatan Vigyan (owner 2 Dec 2026); festival days keep the God Reel
+                    try:
+                        sanatan.make(state, feed, today, tmp)
+                    except Exception as e:
+                        if type(e).__name__ == "ClaudeLimit":
+                            raise
+                        print(f"  ! Sanatan Vigyan Reel not made ({str(e)[:200]}): making the God / weekday Reel instead")
+                        TAGS.clear()
+                        make_devotion_reel(state, feed, today, tmp)
+                else:
+                    make_devotion_reel(state, feed, today, tmp)
             else:
                 make_joke_reel(kind, state, feed, today, tmp)
         return True

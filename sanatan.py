@@ -1,0 +1,498 @@
+"""🔱 Sanatan Vigyan Reel: the 6 AM Reel on days WITHOUT a festival (owner 2 Dec 2026).
+
+Festival / Navratri day -> the God Reel as before. Every other day -> one tradition + what real research or history says + a proud Sanatan message.
+Owner: 'can't you do it at runtime at 6 AM daily?' -> yes, with guard rails, because health / science claims about rituals are a minefield
+(many viral 'scientific reasons' are myths):
+  1. the topic comes from assets/sanatan_topics.json (names + search hints only, never facts), least recently used first;
+  2. the robot FETCHES real sources at run time: PubMed abstracts (reviews / trials), Wikipedia, whitelisted pages (UN, UNESCO, Nobel, ...);
+  3. the writer may use ONLY that text; every fact carries a source id; careful words (research suggests / ek study mein), never 'proved' / 'cure';
+  4. a second AI call judges every claim against the sources (+1 rewrite), then the strict proofreader looks at the finished frames;
+  5. a free credited Wikimedia Commons photo (AI-checked), sources + photo credit printed on the last screen and in the caption;
+  6. ANY failure -> the normal God / weekday Reel (reel.make_devotion_reel), so the slot never goes empty.
+Switch off: environment SANATAN_REEL=0.
+"""
+from __future__ import annotations
+
+import io
+import json
+import os
+import random
+import re
+import xml.etree.ElementTree as ET
+from datetime import date
+from pathlib import Path
+
+import requests
+from PIL import Image, ImageDraw, ImageFilter
+
+import reel as R
+
+ON = os.environ.get("SANATAN_REEL", "1") != "0"
+UA = {"User-Agent": "KhabarBawaalStudio/1.0 (github.com/vikashlal12345)"}
+TOPICS_FILE = Path(__file__).parent / "assets" / "sanatan_topics.json"
+ALLOWED_DOMAINS = ("nih.gov", "ncbi.nlm.nih.gov", "europepmc.org", "ebi.ac.uk", "wikipedia.org", "wikimedia.org", "nobelprize.org", "who.int",
+                   "un.org", "unesco.org", "isro.gov.in", "pib.gov.in", "csir.res.in", "ayush.gov.in", "icmr.gov.in", "cdc.gov", "medlineplus.gov")
+FORBIDDEN = re.compile(r"(?i)\b(prove[sd]?|proof|cures?|cured|guarantee[sd]?|100\s*%|miracle|scientists? (say|confirm)|doctors? (hate|don't)|"
+                       r"treats?|heals?|rog (door|khatam)|ilaaj|pakka fayda)\b")
+MYTHS = ("peepal gives oxygen all night; tilak activates the pineal gland; the temple bell kills germs; sleeping head to north and the Earth's magnetic "
+         "field; rudraksha or havan 'curing' anything; any 'NASA says' claim; anything about ancient flying machines")
+
+WRITE = {"type": "object", "properties": {
+    "hook": {"type": "string", "description": "Roman Hinglish, 2-6 words, a curiosity question about the tradition ('Namaste kyun?')"},
+    "hook_sub": {"type": "string", "description": "Roman Hinglish, max 8 words, a teaser that the sources support ('Duniya ne COVID mein seekha')"},
+    "parampara": {"type": "string", "description": "Roman Hinglish, max 22 words: what the tradition is (from the sources, no invented dates)"},
+    "fact1": {"type": "string", "description": "Roman Hinglish, max 28 words: ONE claim that the SOURCES support, in careful words"},
+    "fact1_src": {"type": "string", "description": "the source id of fact1, e.g. S2"},
+    "fact2": {"type": "string", "description": "Roman Hinglish, max 22 words: a second claim the sources state, or EMPTY (empty is better than a guess)"},
+    "fact2_src": {"type": "string", "description": "source id of fact2 or empty"},
+    "limit_note": {"type": "string", "description": "Roman Hinglish, max 10 words, the honest limit that the sources themselves state ('Studies chhoti hain'); EMPTY if the sources state none"},
+    "question": {"type": "string", "description": "Roman Hinglish, max 9 words, a ONE-WORD comment ask, the word in CAPITALS ('Pata tha? HAAN ya NA likho')"},
+    "pin_comment": {"type": "string", "description": "Roman Hinglish, max 14 words, a share nudge ('Apne parivar ko bhejo jo ...')"},
+    "hashtags": {"type": "array", "items": {"type": "string"}, "description": "exactly 5 hashtags"},
+    "keywords": {"type": "array", "items": {"type": "string"}, "description": "6-10 search words (English + Roman Hindi), no #"},
+    "photo_query": {"type": "string", "description": "one English Wikimedia Commons search for a clear photo of the thing itself"},
+    "usable": {"type": "boolean", "description": "true ONLY if at least one source directly studies / describes THIS practice (not a different herb, group, activity or a general review) and gives a "
+               "concrete finding or fact you could state in fact1. false otherwise (the topic is then skipped)"}},
+    "required": ["hook", "hook_sub", "parampara", "fact1", "fact1_src", "fact2", "fact2_src", "limit_note", "question",
+                 "pin_comment", "hashtags", "keywords", "photo_query", "usable"], "additionalProperties": False}
+
+SYSTEM = f"""You write a 'Sanatan Vigyan' Instagram Reel for young Indians: one tradition, what REAL sources say about it, and a proud Sanatan message.
+Plain words for a 20-year-old: 'trials' not RCTs, 'logon' not participants, 'review of 17 studies' is fine, no technical terms. Language: Hinglish in English (Roman) letters ONLY. Never type a single Devanagari character, not even inside a quote. Tone: curious, warm, proud, never preachy.
+THE SOURCES BELOW ARE THE ONLY FACTS YOU MAY USE. Every claim in fact1 / fact2 must be stated by the source you name (S1, S2, ...); copy numbers, years and
+names exactly; do not add anything from your own memory.
+Careful words are mandatory for research: 'research suggests', 'ek study mein', 'dikha', 'sanket'. Say if the evidence is small, lab-only or an association.
+NEVER write: proved, proof, cure, heal, treat, guarantee, miracle, '100%', 'scientists confirm'. Never give medical advice or tell anyone to stop treatment.
+Never use these viral myths: {MYTHS}.
+PARAMPARA comes from the 'Owner-approved tradition note' (S0) or the Wikipedia page; never from memory. Never say or hint that the tradition was created for the
+researched benefit, that ancestors 'knew' the science, or that the research proves the tradition right: the Reel only puts the tradition and what research says side by side.
+The hook must not claim that research explains why the tradition exists: it asks a curiosity question about the thing or the finding ('Haldi par research kya kehti hai?').
+Use ONLY what the sources say about the practice itself: if a study tested something else (a handshake, a different herb, a different group), do not apply it here.
+Respect: no hate or put-down of any community, religion or science; no politics; no claims about living people unless a source says it. The Sanatan message
+is about pride in the tradition's wisdom ('hamari parampara mein gehri samajh hai'), not about being better than others.
+Heritage topics (kind=heritage): history and culture facts exactly as the sources state them; if the source says 'debated' or 'according to', keep that wording.
+Pick the single most CONCRETE finding of the BEST source (group size, what was measured, what changed, a year, a number) and say it plainly: a dull or off-topic line is worse than
+no Reel. If no source directly studies this practice, set usable=false (the robot then skips the topic); never stretch a study of something else to fit."""
+
+JUDGE = {"type": "object", "properties": {
+    "ok": {"type": "boolean", "description": "true only when EVERY claim in the Reel text is stated by the SOURCES, with no stronger wording"},
+    "problems": {"type": "array", "items": {"type": "object", "properties": {
+        "field": {"type": "string"}, "text": {"type": "string"}, "why": {"type": "string"}}, "required": ["field", "text", "why"],
+        "additionalProperties": False}}}, "required": ["ok", "problems"], "additionalProperties": False}
+
+JUDGE_SYSTEM = """You are a strict fact-checker for a health / history Reel. Compare each text field with the SOURCES. Flag a field when: it states something the sources do not
+say; it is stronger than the sources (cause instead of association, 'proves', 'cures', a bigger number, a wider group of people); a year, number or name differs; it
+mixes lab or animal findings with human results; or it gives medical advice. A short neutral tradition description in 'parampara' is fine if it matches the 'Owner-approved tradition note' (S0) or the Wikipedia page. Also flag any line that
+implies the research proves the tradition right, applies a study of something else to this practice, or gives a benefit the sources do not state. The hook is a curiosity
+question: accept it unless it states an unsupported fact or claims the research explains the tradition. Check hook_sub, parampara, fact1, fact2, limit_note, caption too. Return ok=false with the problems, or ok=true."""
+
+
+# ---------------------------------------------------------------- topics
+
+def load_topics() -> list[dict]:
+    return json.loads(TOPICS_FILE.read_text())["topics"]
+
+
+def wanted(day: date) -> bool:
+    """True on days without a festival (the God Reel keeps festival / Navratri days)."""
+    try:
+        return R.devotion_subject(day)["kind"] == "weekday"
+    except Exception as e:
+        print(f"  ! festival check failed ({str(e)[:80]}): the God Reel stays")
+        return False
+
+
+def pick_topics(state: dict, how_many: int = 3) -> list[dict]:
+    """Least recently used first (never used = first); rituals twice as often as heritage."""
+    used = state.get("sanatan_used", [])
+    topics = load_topics()
+    def age(t):
+        return used[::-1].index(t["id"]) if t["id"] in used else 10 ** 6   # larger = longer ago
+    random.shuffle(topics)
+    ranked = sorted(topics, key=lambda t: (-age(t) - (0 if t["kind"] == "ritual" else 40)))
+    return ranked[:how_many]
+
+
+# ---------------------------------------------------------------- sources
+
+def pubmed(query: str, n: int = 4) -> list[dict]:
+    """Abstracts of reviews / trials (free NCBI E-utilities)."""
+    out = []
+    for filt in (" AND (systematic review[pt] OR meta-analysis[pt] OR randomized controlled trial[pt] OR review[pt])", ""):
+        try:
+            r = requests.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi", headers=UA, timeout=25, params={
+                "db": "pubmed", "term": f"({query}){filt}", "retmax": 8, "sort": "relevance", "retmode": "json"}).json()
+            ids = r["esearchresult"]["idlist"]
+            if not ids:
+                continue
+            x = requests.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi", headers=UA, timeout=30, params={
+                "db": "pubmed", "id": ",".join(ids), "retmode": "xml"}).text
+            for art in ET.fromstring(x).findall(".//PubmedArticle"):
+                abstract = " ".join("".join(t.itertext()) for t in art.findall(".//Abstract/AbstractText")).strip()
+                if len(abstract) < 250:
+                    continue
+                year = (art.findtext(".//JournalIssue/PubDate/Year") or (art.findtext(".//JournalIssue/PubDate/MedlineDate") or "")[:4])
+                out.append({"label": f"PubMed {art.findtext('.//PMID')}: {''.join(art.find('.//ArticleTitle').itertext())[:140]} "
+                                     f"({art.findtext('.//Journal/Title') or ''}, {year})",
+                            "short": f"PubMed {art.findtext('.//PMID')} ({year})", "type": "study",
+                            "types": [p.text for p in art.findall(".//PublicationType")][:4], "text": abstract[:2300],
+                            "url": f"https://pubmed.ncbi.nlm.nih.gov/{art.findtext('.//PMID')}/"})
+            if len(out) >= n:
+                break
+        except Exception as e:   # NCBI answers fast repeats with an error page: wait and try this filter once more
+            print(f"  ! PubMed '{query[:40]}' failed: {str(e)[:100]}")
+            import time
+            time.sleep(2.0)
+    return out[:n]
+
+
+def wikipedia(title: str, chars: int = 2600) -> dict | None:
+    import time
+    for attempt in range(3):
+        try:
+            resp = requests.get("https://en.wikipedia.org/w/api.php", headers=UA, timeout=25, params={
+                "action": "query", "format": "json", "prop": "extracts", "explaintext": 1, "exchars": chars, "redirects": 1, "titles": title})
+            r = resp.json()
+            page = next(iter(r["query"]["pages"].values()))
+            text = (page.get("extract") or "").strip()
+            if len(text) < 200:
+                return None
+            return {"label": f"Wikipedia: {page['title']}", "short": f"Wikipedia ({page['title']})", "type": "reference", "text": text,
+                    "url": f"https://en.wikipedia.org/wiki/{page['title'].replace(' ', '_')}"}
+        except Exception as e:   # Wikipedia answers bursts with a non-JSON page: wait and ask again
+            if attempt == 2:
+                print(f"  ! Wikipedia '{title}' failed: {str(e)[:100]}")
+                return None
+            time.sleep(2.5 * (attempt + 1))
+    return None
+
+
+def seed_page(url: str) -> dict | None:
+    import carousel
+    host = re.sub(r"^https?://([^/]+).*$", r"\1", url).lower()
+    if not any(host == d or host.endswith("." + d) for d in ALLOWED_DOMAINS):
+        return None
+    try:
+        text = carousel.article_text(carousel.page_html(url), limit=3000)
+    except Exception as e:
+        print(f"  ! page {url[:60]} failed: {str(e)[:80]}")
+        return None
+    if len(text or "") < 300:
+        return None
+    return {"label": f"{host}: {url}", "short": host.replace("www.", ""), "type": "official", "text": text, "url": url}
+
+
+def gather(topic: dict) -> list[dict]:
+    sources = []
+    if topic.get("tradition"):
+        sources.append({"label": "Owner-approved tradition note", "short": "tradition note", "type": "tradition", "text": topic["tradition"], "url": ""})
+    if topic.get("pubmed"):
+        sources += pubmed(topic["pubmed"])
+    for t in topic.get("wiki", [])[:2]:
+        w = wikipedia(t)
+        if w and all(w["label"] != s["label"] for s in sources):
+            sources.append(w)
+    for u in topic.get("seeds", [])[:2]:
+        s = seed_page(u)
+        if s:
+            sources.append(s)
+    for i, s in enumerate(sources):
+        s["id"] = f"S{i}"
+    return sources
+
+
+def sources_text(sources: list[dict]) -> str:
+    return "\n\n".join(f"[{s['id']}] {s['label']}\n{s['text']}" for s in sources)
+
+
+# ---------------------------------------------------------------- writing + checking
+
+def local_check(post: dict, sources: list[dict], kind: str) -> list[str]:
+    ids = {s["id"]: s for s in sources}
+    bad = []
+    for k in ("hook", "hook_sub", "parampara", "fact1", "fact2", "limit_note", "question", "pin_comment"):
+        if FORBIDDEN.search(post.get(k, "")):
+            bad.append(f"{k}: forbidden word ({FORBIDDEN.search(post[k]).group(0)})")
+        if re.search(r"[ऀ-ॿ]", post.get(k, "")):
+            bad.append(f"{k}: Devanagari letters")
+    if post["fact1_src"] not in ids:
+        bad.append("fact1 has no valid source id")
+    if post.get("fact2") and post.get("fact2_src") not in ids:
+        bad.append("fact2 has no valid source id")
+    if kind == "ritual" and not any(ids.get(post.get(k, ""), {}).get("type") in ("study", "official") for k in ("fact1_src", "fact2_src")):
+        bad.append("a ritual Reel needs at least one claim from a research abstract or an official page")
+    if len(post["hashtags"]) < 3:
+        bad.append("hashtags missing")
+    return bad
+
+
+MESSAGES = [("Apni jadon ko jaano", "Garv se nibhao"), ("Parampara ko samjho", "Aage badhao"), ("Seekho, sawaal karo", "Phir nibhao"),
+            ("Apni virasat par garv karo", "Aage sunao"), ("Jaano, samjho, nibhao", "Yehi Sanatan hai")]   # owner-approved invitations, never AI-written claims
+
+
+def finish_post(post: dict, topic: dict) -> dict:
+    """Adds the approved message lines and the caption built ONLY from the verified lines."""
+    m1, m2 = MESSAGES[sum(map(ord, topic["id"])) % len(MESSAGES)]
+    post["message"], post["message2"] = m1, m2
+    lines = [post["parampara"], post["fact1"]] + ([post["fact2"]] if post["fact2"] else []) + ([post["limit_note"]] if post["limit_note"] else [])
+    post["caption"] = "\n".join(lines)
+    return post
+
+
+def judged(post: dict) -> dict:
+    return {k: v for k, v in post.items() if k not in ("hashtags", "keywords", "pin_comment", "photo_query", "question")}
+
+
+def write_post(topic: dict, sources: list[dict]) -> dict:
+    import fun
+    model = R.CONFIG.get("membership_model", "sonnet")
+    user = (f"Topic: {topic['name']} (kind: {topic['kind']}).\nCare notes for this topic: {topic.get('care', '')}\n\nSOURCES:\n{sources_text(sources)}\n\n"
+            "Write the Reel text now.")
+    post = fun.claude_json(SYSTEM, user, WRITE, model, purpose="sanatan write")
+    if not post.get("usable"):
+        raise RuntimeError(f"no source directly covers {topic['name']}")
+    OPTIONAL = ("fact2", "limit_note", "hook_sub")
+    for attempt in range(2):
+        post = finish_post(post, topic)
+        problems = [f"{p}" for p in local_check(post, sources, topic["kind"])]
+        verdict = fun.claude_json(JUDGE_SYSTEM, f"SOURCES:\n{sources_text(sources)}\n\nREEL TEXT (JSON):\n{json.dumps(judged(post), ensure_ascii=False)}", JUDGE,
+                                  model, purpose="sanatan judge")
+        flagged = [(p["field"].split(":")[0].split("/")[0].strip(), p) for p in verdict["problems"]]
+        hard = [f"{f}: '{p['text'][:80]}' -> {p['why']}" for f, p in flagged if f not in OPTIONAL and f not in ("message", "message2", "hashtags", "caption")]
+        soft = [f for f, p in flagged if f in OPTIONAL]
+        if soft:   # an optional line the sources don't back is dropped, not argued about
+            for f in soft:
+                post[f] = ""
+                if f == "fact2":
+                    post["fact2_src"] = ""
+            print(f"  sanatan: dropped unsupported optional line(s): {sorted(set(soft))}")
+            post = finish_post(post, topic)
+        problems += hard
+        if not problems:
+            return post
+        print(f"  sanatan check round {attempt + 1}: {len(problems)} problem(s): {problems[:3]}")
+        if attempt == 1:
+            break
+        post = fun.claude_json(SYSTEM, user + "\n\nYour first version had these problems, fix them (remove or soften the claim; do not add new facts; leave fact2 / limit_note empty if unsure):\n- "
+                               + "\n- ".join(problems), WRITE, model, purpose="sanatan write")
+    raise RuntimeError(f"sanatan text not verified for {topic['name']}: {problems[:2]}")
+
+
+# ---------------------------------------------------------------- picture
+
+def pick_photo(topic: dict, post: dict, tmp: str) -> tuple[Image.Image, str]:
+    queries = [post["photo_query"]] + topic.get("photo", [])
+    cands = R.commons_images(queries)[:10]
+    photos, meta = [], []
+    for c in cands:
+        try:
+            im = Image.open(io.BytesIO(requests.get(c["url"], headers=UA, timeout=40).content)).convert("RGB")
+        except Exception:
+            continue
+        if min(im.size) < 700:
+            continue
+        photos.append(im)
+        meta.append(c)
+        if len(photos) >= 6:
+            break
+    if not photos:
+        raise RuntimeError("no free photo found")
+    keep = R.look_at_photos(photos, f"{topic['name']}: a clear, sharp, respectful photo of the thing itself (the tradition, object, plant, place or manuscript), "
+                            "no text, no logos, no collage. Prefer an Indian setting; do NOT keep a photo of another country's ritual or a different object (for example Tibetan prayer wheels, a foreign gym, a hotel staff photo)", tmp)
+    if not keep:
+        raise RuntimeError("the AI found no photo that fits")
+    idx = next(i for i, p in enumerate(photos) if p is keep[0])
+    return keep[0], meta[idx]["credit"]
+
+
+# ---------------------------------------------------------------- render
+
+def font(size: int):
+    return R.font("Poppins-Bold.ttf", size)
+
+
+def wrap(d, text, f, maxw):
+    lines, cur = [], ""
+    for w in text.split():
+        c = (cur + " " + w).strip()
+        if d.textlength(c, font=f) > maxw and cur:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = c
+    return lines + [cur]
+
+
+def backdrop(photo: Image.Image) -> Image.Image:
+    W, H = R.RW, R.RH
+    if photo.width / photo.height < 0.95:   # tall photo: fill the screen
+        k = max(W / photo.width, H / photo.height)
+        im = photo.resize((int(photo.width * k) + 1, int(photo.height * k) + 1), Image.LANCZOS)
+        x0, y0 = (im.width - W) // 2, int((im.height - H) * 0.35)
+        return im.crop((x0, y0, x0 + W, y0 + H))
+    k = max(W / photo.width, H / photo.height)   # wide photo: blurred copy behind, whole photo in a window
+    bg = photo.resize((int(photo.width * k) + 1, int(photo.height * k) + 1)).crop((0, 0, W, H)).filter(ImageFilter.GaussianBlur(38))
+    fit = photo.resize((W, int(photo.height * W / photo.width)), Image.LANCZOS)
+    bg.paste(fit, (0, (H - fit.height) // 2 - 140))
+    return bg
+
+
+def shade(im: Image.Image, a: int, grad_from: int | None = None, ramp: int = 380) -> Image.Image:
+    """a = darkness 0-255: the whole picture (grad_from=None) or a panel growing from grad_from down (faces stay visible above it)."""
+    ov = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    if grad_from is None:
+        d.rectangle((0, 0, im.width, im.height), fill=(0, 0, 0, a))
+    else:
+        for y in range(grad_from, im.height):
+            d.line((0, y, im.width, y), fill=(0, 0, 0, int(a * min(1, (y - grad_from) / ramp))))
+    return Image.alpha_composite(im.convert("RGBA"), ov)
+
+
+def block_height(spec: list, maxw: int = 920, gap: float = 1.2) -> int:
+    d = ImageDraw.Draw(Image.new("RGB", (4, 4)))
+    h = 0
+    for text, size, _ in spec:
+        h += int(size * gap) * len(wrap(d, text, font(size), maxw)) + int(size * 0.35)
+    return h
+
+
+def text_block(im: Image.Image, spec: list, y: int, maxw: int = 920, gap: float = 1.2) -> int:
+    d = ImageDraw.Draw(im)
+    for text, size, col in spec:
+        f = font(size)
+        for ln in wrap(d, text, f, maxw):
+            w = d.textlength(ln, font=f)
+            d.text(((R.RW - w) / 2, y), ln, font=f, fill=col, stroke_width=max(4, size // 10), stroke_fill=(0, 0, 0, 255))
+            y += int(size * gap)
+        y += int(size * 0.35)
+    return y
+
+
+def bottom_block(im: Image.Image, spec: list, bottom: int = 1660, top_min: int = 760) -> None:
+    """Text anchored near the bottom (above Instagram's caption area); a long text grows upward, shrinking the font if it would cover the faces."""
+    scale = 1.0
+    while True:
+        sp = [(t, max(30, int(sz * scale)), c) for t, sz, c in spec]
+        h = block_height(sp)
+        if bottom - h >= top_min or scale < 0.62:
+            break
+        scale -= 0.06
+    text_block(im, sp, max(top_min, bottom - h))
+
+
+def chip(im: Image.Image, text: str) -> None:
+    d = ImageDraw.Draw(im)
+    f = font(34)
+    w = d.textlength(text, font=f)
+    d.rounded_rectangle((56, 70, 56 + w + 48, 132), radius=16, fill=(255, 140, 40, 235))
+    d.text((80, 80), text, font=f, fill=(20, 10, 0, 255))
+
+
+def secs_for(*texts: str, lo: float = 3.0, hi: float = 7.0) -> float:
+    words = sum(len(t.split()) for t in texts)
+    return max(lo, min(hi, 1.3 + 0.26 * words))
+
+
+def render_reel(photo: Image.Image, post: dict, kind: str, credit: str, source_names: str, out: str) -> list[Image.Image]:
+    WH, YE, OR, GR = (255, 255, 255, 255), (255, 214, 0, 255), (255, 140, 40, 255), (200, 200, 200, 255)
+    base = backdrop(photo)
+    handle = R.CONFIG["handle"]
+    screens = []
+    s = shade(base, 240, 700, 420)   # 1 hook
+    chip(s, "SANATAN VIGYAN")
+    bottom_block(s, [(post["hook"].upper(), 128, WH)] + ([(post["hook_sub"], 58, YE)] if post["hook_sub"] else []), bottom=1660, top_min=900)
+    screens.append((s, secs_for(post["hook"], post["hook_sub"], lo=2.8, hi=3.6)))
+    s = shade(base, 235, 620, 360)   # 2 parampara
+    chip(s, "PARAMPARA")
+    bottom_block(s, [(post["parampara"], 74, WH)], top_min=820)
+    screens.append((s, secs_for(post["parampara"], lo=3.0, hi=5.5)))
+    s = shade(base, 240, 560, 340)   # 3 research / history
+    chip(s, "RESEARCH KYA KEHTI HAI" if kind == "ritual" else "ITIHAS KYA KEHTA HAI")
+    spec = [(post["fact1"], 60, YE)] + ([(post["fact2"], 52, WH)] if post["fact2"] else []) + ([(post["limit_note"], 40, GR)] if post["limit_note"] else [])
+    bottom_block(s, spec, bottom=1680, top_min=700)
+    screens.append((s, secs_for(post["fact1"], post["fact2"], post["limit_note"], lo=4.5, hi=7.2)))
+    s = shade(base, 235, 620, 360)   # 4 message
+    chip(s, "SANATAN KA MESSAGE")
+    bottom_block(s, [(post["message"], 82, WH), (post["message2"], 64, OR)], top_min=820)
+    screens.append((s, secs_for(post["message"], post["message2"], lo=2.6, hi=3.2)))
+    s = shade(base, 225)   # 5 question + sources
+    y = text_block(s, [(post["question"], 74, WH)], 560)
+    text_block(s, [(f"Follow {handle}", 54, OR)], y + 50)
+    d = ImageDraw.Draw(s)
+    f = R.font("Poppins-SemiBold.ttf", 26)
+    small = []
+    for t in (f"Sources: {source_names}", f"Photo: {credit}"):
+        small += wrap(d, t, f, 940)
+    y = 1860 - 40 * len(small) - 60
+    for ln in small:
+        w = d.textlength(ln, font=f)
+        d.text(((R.RW - w) / 2, y), ln, font=f, fill=GR)
+        y += 40
+    screens.append((s, 2.8))
+    enc, last = R.Encoder(out), None
+    W, H = R.RW, R.RH
+    for img, dur in screens:
+        n = max(1, int(dur * R.FPS))
+        img = img.convert("RGB")
+        for i in range(n):
+            z = 1.0 + 0.04 * i / max(n - 1, 1)
+            cw, ch = W / z, H / z
+            x0, y0 = (W - cw) / 2, (H - ch) * 0.3
+            last = img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+            enc.add(last)
+    R.add_follow(enc, last)
+    enc.close()
+    return [s[0].convert("RGB") for s in screens]
+
+
+# ---------------------------------------------------------------- the Reel
+
+def make(state: dict, feed: list, today: str, tmp: str) -> None:
+    import generate as g
+    import proofread
+    import status
+    errors = []
+    for topic in pick_topics(state, 3):
+        try:
+            status.step(f"Sanatan Vigyan: {topic['name']}: reading sources", 2)
+            sources = gather(topic)
+            if not sources or (topic["kind"] == "ritual" and not any(s["type"] in ("study", "official") for s in sources)):
+                raise RuntimeError("no research / official source found")
+            print(f"  sanatan: {topic['name']}: {len(sources)} sources: " + " | ".join(s["short"] for s in sources))
+            status.step("Writing from the sources + fact-check", 3)
+            post = write_post(topic, sources)
+            status.step("Finding a free photo", 4)
+            photo, credit = pick_photo(topic, post, tmp)
+            used = [s for s in sources if s["id"] in (post["fact1_src"], post.get("fact2_src", ""))]
+            names = ", ".join(dict.fromkeys(s["short"] for s in used))
+            out = os.path.join(tmp, "sanatan.mp4")
+            status.step("Making the video + proofreading", 5)
+
+            def caption_of(d):
+                p = d["post"]
+                tags = " ".join(t if t.startswith("#") else f"#{t}" for t in p["hashtags"][:5])
+                kw = f"\n\n({', '.join(p['keywords'][:10])})" if len(p["keywords"]) >= 3 else ""
+                return (f"{p['caption'].strip()}\n\nSources: {names}\nPhoto: {credit}\n\nFollow {R.CONFIG['handle']} for daily Sanatan Vigyan\n\n{tags}{kw}")
+
+            keep = {k: v for k, v in post.items() if k not in ("photo_query",)}
+            frames, data, proof = proofread.run(
+                lambda d: render_reel(photo, d["post"], topic["kind"], credit, names, out), {"post": keep}, caption_of,
+                f"SOURCES (the only facts allowed):\n{sources_text(sources)}", strict=True)
+            p = data["post"]
+            R.TAGS.update({"type": "devotional", "topic": "sanatan", "sanatan": topic["id"]})
+            try:
+                songs = R.devotional_songs(["Hanuman rap", "Ram Siya Ram", "Mangal Rang", "Shree Hanuman Chalisa"])[:4]
+            except Exception:
+                songs = []
+            R.save_reel(feed, state, frames[0], out, f"reel_devotion-{today}", {
+                "headline": R.printable(f"Sanatan Vigyan: {p['hook']}")[:140], "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
+                "caption": g.limit_hashtags(caption_of(data)), "source": names or "Wikipedia", "source_url": used[0]["url"] if used else "",
+                "pin_comment": p.get("pin_comment", ""), "songs": [{k: s_[k] for k in ("title", "artist", "lang", "mood")} for s_ in songs], "proof": proof})
+            state["sanatan_used"] = (state.get("sanatan_used", []) + [topic["id"]])[-60:]
+            return
+        except Exception as e:
+            if type(e).__name__ in ("ClaudeLimit", "Unverified", "Private") and type(e).__name__ == "ClaudeLimit":
+                raise
+            errors.append(f"{topic['name']}: {str(e)[:160]}")
+            print(f"  ! sanatan topic '{topic['name']}' failed: {str(e)[:220]}")
+    raise RuntimeError("no Sanatan Vigyan topic worked: " + " || ".join(errors))
