@@ -45,7 +45,7 @@ while time.time() < deadline:
         os.write(fd, (code + "\r").encode())
         sent = True
         log("[helper] code sent")
-    if re.search(r"sk-ant-oat[A-Za-z0-9_\-]{20,}[\s\x1b]", ANSI.sub(" ", buf)):
+    if re.search(r"sk-ant-oat[A-Za-z0-9_\-]{20,}[\s\x1b]", ANSI.sub(" ", buf[-6000:])):
         time.sleep(1.5)
         try:
             while select.select([fd], [], [], 0.5)[0]:
@@ -54,7 +54,7 @@ while time.time() < deadline:
             pass
         break
 
-tokens = re.findall(r"sk-ant-oat[A-Za-z0-9_\-]{20,}", ANSI.sub(" ", buf))
+tokens = re.findall(r"sk-ant-oat[A-Za-z0-9_\-]{20,}", ANSI.sub(" ", buf[-60000:]))
 m = max(tokens, key=len, default=None)
 if m:
     log(f"[helper] token length {len(m)}")
