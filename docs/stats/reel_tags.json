@@ -4042,5 +4042,32 @@
   "hook": "name_first",
   "photos": 2,
   "short": true
+ },
+ {
+  "id": "reel_break_night-2026-12-02",
+  "key": "mithunchakrabortyjuliejuliethegreatindiankapilshow",
+  "kind": "reel_break_night",
+  "secs": 17.0,
+  "at": "2026-12-02T13:33:23+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Mithun Chakraborty dances to Julie Julie as Shakti Kapo",
+   "(3 h ago) Who Was Indrajit Sharma Aka Tubby? All About 'Bhaag Mil",
+   "(under 1 h ago) Why are Karisma Kapoor, Katrina Kaif and Kiara Advani f",
+   "(3 h ago) You Can See Everything Star Amanda Seyfried Separates f"
+  ],
+  "n_stories": 4,
+  "strength": 7,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 49,
+  "topic": "gossip",
+  "kw": 9,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]

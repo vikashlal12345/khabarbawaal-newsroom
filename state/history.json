@@ -529,9 +529,9 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-11-25"
+  "reel_break_night": "2026-12-02"
  },
- "inbox_since": "OR8FuI21gxBO",
+ "inbox_since": "KrrQjlgQvzU5",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -922,7 +922,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/raveena-tandon-turns-54-when-she-cleaned-studio-floors-as-an-intern-rejected-films-with-shah-rukh-khan-ajay-devgn-101793009690978.html",
   "https://www.hindustantimes.com/entertainment/bollywood/kriti-sanon-varun-dhawan-wolf-howl-as-they-reunite-with-bhediya-director-amar-kaushik-fans-wonder-if-sequel-is-underway-101793016942101.html",
   "https://www.hindustantimes.com/entertainment/bollywood/ahaan-panday-action-film-with-ali-abbas-zafar-sharvari-titled-beparwah-yash-raj-films-release-date-saiyaara-101792995529154.html",
   "https://www.bollywoodhungama.com/news/bollywood/kriti-sanon-varun-dhawan-reunite-with-bhediya-director-amar-kaushik-tease-fans-with-obsessed-post/",
@@ -1001,7 +1000,8 @@
   "https://www.hindustantimes.com/htcity/cinema/sharvari-on-yeh-prem-mol-liya-dealing-with-alpha-criticism-one-must-humbly-accept-it-too-101795839778949.html",
   "https://varietyindia.com/ayushmann-khurrana-and-sharvari-on-ahaan-panday-aneet-padda-proving-why-social-media-followers-dont-matter-exclusive/",
   "https://www.thehindu.com/entertainment/movies/michael-caine-dies-at-93-sandra-bullock-hugh-jackman-morgan-freeman-and-film-fraternity-pay-tribute/article71768068.ece",
-  "https://www.hindustantimes.com/entertainment/bollywood/manoj-bajpayee-recalls-being-made-to-fly-economy-despite-film-success-says-star-heroine-travelled-in-business-class-101796200242220.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/manoj-bajpayee-recalls-being-made-to-fly-economy-despite-film-success-says-star-heroine-travelled-in-business-class-101796200242220.html",
+  "https://www.moneycontrol.com/entertainment/mithun-chakraborty-dances-to-julie-julie-as-shakti-kapoor-padmini-kolhapure-join-the-great-indian-kapil-show-article-14094082.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1218,10 +1218,6 @@
   }
  ],
  "songs_recent": [
-  "Sitaare (From \"Ikkis\")",
-  "Gehra Hua",
-  "Aaya (From \"Ganesh : Dust To Stardust\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
   "Kabhi Shaam Dhale",
   "Teri Meri Kahaani",
   "Mangal Rang (From \"Ramayana\")",
@@ -1257,7 +1253,11 @@
   "Khat",
   "Guzarish",
   "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-  "Karam Farma De (From \"Meethe Mein Kya Hai\")"
+  "Karam Farma De (From \"Meethe Mein Kya Hai\")",
+  "Shararat",
+  "Zaalima",
+  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+  "Judi Jodi (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1287,6 +1287,10 @@
   },
   {
    "title": "Manoj Bajpayee recalls being made to fly economy despite film success, says ‘star’ heroine travelled in business class",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Mithun Chakraborty dances to Julie Julie as Shakti Kapoor, Padmini Kolhapure join The Great Indian Kapil Show",
    "date": "2026-12-02"
   }
  ],

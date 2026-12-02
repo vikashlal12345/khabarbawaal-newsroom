@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_night-2026-12-02",
+  "image": "posts/20261202-1333-reel_break_night-2026-12-02.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261202-133323-reel_break_night-2026-12-02.mp4",
+  "headline": "Mithun Chakraborty dances to Julie Julie as Shakti Kapoor, Padmini Kolhapure join The Great Indian Kapil Show",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Mithun Chakraborty Julie Julie The Great Indian Kapil Show\nMithun, Shakti Kapoor, Padmini Kolhapure aur Poonam Dhillon Season 5 ke episode mein aa rahe hain.\nNetflix India ne promo 2 December ko share kiya.\nShakti ne mazaak kiya: \"Calcutta se 4 Mithun aaye the!\" 😂\nMithun ka Julie Julie dance sahi laga? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Moneycontrol (link pinned in comments 👇)\n\n#reelsindia #mithunchakraborty #kapilsharma #bollywood #netflixindia\n\n(Mithun Chakraborty, Julie Julie, Great Indian Kapil Show, Kapil Sharma Show Season 5, Shakti Kapoor, Padmini Kolhapure, Poonam Dhillon, Netflix India promo, 80s stars Kapil Show)",
+  "source": "Moneycontrol",
+  "source_url": "https://www.moneycontrol.com/entertainment/mithun-chakraborty-dances-to-julie-julie-as-shakti-kapoor-padmini-kolhapure-join-the-great-indian-kapil-show-article-14094082.html",
+  "pin_comment": "Apne Mithun fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Shararat",
+    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
+    "lang": "hindi",
+    "mood": "dance vibe = Mithun ka dance"
+   },
+   {
+    "title": "Zaalima",
+    "artist": "Arijit Singh, Harshdeep Kaur",
+    "lang": "hindi",
+    "mood": "retro reunion feel"
+   },
+   {
+    "title": "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "retro Himesh vibe, nostalgia"
+   },
+   {
+    "title": "Judi Jodi (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "festive, celebration mood"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-02T13:33:23+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-02",
   "image": "posts/20261202-1108-reel_news_pm-2026-12-02.jpg",
   "kind": "reel",
@@ -62,55 +107,5 @@
    "fixed": []
   },
   "created_at": "2026-12-01T14:29:45+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-01",
-  "image": "posts/20261201-1324-reel_break_night-2026-12-01.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261201-132443-reel_break_night-2026-12-01.mp4",
-  "headline": "Salman takes a dig at himself as he recalls, recalls Aamir's old comment on KWK",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Salman Khan Aamir Khan Maatrubhumi comment\nSalman ko film release par actors ka support nahi chahiye\nMaatrubhumi event mein unhone dusron ki film promote karne ki aadat par mazaak kiya\nAamir ka Salman aur Shah Rukh par purana comment bhi yaad kiya 😄\nSalman ka khud par tanz sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#salmankhan #aamirkhan #bollywood #maatrubhumi #reelsindia\n\n(Salman Khan, Aamir Khan, Shah Rukh Khan, Maatrubhumi, Koffee With Karan, Salman Khan Aamir Khan comment, Salman Khan latest news, Bollywood news)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-takes-a-dig-at-himself-as-he-recalls-aamir-khans-old-comment-on-koffee-with-karan-about-saving-shah-rukh-khan-over-him-bhai-doobte-hi-chale-jaa-rahe-hai/articleshow/136328502.cms",
-  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Soulmate",
-    "artist": "Badshah, Arijit Singh",
-    "lang": "hindi",
-    "mood": "dosti ka halka mood"
-   },
-   {
-    "title": "Heeriye (feat. Arijit Singh)",
-    "artist": "Jasleen Royal, Arijit Singh",
-    "lang": "hindi",
-    "mood": "chill swag vibe"
-   },
-   {
-    "title": "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
-    "artist": "Tanishk Bagchi, Saaveri Verma",
-    "lang": "new",
-    "mood": "light, warm feel"
-   },
-   {
-    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "Maatrubhumi se connect"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The article does not say the comment was made on Koffee With Karan (KWK)"
-   ],
-   "fixed": [
-    "Unhone apni dusron ki film promote karne ki aadat boli → Unhone dusron ki film promote karne ki apni aadat par mazaak kiya",
-    "Salman Khan Aamir Khan Maatrubhumi KWK comment → Salman Khan Aamir Khan Maatrubhumi comment"
-   ]
-  },
-  "created_at": "2026-12-01T13:24:43+00:00"
  }
 ]
