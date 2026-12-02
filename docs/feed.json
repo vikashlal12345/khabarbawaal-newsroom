@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_pm-2026-12-02",
+  "image": "posts/20261202-1108-reel_news_pm-2026-12-02.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261202-110826-reel_news_pm-2026-12-02.mp4",
+  "headline": "Manoj Bajpayee recalls being made to fly economy despite film success, says ‘star’ heroine travelled in business class",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Manoj Bajpayee economy class flight star heroine business class 🎬\nManoj Bajpayee ne yaad kiya ki film ki success ke baad bhi use economy mein udaya gaya.\nUske mutabik ek 'star' heroine business class mein thi.\nEk producer ₹5 lakh diye bina gayab ho gaya, jo aaj ke hisaab se kam se kam ₹50 lakh hota.\nManoj ke saath ye sahi hua? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#manojbajpayee #bollywood #bollywoodnews #struggle #reelsindia\n\n(Manoj Bajpayee, Manoj Bajpayee interview, Manoj Bajpayee economy class, Bollywood struggle story, Manoj Bajpayee producer 5 lakh, Bollywood pay gap, Manoj Bajpayee flight)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/manoj-bajpayee-recalls-being-made-to-fly-economy-despite-film-success-says-star-heroine-travelled-in-business-class-101796200242220.html",
+  "pin_comment": "Ye Manoj Bajpayee ke har fan ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Khat",
+    "artist": "Navjot Ahuja",
+    "lang": "hindi",
+    "mood": "emotional hook = old hardship"
+   },
+   {
+    "title": "Guzarish",
+    "artist": "Satinder Sartaaj",
+    "lang": "hindi",
+    "mood": "quiet, reflective struggle mood"
+   },
+   {
+    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Junaid Wasi",
+    "lang": "new",
+    "mood": "life's ups and downs"
+   },
+   {
+    "title": "Karam Farma De (From \"Meethe Mein Kya Hai\")",
+    "artist": "Amit Trivedi, Kumaar",
+    "lang": "new",
+    "mood": "hopeful, humble tone"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-02T11:08:26+00:00"
+ },
+ {
   "id": "reel_ai_mahila2-2026-12-01",
   "image": "posts/20261201-1959-reel_ai_mahila2-2026-12-01.jpg",
   "kind": "reel",
@@ -67,50 +112,5 @@
    ]
   },
   "created_at": "2026-12-01T13:24:43+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-01",
-  "image": "posts/20261201-1054-reel_break_noon-2026-12-01.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261201-105411-reel_break_noon-2026-12-01.mp4",
-  "headline": "Ravi Kishan on marrying Preeti without a house or money",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Ravi Kishan Preeti shaadi struggle story\nRavi ne bataya shaadi ke time paisa aur ghar dono nahi the.\nUnhone Preeti ke pita se wada kiya ki hamesha izzat se rakhenge.\nRavi maante hain ki saalon mein unki kismat badal gayi.\nBina ghar-paise shaadi ka faisla sahi tha? HAAN ya NA likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#ravikishan #bollywood #lovestory #celebnews #reelsindia\n\n(Ravi Kishan, Ravi Kishan wife Preeti, Ravi Kishan struggle, Ravi Kishan shaadi, Ravi Kishan love story, Bhojpuri star Ravi Kishan, Ravi Kishan interview, Preeti Kishan)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/i-couldnt-afford-the-wedding-ravi-kishan-on-marrying-preeti-without-a-house-or-money-recalls-promising-her-father-respect-over-riches-says-wife-brought-good-fortune/articleshow/136319648.cms",
-  "pin_comment": "Apne Ravi Kishan fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Tera Mera Rishta - New Version (From \"Awarapan 2\")",
-    "artist": "Mithoon, Pritam",
-    "lang": "hindi",
-    "mood": "rishte ki kahani"
-   },
-   {
-    "title": "Jo Tum Mere Ho",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "saath nibhane ka pyaar"
-   },
-   {
-    "title": "Judi Jodi (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "jodi aur shaadi vibe"
-   },
-   {
-    "title": "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
-    "artist": "Pritam, Amitabh Bhattacharya",
-    "lang": "new",
-    "mood": "emotional pyaar"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-01T10:54:11+00:00"
  }
 ]

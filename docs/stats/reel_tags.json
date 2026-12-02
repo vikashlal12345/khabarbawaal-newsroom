@@ -4011,5 +4011,36 @@
   "hook": "name_first",
   "photos": 2,
   "short": true
+ },
+ {
+  "id": "reel_news_pm-2026-12-02",
+  "key": "manojbajpayeeeconomyclassflightstarheroinebusinessclass",
+  "kind": "reel_news_pm",
+  "secs": 19.6,
+  "at": "2026-12-02T11:08:26+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Mithun Chakraborty, Padmini Kolhapure, Poonam Dhillon R",
+   "(1 h ago) Who Was Indrajit Sharma Aka Tubby? All About 'Bhaag Mil",
+   "(4 h ago) Shah Rukh Khan is IMDb's Most Popular Indian Star of 20",
+   "(1 h ago) Ramayana Kerala Box Office: Ranbir Kapoor, Sai Pallavi ",
+   "(2 h ago) Manoj Bajpayee recalls being made to fly economy despit",
+   "(2 h ago) German filmmaker Werner Herzog to tour India for a retr",
+   "(3 h ago) Sharvari talks about working with Ahaan Panday in Bepar"
+  ],
+  "n_stories": 7,
+  "strength": 8,
+  "pick_no": 5,
+  "age_h": 2.2,
+  "topic": "gossip",
+  "kw": 7,
+  "relate": "verdict",
+  "cover": "window",
+  "sharp": 20,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true
  }
 ]

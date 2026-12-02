@@ -374,7 +374,8 @@
   "813116d5752a",
   "a9d7f6068d5a",
   "1dd713169b27",
-  "79047e75c438"
+  "79047e75c438",
+  "b06d5b7390d9"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -512,7 +513,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-11-24",
-  "reel_news_pm": "2026-11-27",
+  "reel_news_pm": "2026-12-02",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-11-26",
@@ -921,7 +922,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/nick-jonas-shares-sweet-family-moments-with-priyanka-chopra-daughter-malti-marie-runs-to-hug-him-backstage-101792993346237.html",
   "https://www.hindustantimes.com/entertainment/bollywood/raveena-tandon-turns-54-when-she-cleaned-studio-floors-as-an-intern-rejected-films-with-shah-rukh-khan-ajay-devgn-101793009690978.html",
   "https://www.hindustantimes.com/entertainment/bollywood/kriti-sanon-varun-dhawan-wolf-howl-as-they-reunite-with-bhediya-director-amar-kaushik-fans-wonder-if-sequel-is-underway-101793016942101.html",
   "https://www.hindustantimes.com/entertainment/bollywood/ahaan-panday-action-film-with-ali-abbas-zafar-sharvari-titled-beparwah-yash-raj-films-release-date-saiyaara-101792995529154.html",
@@ -1000,7 +1000,8 @@
   "https://www.moneycontrol.com/entertainment/rashmika-mandanna-resumes-workouts-after-mysaa-injury-team-shares-glimpse-of-her-home-fitness-routine-article-14089866.html",
   "https://www.hindustantimes.com/htcity/cinema/sharvari-on-yeh-prem-mol-liya-dealing-with-alpha-criticism-one-must-humbly-accept-it-too-101795839778949.html",
   "https://varietyindia.com/ayushmann-khurrana-and-sharvari-on-ahaan-panday-aneet-padda-proving-why-social-media-followers-dont-matter-exclusive/",
-  "https://www.thehindu.com/entertainment/movies/michael-caine-dies-at-93-sandra-bullock-hugh-jackman-morgan-freeman-and-film-fraternity-pay-tribute/article71768068.ece"
+  "https://www.thehindu.com/entertainment/movies/michael-caine-dies-at-93-sandra-bullock-hugh-jackman-morgan-freeman-and-film-fraternity-pay-tribute/article71768068.ece",
+  "https://www.hindustantimes.com/entertainment/bollywood/manoj-bajpayee-recalls-being-made-to-fly-economy-despite-film-success-says-star-heroine-travelled-in-business-class-101796200242220.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1217,10 +1218,6 @@
   }
  ],
  "songs_recent": [
-  "Zaalima",
-  "Tera Hoke Rahoon",
-  "Judi Jodi (From \"Ramayana\")",
-  "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
   "Sitaare (From \"Ikkis\")",
   "Gehra Hua",
   "Aaya (From \"Ganesh : Dust To Stardust\")",
@@ -1256,7 +1253,11 @@
   "Khat",
   "Barsaat",
   "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")"
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Khat",
+  "Guzarish",
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+  "Karam Farma De (From \"Meethe Mein Kya Hai\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1282,6 +1283,10 @@
  "reel_news_recent": [
   {
    "title": "Michael Caine dies at 93: Sandra Bullock, Hugh Jackman, Morgan Freeman and film fraternity pay tribute",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Manoj Bajpayee recalls being made to fly economy despite film success, says ‘star’ heroine travelled in business class",
    "date": "2026-12-02"
   }
  ],
