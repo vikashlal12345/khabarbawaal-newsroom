@@ -43,3 +43,33 @@ for host, c in list(hosts.items())[:6]:
     time.sleep(0.8)
 print(f"\nSUMMARY: {ok} OK, {bad} FAIL")
 sys.exit(0)
+
+
+print("\n== diagnostics: photo downloads, exact status codes")
+UA = sanatan.UA
+def code(u, **kw):
+    try:
+        r = requests.get(u, headers=UA, timeout=40, **kw)
+        return f"{r.status_code} {len(r.content)} bytes"
+    except Exception as e:
+        return "ERR " + str(e)[:60]
+r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+    "action": "query", "format": "json", "generator": "search", "gsrsearch": "Konark Sun Temple wheel filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 8,
+    "prop": "imageinfo", "iiprop": "url|size", "iiurlwidth": 1280})
+print("Commons API:", r.status_code, r.text[:120].replace("\n", " "))
+try:
+    pages = list(r.json()["query"]["pages"].values())
+except Exception:
+    pages = []
+for p in pages[:3]:
+    ii = p["imageinfo"][0]
+    print(" file", p["title"][:50], ii["width"], "x", ii["height"])
+    print("   thumburl(1280):", code(ii["thumburl"]))
+    print("   original      :", code(ii["url"]))
+    print("   thumb 1920    :", code(sanatan.wm_url(ii["url"], ii["width"])))
+    time.sleep(1.5)
+for host, c in list(hosts.items()):
+    print(" openverse host", host, "->", code(sanatan.wm_url(c["url"], c.get("w", 0))))
+p = [x for x in ov if "flickr" in x["url"]][:2]
+print("flickr candidates in Openverse:", len(p), [code(x["url"]) for x in p])
+print("UNESCO page:", code("https://ich.unesco.org/en/RL/yoga-01163"))
