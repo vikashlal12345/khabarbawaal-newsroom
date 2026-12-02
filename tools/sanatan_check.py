@@ -42,7 +42,6 @@ for host, c in list(hosts.items())[:6]:
     line(im is not None and max(im.size) >= 1200, f"download from {host}: " + (f"{im.size[0]}x{im.size[1]} sharp {R.photo_sharpness(im):.0f}" if im else "no image"))
     time.sleep(0.8)
 print(f"\nSUMMARY: {ok} OK, {bad} FAIL")
-sys.exit(0)
 
 
 print("\n== diagnostics: photo downloads, exact status codes")
