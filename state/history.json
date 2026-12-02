@@ -373,7 +373,8 @@
   "96520a3c8a61",
   "813116d5752a",
   "a9d7f6068d5a",
-  "1dd713169b27"
+  "1dd713169b27",
+  "79047e75c438"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -520,7 +521,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-11-27",
+  "reel_news_early": "2026-12-02",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-11-28",
   "reel_break_noon": "2026-11-28",
@@ -529,7 +530,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-11-25"
  },
- "inbox_since": "YwjKA5CtB3d3",
+ "inbox_since": "OR8FuI21gxBO",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -920,7 +921,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/madhoo-is-in-love-with-rashmika-mandanna-owning-her-south-indian-accent-on-koffee-with-karan-recalls-being-judged-for-it-in-bollywood-101792999003740.html",
   "https://www.hindustantimes.com/entertainment/bollywood/nick-jonas-shares-sweet-family-moments-with-priyanka-chopra-daughter-malti-marie-runs-to-hug-him-backstage-101792993346237.html",
   "https://www.hindustantimes.com/entertainment/bollywood/raveena-tandon-turns-54-when-she-cleaned-studio-floors-as-an-intern-rejected-films-with-shah-rukh-khan-ajay-devgn-101793009690978.html",
   "https://www.hindustantimes.com/entertainment/bollywood/kriti-sanon-varun-dhawan-wolf-howl-as-they-reunite-with-bhediya-director-amar-kaushik-fans-wonder-if-sequel-is-underway-101793016942101.html",
@@ -999,7 +999,8 @@
   "https://www.indiatvnews.com/entertainment/news/diljit-dosanjh-s-mumbai-concert-karisma-kapoor-avneet-kaur-attend-sanya-malhotra-joins-singer-on-stage-2026-11-28-1060575",
   "https://www.moneycontrol.com/entertainment/rashmika-mandanna-resumes-workouts-after-mysaa-injury-team-shares-glimpse-of-her-home-fitness-routine-article-14089866.html",
   "https://www.hindustantimes.com/htcity/cinema/sharvari-on-yeh-prem-mol-liya-dealing-with-alpha-criticism-one-must-humbly-accept-it-too-101795839778949.html",
-  "https://varietyindia.com/ayushmann-khurrana-and-sharvari-on-ahaan-panday-aneet-padda-proving-why-social-media-followers-dont-matter-exclusive/"
+  "https://varietyindia.com/ayushmann-khurrana-and-sharvari-on-ahaan-panday-aneet-padda-proving-why-social-media-followers-dont-matter-exclusive/",
+  "https://www.thehindu.com/entertainment/movies/michael-caine-dies-at-93-sandra-bullock-hugh-jackman-morgan-freeman-and-film-fraternity-pay-tribute/article71768068.ece"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1216,10 +1217,6 @@
   }
  ],
  "songs_recent": [
-  "Straight Up",
-  "Toxic",
-  "Karam Farma De (From \"Meethe Mein Kya Hai\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
   "Zaalima",
   "Tera Hoke Rahoon",
   "Judi Jodi (From \"Ramayana\")",
@@ -1255,7 +1252,11 @@
   "Alfaaz",
   "Raanjhan",
   "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Khat",
+  "Barsaat",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1280,60 +1281,8 @@
  ],
  "reel_news_recent": [
   {
-   "title": "Twinkle Khanna pulls Akshay Kumar's leg over 6 AM bhajans, unpaid Koffee appearance",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Raza Murad slapped Ranveer 24 times during Padmaavat shoot: 'His cheek was swollen'",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Tanishaa says Yash's Ravana in 'Ramayana' left her 'dissatisfied', but adds he 'matched Ranbir'",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Emraan Hashmi Removes Genelia Deshmukh’s Earring With Lips, Viral Video Gets Mixed Reactions",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Shah Rukh Khan Sends Legal Notice To Influencer Over Viral Video Featuring Him And Anant Ambani?",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Tara Sutaria, Veer Pahariya Spark Reconciliation Rumours After His Comment On Her Birthday Video",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Akshay Kumar's son Aarav Bhatia channels royal elegance in black velvet; Ananya Panday says she is 'obsessed,' while fans feel he resembles Rajesh Khanna",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Aaradhya Bachchan turns princess at family gathering with Aishwarya Rai; Shweta shares rare family pic",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Aamir Khan Shifts To Luxury Apartment In Colaba With Gauri Spratt As He Prepares For Lalkaara: Report",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Is Sreeleela confirming the rumours? Actress drops major hint by sharing heartfelt post for Kartik Aaryan on his birthday",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Diljit Dosanjh's Mumbai concert: Karisma Kapoor, Avneet Kaur attend; Sanya Malhotra joins singer on stage",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Rashmika Mandanna resumes workouts after Mysaa injury; team shares glimpse of her home fitness routine",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Sharvari on Yeh Prem Mol Liya, dealing with Alpha criticism: One must humbly accept it too",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Ayushmann Khurrana and Sharvari on Ahaan Panday-Aneet Padda proving why social media followers don't matter",
-   "date": "2026-11-28"
+   "title": "Michael Caine dies at 93: Sandra Bullock, Hugh Jackman, Morgan Freeman and film fraternity pay tribute",
+   "date": "2026-12-02"
   }
  ],
  "claude_limit": {

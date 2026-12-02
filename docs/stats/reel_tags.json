@@ -3984,5 +3984,32 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_news_early-2026-12-02",
+  "key": "michaelcainediesat93tribute",
+  "kind": "reel_news_early",
+  "secs": 20.2,
+  "at": "2026-12-02T10:11:37+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(2 h ago) Michael Caine dies at 93: Sandra Bullock, Hugh Jackman,",
+   "(2 h ago) German filmmaker Werner Herzog to tour India for a retr",
+   "(3 h ago) Shah Rukh Khan is IMDb's Most Popular Indian Star of 20"
+  ],
+  "n_stories": 3,
+  "strength": 5,
+  "pick_no": 1,
+  "age_h": 2.4,
+  "topic": "other",
+  "kw": 6,
+  "relate": "verdict",
+  "cover": "portrait",
+  "sharp": 27,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true
  }
 ]

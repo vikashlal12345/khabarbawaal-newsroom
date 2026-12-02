@@ -1,32 +1,6 @@
 {
- "at": "2026-12-01T13:25:00+00:00",
+ "at": "2026-12-02T10:11:55+00:00",
  "known": {
-  "https://www.indiatoday.in/world/story/france-former-president-nicolas-sarkozy-loses-appeal-against-conspiracy-conviction-in-libya-funds-case-3050841-2026-12-01": "2026-12-01T03:30:44+00:00",
-  "https://www.indiatoday.in/visualstories/technology/oneplus-nord-6-price-hike-coming-but-flipkart-has-an-offer-right-now-287942-30-11-2026": "2026-12-01T08:25:03+00:00",
-  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-fe-price-drops-below-rs-47000-details-here-287933-30-11-2026": "2026-12-01T03:30:44+00:00",
-  "https://sportstar.thehindu.com/cricket/world-test-championship-final-india-qualifying-chances-standings-position-equation-wins-losses/article71762127.ece": "2026-12-01T03:30:44+00:00",
-  "https://www.deccanherald.com/india/special-parliament-session-on-delimitation-bill-live-updates-bjp-congress-dmk-india-bloc-meeting-women-quota-constitution-amendment-union-territory-liveblog-4237279": "2026-12-01T03:30:44+00:00",
-  "https://www.deccanherald.com/world/rest-of-world/ready-to-risk-death-and-cross-by-land-if-needed-sheikh-hasina-vows-to-return-to-bangladesh-on-dec-16-4237299": "2026-12-01T03:30:44+00:00",
-  "https://www.deccanherald.com/india/maharashtra/ncp-sp-leader-sunil-mane-resigns-over-party-stand-on-delimitation-bill-4237083": "2026-12-01T03:30:44+00:00",
-  "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece": "2026-12-01T03:30:44+00:00",
-  "https://www.thehindu.com/news/cities/mumbai/shiv-sena-accuses-congress-of-gerrymandering/article71763679.ece": "2026-12-01T03:30:44+00:00",
-  "https://www.bollywoodhungama.com/news/features/akshay-kumar-celebrates-32-years-of-friendship-with-ganesh-acharya-cameras-badal-gaye-lekin-hamari-dosti-kabhi-nahi-badli/": "2026-12-01T05:54:22+00:00",
-  "https://www.bollywoodhungama.com/news/features/sara-arjun-addresses-nepotism-debate-says-no-industry-influence-could-have-got-her-dhurandhar-its-not-my-reality/": "2026-12-01T05:54:22+00:00",
-  "https://www.bollywoodhungama.com/news/features/sharvari-says-alpha-and-main-vaapas-aunga-are-equally-important-despite-different-box-office-journeys-they-will-always-be-like-my-babies/": "2026-12-01T05:54:22+00:00",
-  "https://www.bollywoodhungama.com/news/features/akshay-kumar-jokingly-suggests-he-wants-to-make-garam-masala-2-on-nvidia-ceo-jensen-huang/": "2026-12-01T05:54:22+00:00",
-  "https://www.bollywoodhungama.com/news/bollywood/akshay-kumar-ajay-devgn-rohit-shetty-make-a-rare-joint-appearance-at-ganesh-dust-to-stardust-trailer-launch-akshay-jokes-6500-7000-gaane-kar-chuka-hai-yeh-aadmi-kaash-main-bhi-itni-fi/": "2026-12-01T05:54:22+00:00",
-  "https://www.deccanherald.com/india/kya-hua-tera-vada-congress-slams-pm-for-not-fulfilling-farmers-demands-4237345": "2026-12-01T05:54:22+00:00",
-  "https://www.deccanherald.com/sports/cricket/question-my-decision-never-my-intention-gautam-gambhir-hits-back-at-detractors-4237348": "2026-12-01T05:54:22+00:00",
-  "https://www.deccanherald.com/india/maharashtra/horse-trading-ahead-of-delimitation-bill-vote-mps-offered-up-to-rs-130-crore-rohit-pawar-4237364": "2026-12-01T05:54:22+00:00",
-  "https://www.indiatoday.in/india/story/rajya-sabha-data-breach-claim-rejected-after-security-review-no-intrusion-found-systems-safe-ptag-3050914-2026-12-01": "2026-12-01T05:54:22+00:00",
-  "https://www.bollywoodhungama.com/news/features/exclusive-bokshi-makers-reveal-how-they-created-an-ancient-language-for-an-8000-year-old-witch-redirected-a-river-and-shot-in-eight-forests-of-sikkim-reveal-the-film-is-chiraiyya-sensation-prasann/": "2026-12-01T08:25:03+00:00",
-  "https://www.bollywoodhungama.com/news/features/nawazuddin-siddiqui-shares-i-dont-like-playing-characters-that-are-too-heroic-and-endowed-with-all-virtues/": "2026-12-01T08:25:03+00:00",
-  "https://www.bollywoodhungama.com/news/features/piyush-mishra-calls-sunil-grovers-mimicry-outstanding-recalls-working-with-him-30-years-ago/": "2026-12-01T08:25:03+00:00",
-  "https://www.bollywoodhungama.com/news/features/exclusive-a-tiger-shroff-film-with-zero-action-and-zero-dance-choreographer-rahul-shetty-reveals-why-he-wanted-to-showcase-a-different-side-of-the-actor-in-his-award-winning-directorial-debut-jahaan/": "2026-12-01T08:25:03+00:00",
-  "https://www.indiatoday.in/india/story/delimitation-bill-debate-amit-shah-parliament-muslim-reservation-3051070-2026-12-01": "2026-12-01T08:25:03+00:00",
-  "https://www.indiatoday.in/auto/cars/story/jsw-mg-motor-india-sales-rise-51-in-november-hit-record-high-3051067-2026-12-01": "2026-12-01T08:25:03+00:00",
-  "https://www.hindustantimes.com/india-news/gross-gst-collections-rise-27-to-2-16-lakh-cr-in-nov-govt-data-101796113234327.html": "2026-12-01T08:25:03+00:00",
-  "https://www.business-standard.com/companies/news/jsw-mg-reports-highest-ever-monthly-sales-at-8-708-units-in-november-126120100466_1.html": "2026-12-01T08:25:03+00:00",
   "https://www.bollywoodhungama.com/news/bollywood/maatrubhumi-vs-eetha-show-sharing-war-begins-jio-studios-demands-all-shows-in-single-screens-for-salman-khan-starrer-pvr-inox-allots-bigger-auditoriums-to-shraddha-kapoor-starrer-over-maatrubhumi-in/": "2026-12-01T13:25:00+00:00",
   "https://www.bollywoodhungama.com/news/features/jasleen-royal-offers-personalised-din-shagna-da-recordings-to-couples-for-free-ahead-of-wedding-season/": "2026-12-01T10:54:23+00:00",
   "https://www.bollywoodhungama.com/news/features/shilpa-shetty-calls-motherhood-the-toughest-role-opens-up-about-balancing-work-and-parenting/": "2026-12-01T10:54:23+00:00",
@@ -44,88 +18,97 @@
   "https://www.aajtak.in/india/politics/story/delimitation-bill-samajwadi-party-sp-mp-held-captive-by-a-judge-delimitation-bill-ntcppl-rpti-2711685-2026-12-01": "2026-12-01T13:25:00+00:00",
   "https://www.aajtak.in/india/news/story/nagpur-airport-runway-closure-congress-mp-prashant-padol-flight-delay-delimitation-bill-voting-ntc-acwi-rpti-2711683-2026-12-01": "2026-12-01T13:25:00+00:00",
   "https://www.aajtak.in/trending/story/73-year-old-tara-sells-bindi-in-mumbai-local-trains-viral-video-tstf-dskc-2711682-2026-12-01": "2026-12-01T13:25:00+00:00",
-  "https://www.aajtak.in/india/gujarat/story/vadodara-ssg-hospital-bed-shortage-viral-video-security-misconduct-lcldm-smsr-2711681-2026-12-01": "2026-12-01T13:25:00+00:00"
+  "https://www.aajtak.in/india/gujarat/story/vadodara-ssg-hospital-bed-shortage-viral-video-security-misconduct-lcldm-smsr-2711681-2026-12-01": "2026-12-01T13:25:00+00:00",
+  "https://www.thehindu.com/news/national/planning-to-have-230-ship-navy-chief-of-the-naval-staff-admiral-krishna-swaminathan/article71768588.ece": "2026-12-02T10:11:55+00:00",
+  "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-59000-check-deal-here-287970-01-12-2026": "2026-12-02T10:11:55+00:00",
+  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-30000-discount-details-here-287969-01-12-2026": "2026-12-02T10:11:55+00:00",
+  "https://www.indiatoday.in/visualstories/technology/oneplus-nord-6-price-hike-coming-but-flipkart-has-an-offer-right-now-287942-30-11-2026": "2026-12-02T10:11:55+00:00",
+  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-fe-price-drops-below-rs-47000-details-here-287933-30-11-2026": "2026-12-02T10:11:55+00:00",
+  "https://sportstar.thehindu.com/cricket/womens-cricket/womens-under-19-asia-cup-2026-schedule-match-dates-india-vs-pakistan-fixtures/article71768668.ece": "2026-12-02T10:11:55+00:00",
+  "https://www.thehindu.com/news/national/meghwal-on-womens-reservation/article71768617.ece": "2026-12-02T10:11:55+00:00",
+  "https://www.bollywoodhungama.com/news/features/pitch-to-get-rich-season-2-trailer-out-akshay-kumar-karan-johar-and-malaika-arora-return-with-a-rs-100-crore-investment-pool-and-rs-1-crore-prize/": "2026-12-02T10:11:55+00:00",
+  "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece": "2026-12-02T10:11:55+00:00",
+  "https://www.livemint.com/technology/tech-news/hsbc-rolls-out-apple-pay-in-india-here-is-how-to-add-your-credit-card-to-apple-wallet-11796205695826.html": "2026-12-02T10:11:55+00:00"
  },
  "x": [],
  "google": [
-  "kirti azad",
-  "hardik pandya",
-  "epic games fortnite",
-  "pm",
-  "ind vs sl squad announcement",
-  "property",
-  "jason wilcox",
-  "aiims"
+  "dv vs adkr",
+  "ios",
+  "hse",
+  "kerala cricket team vs baroda cricket team standings",
+  "mallikarjun kharge",
+  "jackpot result",
+  "kerala jackpot"
  ],
  "stories": [
   {
-   "title": "Sameera Reddy clarifies her remarks on Bollywood vs South cinema: “This has nothing to do with being bitter towards any industry”",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/features/sameera-reddy-clarifies-her-remarks-on-bollywood-vs-south-cinema-this-has-nothing-to-do-with-being-bitter-towards-any-industry/",
-   "category": "viral",
+   "title": "Planning to have 230-ship Navy: Chief of the Naval Staff Admiral Krishna Swaminathan",
+   "source": "The Hindu",
+   "link": "https://www.thehindu.com/news/national/planning-to-have-230-ship-navy-chief-of-the-naval-staff-admiral-krishna-swaminathan/article71768588.ece",
+   "category": "news",
    "hours": 0
   },
   {
-   "title": "Banijay Asia expands BBC Studios partnership to five Southeast Asian markets; The 1% Club, Ghosts and The Great British Bake Off among forma",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/banijay-asia-expands-bbc-studios-partnership-to-five-southeast-asian-markets-the-1-club-ghosts-and-the-great-british-bake-off-among-formats-in-line-for-local-adaptations/",
-   "category": "entertainment",
-   "hours": 0
-  },
-  {
-   "title": "Rakeysh Omprakash Mehra says presenting Ganesh Acharya’s film is a bigger honour than 11 National Awards",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/features/rakeysh-omprakash-mehra-says-presenting-ganesh-acharyas-film-is-a-bigger-honour-than-11-national-awards/",
-   "category": "viral",
-   "hours": 0
-  },
-  {
-   "title": "Pooja Banerjee talks about returning to TV after four years with Dil Ki Bewafaiyaan: “In my heart, I wanted to say yes, but as a mother, I w",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/features/pooja-banerjee-talks-about-returning-to-tv-after-four-years-with-dil-ki-bewafaiyaan-in-my-heart-i-wanted-to-say-yes-but-as-a-mother-i-wanted-to-say-no/",
-   "category": "viral",
-   "hours": 0
-  },
-  {
-   "title": "Kaun Banega Crorepati 18: Shraddha Kapoor showcases Lavani on the Amitabh Bachchan show; actress hums Eetha song ‘Ji Ji Re Ji’",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-18-shraddha-kapoor-showcases-lavani-on-the-amitabh-bachchan-show-actress-hums-eetha-song-ji-ji-re-ji/",
-   "category": "viral",
-   "hours": 0
-  },
-  {
-   "title": "Maatrubhumi vs Eetha show-sharing WAR begins: Jio Studios demands ALL shows in single screens for Salman Khan-starrer; PVR Inox allots BIGGE",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/maatrubhumi-vs-eetha-show-sharing-war-begins-jio-studios-demands-all-shows-in-single-screens-for-salman-khan-starrer-pvr-inox-allots-bigger-auditoriums-to-shraddha-kapoor-starrer-over-maatrubhumi-in/",
-   "category": "entertainment",
-   "hours": 0
-  },
-  {
-   "title": "परिसीमन बिल पर वोटिंग से पहले सपा का दावा- हमारे MP रामभुआल निषाद को गाजियाबाद में जज ने किया कैद",
+   "title": "iPhone 17 price drops below Rs 59,000, check deal here",
    "source": "India Today",
-   "link": "https://www.aajtak.in/india/politics/story/delimitation-bill-samajwadi-party-sp-mp-held-captive-by-a-judge-delimitation-bill-ntcppl-rpti-2711685-2026-12-01",
+   "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-59000-check-deal-here-287970-01-12-2026",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "'रनवे पर जानवर आ गया', घायल सांसद प्रशांत पडोले के दिल्ली आने पर सस्पेंस, फ्लाइट ऑपरेशन 7 बजे तक बंद",
+   "title": "Samsung Galaxy S25 gets Rs 30,000 discount, details here",
    "source": "India Today",
-   "link": "https://www.aajtak.in/india/news/story/nagpur-airport-runway-closure-congress-mp-prashant-padol-flight-delay-delimitation-bill-voting-ntc-acwi-rpti-2711683-2026-12-01",
+   "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-30000-discount-details-here-287969-01-12-2026",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "73 साल की उम्र, काम बिंदी बेचना, रोज 200-300 रुपये कमाई... तारा की कहानी वायरल",
+   "title": "OnePlus Nord 6 price hike coming, but Flipkart has an offer right now",
    "source": "India Today",
-   "link": "https://www.aajtak.in/trending/story/73-year-old-tara-sells-bindi-in-mumbai-local-trains-viral-video-tstf-dskc-2711682-2026-12-01",
+   "link": "https://www.indiatoday.in/visualstories/technology/oneplus-nord-6-price-hike-coming-but-flipkart-has-an-offer-right-now-287942-30-11-2026",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "वडोदरा के SSG अस्पताल में अव्यवस्था! एक बेड पर कई मरीज, वायरल वीडियो ने खोली कलई",
+   "title": "Samsung Galaxy S25 FE price drops below Rs 47,000, details here",
    "source": "India Today",
-   "link": "https://www.aajtak.in/india/gujarat/story/vadodara-ssg-hospital-bed-shortage-viral-video-security-misconduct-lcldm-smsr-2711681-2026-12-01",
+   "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-fe-price-drops-below-rs-47000-details-here-287933-30-11-2026",
    "category": "viral",
+   "hours": 0
+  },
+  {
+   "title": "Women’s U-19 Asia Cup 2026 schedule announced: India to face Pakistan on December 13 in Dubai",
+   "source": "Sportstar",
+   "link": "https://sportstar.thehindu.com/cricket/womens-cricket/womens-under-19-asia-cup-2026-schedule-match-dates-india-vs-pakistan-fixtures/article71768668.ece",
+   "category": "cricket",
+   "hours": 0
+  },
+  {
+   "title": "Meghwal tables three bills on women’s reservation and delimitation in Rajya Sabha",
+   "source": "The Hindu",
+   "link": "https://www.thehindu.com/news/national/meghwal-on-womens-reservation/article71768617.ece",
+   "category": "news",
+   "hours": 0
+  },
+  {
+   "title": "Pitch To Get Rich Season 2 trailer out: Akshay Kumar, Karan Johar and Malaika Arora return with a Rs 100 crore investment pool and Rs 1 cror",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/features/pitch-to-get-rich-season-2-trailer-out-akshay-kumar-karan-johar-and-malaika-arora-return-with-a-rs-100-crore-investment-pool-and-rs-1-crore-prize/",
+   "category": "viral",
+   "hours": 0
+  },
+  {
+   "title": "Special Parliament session on delimitation LIVE: Mallikarjun Kharge accuses Narendra Modi of manufacturing two-thirds majority in the Lok Sa",
+   "source": "The Hindu",
+   "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
+   "category": "news",
+   "hours": 0
+  },
+  {
+   "title": "HSBC rolls out Apple Pay in India; Here is how to add your credit card to Apple Wallet",
+   "source": "Mint",
+   "link": "https://www.livemint.com/technology/tech-news/hsbc-rolls-out-apple-pay-in-india-here-is-how-to-add-your-credit-card-to-apple-wallet-11796205695826.html",
+   "category": "tech",
    "hours": 0
   }
  ]

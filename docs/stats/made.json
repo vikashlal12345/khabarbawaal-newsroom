@@ -1,51 +1,4 @@
 {
- "2026-10-31": {
-  "reel_devotion-2026-10-31": {
-   "tag": "🎬 REEL · 🙏 JAI SHANI DEV",
-   "at": "2026-10-31T00:37:29+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-10-31": {
-   "tag": "🎬 REEL · INDIA",
-   "at": "2026-10-31T02:36:42+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-10-31": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-10-31T04:36:07+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-10-31": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-10-31T06:35:29+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-10-31": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-10-31T08:35:40+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-10-31": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-10-31T10:36:21+00:00",
-   "auto": false
-  },
-  "reel_news_aft-2026-10-31": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-10-31T12:36:43+00:00",
-   "auto": false
-  },
-  "reel_break_aft-2026-10-31": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-10-31T14:21:03+00:00",
-   "auto": false
-  },
-  "reel_news_night-2026-10-31": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-10-31T14:50:52+00:00",
-   "auto": false
-  }
- },
  "2026-11-01": {
   "reel_devotion-2026-11-01": {
    "tag": "🎬 REEL · 🙏 JAI SURYA DEV",
@@ -1176,6 +1129,18 @@
   "reel_break_night-2026-12-01": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-01T13:24:43+00:00",
+   "auto": false
+  },
+  "reel_ai_mahila2-2026-12-01": {
+   "tag": "🎬 REEL · 🤖 FICTIONAL AI CITIZENS",
+   "at": "2026-12-01T14:29:45+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-02": {
+  "reel_news_early-2026-12-02": {
+   "tag": "🎬 REEL · WORLD",
+   "at": "2026-12-02T10:11:37+00:00",
    "auto": false
   }
  }
