@@ -320,17 +320,40 @@ def wm_url(url: str, w: int) -> str:
     return f"{m.group(1)}/thumb/{m.group(2)}/{m.group(3)}/1280px-{m.group(3)}"   # 1280 works from GitHub; 1920 answers HTTP 400
 
 
-def download_image(url: str, w: int = 0) -> Image.Image | None:
+def commons_api_thumb(url: str) -> str | None:
+    """Ask Commons itself for a ready 1280 px thumbnail address of the file behind this upload.wikimedia.org link."""
+    import urllib.parse
+    m = re.search(r"/([^/]+)$", re.sub(r"/thumb/([0-9a-f]/[0-9a-f]{2})/([^/]+)/[^/]+$", r"/\1/\2/\2", url))
+    name = urllib.parse.unquote(url.split("/thumb/")[1].split("/")[2]) if "/thumb/" in url else (urllib.parse.unquote(m.group(1)) if m else "")
+    if not name:
+        return None
+    try:
+        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=25, params={
+            "action": "query", "format": "json", "titles": "File:" + name, "prop": "imageinfo", "iiprop": "url", "iiurlwidth": 1280}).json()
+        return next(iter(r["query"]["pages"].values()))["imageinfo"][0].get("thumburl")
+    except Exception:
+        return None
+
+
+def download_image(url: str, w: int = 0, raw: bool = False) -> Image.Image | None:
+    """raw=True: the address already came from Wikimedia's own API (a working thumbnail), use it as it is."""
     import time
-    url = wm_url(url, w)
-    for attempt in range(3):
+    tried_api = raw
+    target = url if raw else wm_url(url, w)
+    for attempt in range(4):
         try:
-            r = requests.get(url, headers=UA, timeout=45)
+            r = requests.get(target, headers=UA, timeout=45)
             if r.status_code == 200:
                 return Image.open(io.BytesIO(r.content)).convert("RGB")
             if r.status_code == 429:   # asked too fast: wait and ask again
                 time.sleep(4 * (attempt + 1))
                 continue
+            if r.status_code in (400, 404) and not tried_api and "wikimedia.org" in url:   # a built thumbnail address was refused: ask Commons for the real one
+                tried_api = True
+                alt = commons_api_thumb(url)
+                if alt:
+                    target = alt
+                    continue
             return None
         except Exception:
             time.sleep(1.5)
@@ -341,11 +364,11 @@ def pick_photo(topic: dict, post: dict, tmp: str) -> tuple[Image.Image, str]:
     """The STRONGEST free photo (owner 2 Dec 2026: 'very strong photo, good quality, just credit it'): Openverse + Commons candidates, >= 1500 px long side,
     sharp (photo_sharpness), then the AI picks the most striking one that really shows the thing."""
     queries = [post["photo_query"]] + topic.get("photo", [])
-    cands = openverse_images(queries[:3]) + [{**c, "url": c["url"]} for c in R.commons_images(queries[:3]) if max(c["w"], c["h"]) >= 1500]
+    cands = openverse_images(queries[:3]) + [{**c, "raw": True} for c in R.commons_images(queries[:3]) if max(c["w"], c["h"]) >= 1500]
     photos, meta = [], []
     import time
     for c in cands[:12]:
-        im = download_image(c["url"], c.get("w", 0))
+        im = download_image(c["url"], c.get("w", 0), c.get("raw", False))
         time.sleep(1.4)
         if im is None or max(im.size) < 1100 or min(im.size) < 700:
             continue
