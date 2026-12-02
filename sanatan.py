@@ -452,6 +452,7 @@ def make(state: dict, feed: list, today: str, tmp: str) -> None:
     import proofread
     import status
     errors = []
+    R.SERIES_KIND = "sanatan"   # the end card and the caption's follow line name THIS series, not 'aaj ke Bhagwan'
     for topic in pick_topics(state, 3):
         try:
             status.step(f"Sanatan Vigyan: {topic['name']}: reading sources", 2)

@@ -374,6 +374,8 @@ def series_line(kind: str) -> tuple[str, str]:
         return f"{part} {(h - 1) % 12 + 1}{':%02d' % m if m else ''} baje"
     if kind == "reel_devotion":
         return f"Roz {at(kind)} aaj ke Bhagwan", f"roz {at(kind)} aaj ke Bhagwan ka aashirwad 🙏"
+    if kind == "sanatan":   # 🔱 the 6 AM Sanatan Vigyan Reel (owner 2 Dec 2026)
+        return f"Roz {at('reel_devotion')} Sanatan Vigyan", f"roz {at('reel_devotion')} Sanatan Vigyan 🔱"
     if kind in NEWS_KINDS:
         return "Roz ki viral khabar, sabse pehle", "roz ki viral khabar, sabse pehle 🔥"
     if kind in BREAK_KINDS:
@@ -7197,6 +7199,7 @@ def _make(kind: str, state: dict, feed: list, attempt: int = 1, tries: int = 1) 
                             raise
                         print(f"  ! Sanatan Vigyan Reel not made ({str(e)[:200]}): making the God / weekday Reel instead")
                         TAGS.clear()
+                        SERIES_KIND = "reel_devotion"
                         make_devotion_reel(state, feed, today, tmp)
                 else:
                     make_devotion_reel(state, feed, today, tmp)
