@@ -65,7 +65,7 @@ for p in pages[:3]:
     print(" file", p["title"][:50], ii["width"], "x", ii["height"])
     print("   thumburl(1280):", code(ii["thumburl"]))
     print("   original      :", code(ii["url"]))
-    print("   thumb 1920    :", code(sanatan.wm_url(ii["url"], ii["width"])))
+    print("   thumb 1280    :", code(sanatan.wm_url(ii["url"], ii["width"])))
     time.sleep(1.5)
 for host, c in list(hosts.items()):
     print(" openverse host", host, "->", code(sanatan.wm_url(c["url"], c.get("w", 0))))

@@ -175,7 +175,12 @@ def seed_page(url: str) -> dict | None:
     if not any(host == d or host.endswith("." + d) for d in ALLOWED_DOMAINS):
         return None
     try:
-        text = carousel.article_text(carousel.page_html(url), limit=3000)
+        html = carousel.page_html(url)
+        text = carousel.article_text(html, limit=3000)
+        if len(text or "") < 300:   # some official pages (UNESCO) have no article tag: take the paragraphs
+            body = re.sub(r"(?is)<(script|style|nav|header|footer|noscript)[^>]*>.*?</\1>", " ", html or "")
+            paras = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", p)).strip() for p in re.findall(r"(?is)<(?:p|li)[^>]*>(.*?)</(?:p|li)>", body)]
+            text = " ".join(p for p in paras if len(p) > 60)[:3000]
     except Exception as e:
         print(f"  ! page {url[:60]} failed: {str(e)[:80]}")
         return None
@@ -306,14 +311,13 @@ def openverse_images(queries: list[str]) -> list[dict]:
 
 
 def wm_url(url: str, w: int) -> str:
-    """Wikimedia answers full-size originals (and odd sizes) with HTTP 429: ask for the standard 1920 / 1280 px thumbnail instead."""
+    """Wikimedia throttles full-size originals (HTTP 429) and refuses 1920 px thumbnails (400, tested from GitHub 2 Dec 2026): ask for the 1280 px thumbnail."""
     m = re.match(r"^(https://upload\.wikimedia\.org/wikipedia/(?:commons|en))/(?!thumb/)([0-9a-f]/[0-9a-f]{2})/([^/]+)$", url)
     if not m:   # already a thumbnail (e.g. 1080 px from Commons search): rebuild it at a standard width
         m = re.match(r"^(https://upload\.wikimedia\.org/wikipedia/(?:commons|en))/thumb/([0-9a-f]/[0-9a-f]{2})/([^/]+)/\d+px-[^/]+$", url)
     if not m:
         return url
-    width = 1920 if w >= 2100 else 1280   # w = the original's width
-    return f"{m.group(1)}/thumb/{m.group(2)}/{m.group(3)}/{width}px-{m.group(3)}"
+    return f"{m.group(1)}/thumb/{m.group(2)}/{m.group(3)}/1280px-{m.group(3)}"   # 1280 works from GitHub; 1920 answers HTTP 400
 
 
 def download_image(url: str, w: int = 0) -> Image.Image | None:
@@ -325,7 +329,7 @@ def download_image(url: str, w: int = 0) -> Image.Image | None:
             if r.status_code == 200:
                 return Image.open(io.BytesIO(r.content)).convert("RGB")
             if r.status_code == 429:   # asked too fast: wait and ask again
-                time.sleep(3 * (attempt + 1))
+                time.sleep(4 * (attempt + 1))
                 continue
             return None
         except Exception:
@@ -340,10 +344,10 @@ def pick_photo(topic: dict, post: dict, tmp: str) -> tuple[Image.Image, str]:
     cands = openverse_images(queries[:3]) + [{**c, "url": c["url"]} for c in R.commons_images(queries[:3]) if max(c["w"], c["h"]) >= 1500]
     photos, meta = [], []
     import time
-    for c in cands[:16]:
+    for c in cands[:12]:
         im = download_image(c["url"], c.get("w", 0))
-        time.sleep(0.7)
-        if im is None or max(im.size) < 1200 or min(im.size) < 700:
+        time.sleep(1.4)
+        if im is None or max(im.size) < 1100 or min(im.size) < 700:
             continue
         sharp = R.photo_sharpness(im)
         if sharp < 30:
