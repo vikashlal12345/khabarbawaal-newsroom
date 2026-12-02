@@ -340,13 +340,13 @@ def download_image(url: str, w: int = 0, raw: bool = False) -> Image.Image | Non
     import time
     tried_api = raw
     target = url if raw else wm_url(url, w)
-    for attempt in range(4):
+    for attempt in range(3):
         try:
-            r = requests.get(target, headers=UA, timeout=45)
+            r = requests.get(target, headers=UA, timeout=25)
             if r.status_code == 200:
                 return Image.open(io.BytesIO(r.content)).convert("RGB")
             if r.status_code == 429:   # asked too fast: wait and ask again
-                time.sleep(4 * (attempt + 1))
+                time.sleep(3 * (attempt + 1))
                 continue
             if r.status_code in (400, 404) and not tried_api and "wikimedia.org" in url:   # a built thumbnail address was refused: ask Commons for the real one
                 tried_api = True
@@ -367,7 +367,11 @@ def pick_photo(topic: dict, post: dict, tmp: str) -> tuple[Image.Image, str]:
     cands = openverse_images(queries[:3]) + [{**c, "raw": True} for c in R.commons_images(queries[:3]) if max(c["w"], c["h"]) >= 1500]
     photos, meta = [], []
     import time
+    deadline = time.time() + 110   # hard limit for the whole download step (a throttled Wikimedia must never hold the Reel for long)
     for c in cands[:12]:
+        if time.time() > deadline:
+            print("  photo downloads: time limit reached")
+            break
         im = download_image(c["url"], c.get("w", 0), c.get("raw", False))
         time.sleep(1.4)
         if im is None or max(im.size) < 1100 or min(im.size) < 700:
