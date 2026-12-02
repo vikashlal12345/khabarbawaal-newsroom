@@ -38,14 +38,14 @@ MYTHS = ("peepal gives oxygen all night; tilak activates the pineal gland; the t
          "field; rudraksha or havan 'curing' anything; any 'NASA says' claim; anything about ancient flying machines")
 
 WRITE = {"type": "object", "properties": {
-    "hook": {"type": "string", "description": "Roman Hinglish, 2-6 words, a curiosity question about the tradition ('Namaste kyun?')"},
-    "hook_sub": {"type": "string", "description": "Roman Hinglish, max 8 words, a teaser that the sources support ('Duniya ne COVID mein seekha')"},
-    "parampara": {"type": "string", "description": "Roman Hinglish, max 22 words: what the tradition is (from the sources, no invented dates)"},
-    "fact1": {"type": "string", "description": "Roman Hinglish, max 28 words: ONE claim that the SOURCES support, in careful words"},
+    "hook": {"type": "string", "description": "Roman Hinglish, 3-7 words, the STRONGEST scroll-stopper: the most surprising TRUE detail of the best source (a number, a 'pehli baar' fact, a famous name, a myth the finding corrects) or a question the finding answers. Never 'X kya hai?' or 'X par research kya kehti hai?'"},
+    "hook_sub": {"type": "string", "description": "Roman Hinglish, max 7 words, a teaser line that the sources support, or EMPTY"},
+    "parampara": {"type": "string", "description": "Roman Hinglish, max 16 words: what the tradition is (from S0 / Wikipedia, no invented dates)"},
+    "fact1": {"type": "string", "description": "Roman Hinglish, max 22 words: ONE concrete claim that the SOURCES state, in careful words"},
     "fact1_src": {"type": "string", "description": "the source id of fact1, e.g. S2"},
-    "fact2": {"type": "string", "description": "Roman Hinglish, max 22 words: a second claim the sources state, or EMPTY (empty is better than a guess)"},
+    "fact2": {"type": "string", "description": "Roman Hinglish, max 14 words: a second claim the sources state, or EMPTY (empty is better than a guess)"},
     "fact2_src": {"type": "string", "description": "source id of fact2 or empty"},
-    "limit_note": {"type": "string", "description": "Roman Hinglish, max 10 words, the honest limit that the sources themselves state ('Studies chhoti hain'); EMPTY if the sources state none"},
+    "limit_note": {"type": "string", "description": "Roman Hinglish, max 8 words, the honest limit that the sources themselves state ('Studies chhoti hain'); EMPTY if the sources state none"},
     "question": {"type": "string", "description": "Roman Hinglish, max 9 words, a ONE-WORD comment ask, the word in CAPITALS ('Pata tha? HAAN ya NA likho')"},
     "pin_comment": {"type": "string", "description": "Roman Hinglish, max 14 words, a share nudge ('Apne parivar ko bhejo jo ...')"},
     "hashtags": {"type": "array", "items": {"type": "string"}, "description": "exactly 5 hashtags"},
@@ -70,6 +70,9 @@ Use ONLY what the sources say about the practice itself: if a study tested somet
 Respect: no hate or put-down of any community, religion or science; no politics; no claims about living people unless a source says it. The Sanatan message
 is about pride in the tradition's wisdom ('hamari parampara mein gehri samajh hai'), not about being better than others.
 Heritage topics (kind=heritage): history and culture facts exactly as the sources state them; if the source says 'debated' or 'according to', keep that wording.
+HOOK: the hook decides whether anyone watches. Make it very strong but TRUE: lead with the most surprising concrete detail the sources give, e.g. '15 trials ne haldi ko parkha',
+'Ek study: 1,621 logon par haldi', 'Zero ka sabse purana saboot Bharat se', 'Panini: 2,500 saal purana code', 'Dadi ka nuskha, lab mein test hua' (only if the source shows it). Short, spoken
+words, no jargon, no clickbait that the sources do not back (the judge checks the hook like any claim).
 Pick the single most CONCRETE finding of the BEST source (group size, what was measured, what changed, a year, a number) and say it plainly: a dull or off-topic line is worse than
 no Reel. If no source directly studies this practice, set usable=false (the robot then skips the topic); never stretch a study of something else to fit."""
 
@@ -214,6 +217,8 @@ def local_check(post: dict, sources: list[dict], kind: str) -> list[str]:
             bad.append(f"{k}: forbidden word ({FORBIDDEN.search(post[k]).group(0)})")
         if re.search(r"[ऀ-ॿ]", post.get(k, "")):
             bad.append(f"{k}: Devanagari letters")
+    if len(post["hook"].split()) > 8:
+        bad.append("hook is longer than 8 words: make it a short scroll-stopper (3-7 words)")
     if post["fact1_src"] not in ids:
         bad.append("fact1 has no valid source id")
     if post.get("fact2") and post.get("fact2_src") not in ids:
@@ -279,28 +284,85 @@ def write_post(topic: dict, sources: list[dict]) -> dict:
 
 # ---------------------------------------------------------------- picture
 
-def pick_photo(topic: dict, post: dict, tmp: str) -> tuple[Image.Image, str]:
-    queries = [post["photo_query"]] + topic.get("photo", [])
-    cands = R.commons_images(queries)[:10]
-    photos, meta = [], []
-    for c in cands:
+def openverse_images(queries: list[str]) -> list[dict]:
+    """Free-licence photos from Openverse (a search engine for CC / public-domain images: Flickr, Wikimedia, museums) with the creator's credit."""
+    out, seen = [], set()
+    for q in queries:
         try:
-            im = Image.open(io.BytesIO(requests.get(c["url"], headers=UA, timeout=40).content)).convert("RGB")
-        except Exception:
+            r = requests.get("https://api.openverse.org/v1/images/", headers=UA, timeout=25, params={
+                "q": q, "license": "cc0,by,by-sa,pdm", "page_size": 15, "extension": "jpg", "size": "large"}).json()
+        except Exception as e:
+            print(f"  ! Openverse '{q}' failed: {str(e)[:80]}")
             continue
-        if min(im.size) < 700:
+        for x in r.get("results", []):
+            w, h = x.get("width") or 0, x.get("height") or 0
+            if not x.get("url") or x["url"] in seen or max(w, h) < 1500 or min(w, h) < 900:
+                continue
+            seen.add(x["url"])
+            lic = f"CC {x['license'].upper()} {x.get('license_version', '')}".strip() if x.get("license") not in ("cc0", "pdm") else x["license"].upper()
+            out.append({"url": x["url"], "credit": ", ".join(p for p in ((x.get("creator") or "")[:40], lic, {"wikimedia": "Wikimedia Commons"}.get(x.get("source"), (x.get("source") or "").title())) if p),
+                        "w": w, "h": h, "title": x.get("title") or ""})
+    return out
+
+
+def wm_url(url: str, w: int) -> str:
+    """Wikimedia answers full-size originals (and odd sizes) with HTTP 429: ask for the standard 1920 / 1280 px thumbnail instead."""
+    m = re.match(r"^(https://upload\.wikimedia\.org/wikipedia/(?:commons|en))/(?!thumb/)([0-9a-f]/[0-9a-f]{2})/([^/]+)$", url)
+    if not m:   # already a thumbnail (e.g. 1080 px from Commons search): rebuild it at a standard width
+        m = re.match(r"^(https://upload\.wikimedia\.org/wikipedia/(?:commons|en))/thumb/([0-9a-f]/[0-9a-f]{2})/([^/]+)/\d+px-[^/]+$", url)
+    if not m:
+        return url
+    width = 1920 if w >= 2100 else 1280   # w = the original's width
+    return f"{m.group(1)}/thumb/{m.group(2)}/{m.group(3)}/{width}px-{m.group(3)}"
+
+
+def download_image(url: str, w: int = 0) -> Image.Image | None:
+    import time
+    url = wm_url(url, w)
+    for attempt in range(3):
+        try:
+            r = requests.get(url, headers=UA, timeout=45)
+            if r.status_code == 200:
+                return Image.open(io.BytesIO(r.content)).convert("RGB")
+            if r.status_code == 429:   # asked too fast: wait and ask again
+                time.sleep(3 * (attempt + 1))
+                continue
+            return None
+        except Exception:
+            time.sleep(1.5)
+    return None
+
+
+def pick_photo(topic: dict, post: dict, tmp: str) -> tuple[Image.Image, str]:
+    """The STRONGEST free photo (owner 2 Dec 2026: 'very strong photo, good quality, just credit it'): Openverse + Commons candidates, >= 1500 px long side,
+    sharp (photo_sharpness), then the AI picks the most striking one that really shows the thing."""
+    queries = [post["photo_query"]] + topic.get("photo", [])
+    cands = openverse_images(queries[:3]) + [{**c, "url": c["url"]} for c in R.commons_images(queries[:3]) if max(c["w"], c["h"]) >= 1500]
+    photos, meta = [], []
+    import time
+    for c in cands[:16]:
+        im = download_image(c["url"], c.get("w", 0))
+        time.sleep(0.7)
+        if im is None or max(im.size) < 1200 or min(im.size) < 700:
+            continue
+        sharp = R.photo_sharpness(im)
+        if sharp < 30:
             continue
         photos.append(im)
-        meta.append(c)
-        if len(photos) >= 6:
+        meta.append({**c, "sharp": sharp})
+        if len(photos) >= 8:
             break
     if not photos:
-        raise RuntimeError("no free photo found")
-    keep = R.look_at_photos(photos, f"{topic['name']}: a clear, sharp, respectful photo of the thing itself (the tradition, object, plant, place or manuscript), "
-                            "no text, no logos, no collage. Prefer an Indian setting; do NOT keep a photo of another country's ritual or a different object (for example Tibetan prayer wheels, a foreign gym, a hotel staff photo)", tmp)
+        raise RuntimeError("no sharp free photo found")
+    order = sorted(range(len(photos)), key=lambda i: -meta[i]["sharp"])[:8]
+    photos, meta = [photos[i] for i in order], [meta[i] for i in order]
+    keep = R.look_at_photos(photos, f"{topic['name']}: the STRONGEST, most striking and beautiful professional-quality photo of the thing itself (the tradition, object, plant, place, "
+                            "manuscript or person), sharp, well lit, a clear subject, no text, no logos, no collage, nothing blurry. Prefer an Indian setting; do NOT keep a photo of "
+                            "another country's ritual or a different object (for example Tibetan prayer wheels, a foreign gym, a restaurant dish)", tmp)
     if not keep:
         raise RuntimeError("the AI found no photo that fits")
     idx = next(i for i, p in enumerate(photos) if p is keep[0])
+    print(f"  photo: {meta[idx]['w']}x{meta[idx]['h']} sharp {meta[idx]['sharp']:.0f} | {meta[idx]['credit']}")
     return keep[0], meta[idx]["credit"]
 
 
@@ -388,9 +450,10 @@ def chip(im: Image.Image, text: str) -> None:
     d.text((80, 80), text, font=f, fill=(20, 10, 0, 255))
 
 
-def secs_for(*texts: str, lo: float = 3.0, hi: float = 7.0) -> float:
+def secs_for(*texts: str, lo: float = 3.2, hi: float = 9.5) -> float:
+    """Reading time from the words on the frame (owner 2 Dec 2026: 'frames pass fast'): 2 s + 0.33 s a word (Hinglish is read slowly)."""
     words = sum(len(t.split()) for t in texts)
-    return max(lo, min(hi, 1.3 + 0.26 * words))
+    return max(lo, min(hi, 2.0 + 0.33 * words))
 
 
 def render_reel(photo: Image.Image, post: dict, kind: str, credit: str, source_names: str, out: str) -> list[Image.Image]:
@@ -401,20 +464,25 @@ def render_reel(photo: Image.Image, post: dict, kind: str, credit: str, source_n
     s = shade(base, 240, 700, 420)   # 1 hook
     chip(s, "SANATAN VIGYAN")
     bottom_block(s, [(post["hook"].upper(), 128, WH)] + ([(post["hook_sub"], 58, YE)] if post["hook_sub"] else []), bottom=1660, top_min=900)
-    screens.append((s, secs_for(post["hook"], post["hook_sub"], lo=2.8, hi=3.6)))
+    screens.append((s, secs_for(post["hook"], post["hook_sub"], lo=3.4, hi=5.2)))
     s = shade(base, 235, 620, 360)   # 2 parampara
     chip(s, "PARAMPARA")
     bottom_block(s, [(post["parampara"], 74, WH)], top_min=820)
-    screens.append((s, secs_for(post["parampara"], lo=3.0, hi=5.5)))
+    screens.append((s, secs_for(post["parampara"])))
     s = shade(base, 240, 560, 340)   # 3 research / history
     chip(s, "RESEARCH KYA KEHTI HAI" if kind == "ritual" else "ITIHAS KYA KEHTA HAI")
-    spec = [(post["fact1"], 60, YE)] + ([(post["fact2"], 52, WH)] if post["fact2"] else []) + ([(post["limit_note"], 40, GR)] if post["limit_note"] else [])
+    spec = [(post["fact1"], 60, YE)] + ([(post["limit_note"], 44, GR)] if post["limit_note"] and not post["fact2"] else [])
     bottom_block(s, spec, bottom=1680, top_min=700)
-    screens.append((s, secs_for(post["fact1"], post["fact2"], post["limit_note"], lo=4.5, hi=7.2)))
+    screens.append((s, secs_for(post["fact1"], post["limit_note"] if not post["fact2"] else "")))
+    if post["fact2"]:   # 3b a second claim gets its own frame (never two long texts on one frame)
+        s = shade(base, 240, 560, 340)
+        chip(s, "AUR KYA MILA")
+        bottom_block(s, [(post["fact2"], 60, WH)] + ([(post["limit_note"], 44, GR)] if post["limit_note"] else []), bottom=1680, top_min=700)
+        screens.append((s, secs_for(post["fact2"], post["limit_note"])))
     s = shade(base, 235, 620, 360)   # 4 message
     chip(s, "SANATAN KA MESSAGE")
     bottom_block(s, [(post["message"], 82, WH), (post["message2"], 64, OR)], top_min=820)
-    screens.append((s, secs_for(post["message"], post["message2"], lo=2.6, hi=3.2)))
+    screens.append((s, secs_for(post["message"], post["message2"], lo=3.0, hi=4.0)))
     s = shade(base, 225)   # 5 question + sources
     y = text_block(s, [(post["question"], 74, WH)], 560)
     text_block(s, [(f"Follow {handle}", 54, OR)], y + 50)
@@ -428,7 +496,7 @@ def render_reel(photo: Image.Image, post: dict, kind: str, credit: str, source_n
         w = d.textlength(ln, font=f)
         d.text(((R.RW - w) / 2, y), ln, font=f, fill=GR)
         y += 40
-    screens.append((s, 2.8))
+    screens.append((s, 3.4))
     enc, last = R.Encoder(out), None
     W, H = R.RW, R.RH
     for img, dur in screens:
