@@ -1,10 +1,8 @@
 name: Inbox check
 
-# A short run every 15 minutes: looks at the app's inbox once and starts "Create post" when you sent a
+# Started by the Cloudflare alarm clock ONLY when a request is waiting (no timer here): looks at the app's inbox once and starts "Create post" when you sent a
 # Create / Remake request (replaces the old always-waiting chain). Nothing is posted here.
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
