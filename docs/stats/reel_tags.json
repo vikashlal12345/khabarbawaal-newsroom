@@ -4069,5 +4069,15 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_devotion-2026-12-02",
+  "key": "paniniekprachinbharatiyasanskritvyakaranacharyatheunkaashtad",
+  "kind": "reel_devotion",
+  "secs": 22.3,
+  "at": "2026-12-02T13:43:10+00:00",
+  "type": "devotional",
+  "topic": "sanatan",
+  "sanatan": "panini"
  }
 ]
