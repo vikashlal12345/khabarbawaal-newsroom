@@ -2187,7 +2187,6 @@ that embarrasses the BJP. No hate against any community. """ + RIGHT_LENS
 
 
 FACE_RULE = """
-OWNER RULE (29 Nov 2026, the robot kept picking Ramayana box office): rank FIRST stories about a famous ACTRESS or an actor-actress pair: gossip, relationship, wedding, a rumour, a personal moment, a reveal; box-office numbers, collections, reviews and film promotion rank LAST. Never pick a Ramayana box-office story.
 VIEWS RULE (owner, 23 Oct 2026, from his own numbers: the best Reels opened on a famous, clear face): rank first the stories whose \
 lead is a FAMOUS Bollywood / film actor or actress that most young Indians know at a glance (A-list stars, top cricketers, the PM); a \
 story with an actor AND an actress together, or an actress as the lead, goes even higher. Stories whose lead is an unknown person, \
@@ -2305,15 +2304,10 @@ def bollywood_first(stories: list) -> list:
     pickers choose among Bollywood / film stories whenever there are at least 3 of them, otherwise among all (then FACE_RULE still ranks famous faces first)."""
     import emergency
     b = [x for x in stories if x.get("category") == "entertainment" or emergency.STARS.search(x["title"]) or PRIDE.search(x["title"])]
-    lst = b if len(b) >= 3 else stories
-    return [x for x in lst if GOSSIP.search(x["title"])] + [x for x in lst if not GOSSIP.search(x["title"])]   # 29 Nov 2026: gossip / couple / actress stories first
+    return b if len(b) >= 3 else stories
 
 
 HARD_PROMO = re.compile(r"(?i)\b(trailer|teaser|poster|first look|first-look|motion poster|release date|song launch|promo|out now)\b")
-# Owner 29 Nov 2026 (the robot picked a Ramayana box-office Reel twice): box-office / collection / review / OTT stories leave the news and breaking
-# pickers' lists (while 3+ other stories remain); gossip / couple / actress-in-the-news stories come FIRST.
-BOX_OFFICE = re.compile(r"(?i)\b(box office|collections?|crores?|\bcr\b|advance booking|opening day|weekend|review|rating|ott release|streaming on|worldwide|net india)\b|\bday \d+\b")
-GOSSIP = re.compile(r"(?i)\b(dating|relationship|rumou?rs?|spotted|breakup|break-up|divorce|separation|wedding|married|marries|engaged|engagement|pregnan\w*|affair|boyfriend|girlfriend|husband|wife|couple|kiss|unfollows?|slams|reacts|trolled|cryptic|reunite|romanc\w*|chemistry|confesses|reveals|opens up|birthday)\b")
 
 
 POLITICS = re.compile(r"(?i)\b(rahul gandhi|priyanka gandhi|modi|amit shah|bjp|congress|aap|kejriwal|tmc|mamata|lok sabha|rajya sabha|parliament|"
@@ -2437,8 +2431,6 @@ def drop_routine(stories: list, keep: int = 6) -> list:
     stories = rest if len(rest) >= keep else stories
     rest = [x for x in stories if not HARD_PROMO.search(x["title"] + " " + (x.get("summary") or ""))]   # 10 Nov 2026: the 8 AM trailer story had no trailer word in its headline
     stories = rest if len(rest) >= keep else stories
-    rest = [x for x in stories if not BOX_OFFICE.search(x["title"])]   # 29 Nov 2026: no box-office / collection / review stories while 3+ others remain
-    stories = rest if len(rest) >= 3 else stories
     rest = [x for x in stories if not is_weak_crime(x)]
     stories = rest if len(rest) >= keep else stories
     rest = [x for x in stories if not is_weak_type(x)]   # announcements, throwbacks, technical talks (13 Nov 2026)
@@ -7178,17 +7170,7 @@ def _make(kind: str, state: dict, feed: list, attempt: int = 1, tries: int = 1) 
         return False
     try:
         with tempfile.TemporaryDirectory() as tmp:
-            import notice
-            if kind in notice.KINDS and notice.ON:   # 👀 the 9 AM 'Kuch notice kiya?' Reel (owner 30 Nov 2026); no good photo / detail -> the slot's normal viral news Reel at once
-                try:
-                    notice.make(kind, state, feed, today, tmp)
-                except Exception as e:
-                    if type(e).__name__ == "ClaudeLimit":
-                        raise
-                    print(f"  ! notice Reel not made ({str(e)[:140]}): making the normal news Reel instead")
-                    TAGS.clear()
-                    make_news_reel(kind, state, feed, today, tmp)
-            elif kind in NEWS_KINDS:
+            if kind in NEWS_KINDS:
                 make_news_reel(kind, state, feed, today, tmp)
             elif kind in TOP5_KINDS:
                 make_top5_reel(kind, state, feed, today, tmp)
