@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_break_am-2026-12-03",
+  "image": "posts/20261203-0434-reel_break_am-2026-12-03.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261203-043407-reel_break_am-2026-12-03.mp4",
+  "headline": "Bhuvan Bam Apologises After Parul University Performance, Calls Gesture An ‘Impromptu Mime Act’",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Bhuvan Bam maafi Parul University Lavari Show FIR NCW\n\nBhuvan ne kaha ki aisa dobara nahi hoga, aur dil se maafi maangi.\nVadodara Rural Police ne BNS ki dhara 296 mein FIR darj ki hai.\nNCW ne 7 din mein action taken report maangi hai.\n\nKya Bhuvan ki maafi kaafi hai? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ABP Live (link pinned in comments 👇)\n\n#bhuvanbam #reelsindia #bollywoodnews #ncw #viralnews\n\n(Bhuvan Bam, Bhuvan Bam maafi, Bhuvan Bam apology, Parul University, Lavari Show, Titu Mama, NCW Bhuvan Bam, Bhuvan Bam FIR, Sanjeeda Shaikh)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/celebrities/bhuvan-bam-apologises-after-controversial-parul-university-performance-calls-gesture-an-impromptu-mime-act-1878548",
+  "pin_comment": "Apne Bhuvan Bam fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Teri Meri Kahaani",
+    "artist": "Arijit Singh, Palak Muchhal",
+    "lang": "hindi",
+    "mood": "serious tone, apology moment"
+   },
+   {
+    "title": "Jaan ‘Nisaar (Arijit)",
+    "artist": "Arijit Singh",
+    "lang": "hindi",
+    "mood": "soft, regretful vibe"
+   },
+   {
+    "title": "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
+    "artist": "Vishal Shelke, Ghulam Mohd. Khavar",
+    "lang": "new",
+    "mood": "dard bhara, maafi ka mood"
+   },
+   {
+    "title": "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
+    "artist": "Pritam, Amitabh Bhattacharya",
+    "lang": "new",
+    "mood": "emotional, calm serious tone"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: His words were in English ('will not happen again'); Hinglish text is a paraphrase, not a direct quote",
+    "Fact corrected to match the article: Paraphrase of an English statement should not be in quote marks"
+   ],
+   "fixed": [
+    "Bhuvan ne kaha: \"aisa dobara nahi hoga\" → Bhuvan ne kaha ki aisa dobara nahi hoga",
+    "Bole: 'aisa dobara nahi hoga' → Bole: aisa dobara nahi hoga"
+   ]
+  },
+  "created_at": "2026-12-03T04:34:07+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-03",
   "image": "posts/20261203-0234-reel_news_early-2026-12-03.jpg",
   "kind": "reel",

@@ -4120,5 +4120,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-03",
+  "key": "bhuvanbammaafiparuluniversitylavarishowfirncw",
+  "kind": "reel_break_am",
+  "secs": 17.0,
+  "at": "2026-12-03T04:34:07+00:00",
+  "type": "breaking",
+  "bar": 4,
+  "pool": [
+   "(under 1 h ago) SCOOP: Shah Rukh Khan mania returns with King; over 1 l",
+   "(3 h ago) 'Yeh Prem Mol Liya' day 6: Ayushmann and Sharvari's fil",
+   "(under 1 h ago) Amid Jo Bachay Hain Sang Samait Lo row, FWICE writes to",
+   "(1 h ago) Bhuvan Bam Apologises After Parul University Performanc"
+  ],
+  "n_stories": 4,
+  "strength": 6,
+  "pick_no": 4,
+  "age_h": 1.1,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 44,
+  "topic": "gossip",
+  "kw": 9,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]
