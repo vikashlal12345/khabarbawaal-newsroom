@@ -272,7 +272,7 @@ def write_post(topic: dict, sources: list[dict]) -> dict:
     if not post.get("usable"):
         raise RuntimeError(f"no source directly covers {topic['name']}")
     OPTIONAL = ("fact2", "limit_note", "hook_sub")
-    for attempt in range(2):
+    for attempt in range(3):
         post = finish_post(post, topic)
         problems = [f"{p}" for p in local_check(post, sources, topic["kind"])]
         verdict = fun.claude_json(JUDGE_SYSTEM, f"SOURCES:\n{sources_text(sources)}\n\nREEL TEXT (JSON):\n{json.dumps(judged(post), ensure_ascii=False)}", JUDGE,
@@ -291,7 +291,7 @@ def write_post(topic: dict, sources: list[dict]) -> dict:
         if not problems:
             return post
         print(f"  sanatan check round {attempt + 1}: {len(problems)} problem(s): {problems[:3]}")
-        if attempt == 1:
+        if attempt == 2:
             break
         post = fun.claude_json(SYSTEM, user + "\n\nYour first version had these problems, fix them (remove or soften the claim; do not add new facts; leave fact2 / limit_note empty if unsure):\n- "
                                + "\n- ".join(problems), WRITE, model, purpose="sanatan write")
