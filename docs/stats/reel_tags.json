@@ -4165,5 +4165,22 @@
   "photos": 3,
   "short": false,
   "flow": 1
+ },
+ {
+  "id": "reel_news_am-2026-12-03",
+  "key": "vedangrainasaysheisflatteredthathislooksarecomparedtoranveer",
+  "kind": "reel_news_am",
+  "secs": 17.0,
+  "at": "2026-12-03T06:36:28+00:00",
+  "type": "news",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) Bigg Boss Telugu 10: Aman loses his cool at Shivkumar, ",
+   "(under 1 h ago) Yeh Prem Mol Liya Box Office: Ayushmann Khurrana and Sh",
+   "(1 h ago) The Hunger Games: Sunrise on the Reaping Star Elle Fann",
+   "(2 h ago) Amid Jo Bachay Hain Sang Samait Lo row, FWICE writes to"
+  ],
+  "n_stories": 4,
+  "strength": 2
  }
 ]

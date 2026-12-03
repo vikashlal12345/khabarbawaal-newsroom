@@ -1117,6 +1117,16 @@
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-03T04:34:07+00:00",
    "auto": false
+  },
+  "reel_news_am-2026-12-03": {
+   "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
+   "at": "2026-12-03T06:36:28+00:00",
+   "auto": true
+  },
+  "cb0601a09a5c": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-03T06:18:09+00:00",
+   "auto": false
   }
  }
 }

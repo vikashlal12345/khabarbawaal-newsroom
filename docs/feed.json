@@ -1,5 +1,27 @@
 [
  {
+  "id": "reel_news_am-2026-12-03",
+  "image": "posts/20261203-0636-reel_news_am-2026-12-03.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261203-063628-reel_news_am-2026-12-03.mp4",
+  "headline": "Vedang Raina says he is flattered that his looks are compared to Ranveer Singh, wants to match his acting skills",
+  "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
+  "caption": "Vedang Raina says he is flattered that his looks are compared to Ranveer Singh, wants to match his acting skills\nRiya Sharma is a content producer at Hindustan Times who lives and breathes entertainment.\nShe loves digging out the juiciest stories, spotting viral pegs and turning it into easy-to-read content.\nAap kiske saath ho? Ek word likho: HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #bollywood #trending #india #entertainment",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/vedang-raina-says-he-is-flattered-that-his-looks-are-compared-to-ranveer-singh-wants-to-match-his-acting-skills-101796272219620.html",
+  "pin_comment": "Kisi dost ko bhejo jo ye jaanna chahta hai 👇",
+  "songs": [],
+  "proof": {
+   "state": "check",
+   "fixed": [],
+   "issues": [
+    "⚙️ AUTO MODE: the planned AI Reel could not be made this time (no usable story with enough photos / a readable article), so this simple card was made WITHOUT AI. Claude's limit is NOT the reason. The words are copied from the article and nothing was fact-checked or reworded: please read it before posting."
+   ]
+  },
+  "created_at": "2026-12-03T06:36:28+00:00"
+ },
+ {
   "id": "cb0601a09a5c",
   "image": "posts/20261203-0618-cb0601a09a5c.jpg",
   "kind": "custom",
