@@ -4208,14 +4208,6 @@
   "hook": "question"
  },
  {
-  "id": "reel_devotion-2026-12-03",
-  "key": "guruvaarkisubahbhagwanvishnukaaashirwaadaapparbanarahe",
-  "kind": "reel_devotion",
-  "secs": 20.9,
-  "at": "2026-12-03T09:59:02+00:00",
-  "type": "devotional"
- },
- {
   "id": "reel_news_pm-2026-12-03",
   "key": "bhansaliproductionsandmuradkhetaniscine1studioscollaboratefi",
   "kind": "reel_news_pm",
@@ -4236,5 +4228,13 @@
    "(3 h ago) Ramayana Kerala Box Office: Ranbir Kapoor and Yash star"
   ],
   "n_stories": 11
+ },
+ {
+  "id": "reel_devotion-2026-12-03",
+  "key": "vishnujikikripaseharmushkilaasan",
+  "kind": "reel_devotion",
+  "secs": 16.6,
+  "at": "2026-12-03T12:33:57+00:00",
+  "type": "devotional"
  }
 ]

@@ -1,5 +1,53 @@
 [
  {
+  "id": "reel_devotion-2026-12-03",
+  "image": "posts/20261203-1233-reel_devotion-2026-12-03.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261203-123357-reel_devotion-2026-12-03.mp4",
+  "headline": "Thursday: Vishnu ji: Vishnu ji ki kripa se har mushkil aasan",
+  "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
+  "caption": "Vishnu ji ki kripa se har mushkil aasan 🙏\nJab raasta na dikhe... Hari ka naam lo.\nAaj ka din shubh ho.\nJai Shri Vishnu likho 🙏\n\nFollow @khabarbawaal: roz subah 6 baje aaj ke Bhagwan ka aashirwad 🙏\n\n#vishnu #harihari #thursday #devotional #reelsindia",
+  "source": "KhabarBawaal Original",
+  "source_url": "",
+  "pin_comment": "Kisi apne ko bhejo jo aaj pareshaan hai 🙏",
+  "songs": [
+   {
+    "title": "Vishnu Sahasranamam",
+    "artist": "M.S. Subbulakshmi",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Jai Ganesh Jai Ganesh Deva",
+    "artist": "Super Cassettes Industries Private Limited, Anuradha Paudwal",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Sri Vishnu Sahasranamam",
+    "artist": "Rajalakshmee Sanjay",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Vishnu Sahasranamam (Version 1)",
+    "artist": "M.S.Subbulakshmi",
+    "lang": "hindi",
+    "mood": "devotional"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Slide 3: The top of the deity's hair knot touches the 'JAI SHRI HARI' header text, so the two overlap slightly. The text is still readable.",
+    "Slide 4: The top of the deity's hair knot touches the 'JAI SHRI HARI' header text, so the two overlap slightly. The text is still readable."
+   ],
+   "fixed": []
+  },
+  "created_at": "2026-12-03T12:33:57+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-03",
   "image": "posts/20261203-1033-reel_news_pm-2026-12-03.jpg",
   "kind": "reel",
@@ -693,50 +741,5 @@
    "fixed": []
   },
   "created_at": "2026-12-02T13:33:23+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-02",
-  "image": "posts/20261202-1108-reel_news_pm-2026-12-02.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261202-110826-reel_news_pm-2026-12-02.mp4",
-  "headline": "Manoj Bajpayee recalls being made to fly economy despite film success, says ‘star’ heroine travelled in business class",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Manoj Bajpayee economy class flight star heroine business class 🎬\nManoj Bajpayee ne yaad kiya ki film ki success ke baad bhi use economy mein udaya gaya.\nUske mutabik ek 'star' heroine business class mein thi.\nEk producer ₹5 lakh diye bina gayab ho gaya, jo aaj ke hisaab se kam se kam ₹50 lakh hota.\nManoj ke saath ye sahi hua? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#manojbajpayee #bollywood #bollywoodnews #struggle #reelsindia\n\n(Manoj Bajpayee, Manoj Bajpayee interview, Manoj Bajpayee economy class, Bollywood struggle story, Manoj Bajpayee producer 5 lakh, Bollywood pay gap, Manoj Bajpayee flight)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/manoj-bajpayee-recalls-being-made-to-fly-economy-despite-film-success-says-star-heroine-travelled-in-business-class-101796200242220.html",
-  "pin_comment": "Ye Manoj Bajpayee ke har fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Khat",
-    "artist": "Navjot Ahuja",
-    "lang": "hindi",
-    "mood": "emotional hook = old hardship"
-   },
-   {
-    "title": "Guzarish",
-    "artist": "Satinder Sartaaj",
-    "lang": "hindi",
-    "mood": "quiet, reflective struggle mood"
-   },
-   {
-    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Junaid Wasi",
-    "lang": "new",
-    "mood": "life's ups and downs"
-   },
-   {
-    "title": "Karam Farma De (From \"Meethe Mein Kya Hai\")",
-    "artist": "Amit Trivedi, Kumaar",
-    "lang": "new",
-    "mood": "hopeful, humble tone"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-02T11:08:26+00:00"
  }
 ]
