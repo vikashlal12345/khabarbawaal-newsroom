@@ -413,7 +413,7 @@ def bing_images(query: str, limit: int = 10) -> list[dict]:
             continue
         u = d.get("murl", "")
         site = urlsplit(d.get("purl", "") or u).netloc.removeprefix("www.")
-        if u.startswith("http") and site and not re.search(r"(?i)pinterest|shutterstock|alamy|gettyimages|istock|dreamstime|123rf|depositphotos", site):
+        if u.startswith("http") and site and not re.search(r"(?i)pinterest|shutterstock|alamy|gettyimages|istock|dreamstime|123rf|depositphotos|freepik|vecteezy|pngtree|stock\.adobe|rawpixel|pikbest|lovepik|midjourney|playground|craiyon|artstation", site):
             out.append({"url": u, "credit": site, "free": False, "w": 0, "raw": True})
         if len(out) >= limit:
             break
@@ -533,6 +533,7 @@ def pick_photo(topic: dict, post: dict, tmp: str, sources: list[dict] | None = N
            if topic["kind"] in ("myth", "kyun") else "")
     keep = R.look_at_photos(photos, f"{topic['name']}{art}: the STRONGEST, most striking and beautiful professional-quality photo of the thing itself (the tradition, object, plant, place, "
                             "manuscript or person), sharp, well lit, a clear subject in the CENTRE of the picture, no text, no logos or watermarks anywhere (also not small ones in a corner), no collage, nothing blurry or hazy. Prefer tall or square pictures. Prefer an Indian setting; do NOT keep a "
+                            "picture that is AI-generated or looks AI-made (smooth plastic skin, extra fingers, odd faces, premium stock art), any picture with bare or revealing bodies, or anything disrespectful to a deity or a sacred figure; keep only a respectful traditional artwork, a real photo or a museum / temple image. Do NOT keep a "
                             "photo of another country's ritual or a different object (for example Tibetan prayer wheels, a foreign gym, a restaurant dish)", tmp)
     if not keep:
         raise RuntimeError("the AI found no photo that fits")
