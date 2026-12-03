@@ -1,6 +1,51 @@
 [
  {
   "id": "reel_devotion-2026-12-03",
+  "image": "posts/20261203-0945-reel_devotion-2026-12-03.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261203-094537-reel_devotion-2026-12-03.mp4",
+  "headline": "Sanatan Vigyan: Agni Pariksha: har Ramayana mein ek jaisi?",
+  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
+  "caption": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.\nWikipedia ke anusaar kuch versions mein Rama Sita se Agni Pariksha karwate hain; kuch aur versions mein Maya Sita, Agni ki banayi chhaya, Ravana ke paas jaati hai.\nThai Ramayana mein Sita khud aag par chalti hain, jalti nahi, aur angare kamal ban jaate hain.\nSources versions ke fark batate hain, sahi-galat nahi\n\nSources: Wikipedia (Sita)\nPhoto: Sahibdin, Public domain, Wikimedia Commons\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Ramayana #SitaMata #SanatanVigyan #AgniPariksha #Sanatan\n\n(Sita Agni Pariksha, Ramayana versions, Maya Sita, Thai Ramayana, Valmiki Ramayana, Sita mata, Ramayana facts, Sanatan, Agni Pariksha sach)",
+  "source": "Wikipedia (Sita)",
+  "source_url": "https://en.wikipedia.org/wiki/Sita",
+  "pin_comment": "Yeh us dost ko bhejo jo Ramayana ke alag versions jaanna chahta hai",
+  "songs": [
+   {
+    "title": "Shree Hanuman Chalisa",
+    "artist": "Hariharan, Lalit Sen",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
+    "artist": "Ritesh Mishra",
+    "lang": "hindi",
+    "mood": "devotional"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-03T09:45:37+00:00"
+ },
+ {
+  "id": "reel_devotion-2026-12-03",
   "image": "posts/20261203-0939-reel_devotion-2026-12-03.jpg",
   "kind": "reel",
   "media": "reel",
