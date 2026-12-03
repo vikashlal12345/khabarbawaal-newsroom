@@ -519,6 +519,141 @@
     "Panini"
    ],
    "care": "Only claims in the page."
+  },
+  {
+   "id": "sita_agni",
+   "kind": "myth",
+   "name": "Sita mata ki Agni Pariksha",
+   "perception": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.",
+   "pubmed": "",
+   "wiki": [
+    "Sita",
+    "Agni Pariksha"
+   ],
+   "seeds": [],
+   "photo": [
+    "Sita Ramayana painting",
+    "Sita Rama Lakshmana"
+   ],
+   "care": "Never settle theology. Different Ramayanas say different things (Valmiki, Adhyatma Ramayana, Ramcharitmanas, others): name each version exactly as the sources describe it. Respectful, no blame on anyone."
+  },
+  {
+   "id": "purnima",
+   "kind": "kyun",
+   "name": "Purnima ka vrat",
+   "tradition": "Purnima (poornima) par bahut se log vrat rakhte hain, snaan karte hain aur puja karte hain.",
+   "pubmed": "full moon sleep human study",
+   "wiki": [
+    "Purnima",
+    "Full moon"
+   ],
+   "seeds": [],
+   "photo": [
+    "full moon temple India",
+    "Purnima snan Ganga"
+   ],
+   "care": "Tradition and science side by side only if a source studies it; lunar sleep studies are small. Tides at full moon are standard science if a source says it."
+  },
+  {
+   "id": "shivratri_jagran",
+   "kind": "kyun",
+   "name": "Mahashivratri par jaagna",
+   "tradition": "Mahashivratri ki raat bahut se bhakt jaagkar Shiv ji ki puja aur jaagran karte hain.",
+   "pubmed": "",
+   "wiki": [
+    "Maha Shivaratri"
+   ],
+   "seeds": [],
+   "photo": [
+    "Maha Shivaratri",
+    "Shiva lingam abhishek"
+   ],
+   "care": "Reasons only as the sources give them (stories, meaning of jaagran). Several traditions give several reasons: name them as versions."
+  },
+  {
+   "id": "shiv_tiger_skin",
+   "kind": "myth",
+   "name": "Shiv ji aur baagh ki khaal",
+   "perception": "Bahut log Shiv ji ko baagh ki khaal pehne ya uspar baithe dikhate hain, par iska matlab aam taur par galat samjha jaata hai.",
+   "pubmed": "",
+   "wiki": [
+    "Shiva",
+    "Vyaghrambara",
+    "Krittivasa"
+   ],
+   "seeds": [],
+   "photo": [
+    "Shiva statue tiger skin",
+    "Shiva iconography"
+   ],
+   "care": "Only what the pages say about iconography (tiger skin, deer skin, elephant skin) and the meaning given. Name the story / text exactly. Never mock anyone."
+  },
+  {
+   "id": "surya_arghya",
+   "kind": "kyun",
+   "name": "Surya ko jal chadhana",
+   "tradition": "Bharat mein subah suraj ko jal (arghya) chadhane ki parampara hai.",
+   "pubmed": "morning sunlight circadian rhythm sleep",
+   "wiki": [
+    "Arghya",
+    "Surya"
+   ],
+   "seeds": [],
+   "photo": [
+    "Surya arghya sunrise",
+    "Chhath Puja sunrise"
+   ],
+   "care": "NEVER say to look at the sun. Research on morning light is about light exposure, not about the water ritual: keep them apart. Tradition meaning only from the pages."
+  },
+  {
+   "id": "swastika",
+   "kind": "myth",
+   "name": "Swastika",
+   "perception": "Bahut log swastika ko sirf ek vidhesi, nafrat wale chinh se jodte hain.",
+   "pubmed": "",
+   "wiki": [
+    "Swastika"
+   ],
+   "seeds": [],
+   "photo": [
+    "swastika Hindu temple",
+    "swastika rangoli"
+   ],
+   "care": "Only claims in the page: ancient symbol in Hinduism, Buddhism, Jainism and other cultures; the Nazi use is a different thing. No politics."
+  },
+  {
+   "id": "tetis_koti",
+   "kind": "myth",
+   "name": "33 koti devta",
+   "perception": "Bahut log samajhte hain ki Hindu dharm mein 33 crore devta hain.",
+   "pubmed": "",
+   "wiki": [
+    "Trayastrimsa",
+    "Thirty-three gods"
+   ],
+   "seeds": [],
+   "photo": [
+    "Vedic deities",
+    "Hindu pantheon painting"
+   ],
+   "care": "Say what the pages say about 'koti' (type / supreme) and the Vedic list of 33. Never mock belief."
+  },
+  {
+   "id": "japa_108",
+   "kind": "kyun",
+   "name": "108 manke ki mala",
+   "tradition": "Japa mala mein aam taur par 108 manke hote hain aur mantra ka jaap inhi par gina jaata hai.",
+   "pubmed": "",
+   "wiki": [
+    "Japamala",
+    "108 (number)"
+   ],
+   "seeds": [],
+   "photo": [
+    "japa mala",
+    "rudraksha mala"
+   ],
+   "care": "Give the reasons as versions, exactly as the pages state them; no numerology claims beyond the page."
   }
  ]
 }

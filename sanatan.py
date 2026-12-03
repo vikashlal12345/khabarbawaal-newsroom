@@ -69,6 +69,11 @@ The hook must not claim that research explains why the tradition exists: it asks
 Use ONLY what the sources say about the practice itself: if a study tested something else (a handshake, a different herb, a different group), do not apply it here.
 Respect: no hate or put-down of any community, religion or science; no politics; no claims about living people unless a source says it. The Sanatan message
 is about pride in the tradition's wisdom ('hamari parampara mein gehri samajh hai'), not about being better than others.
+MYTH topics (kind=myth): the owner note S0 says what many people wrongly or narrowly believe. 'parampara' = that common belief in plain words (from S0). fact1 / fact2 = what the SOURCES
+actually say (texts, versions, history). Where texts or traditions differ, say so by naming each version exactly as the source gives it ('Valmiki Ramayana mein ... , Adhyatma Ramayana mein ...'); never decide theology, never mock
+the belief or anyone, never blame a person or community. The hook is a myth-vs-reality curiosity the sources back ('Sita ki Agni Pariksha: sach kya hai?').
+KYUN topics (kind=kyun): 'why do we do this'. 'parampara' = the practice (S0). fact1 / fact2 = the reasons or meanings the sources give, each as 'kuch parampara / kathaon ke anusaar ...' (exactly as sourced), or what real research says if a study covers it. Never invent a reason.
+For myth / kyun topics the 'question' asks a ONE-WORD comment and 'pin_comment' is a share nudge ('Yeh us dost ko bhejo jo ... samajhta hai').
 Heritage topics (kind=heritage): history and culture facts exactly as the sources state them; if the source says 'debated' or 'according to', keep that wording.
 HOOK: the hook decides whether anyone watches. Make it very strong but TRUE: lead with the most surprising concrete detail the sources give, e.g. '15 trials ne haldi ko parkha',
 'Ek study: 1,621 logon par haldi', 'Zero ka sabse purana saboot Bharat se', 'Panini: 2,500 saal purana code', 'Dadi ka nuskha, lab mein test hua' (only if the source shows it). Short, spoken
@@ -111,7 +116,11 @@ def pick_topics(state: dict, how_many: int = 3) -> list[dict]:
     def age(t):
         return used[::-1].index(t["id"]) if t["id"] in used else 10 ** 6   # larger = longer ago
     random.shuffle(topics)
-    ranked = sorted(topics, key=lambda t: (-age(t) - (0 if t["kind"] == "ritual" else 40)))
+    forced = os.environ.get("SANATAN_TOPIC", "").strip()
+    if forced and any(t["id"] == forced for t in topics):
+        return [t for t in topics if t["id"] == forced][:1]
+    boost = {"myth": 0, "kyun": 0, "ritual": 15, "heritage": 40}   # owner 3 Dec 2026: shareable myth-vs-reality / 'why do we do this' first
+    ranked = sorted(topics, key=lambda t: (-age(t) - 0 + boost.get(t["kind"], 40)))
     return ranked[:how_many]
 
 
@@ -193,6 +202,8 @@ def gather(topic: dict) -> list[dict]:
     sources = []
     if topic.get("tradition"):
         sources.append({"label": "Owner-approved tradition note", "short": "tradition note", "type": "tradition", "text": topic["tradition"], "url": ""})
+    if topic.get("perception"):
+        sources.append({"label": "Owner note: what many people believe", "short": "common belief note", "type": "tradition", "text": topic["perception"], "url": ""})
     if topic.get("pubmed"):
         sources += pubmed(topic["pubmed"])
     for t in topic.get("wiki", [])[:2]:
@@ -542,17 +553,17 @@ def render_reel(photo: Image.Image, post: dict, kind: str, credit: str, source_n
     bottom_block(s, [(post["hook"].upper(), 128, WH)] + ([(post["hook_sub"], 58, YE)] if post["hook_sub"] else []), bottom=1660, top_min=900)
     screens.append((s, secs_for(post["hook"], post["hook_sub"], lo=3.4, hi=5.2)))
     s = shade(base, 235, 620, 360)   # 2 parampara
-    chip(s, "PARAMPARA")
+    chip(s, "LOGON KI SOCH" if kind == "myth" else "PARAMPARA")
     bottom_block(s, [(post["parampara"], 74, WH)], top_min=820)
     screens.append((s, secs_for(post["parampara"])))
     s = shade(base, 240, 560, 340)   # 3 research / history
-    chip(s, "RESEARCH KYA KEHTI HAI" if kind == "ritual" else "ITIHAS KYA KEHTA HAI")
+    chip(s, {"ritual": "RESEARCH KYA KEHTI HAI", "myth": "SACH KYA HAI", "kyun": "KAARAN KYA HAI"}.get(kind, "ITIHAS KYA KEHTA HAI"))
     spec = [(post["fact1"], 60, YE)] + ([(post["limit_note"], 44, GR)] if post["limit_note"] and not post["fact2"] else [])
     bottom_block(s, spec, bottom=1680, top_min=700)
     screens.append((s, secs_for(post["fact1"], post["limit_note"] if not post["fact2"] else "")))
     if post["fact2"]:   # 3b a second claim gets its own frame (never two long texts on one frame)
         s = shade(base, 240, 560, 340)
-        chip(s, "AUR KYA MILA")
+        chip(s, "AUR KYA MILA" if kind not in ("myth", "kyun") else "EK AUR NAZARIYA")
         bottom_block(s, [(post["fact2"], 60, WH)] + ([(post["limit_note"], 44, GR)] if post["limit_note"] else []), bottom=1680, top_min=700)
         screens.append((s, secs_for(post["fact2"], post["limit_note"])))
     s = shade(base, 235, 620, 360)   # 4 message

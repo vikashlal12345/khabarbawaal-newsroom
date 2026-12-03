@@ -32,6 +32,11 @@ on:
         description: "Test the Sanatan Vigyan Reel in the 6 AM slot (scheduled runs keep it off)"
         type: boolean
         default: false
+      sanatan_topic:
+        description: 'Test only: force one Sanatan topic id (for example sita_agni)'
+        required: false
+        default: ''
+        type: string
 
 permissions:
   contents: write
@@ -57,6 +62,7 @@ jobs:
       PUSH_VAPID_KEY: ${{ secrets.PUSH_VAPID_KEY }}   # 🔔 phone alerts (push.py)
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # 🎬 free stock videos/photos
       TIMED: ${{ github.event_name == 'schedule' || inputs.chain }}
+      SANATAN_TOPIC: ${{ inputs.sanatan_topic }}
       SANATAN_REEL: ${{ inputs.sanatan && '1' || '0' }}   # 🔱 Sanatan Vigyan Reel: OFF for scheduled runs (owner 2 Dec 2026); a manual run with sanatan=true tests it. Replace by "1" to switch it on for good
     steps:
       - uses: actions/checkout@v4
