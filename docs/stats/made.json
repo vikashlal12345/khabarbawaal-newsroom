@@ -1142,6 +1142,11 @@
    "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
    "at": "2026-12-03T10:33:06+00:00",
    "auto": true
+  },
+  "reel_break_night-2026-12-03": {
+   "tag": "🎬 REEL · ⚡ BREAKING CARD",
+   "at": "2026-12-03T13:36:35+00:00",
+   "auto": false
   }
  }
 }

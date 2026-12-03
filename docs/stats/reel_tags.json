@@ -4238,5 +4238,32 @@
   "type": "devotional",
   "topic": "sanatan",
   "sanatan": "sita_agni"
+ },
+ {
+  "id": "reel_break_night-2026-12-03",
+  "key": "lakshyakoffeewithkaran9confessionolderwomenaurkaranjoharkare",
+  "kind": "reel_break_night",
+  "secs": 17.0,
+  "at": "2026-12-03T13:36:35+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Watch Video: ‘I Could Bond Better With Them’: Lakshya O",
+   "(4 h ago) Supreme Court refuses to entertain plea alleging ‘Ramay",
+   "(3 h ago) Ranbir Kapoor, Yash-starrer Ramayana crosses $200 milli",
+   "(2 h ago) Shawn Mendes And Bruna Marquezine Get Rings Blessed By "
+  ],
+  "n_stories": 4,
+  "strength": 4,
+  "pick_no": 1,
+  "age_h": 0.1,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 21,
+  "topic": "gossip",
+  "kw": 7,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]

@@ -533,9 +533,9 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-02"
+  "reel_break_night": "2026-12-03"
  },
- "inbox_since": "0vlmU1DY0RtN",
+ "inbox_since": "AIncJKlE8oyW",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -928,7 +928,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/bollywood/vijay-deverakonda-and-rashmika-mandanna-team-files-cyber-crime-complaint-in-hyderabad-over-alleged-fake-claims-and-online-harassment/",
   "https://www.bollywoodhungama.com/news/bollywood/saif-ali-khan-and-vidya-balan-reunite-for-ritesh-batra-long-years-ago-melanie-laurent-joins-cast/",
   "https://www.hindustantimes.com/entertainment/bollywood/king-is-here-shah-rukh-khan-unveils-look-from-film-to-release-on-december-24-suhana-khan-deepika-padukone-abhishek-bachchan-rani-mukerji-101793075848559.html",
   "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-s-king-poster-sparks-online-debate-netizens-draw-parallels-with-dhurandhar-2-101793093090266.html",
@@ -1007,7 +1006,8 @@
   "https://news.abplive.com/entertainment/celebrities/bhuvan-bam-apologises-after-controversial-parul-university-performance-calls-gesture-an-impromptu-mime-act-1878548",
   "https://www.hindustantimes.com/entertainment/bollywood/vedang-raina-says-he-is-flattered-that-his-looks-are-compared-to-ranveer-singh-wants-to-match-his-acting-skills-101796272219620.html",
   "https://news.abplive.com/entertainment/spotify-wrapped-2026-arijit-singh-is-india-s-most-streamed-artist-for-8th-year-in-a-row-haryanvi-track-bairan-leads-songs-1878615",
-  "https://www.bollywoodhungama.com/news/bollywood/bhansali-productions-and-murad-khetanis-cine1-studios-collaborate-first-time-on-tiger-shroff-starrer-hitman-releasing-february-26-2027/"
+  "https://www.bollywoodhungama.com/news/bollywood/bhansali-productions-and-murad-khetanis-cine1-studios-collaborate-first-time-on-tiger-shroff-starrer-hitman-releasing-february-26-2027/",
+  "https://www.newsx.com/entertainment/watch-video-i-could-bond-better-with-them-lakshya-opens-up-about-attraction-to-older-women-after-karan-johars-revolving-door-remark-296819/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1236,10 +1236,6 @@
   "Ram Siya Ram (From \"Ram Siya Ram\")",
   "Ram Siya Ram",
   "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-  "Shree Hanuman Chalisa",
-  "Ram Siya Ram (From \"Ram Siya Ram\")",
-  "Ram Siya Ram",
-  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
   "Laxmi Ji Ki Aarti",
   "Om Jai Jagdish Hare (From \"Aarti\")",
   "Om Jai Jagdish Hare",
@@ -1263,7 +1259,11 @@
   "Shree Hanuman Chalisa",
   "Ram Siya Ram (From \"Ram Siya Ram\")",
   "Ram Siya Ram",
-  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram"
+  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
+  "Madhosh",
+  "Dilruba Dilnasheen",
+  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
+  "Saala Pyaar (From \"Mr. & Mrs. Grey\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1317,6 +1317,10 @@
   },
   {
    "title": "Bhansali Productions and Murad Khetani’s Cine1 Studios collaborate first time on Tiger Shroff starrer Hitman; releasing February 26, 2027",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Watch Video: ‘I Could Bond Better With Them’: Lakshya Opens Up About Attraction To Older Women After Karan Johar’s ‘Revolving Door’ Remark",
    "date": "2026-12-03"
   }
  ],
