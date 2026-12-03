@@ -4182,5 +4182,37 @@
   ],
   "n_stories": 4,
   "strength": 2
+ },
+ {
+  "id": "reel_break_noon-2026-12-03",
+  "key": "arijitsinghspotifywrapped2026indiamoststreamedartistbairanno",
+  "kind": "reel_break_noon",
+  "secs": 17.0,
+  "at": "2026-12-03T08:36:25+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Bigg Boss Telugu 10: Ex contestant Rohit Naidu apologiz",
+   "(under 1 h ago) Supreme Court dismisses plea seeking to suspend certifi",
+   "(under 1 h ago) Supreme Court dismisses plea seeking to suspend certifi",
+   "(under 1 h ago) SC rejects plea seeking to suspend certification of mov",
+   "(under 1 h ago) ‘Zero awkwardness with Vicky Kaushal-Katrina Kaif after",
+   "(under 1 h ago) SC Rejects Plea Seeking Ban On ‘Ramayana’ Over Alleged ",
+   "(under 1 h ago) Sharvari says there is 'zero awkwardness' with Vicky an",
+   "(1 h ago) Sharvari Opens Up About Bond With Vicky-Katrina After B",
+   "(under 1 h ago) Spotify Wrapped 2026: Arijit Singh Is India's Most-Stre"
+  ],
+  "n_stories": 9,
+  "strength": 4,
+  "pick_no": 9,
+  "age_h": 0.2,
+  "cover": "portrait",
+  "photos": 2,
+  "sharp": 46,
+  "topic": "other",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]
