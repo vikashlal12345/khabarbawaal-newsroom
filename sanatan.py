@@ -395,6 +395,30 @@ def bing_pages(query: str, limit: int = 8) -> list[dict]:
     return out
 
 
+def wiki_page_images(title: str, n: int = 10) -> list[dict]:
+    """The pictures used on a topic's Wikipedia page (paintings, sculptures, photos), 1280 px, credited from Commons' own data."""
+    try:
+        r = requests.get("https://en.wikipedia.org/w/api.php", headers=UA, timeout=25, params={
+            "action": "query", "format": "json", "generator": "images", "titles": title, "gimlimit": 50, "prop": "imageinfo",
+            "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1280, "redirects": 1}).json()
+    except Exception:
+        return []
+    out = []
+    for pg in (r.get("query", {}).get("pages", {}) or {}).values():
+        ii = (pg.get("imageinfo") or [{}])[0]
+        if ii.get("mime") != "image/jpeg" or ii.get("width", 0) < 900 or ii.get("height", 0) < 600 or not ii.get("thumburl"):
+            continue
+        if re.search(r"(?i)logo|icon|flag|map|symbol|signature|stamp|coin", pg.get("title", "")):
+            continue
+        md = ii.get("extmetadata", {})
+        who = re.sub(r"<[^>]+>", "", (md.get("Artist", {}) or {}).get("value", "") or "").strip()[:40]
+        lic = (md.get("LicenseShortName", {}) or {}).get("value", "")
+        out.append({"url": ii["thumburl"], "credit": ", ".join(x for x in (who, lic, "Wikimedia Commons") if x), "free": True, "w": 1280, "raw": False,
+                    "area": ii["width"] * ii["height"]})
+    out.sort(key=lambda c: -c["area"])
+    return out[:n]
+
+
 def web_photo_candidates(topic: dict, post: dict, sources: list[dict]) -> list[dict]:
     """Owner 3 Dec 2026: 'download any image at run time, just give the source at the bottom; I check before posting'. Besides the free-licence search:
     the lead photo of the topic's Wikipedia pages, the main image of the source pages (UN, UNESCO, ISRO ...) and the photos of news articles about the topic.
@@ -406,6 +430,8 @@ def web_photo_candidates(topic: dict, post: dict, sources: list[dict]) -> list[d
         u = create_post.wikipedia_photo(t)
         if u:
             out.append({"url": u, "credit": "Wikipedia / Wikimedia Commons", "free": True, "w": 2100, "raw": False})
+    for t in topic.get("wiki", [])[:3]:
+        out += wiki_page_images(t, 8)
     for sc in sources:
         if sc["type"] == "official" and sc.get("url"):
             u = g.og_image(sc["url"])
@@ -434,6 +460,13 @@ def web_photo_candidates(topic: dict, post: dict, sources: list[dict]) -> list[d
             u = g.og_image(hit["url"])
             if u and u.startswith("http"):
                 out.append({"url": u, "credit": hit["site"], "free": False, "w": 0, "raw": True})
+            try:
+                import carousel
+                for iu in carousel.article_image_urls(hit["url"], carousel.page_html(hit["url"]), 4):
+                    if iu != u and not re.search(r"(?i)logo|icon|avatar|sprite|banner|ads?[/_-]", iu):
+                        out.append({"url": iu, "credit": hit["site"], "free": False, "w": 0, "raw": True})
+            except Exception:
+                pass
     return out
 
 
@@ -450,7 +483,7 @@ def pick_photo(topic: dict, post: dict, tmp: str, sources: list[dict] | None = N
         print(f"  ! web photo search failed: {str(e)[:100]}")
     cands.sort(key=lambda c: "wikimedia.org" in c["url"])   # sites that don't throttle first, Wikimedia (slow, 1.4 s apart) last
     photos, meta = [], []
-    deadline = time.time() + 120   # hard limit for the whole download step (a throttled site must never hold the Reel for long)
+    deadline = time.time() + 170   # hard limit for the whole download step (a throttled site must never hold the Reel for long)
     for c in cands[:34]:
         if time.time() > deadline:
             print("  photo downloads: time limit reached")
