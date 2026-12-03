@@ -162,10 +162,10 @@ def wikipedia(title: str, chars: int = 2600) -> dict | None:
     for attempt in range(3):
         try:
             resp = requests.get("https://en.wikipedia.org/w/api.php", headers=UA, timeout=25, params={
-                "action": "query", "format": "json", "prop": "extracts", "explaintext": 1, "exchars": chars, "redirects": 1, "titles": title})
+                "action": "query", "format": "json", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": title})
             r = resp.json()
             page = next(iter(r["query"]["pages"].values()))
-            text = (page.get("extract") or "").strip()
+            text = re.sub(r"\n=+ (See also|References|External links|Further reading|Notes|Bibliography|Sources) =+.*", "", (page.get("extract") or "").strip(), flags=re.S)[:chars].strip()
             if len(text) < 200:
                 return None
             return {"label": f"Wikipedia: {page['title']}", "short": f"Wikipedia ({page['title']})", "type": "reference", "text": text,
@@ -207,7 +207,7 @@ def gather(topic: dict) -> list[dict]:
     if topic.get("pubmed"):
         sources += pubmed(topic["pubmed"])
     for t in topic.get("wiki", [])[:2]:
-        w = wikipedia(t)
+        w = wikipedia(t, 14000 if topic["kind"] in ("myth", "kyun") else 3500)
         if w and all(w["label"] != s["label"] for s in sources):
             sources.append(w)
     for u in topic.get("seeds", [])[:2]:
