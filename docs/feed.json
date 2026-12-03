@@ -1,6 +1,51 @@
 [
  {
   "id": "reel_devotion-2026-12-03",
+  "image": "posts/20261203-1240-reel_devotion-2026-12-03.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261203-124020-reel_devotion-2026-12-03.mp4",
+  "headline": "Thursday: Vishnu ji: Guruvar ko Vishnu ji ki kripa kaise payein",
+  "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
+  "caption": "Guruvar ko Vishnu ji ki kripa payein 🙏\nShaanti aur dhairya unka sabse bada sandesh hai.\nAaj man shaant rakhein.\nJai Shri Hari likho 🙏\n\nFollow @khabarbawaal: roz subah 6 baje aaj ke Bhagwan ka aashirwad 🙏\n\n#vishnu #guruvar #lakshminarayan #jaishrihari #reelsindia",
+  "source": "KhabarBawaal Original",
+  "source_url": "",
+  "pin_comment": "Apni maa ko bhejo, unka din ban jayega 🙏",
+  "songs": [
+   {
+    "title": "Vishnu Sahasranamam",
+    "artist": "M.S. Subbulakshmi",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Jai Ganesh Jai Ganesh Deva",
+    "artist": "Super Cassettes Industries Private Limited, Anuradha Paudwal",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Sri Vishnu Sahasranamam",
+    "artist": "Rajalakshmee Sanjay",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Vishnu Sahasranamam (Version 1)",
+    "artist": "M.S.Subbulakshmi",
+    "lang": "hindi",
+    "mood": "devotional"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-03T12:40:20+00:00"
+ },
+ {
+  "id": "reel_devotion-2026-12-03",
   "image": "posts/20261203-1233-reel_devotion-2026-12-03.jpg",
   "kind": "reel",
   "media": "reel",

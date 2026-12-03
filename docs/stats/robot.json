@@ -10362,40 +10362,40 @@
   },
   "reel_devotion": {
    "posts": 0,
-   "requests": 62,
-   "input": 176,
-   "output": 46040,
-   "cache_read": 499598,
-   "cache_write": 1692850,
-   "value_usd": 7.2819,
+   "requests": 71,
+   "input": 198,
+   "output": 52668,
+   "cache_read": 562422,
+   "cache_write": 2007266,
+   "value_usd": 8.6122,
    "by_purpose": {
     "devotion plan": {
-     "requests": 3,
-     "tokens": 183714
+     "requests": 4,
+     "tokens": 229750
     },
     "flux pick": {
-     "requests": 3,
-     "tokens": 24163
+     "requests": 4,
+     "tokens": 32279
     },
     "devotion writing": {
-     "requests": 3,
-     "tokens": 142402
+     "requests": 4,
+     "tokens": 190098
     },
     "joke judge": {
-     "requests": 3,
-     "tokens": 177566
+     "requests": 4,
+     "tokens": 222037
     },
     "proofreading": {
-     "requests": 11,
-     "tokens": 194182
+     "requests": 12,
+     "tokens": 204971
     },
     "sanatan write": {
-     "requests": 15,
-     "tokens": 814269
+     "requests": 17,
+     "tokens": 929229
     },
     "sanatan judge": {
-     "requests": 14,
-     "tokens": 631582
+     "requests": 16,
+     "tokens": 743404
     },
     "photo look": {
      "requests": 10,
