@@ -395,6 +395,31 @@ def bing_pages(query: str, limit: int = 8) -> list[dict]:
     return out
 
 
+def bing_images(query: str, limit: int = 10) -> list[dict]:
+    """Plain internet image search (owner 3 Dec 2026: 'take any picture from the internet, I check the rights before posting'): Bing Images results,
+    the picture's own URL + the site it sits on. Always free=False: the Reel carries a 'check the rights' note."""
+    import html as H, json as J
+    from urllib.parse import quote, urlsplit
+    try:
+        page = requests.get(f"https://www.bing.com/images/search?q={quote(query)}&qft=+filterui:imagesize-large&form=IRFLTR&setlang=en-IN",
+                            headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/17 Safari/605.1.15"}, timeout=20).text
+    except requests.RequestException:
+        return []
+    out = []
+    for m in re.finditer(r'class="iusc"[^>]*\sm="([^"]+)"', page):
+        try:
+            d = J.loads(H.unescape(m.group(1)))
+        except Exception:
+            continue
+        u = d.get("murl", "")
+        site = urlsplit(d.get("purl", "") or u).netloc.removeprefix("www.")
+        if u.startswith("http") and site and not re.search(r"(?i)pinterest|shutterstock|alamy|gettyimages|istock|dreamstime|123rf|depositphotos", site):
+            out.append({"url": u, "credit": site, "free": False, "w": 0, "raw": True})
+        if len(out) >= limit:
+            break
+    return out
+
+
 def wiki_page_images(title: str, n: int = 10) -> list[dict]:
     """The pictures used on a topic's Wikipedia page (paintings, sculptures, photos), 1280 px, credited from Commons' own data."""
     try:
@@ -451,6 +476,8 @@ def web_photo_candidates(topic: dict, post: dict, sources: list[dict]) -> list[d
             u = g.og_image(art["url"])
             if u and u.startswith("http"):
                 out.append({"url": u, "credit": site, "free": False, "w": 0, "raw": True})
+    for q in ([post["photo_query"]] + topic.get("photo", []))[:3]:
+        out += bing_images(q, 8)
     names = [post["photo_query"]] + topic.get("photo", [])[:2] + [f"{topic['name']} photo"]
     for q in names[:4]:
         for hit in bing_pages(q, 6):
@@ -483,8 +510,8 @@ def pick_photo(topic: dict, post: dict, tmp: str, sources: list[dict] | None = N
         print(f"  ! web photo search failed: {str(e)[:100]}")
     cands.sort(key=lambda c: "wikimedia.org" in c["url"])   # sites that don't throttle first, Wikimedia (slow, 1.4 s apart) last
     photos, meta = [], []
-    deadline = time.time() + 170   # hard limit for the whole download step (a throttled site must never hold the Reel for long)
-    for c in cands[:34]:
+    deadline = time.time() + 200   # hard limit for the whole download step (a throttled site must never hold the Reel for long)
+    for c in cands[:40]:
         if time.time() > deadline:
             print("  photo downloads: time limit reached")
             break
