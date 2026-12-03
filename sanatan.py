@@ -436,7 +436,9 @@ def pick_photo(topic: dict, post: dict, tmp: str, sources: list[dict] | None = N
             break
     if not photos:
         raise RuntimeError("no sharp photo found")
-    keep = R.look_at_photos(photos, f"{topic['name']}: the STRONGEST, most striking and beautiful professional-quality photo of the thing itself (the tradition, object, plant, place, "
+    art = ("; for this topic a respectful classical painting, temple sculpture, manuscript page or a photo of the place / ritual is fine (a well-known artwork counts as the thing itself)"
+           if topic["kind"] in ("myth", "kyun") else "")
+    keep = R.look_at_photos(photos, f"{topic['name']}{art}: the STRONGEST, most striking and beautiful professional-quality photo of the thing itself (the tradition, object, plant, place, "
                             "manuscript or person), sharp, well lit, a clear subject in the CENTRE of the picture, no text, no logos or watermarks anywhere (also not small ones in a corner), no collage, nothing blurry or hazy. Prefer tall or square pictures. Prefer an Indian setting; do NOT keep a "
                             "photo of another country's ritual or a different object (for example Tibetan prayer wheels, a foreign gym, a restaurant dish)", tmp)
     if not keep:
