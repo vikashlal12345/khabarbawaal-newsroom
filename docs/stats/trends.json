@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T00:34:15+00:00",
+ "at": "2026-12-03T02:34:43+00:00",
  "known": {
   "https://www.thehindu.com/news/national/planning-to-have-230-ship-navy-chief-of-the-naval-staff-admiral-krishna-swaminathan/article71768588.ece": "2026-12-02T10:11:55+00:00",
   "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-59000-check-deal-here-287970-01-12-2026": "2026-12-02T10:11:55+00:00",
@@ -46,82 +46,93 @@
   "https://www.hindustantimes.com/world-news/us-news/trump-seeks-1-5-trillion-defence-budget-for-2027-to-maintain-us-military-edge-over-china-101796252525421.html": "2026-12-03T00:34:15+00:00",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/fear-that-i-am-not-good-enough-madhoo-hid-at-friends-house-for-three-days-during-phool-aur-kaante-and-sridevis-lamhe-clash-at-the-box-office/articleshow/136395587.cms": "2026-12-03T00:34:15+00:00",
   "https://www.hindustantimes.com/world-news/russian-strikes-kill-at-least-24-across-ukraine-hit-german-embassy-in-kyiv-101796254338999.html": "2026-12-03T00:34:15+00:00",
-  "https://www.hindustantimes.com/world-news/us-news/bitcoin-struggles-to-hold-60-000-as-crypto-market-lags-behind-stock-gains-101796253612648.html": "2026-12-03T00:34:15+00:00"
+  "https://www.hindustantimes.com/world-news/us-news/bitcoin-struggles-to-hold-60-000-as-crypto-market-lags-behind-stock-gains-101796253612648.html": "2026-12-03T00:34:15+00:00",
+  "https://www.indiatoday.in/health/story/pcos-with-regular-periods-symptoms-diagnosis-fertility-risks-treatment-3052208-2026-12-03": "2026-12-03T02:34:43+00:00",
+  "https://www.aajtak.in/technology/tech-news/story/vivo-x500-series-sale-200mp-camera-discount-offer-price-india-ttecr-dskc-2712786-2026-12-03": "2026-12-03T02:34:43+00:00",
+  "https://www.aajtak.in/india/haryana/story/faridabad-fake-currency-racket-porter-delivery-service-7-lakh-counterfeit-notes-seized-lcla-strc-2712785-2026-12-03": "2026-12-03T02:34:43+00:00",
+  "https://www.aajtak.in/trending/story/office-washroom-break-rule-only-three-times-salary-cut-viral-notice-rttw-dskc-2712784-2026-12-03": "2026-12-03T02:34:43+00:00",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss": "2026-12-03T02:34:43+00:00",
+  "https://timesofindia.indiatimes.com/business/international-business/oil-prices-hold-near-95-per-barrel-as-iran-attacks-tankers-threatens-middle-east-supplies/articleshow/136397580.cms": "2026-12-03T02:34:43+00:00",
+  "https://sportstar.thehindu.com/football/la-liga/real-madrid-vs-real-sociedad-player-ratings-la-liga-match-report-jose-mourinho/article71771719.ece": "2026-12-03T02:34:43+00:00",
+  "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss": "2026-12-03T02:34:43+00:00",
+  "https://www.hindustantimes.com/india-news/no-congress-mp-buckled-under-pressure-rahul-gandhi-101796239531302.html": "2026-12-03T02:34:43+00:00",
+  "https://www.hindustantimes.com/india-news/congress-claims-bjp-engineered-defections-to-ensure-passage-of-bill-101796239471921.html": "2026-12-03T02:34:43+00:00"
  },
  "x": [],
  "google": [
-  "test",
-  "santos vs botafogo"
+  "ramayana movie box office",
+  "hindi song",
+  "navy day"
  ],
  "stories": [
   {
-   "title": "Sheikh Hasina postpones December 16 Bangladesh return, says will be back before December 31",
+   "title": "Regular periods but still have PCOS? 5 signs women should not ignore",
    "source": "India Today",
-   "link": "https://www.indiatoday.in/world/story/sheikh-hasina-postpones-december-16-bangladesh-return-says-will-be-back-before-december-31-3052550-2026-12-03",
+   "link": "https://www.indiatoday.in/health/story/pcos-with-regular-periods-symptoms-diagnosis-fertility-risks-treatment-3052208-2026-12-03",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "Sheikh Hasina postpones December 16 Bangladesh return, says will be back before December 31",
+   "title": "Vivo X500 सीरीज की सेल शुरू, मिलेगा 200MP कैमरा और होगी 18 हजार रुपये की सेविंग",
    "source": "India Today",
-   "link": "https://www.indiatoday.in/world/story/sheikh-hasina-postpones-december-16-bangladesh-return-says-will-be-back-before-december-31-3052550-2026-12-03",
+   "link": "https://www.aajtak.in/technology/tech-news/story/vivo-x500-series-sale-200mp-camera-discount-offer-price-india-ttecr-dskc-2712786-2026-12-03",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "Panchayat 5 review: Phulera serves another helping of warmth and nothingness",
+   "title": "नकली नोटों की सप्लाई के लिए Porter का इस्तेमाल! आरोपी के पास से 7 लाख की जाली करेंसी बरामद",
    "source": "India Today",
-   "link": "https://www.indiatoday.in/entertainment/ott/story/panchayat-5-review-phulera-serves-another-helping-of-warmth-and-nothingness-3052549-2026-12-03",
+   "link": "https://www.aajtak.in/india/haryana/story/faridabad-fake-currency-racket-porter-delivery-service-7-lakh-counterfeit-notes-seized-lcla-strc-2712785-2026-12-03",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "'चूल्हा जलाया नहीं, पर फूफा जी कह रहे...', राज्यसभा में सांसद राघव चड्ढा ने विपक्ष पर कसा तंज",
+   "title": "दिन में 3 बार ही जा सकेंगे टॉयलेट, चौथी बार गए तो कटेगी 2% सैलरी! कंपनी का अजीब फरमान",
    "source": "India Today",
-   "link": "https://www.aajtak.in/india/news/story/raghav-chadha-takes-dig-at-opposition-in-rajya-sabha-over-delimitation-and-womens-reservation-bill-ntc-apdy-dskc-2712754-2026-12-03",
+   "link": "https://www.aajtak.in/trending/story/office-washroom-break-rule-only-three-times-salary-cut-viral-notice-rttw-dskc-2712784-2026-12-03",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "'Ramayana' day 28: Ranbir Kapoor, Yash's film earns Rs 5.05 cr",
+   "title": "Moment missile hits central Kyiv",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+   "category": "world",
+   "hours": 0
+  },
+  {
+   "title": "Oil holds near $95 per barrel as Iran attacks tankers, threatens Middle East supplies",
    "source": "Times of India",
-   "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-28-ranbir-kapoor-yashs-film-earns-rs-5-05-cr-moves-closer-to-rs-2000-cr-mark/articleshow/136395622.cms",
-   "category": "entertainment",
+   "link": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-hold-near-95-per-barrel-as-iran-attacks-tankers-threatens-middle-east-supplies/articleshow/136397580.cms",
+   "category": "viral",
    "hours": 0
   },
   {
-   "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-   "source": "BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+   "title": "Real Madrid vs Real Sociedad player ratings — Mourinho’s side bounces back from defeat with 4-0 win",
+   "source": "Sportstar",
+   "link": "https://sportstar.thehindu.com/football/la-liga/real-madrid-vs-real-sociedad-player-ratings-la-liga-match-report-jose-mourinho/article71771719.ece",
+   "category": "cricket",
+   "hours": 0
+  },
+  {
+   "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+   "source": "Al Jazeera",
+   "link": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
    "category": "world",
    "hours": 0
   },
   {
-   "title": "Trump seeks $1.5 trillion defence budget for 2027 to maintain military edge over China",
+   "title": "No Congress MP buckled under pressure: Rahul Gandhi",
    "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/world-news/us-news/trump-seeks-1-5-trillion-defence-budget-for-2027-to-maintain-us-military-edge-over-china-101796252525421.html",
-   "category": "world",
+   "link": "https://www.hindustantimes.com/india-news/no-congress-mp-buckled-under-pressure-rahul-gandhi-101796239531302.html",
+   "category": "india/politics",
    "hours": 0
   },
   {
-   "title": "Madhoo hid at friend's house for three days during 'Phool Aur Kaante' and Sridevi's 'Lamhe' clash",
-   "source": "Times of India",
-   "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/fear-that-i-am-not-good-enough-madhoo-hid-at-friends-house-for-three-days-during-phool-aur-kaante-and-sridevis-lamhe-clash-at-the-box-office/articleshow/136395587.cms",
-   "category": "entertainment",
-   "hours": 0
-  },
-  {
-   "title": "Russian strikes kill at least 24 across Ukraine, hit German embassy in Kyiv",
+   "title": "Congress claims BJP engineered defections to ensure passage of bill",
    "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/world-news/russian-strikes-kill-at-least-24-across-ukraine-hit-german-embassy-in-kyiv-101796254338999.html",
-   "category": "world",
-   "hours": 0
-  },
-  {
-   "title": "Bitcoin struggles to hold $60,000 as crypto market lags behind stock gains",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/world-news/us-news/bitcoin-struggles-to-hold-60-000-as-crypto-market-lags-behind-stock-gains-101796253612648.html",
-   "category": "world",
+   "link": "https://www.hindustantimes.com/india-news/congress-claims-bjp-engineered-defections-to-ensure-passage-of-bill-101796239471921.html",
+   "category": "india/politics",
    "hours": 0
   }
  ]

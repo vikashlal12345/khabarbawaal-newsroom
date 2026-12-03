@@ -522,7 +522,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-02",
+  "reel_news_early": "2026-12-03",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-11-28",
   "reel_break_noon": "2026-11-28",
@@ -922,7 +922,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/kriti-sanon-varun-dhawan-wolf-howl-as-they-reunite-with-bhediya-director-amar-kaushik-fans-wonder-if-sequel-is-underway-101793016942101.html",
   "https://www.hindustantimes.com/entertainment/bollywood/ahaan-panday-action-film-with-ali-abbas-zafar-sharvari-titled-beparwah-yash-raj-films-release-date-saiyaara-101792995529154.html",
   "https://www.bollywoodhungama.com/news/bollywood/kriti-sanon-varun-dhawan-reunite-with-bhediya-director-amar-kaushik-tease-fans-with-obsessed-post/",
   "https://www.hindustantimes.com/india-news/anti-sir-protest-live-updates-delhi-bjp-congress-kharge-modi-cjp-dipke-das-ranka-neha-bora-gyanesh-kumar-rahul-gandhi-101792981940731.html",
@@ -1001,7 +1000,8 @@
   "https://varietyindia.com/ayushmann-khurrana-and-sharvari-on-ahaan-panday-aneet-padda-proving-why-social-media-followers-dont-matter-exclusive/",
   "https://www.thehindu.com/entertainment/movies/michael-caine-dies-at-93-sandra-bullock-hugh-jackman-morgan-freeman-and-film-fraternity-pay-tribute/article71768068.ece",
   "https://www.hindustantimes.com/entertainment/bollywood/manoj-bajpayee-recalls-being-made-to-fly-economy-despite-film-success-says-star-heroine-travelled-in-business-class-101796200242220.html",
-  "https://www.moneycontrol.com/entertainment/mithun-chakraborty-dances-to-julie-julie-as-shakti-kapoor-padmini-kolhapure-join-the-great-indian-kapil-show-article-14094082.html"
+  "https://www.moneycontrol.com/entertainment/mithun-chakraborty-dances-to-julie-julie-as-shakti-kapoor-padmini-kolhapure-join-the-great-indian-kapil-show-article-14094082.html",
+  "https://www.cine-tales.com/koffee-with-karan-9-episode-8-best-moments/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1218,10 +1218,6 @@
   }
  ],
  "songs_recent": [
-  "Ashke",
-  "Casa Tupka Anthemo",
-  "Daddy Cool - KING Version (From \"KING\")",
-  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
   "Ez-Ez",
   "Finding Her",
   "Aao Ri Chirraiya (From \"Mysaa\")",
@@ -1257,7 +1253,11 @@
   "Vishnu Sahasranamam",
   "Jai Ganesh Jai Ganesh Deva",
   "Sri Vishnu Sahasranamam",
-  "Vishnu Sahasranamam (Version 1)"
+  "Vishnu Sahasranamam (Version 1)",
+  "Zihaal e Miskin",
+  "Tu hai kahan",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1292,6 +1292,10 @@
   {
    "title": "Mithun Chakraborty dances to Julie Julie as Shakti Kapoor, Padmini Kolhapure join The Great Indian Kapil Show",
    "date": "2026-12-02"
+  },
+  {
+   "title": "Koffee With Karan 9 Episode 8 Best Moments: Sharvari’s Breakup Revelation, Vedang’s Relationship Status, Lakshya’s Struggles And More",
+   "date": "2026-12-03"
   }
  ],
  "claude_limit": {

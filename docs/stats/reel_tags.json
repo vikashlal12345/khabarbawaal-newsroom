@@ -4087,5 +4087,38 @@
   "secs": 16.9,
   "at": "2026-12-03T00:33:57+00:00",
   "type": "devotional"
+ },
+ {
+  "id": "reel_news_early-2026-12-03",
+  "key": "koffeewithkaran9episode8sharvaribreakuprevelation",
+  "kind": "reel_news_early",
+  "secs": 18.4,
+  "at": "2026-12-03T02:34:30+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Koffee With Karan 9 Episode 8 Best Moments: Sharvari’s ",
+   "(1 h ago) 'Yeh Prem Mol Liya' day 6: Ayushmann and Sharvari's fil",
+   "(2 h ago) 'Gunmaaster G9' day 6: Emraan's film sees a 25.5% drop ",
+   "(under 1 h ago) Five centuries in six innings: Tripura’s Sriman Debnath",
+   "(2 h ago) Nawazuddin Siddiqui says Dr Hassan was ‘very tough’ cha",
+   "(2 h ago) 'Ramayana' day 28: Ranbir Kapoor, Yash's film earns Rs ",
+   "(2 h ago) Madhoo hid at friend's house for three days during 'Pho",
+   "(6 h ago) ‘Blade Runner 2099’ series review: Stunning visuals and"
+  ],
+  "n_stories": 8,
+  "strength": 7,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "emoji",
+  "cover": "window",
+  "sharp": 43,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
