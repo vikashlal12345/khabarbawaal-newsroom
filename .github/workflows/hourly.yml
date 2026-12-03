@@ -28,6 +28,10 @@ on:
         description: "Timed run from the chain (leave unticked for an instant post)"
         type: boolean
         default: false
+      sanatan:
+        description: "Test the Sanatan Vigyan Reel in the 6 AM slot (scheduled runs keep it off)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -53,7 +57,7 @@ jobs:
       PUSH_VAPID_KEY: ${{ secrets.PUSH_VAPID_KEY }}   # 🔔 phone alerts (push.py)
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # 🎬 free stock videos/photos
       TIMED: ${{ github.event_name == 'schedule' || inputs.chain }}
-      SANATAN_REEL: "0"   # 🔱 Sanatan Vigyan Reel switched OFF (owner 2 Dec 2026, photo step unreliable): the 6 AM slot is the God Reel only. Set "1" (or delete this line) to switch it on
+      SANATAN_REEL: ${{ inputs.sanatan && '1' || '0' }}   # 🔱 Sanatan Vigyan Reel: OFF for scheduled runs (owner 2 Dec 2026); a manual run with sanatan=true tests it. Replace by "1" to switch it on for good
     steps:
       - uses: actions/checkout@v4
         with:

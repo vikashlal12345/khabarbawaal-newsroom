@@ -360,41 +360,80 @@ def download_image(url: str, w: int = 0, raw: bool = False) -> Image.Image | Non
     return None
 
 
-def pick_photo(topic: dict, post: dict, tmp: str) -> tuple[Image.Image, str]:
-    """The STRONGEST free photo (owner 2 Dec 2026: 'very strong photo, good quality, just credit it'): Openverse + Commons candidates, >= 1500 px long side,
-    sharp (photo_sharpness), then the AI picks the most striking one that really shows the thing."""
-    queries = [post["photo_query"]] + topic.get("photo", [])
-    cands = openverse_images(queries[:3]) + [{**c, "raw": True} for c in R.commons_images(queries[:3]) if max(c["w"], c["h"]) >= 1500]
-    photos, meta = [], []
+def web_photo_candidates(topic: dict, post: dict, sources: list[dict]) -> list[dict]:
+    """Owner 3 Dec 2026: 'download any image at run time, just give the source at the bottom; I check before posting'. Besides the free-licence search:
+    the lead photo of the topic's Wikipedia pages, the main image of the source pages (UN, UNESCO, ISRO ...) and the photos of news articles about the topic.
+    free=False marks pictures whose licence is not known: the Reel then carries a 'check the rights' note."""
+    import create_post
+    import generate as g
+    out = []
+    for t in topic.get("wiki", [])[:2]:
+        u = create_post.wikipedia_photo(t)
+        if u:
+            out.append({"url": u, "credit": "Wikipedia / Wikimedia Commons", "free": True, "w": 2100, "raw": False})
+    for sc in sources:
+        if sc["type"] == "official" and sc.get("url"):
+            u = g.og_image(sc["url"])
+            if u and u.startswith("http"):
+                out.append({"url": u, "credit": sc["short"], "free": False, "w": 0, "raw": True})
+    seen = set()
+    for q in ([post["photo_query"]] + [topic["name"]])[:2]:
+        try:
+            arts = create_post.bing_articles(q, limit=8)
+        except Exception:
+            arts = []
+        for art in arts[:6]:
+            site = art["site"]
+            if site in seen:
+                continue
+            seen.add(site)
+            u = g.og_image(art["url"])
+            if u and u.startswith("http"):
+                out.append({"url": u, "credit": site, "free": False, "w": 0, "raw": True})
+    return out
+
+
+def pick_photo(topic: dict, post: dict, tmp: str, sources: list[dict] | None = None) -> tuple[Image.Image, str, bool]:
+    """The STRONGEST photo (owner 2-3 Dec 2026: 'very strong photo, good quality, give the source'): free-licence candidates (Openverse, Commons) AND web photos
+    (Wikipedia lead photo, source pages, news articles), >= 1100 px, sharp, then the AI picks the most striking one that really shows the thing.
+    Returns (photo, credit, free_licence)."""
     import time
-    deadline = time.time() + 110   # hard limit for the whole download step (a throttled Wikimedia must never hold the Reel for long)
-    for c in cands[:12]:
+    queries = [post["photo_query"]] + topic.get("photo", [])
+    cands = [{**c, "free": True} for c in openverse_images(queries[:3])[:8]] + [{**c, "raw": True, "free": True} for c in R.commons_images(queries[:3])[:5] if max(c["w"], c["h"]) >= 1500]
+    try:
+        cands += web_photo_candidates(topic, post, sources or [])
+    except Exception as e:
+        print(f"  ! web photo search failed: {str(e)[:100]}")
+    cands.sort(key=lambda c: "wikimedia.org" in c["url"])   # sites that don't throttle first, Wikimedia (slow, 1.4 s apart) last
+    photos, meta = [], []
+    deadline = time.time() + 120   # hard limit for the whole download step (a throttled site must never hold the Reel for long)
+    for c in cands[:22]:
         if time.time() > deadline:
             print("  photo downloads: time limit reached")
             break
         im = download_image(c["url"], c.get("w", 0), c.get("raw", False))
-        time.sleep(1.4)
-        if im is None or max(im.size) < 1100 or min(im.size) < 700:
+        if "wikimedia.org" in c["url"]:
+            time.sleep(1.4)   # Wikimedia throttles quick repeats
+        if im is None or max(im.size) < 1100 or min(im.size) < 650:
             continue
         sharp = R.photo_sharpness(im)
-        if sharp < 30:
+        if sharp < 28:
             continue
         photos.append(im)
         meta.append({**c, "sharp": sharp})
-        if len(photos) >= 8:
+        if len(photos) >= 10:
             break
     if not photos:
-        raise RuntimeError("no sharp free photo found")
-    order = sorted(range(len(photos)), key=lambda i: -meta[i]["sharp"])[:8]
-    photos, meta = [photos[i] for i in order], [meta[i] for i in order]
+        raise RuntimeError("no sharp photo found")
     keep = R.look_at_photos(photos, f"{topic['name']}: the STRONGEST, most striking and beautiful professional-quality photo of the thing itself (the tradition, object, plant, place, "
-                            "manuscript or person), sharp, well lit, a clear subject, no text, no logos, no collage, nothing blurry. Prefer an Indian setting; do NOT keep a photo of "
-                            "another country's ritual or a different object (for example Tibetan prayer wheels, a foreign gym, a restaurant dish)", tmp)
+                            "manuscript or person), sharp, well lit, a clear subject, no text, no logos, no watermark, no collage, nothing blurry. Prefer an Indian setting; do NOT keep a "
+                            "photo of another country's ritual or a different object (for example Tibetan prayer wheels, a foreign gym, a restaurant dish)", tmp)
     if not keep:
         raise RuntimeError("the AI found no photo that fits")
     idx = next(i for i, p in enumerate(photos) if p is keep[0])
-    print(f"  photo: {meta[idx]['w']}x{meta[idx]['h']} sharp {meta[idx]['sharp']:.0f} | {meta[idx]['credit']}")
-    return keep[0], meta[idx]["credit"]
+    m = meta[idx]
+    print(f"  photo: {m['w'] or keep[0].width}px sharp {m['sharp']:.0f} free={m['free']} | {m['credit']} | {m['url'][:80]}")
+    return keep[0], m["credit"], bool(m["free"])
 
 
 # ---------------------------------------------------------------- render
@@ -528,6 +567,11 @@ def render_reel(photo: Image.Image, post: dict, kind: str, credit: str, source_n
         d.text(((R.RW - w) / 2, y), ln, font=f, fill=GR)
         y += 40
     screens.append((s, 3.4))
+    cf = R.font("Poppins-SemiBold.ttf", 25)
+    for k, (img, dur) in enumerate(screens[:-1]):   # the source at the bottom of EVERY frame (owner 3 Dec 2026)
+        dd = ImageDraw.Draw(img)
+        t = f"Photo: {credit}"[:80]
+        dd.text(((R.RW - dd.textlength(t, font=cf)) / 2, 1822), t, font=cf, fill=(215, 215, 215, 255), stroke_width=2, stroke_fill=(0, 0, 0, 255))
     enc, last = R.Encoder(out), None
     W, H = R.RW, R.RH
     for img, dur in screens:
@@ -562,7 +606,7 @@ def make(state: dict, feed: list, today: str, tmp: str) -> None:
             status.step("Writing from the sources + fact-check", 3)
             post = write_post(topic, sources)
             status.step("Finding a free photo", 4)
-            photo, credit = pick_photo(topic, post, tmp)
+            photo, credit, free = pick_photo(topic, post, tmp, sources)
             used = [s for s in sources if s["id"] in (post["fact1_src"], post.get("fact2_src", ""))]
             names = ", ".join(dict.fromkeys(s["short"] for s in used))
             out = os.path.join(tmp, "sanatan.mp4")
@@ -579,6 +623,8 @@ def make(state: dict, feed: list, today: str, tmp: str) -> None:
                 lambda d: render_reel(photo, d["post"], topic["kind"], credit, names, out), {"post": keep}, caption_of,
                 f"SOURCES (the only facts allowed):\n{sources_text(sources)}", strict=True)
             p = data["post"]
+            if not free:   # not a free licence: the owner checks the rights before posting (owner 3 Dec 2026)
+                proof = {**proof, "state": "check", "issues": [f"⚠️ Photo from {credit} (licence not known): check that you may use it before posting."] + list(proof.get("issues") or [])}
             R.TAGS.update({"type": "devotional", "topic": "sanatan", "sanatan": topic["id"]})
             try:
                 songs = R.devotional_songs(["Hanuman rap", "Ram Siya Ram", "Mangal Rang", "Shree Hanuman Chalisa"])[:4]
