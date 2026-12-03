@@ -426,7 +426,7 @@ def pick_photo(topic: dict, post: dict, tmp: str, sources: list[dict] | None = N
     if not photos:
         raise RuntimeError("no sharp photo found")
     keep = R.look_at_photos(photos, f"{topic['name']}: the STRONGEST, most striking and beautiful professional-quality photo of the thing itself (the tradition, object, plant, place, "
-                            "manuscript or person), sharp, well lit, a clear subject, no text, no logos, no watermark, no collage, nothing blurry. Prefer an Indian setting; do NOT keep a "
+                            "manuscript or person), sharp, well lit, a clear subject in the CENTRE of the picture, no text, no logos or watermarks anywhere (also not small ones in a corner), no collage, nothing blurry or hazy. Prefer tall or square pictures. Prefer an Indian setting; do NOT keep a "
                             "photo of another country's ritual or a different object (for example Tibetan prayer wheels, a foreign gym, a restaurant dish)", tmp)
     if not keep:
         raise RuntimeError("the AI found no photo that fits")
@@ -455,16 +455,22 @@ def wrap(d, text, f, maxw):
 
 
 def backdrop(photo: Image.Image) -> Image.Image:
+    """A tall photo fills the screen. A wide / square photo (news photos are 16:9) is centre-cropped to 4:5 (this also removes the corner logos news sites
+    put on their pictures) and shown big at the top on a darkened blurred copy of itself."""
     W, H = R.RW, R.RH
-    if photo.width / photo.height < 0.95:   # tall photo: fill the screen
+    if photo.width / photo.height < 0.8:   # tall photo: fill the screen
         k = max(W / photo.width, H / photo.height)
         im = photo.resize((int(photo.width * k) + 1, int(photo.height * k) + 1), Image.LANCZOS)
         x0, y0 = (im.width - W) // 2, int((im.height - H) * 0.35)
         return im.crop((x0, y0, x0 + W, y0 + H))
-    k = max(W / photo.width, H / photo.height)   # wide photo: blurred copy behind, whole photo in a window
-    bg = photo.resize((int(photo.width * k) + 1, int(photo.height * k) + 1)).crop((0, 0, W, H)).filter(ImageFilter.GaussianBlur(38))
-    fit = photo.resize((W, int(photo.height * W / photo.width)), Image.LANCZOS)
-    bg.paste(fit, (0, (H - fit.height) // 2 - 140))
+    k = max(W / photo.width, H / photo.height)
+    bg = photo.resize((int(photo.width * k) + 1, int(photo.height * k) + 1)).crop((0, 0, W, H)).filter(ImageFilter.GaussianBlur(46))
+    bg = Image.blend(bg, Image.new("RGB", (W, H), "#000000"), 0.35)
+    ch = photo.height
+    cw = min(photo.width, int(ch * 0.8))   # 4:5 window
+    x0 = (photo.width - cw) // 2
+    win = photo.crop((x0, 0, x0 + cw, ch)).resize((W, int(W * ch / cw)), Image.LANCZOS)
+    bg.paste(win, (0, 40))
     return bg
 
 
