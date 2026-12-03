@@ -1,6 +1,56 @@
 [
  {
   "id": "reel_devotion-2026-12-03",
+  "image": "posts/20261203-1302-reel_devotion-2026-12-03.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261203-130226-reel_devotion-2026-12-03.mp4",
+  "headline": "Sanatan Vigyan: Agni Pariksha: sirf ek version nahi",
+  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
+  "caption": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.\nWikipedia ke anusaar kuch versions mein Rama Agni Pariksha maangte hain; doosre versions mein Agni ki banayi Maya Sita ko Ravana le jaata hai, asli Sita agni mein rehti hain.\nThai Ramayana mein Sita khud aag par chalti hain, angare kamal ban jaate hain.\n\nSources: Wikipedia (Sita)\nPhoto: tallengestore.com\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Ramayana #Sita #SanatanVigyan #Hinduism #IndianCulture\n\n(Sita, Agni Pariksha, Ramayana, Maya Sita, Valmiki, Thai Ramayana, Sanatan, myth vs reality)",
+  "source": "Wikipedia (Sita)",
+  "source_url": "https://en.wikipedia.org/wiki/Sita",
+  "pin_comment": "Yeh us dost ko bhejo jo Ramayana ke alag versions jaanna chahta hai",
+  "songs": [
+   {
+    "title": "Shree Hanuman Chalisa",
+    "artist": "Hariharan, Lalit Sen",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
+    "artist": "Ritesh Mishra",
+    "lang": "hindi",
+    "mood": "devotional"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "⚠️ Photo from tallengestore.com (licence not known): check that you may use it before posting.",
+    "Fact corrected to match the article: Article: Maya Sita, an illusion created by Agni, takes Sita's place and is abducted; real Sita hides in the fire. Original wording said Agni let her go to Ravana."
+   ],
+   "fixed": [
+    "doosre versions mein Agni ne Maya Sita ko Ravana ke paas jaane diya. → doosre versions mein Agni ki banayi Maya Sita ko Ravana le jaata hai, asli Sita agni mein rehti hain."
+   ]
+  },
+  "created_at": "2026-12-03T13:02:26+00:00"
+ },
+ {
+  "id": "reel_devotion-2026-12-03",
   "image": "posts/20261203-1253-reel_devotion-2026-12-03.jpg",
   "kind": "reel",
   "media": "reel",
