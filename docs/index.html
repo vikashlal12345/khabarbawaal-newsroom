@@ -265,6 +265,33 @@ async function copyComment(post) {
   }
 }
 
+// YouTube Shorts text (owner 3 Dec 2026): title = the Reel's hook, description = the caption without the Instagram-only parts (Follow line, keyword block, hashtags) + 3 hashtags.
+function ytTitle(post) {
+  let t = String(post.headline || '').replace(/^\s*Sanatan Vigyan:\s*/i, '').replace(/\s+/g, ' ').trim();
+  if (t && t === t.toUpperCase()) t = t.toLowerCase().replace(/(^|[\s:])([a-z])/g, (m, a, b) => a + b.toUpperCase());
+  if (t.length > 95) t = t.slice(0, 95).replace(/\s+\S*$/, '').trim();
+  return t || 'KhabarBawaal';
+}
+function ytDesc(post) {
+  const paras = String(post.caption || '').split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
+  const keep = [], tags = [];
+  for (const x of paras) {
+    if (/^Follow\s/i.test(x) || /^\([^)]*\)$/.test(x)) continue;
+    if (x.split(/\s+/).every(w => w.startsWith('#'))) { tags.push(...x.split(/\s+/)); continue; }
+    keep.push(x.replace(/^Follow\s.*$/gim, '').trim());
+  }
+  const three = tags.slice(0, 3).join(' ');
+  return keep.filter(Boolean).join('\n\n') + '\n\nSubscribe karo: youtube.com/@khabarbawaal 🔔\nInstagram: @khabarbawaal' + (three ? '\n\n' + three : '');
+}
+async function copyYt(post, what) {
+  try {
+    await navigator.clipboard.writeText(what === 'title' ? ytTitle(post) : ytDesc(post));
+    toast(what === 'title' ? 'YouTube title copied ✓' : 'YouTube description copied ✓');
+  } catch {
+    toast('Could not copy');
+  }
+}
+
 async function copyCaption(post) {
   try {
     await navigator.clipboard.writeText(post.caption);
@@ -438,6 +465,7 @@ function render() {
         <button class="primary" data-act="share">${p.media === 'video' ? '💾 Cover' : '📤 Post'}</button>
         ${p.overlay_text ? '<button data-act="overlay">🎬 Text</button>' : ''}
         <button data-act="copy">📋 Caption</button>
+        ${p.video ? '<button data-act="ytt">▶️ YT Title</button><button data-act="ytd">▶️ YT Desc</button>' : ''}
         <button data-act="comment">💬 Comment</button>
         ${remakeBtn(p)}
         <button data-act="delete" title="Delete">🗑️ Delete</button>
@@ -457,6 +485,8 @@ feedEl.addEventListener('click', e => {
   const act = e.target.closest('[data-act]')?.dataset.act;
   if (act === 'share') { localSet('lastShare', String(Date.now())); share(post); postHint(); }
   else if (act === 'copy') copyCaption(post);
+  else if (act === 'ytt') copyYt(post, 'title');
+  else if (act === 'ytd') copyYt(post, 'desc');
   else if (act === 'song') {
     const s = post.songs[+e.target.closest('[data-song]').dataset.song];
     navigator.clipboard.writeText(`${s.title} ${s.artist.split(',')[0]}`)
