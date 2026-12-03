@@ -10359,6 +10359,37 @@
    "cache_write": 0,
    "value_usd": 0.0,
    "by_purpose": {}
+  },
+  "reel_devotion": {
+   "posts": 0,
+   "requests": 5,
+   "input": 18,
+   "output": 4737,
+   "cache_read": 94439,
+   "cache_write": 148243,
+   "value_usd": 0.6499,
+   "by_purpose": {
+    "devotion plan": {
+     "requests": 1,
+     "tokens": 92038
+    },
+    "flux pick": {
+     "requests": 1,
+     "tokens": 8050
+    },
+    "devotion writing": {
+     "requests": 1,
+     "tokens": 47388
+    },
+    "joke judge": {
+     "requests": 1,
+     "tokens": 89012
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 10949
+    }
+   }
   }
  }
 }

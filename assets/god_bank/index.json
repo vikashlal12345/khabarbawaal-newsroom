@@ -494,5 +494,30 @@
     }
    ]
   }
+ ],
+ "vishnu-ji": [
+  {
+   "date": "2026-12-03",
+   "family": "Vishnu",
+   "last_used": "",
+   "images": [
+    {
+     "file": "vishnu-ji-2026-12-03-1.jpg",
+     "credit": "AI illustration (Z-Image)",
+     "focus": [
+      0.5,
+      0.2
+     ]
+    },
+    {
+     "file": "vishnu-ji-2026-12-03-2.jpg",
+     "credit": "AI illustration (Z-Image)",
+     "focus": [
+      0.5,
+      0.2
+     ]
+    }
+   ]
+  }
  ]
 }

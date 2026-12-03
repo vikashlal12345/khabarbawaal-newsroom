@@ -512,7 +512,7 @@
   "reel_meme": "2026-10-19",
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
-  "reel_devotion": "2026-12-02",
+  "reel_devotion": "2026-12-03",
   "reel_news_pm": "2026-12-02",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
@@ -1218,10 +1218,6 @@
   }
  ],
  "songs_recent": [
-  "Dilruba Dilnasheen",
-  "Tera Mera Rishta - New Version (From \"Awarapan 2\")",
-  "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
-  "Tu Mil Jaaye (From \"KING\")",
   "Ashke",
   "Casa Tupka Anthemo",
   "Daddy Cool - KING Version (From \"KING\")",
@@ -1257,7 +1253,11 @@
   "Shree Hanuman Chalisa",
   "Ram Siya Ram (From \"Ram Siya Ram\")",
   "Ram Siya Ram",
-  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram"
+  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
+  "Vishnu Sahasranamam",
+  "Jai Ganesh Jai Ganesh Deva",
+  "Sri Vishnu Sahasranamam",
+  "Vishnu Sahasranamam (Version 1)"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",

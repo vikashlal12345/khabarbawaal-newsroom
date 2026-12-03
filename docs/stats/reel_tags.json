@@ -4079,5 +4079,13 @@
   "type": "devotional",
   "topic": "sanatan",
   "sanatan": "vedic_chant"
+ },
+ {
+  "id": "reel_devotion-2026-12-03",
+  "key": "vishnujinarayankeroopmeinsabkirakshakartehain",
+  "kind": "reel_devotion",
+  "secs": 16.9,
+  "at": "2026-12-03T00:33:57+00:00",
+  "type": "devotional"
  }
 ]

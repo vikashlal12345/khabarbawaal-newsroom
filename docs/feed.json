@@ -1,5 +1,53 @@
 [
  {
+  "id": "reel_devotion-2026-12-03",
+  "image": "posts/20261203-0033-reel_devotion-2026-12-03.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261203-003357-reel_devotion-2026-12-03.mp4",
+  "headline": "Thursday: Vishnu ji: Narayan ka naam, har mushkil aasaan",
+  "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
+  "caption": "Vishnu ji Narayan ke roop mein sabki raksha karte hain 🙏\nGuruvaar ka din unhi ke naam.\nMann mein bas ek naam lein... Om Namo Narayanaya.\nJai Narayan likho 🙏\n\nFollow @khabarbawaal: roz subah 6 baje aaj ke Bhagwan ka aashirwad 🙏\n\n#narayan #vishnuji #omnamonarayanaya #guruvaar #reelsindia",
+  "source": "KhabarBawaal Original",
+  "source_url": "",
+  "pin_comment": "Jise aaj sabse zyada shanti chahiye, use bhejo 🙏",
+  "songs": [
+   {
+    "title": "Vishnu Sahasranamam",
+    "artist": "M.S. Subbulakshmi",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Jai Ganesh Jai Ganesh Deva",
+    "artist": "Super Cassettes Industries Private Limited, Anuradha Paudwal",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Sri Vishnu Sahasranamam",
+    "artist": "Rajalakshmee Sanjay",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Vishnu Sahasranamam (Version 1)",
+    "artist": "M.S.Subbulakshmi",
+    "lang": "hindi",
+    "mood": "devotional"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Slide 3: The top of the deity's crown touches the 'JAI SHRI HARI' header text. The text is still readable and the face is not covered.",
+    "Slide 4: The top of the deity's crown touches the 'JAI SHRI HARI' header text. The text is still readable and the face is not covered."
+   ],
+   "fixed": []
+  },
+  "created_at": "2026-12-03T00:33:57+00:00"
+ },
+ {
   "id": "reel_devotion-2026-12-02",
   "image": "posts/20261202-1347-reel_devotion-2026-12-02.jpg",
   "kind": "reel",
@@ -133,24 +181,5 @@
    "fixed": []
   },
   "created_at": "2026-12-02T11:08:26+00:00"
- },
- {
-  "id": "reel_ai_mahila2-2026-12-01",
-  "image": "posts/20261201-1959-reel_ai_mahila2-2026-12-01.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261201-1959-reel_ai_mahila2-2026-12-01.mp4",
-  "headline": "MAHILA ARAKSHAN BILL: APRIL MEIN GIRA, 1 DEC KO LOK SABHA MEIN PAAS (363-166)",
-  "tag": "🎬 REEL · 🤖 FICTIONAL AI CITIZENS",
-  "caption": "Mahila aarakshan: April mein gira, aaj Lok Sabha mein paas! 💪🇮🇳\nMedia reports ke mutabik, April 2026 mein pichla bill Lok Sabha mein 298-230 se gir gaya tha (do-tihai bahumat nahi mila). 1 December ko sanshodhit Constitution (132nd Amendment) Bill Lok Sabha mein 363 vote ke paksh aur 166 ke virodh mein paas hua. Ye bill Lok Sabha aur vidhan sabhaon mein mahilaon ke liye 33% seats ko nai seema-nirdharan (delimitation) se jodta hai. Ab Rajya Sabha ki baari hai aur rajyon ki manzoori bhi chahiye.\nIs Reel ke kirdaar (bench par baithe dono log) kalpanik hain, AI se banaye gaye hain, koi asli insaan nahi.\nAapko kya lagta hai, Rajya Sabha mein bhi paas hoga? Ek shabd mein comment karo: HAAN ya NA 👇\n\nSource: Lok Sabha vote of 1 Dec 2026, media reports\nFollow @khabarbawaal: roz naya entertainment ⚡\n\n#womensreservation #narishakti #loksabha #rajyasabha #aireels\n\n(women's reservation bill, 132nd amendment, delimitation bill 2026, lok sabha vote 363, mahila aarakshan, rajya sabha, parliament special session)",
-  "source": "Fictional AI video (Google Gemini Veo); facts: media reports of the Lok Sabha vote, 1 Dec 2026",
-  "pin_comment": "Apni maa ya behen ko bhejo jo roz ghar aur bahar dono sambhalti hai 💪👇",
-  "songs": [],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-01T14:29:45+00:00"
  }
 ]
