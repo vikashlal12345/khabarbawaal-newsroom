@@ -1,6 +1,56 @@
 [
  {
   "id": "reel_devotion-2026-12-03",
+  "image": "posts/20261203-0939-reel_devotion-2026-12-03.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261203-093926-reel_devotion-2026-12-03.mp4",
+  "headline": "Sanatan Vigyan: Agni Pariksha: kya sirf ek hi version?",
+  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
+  "caption": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.\nWikipedia ke anusaar kuch versions mein Rama Agni Pariksha maangte hain, kuch mein Maya Sita ko Ravan le jaata hai aur asli Sita Agni mein rehti hain.\nThai Ramayana mein Sita khud aag par chalti hain, aur angaare kamal ban jaate hain.\nWikipedia ke hisaab se, versions mein farq hai\n\nSources: Wikipedia (Sita)\nPhoto: Sahibdin, Public domain, Wikimedia Commons\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Ramayana #SitaMata #Sanatan #SanatanVigyan #IndianCulture\n\n(Sita, Agni Pariksha, Ramayana, Maya Sita, Thai Ramayana, Valmiki, Sanatan, Sita Mata, Ramayana versions)",
+  "source": "Wikipedia (Sita)",
+  "source_url": "https://en.wikipedia.org/wiki/Sita",
+  "pin_comment": "Yeh us dost ko bhejo jo Ramayana ke versions samajhta hai",
+  "songs": [
+   {
+    "title": "Shree Hanuman Chalisa",
+    "artist": "Hariharan, Lalit Sen",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
+    "artist": "Ritesh Mishra",
+    "lang": "hindi",
+    "mood": "devotional"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article says Maya Sita is abducted by Ravana, not that she goes to him"
+   ],
+   "fixed": [
+    "ravan ke paas → Ravan ke paas",
+    "kuch mein Maya Sita Ravan ke paas jaati hai aur asli Sita Agni mein rehti hain → kuch mein Maya Sita ko Ravan le jaata hai aur asli Sita Agni mein rehti hain"
+   ]
+  },
+  "created_at": "2026-12-03T09:39:26+00:00"
+ },
+ {
+  "id": "reel_devotion-2026-12-03",
   "image": "posts/20261203-0931-reel_devotion-2026-12-03.jpg",
   "kind": "reel",
   "media": "reel",
