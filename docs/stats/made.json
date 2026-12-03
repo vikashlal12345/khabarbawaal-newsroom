@@ -1137,6 +1137,11 @@
    "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
    "at": "2026-12-03T09:09:26+00:00",
    "auto": false
+  },
+  "reel_news_pm-2026-12-03": {
+   "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
+   "at": "2026-12-03T10:33:06+00:00",
+   "auto": true
   }
  }
 }

@@ -4214,5 +4214,27 @@
   "secs": 20.9,
   "at": "2026-12-03T09:59:02+00:00",
   "type": "devotional"
+ },
+ {
+  "id": "reel_news_pm-2026-12-03",
+  "key": "bhansaliproductionsandmuradkhetaniscine1studioscollaboratefi",
+  "kind": "reel_news_pm",
+  "secs": 17.0,
+  "at": "2026-12-03T10:33:06+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Imtiaz Ali Reveals He Suffered From Influenza A During ",
+   "(1 h ago) Bhuvan Bam booked by Maharashtra Cyber over alleged obs",
+   "(under 1 h ago) Supreme Court refuses to entertain plea alleging ‘Ramay",
+   "(1 h ago) 'Kabhi Khushi Kabhie Gham' Returns To Theatres After 25",
+   "(2 h ago) SC rejects plea seeking to suspend certification of mov",
+   "(2 h ago) Lakshya admits his PR team told him to date a 'nepo kid",
+   "(under 1 h ago) Bhuvan Bam Booked By Maharashtra Cyber Over Alleged Obs",
+   "(under 1 h ago) Bhansali Productions and Murad Khetani’s Cine1 Studios ",
+   "(under 1 h ago) Bollywood Hungama OTT India Fest: Ramayana wins Best Mo",
+   "(3 h ago) Ramayana Kerala Box Office: Ranbir Kapoor and Yash star"
+  ],
+  "n_stories": 11
  }
 ]
