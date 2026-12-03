@@ -4081,14 +4081,6 @@
   "sanatan": "vedic_chant"
  },
  {
-  "id": "reel_devotion-2026-12-03",
-  "key": "vishnujinarayankeroopmeinsabkirakshakartehain",
-  "kind": "reel_devotion",
-  "secs": 16.9,
-  "at": "2026-12-03T00:33:57+00:00",
-  "type": "devotional"
- },
- {
   "id": "reel_news_early-2026-12-03",
   "key": "koffeewithkaran9episode8sharvaribreakuprevelation",
   "kind": "reel_news_early",
@@ -4214,5 +4206,15 @@
   "relate": "rating",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_devotion-2026-12-03",
+  "key": "kumbhmelaekhinduteerthhaijoprayagrajharidwarnashikaurujjainm",
+  "kind": "reel_devotion",
+  "secs": 35.9,
+  "at": "2026-12-03T08:44:26+00:00",
+  "type": "devotional",
+  "topic": "sanatan",
+  "sanatan": "kumbh"
  }
 ]
