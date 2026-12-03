@@ -1,6 +1,57 @@
 [
  {
   "id": "reel_devotion-2026-12-03",
+  "image": "posts/20261203-1245-reel_devotion-2026-12-03.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261203-124543-reel_devotion-2026-12-03.mp4",
+  "headline": "Sanatan Vigyan: Shivratri par raat bhar jaagna kyun?",
+  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
+  "caption": "Mahashivratri ki raat bahut se bhakt jaagkar Shiv ji ki puja aur jaagran karte hain.\nWikipedia ke anusaar Shaiva Hindu is raat jaagran ko \"andhkar aur agyaan par jeet\" ka pratik maante hain.\nShiva Purana ki kahani: shikari Gurudruha ki kahani Shivratri par bilva patte chadhane ki parampara se jodi jaati hai.\n\nSources: Wikipedia (Maha Shivaratri)\nPhoto: timesofindia.indiatimes.com\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Mahashivratri #SanatanVigyan #HarHarMahadev #Shiva #IndianCulture\n\n(Mahashivratri, Shivratri jaagran, night vigil, Shiva, Gurudruha, bilva, jagarana, Shiva Purana, Sanatan, Har Har Mahadev)",
+  "source": "Wikipedia (Maha Shivaratri)",
+  "source_url": "https://en.wikipedia.org/wiki/Maha_Shivaratri",
+  "pin_comment": "Yeh us dost ko bhejo jo Shivratri par poori raat jaagta hai",
+  "songs": [
+   {
+    "title": "Shree Hanuman Chalisa",
+    "artist": "Hariharan, Lalit Sen",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
+    "artist": "Ritesh Mishra",
+    "lang": "hindi",
+    "mood": "devotional"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "⚠️ Photo from timesofindia.indiatimes.com (licence not known): check that you may use it before posting.",
+    "Fact corrected to match the article: Article only says the Gurudruha story is an early explanation for bilva leaf offerings; staying awake all night and leaves falling are not supported."
+   ],
+   "fixed": [
+    "Shiva Purana ki kahani: shikari Gurudruha poori raat jaaga aur bilva patte girte rahe. → Shiva Purana ki kahani: shikari Gurudruha ki kahani Shivratri par bilva patte chadhane ki parampara se jodi jaati hai.",
+    "Shaiva hindu is raat → Shaiva Hindu is raat"
+   ]
+  },
+  "created_at": "2026-12-03T12:45:43+00:00"
+ },
+ {
+  "id": "reel_devotion-2026-12-03",
   "image": "posts/20261203-1240-reel_devotion-2026-12-03.jpg",
   "kind": "reel",
   "media": "reel",
