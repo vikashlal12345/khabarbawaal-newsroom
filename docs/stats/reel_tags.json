@@ -4147,5 +4147,23 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "cb0601a09a5c",
+  "key": "sunitaahujaongovindakomalranicontroversy",
+  "kind": "cb0601a09a5c",
+  "secs": 22.5,
+  "at": "2026-12-03T06:18:09+00:00",
+  "type": "news",
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "verdict",
+  "cover": "portrait",
+  "sharp": 41,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 3,
+  "short": false,
+  "flow": 1
  }
 ]
