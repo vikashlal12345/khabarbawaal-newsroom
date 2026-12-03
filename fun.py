@@ -130,11 +130,13 @@ NO_FEEDBACK = {"proofreading", "joke judge", "hook meaning", "flux pick", "paint
 
 
 def claude_json(system: str, user: str, schema: dict, model: str, timeout: int = 300, purpose: str = "writing",
-                folder: str | None = None) -> dict:
+                folder: str | None = None, web: bool = False) -> dict:
     """folder: a directory with images the model may open (Read tool), e.g. video frames."""
     if OWNER_FEEDBACK and purpose not in NO_FEEDBACK:   # the fact-checker and the judges never see it
         user = f"{user}\n\n{OWNER_FEEDBACK}"
     tools = ["--tools", "Read", "--allowedTools", "Read"] if folder else ["--tools", ""]
+    if web:   # Claude Code's own web search (membership, free): used to FIND pages; their text is then read by our own code
+        tools = ["--tools", "WebSearch", "--allowedTools", "WebSearch"]
     cmd = [os.environ.get("CLAUDE_BIN", "claude"), "-p", "--output-format", "json", *tools,
            "--model", model, "--system-prompt", system, "--json-schema", json.dumps(schema)]
     proc = subprocess.run(cmd, input=user, capture_output=True, text=True, timeout=timeout, cwd=folder)

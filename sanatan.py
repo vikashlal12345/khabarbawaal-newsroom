@@ -255,29 +255,55 @@ def gather(topic: dict) -> list[dict]:
     return sources
 
 
-def web_sources(topic: dict, how_many: int = 4) -> list[dict]:
-    """Owner 3 Dec 2026: 'search the whole internet, not only Wikipedia': the top ordinary web pages (Hindu organisations, temples, scripture sites, news, books) about the topic."""
+def web_sources(topic: dict, how_many: int = 5) -> list[dict]:
+    """Owner 3 Dec 2026: 'search the whole internet, not only Wikipedia; several websites, several sources'. Pages found by Claude's web search (find_pages), read by our own code
+    (so each fact comes from real page text), different sites only; Bing's page results are the backup if the search fails."""
     import carousel
     skip = ("wikipedia.org", "youtube.", "facebook.", "instagram.", "twitter.", "x.com", "pinterest.", "quora.", "reddit.", "amazon.", "flipkart.", "wikimedia.")
-    words = [w for w in re.findall(r"[a-z]{4,}", topic["name"].lower()) if w not in ("ka", "ki", "ke")]
+    shop = re.compile(r"(?i)add to cart|your cart|free delivery|buy now|shipping|checkout|% off|order now|security service|verify you are human|access denied|captcha|enable javascript|enable cookies")
+    try:
+        cands = find_pages(topic)
+    except Exception as e:
+        if type(e).__name__ == "ClaudeLimit":
+            raise
+        print(f"  ! page search failed ({str(e)[:100]}): Bing results are used")
+        cands = [{"url": h["url"], "site": h["site"], "kind": "other"} for h in bing_pages(f"{topic['name']} meaning Hindu tradition", 8)]
     out, seen = [], set()
-    shop = re.compile(r"(?i)add to cart|your cart|free delivery|buy now|shipping|checkout|\bprice\b|% off|order now")
-    base = re.sub(r"(?i)\b(ka|ki|ke)\b", "", topic["name"]).strip()
-    for q in (f"{base} significance meaning Hindu tradition", f"why {base} Hindu belief explained", f"{base} origin reason Sanatan Dharma", f"{base} Hindu custom history"):
-        for hit in bing_pages(q, 8):
-            if hit["site"] in seen or any(x in hit["site"] for x in skip) or re.search(r"(?i)shop|store|buy|mart|ratna|astro", hit["site"]):
-                continue
-            seen.add(hit["site"])
-            try:
-                text = carousel.article_text(carousel.page_html(hit["url"]), limit=3000) or ""
-            except Exception:
-                continue
-            if len(text) < 500 or shop.search(text) or (words and sum(text.lower().count(w) for w in words) < 2):
-                continue
-            out.append({"label": f"{hit['site']}: {hit['url']}", "short": hit["site"], "type": "web", "text": text, "url": hit["url"]})
-            if len(out) >= how_many:
-                return out
+    for c in cands:
+        site = re.sub(r"^https?://(www\.|m\.)?([^/]+).*$", r"\2", c["url"]).lower()
+        if site in seen or any(x in site for x in skip):
+            continue
+        seen.add(site)
+        try:
+            text = carousel.article_text(carousel.page_html(c["url"]), limit=3500) or ""
+        except Exception:
+            continue
+        if len(text) < 500 or shop.search(text):
+            continue
+        out.append({"label": f"{c['site']}: {c['url']}", "short": c["site"][:30], "type": "web", "text": text, "url": c["url"]})
+        if len(out) >= how_many:
+            break
     return out
+
+
+FIND = {"type": "object", "properties": {"pages": {"type": "array", "items": {"type": "object", "properties": {
+    "url": {"type": "string"}, "site": {"type": "string", "description": "the website's name"},
+    "kind": {"type": "string", "enum": ["scripture", "hindu_org_or_temple", "university_or_research", "news_or_magazine", "encyclopedia", "other"]}},
+    "required": ["url", "site", "kind"], "additionalProperties": False}, "description": "5-8 pages from DIFFERENT websites"}},
+    "required": ["pages"], "additionalProperties": False}
+
+
+def find_pages(topic: dict) -> list[dict]:
+    """Owner 3 Dec 2026: 'search the whole internet, take information from several websites, give several sources'. Claude's own web search finds the pages
+    (Bing's page for the robot is poor for Hindi-English terms); our code then reads each page, so every fact still comes from real page text."""
+    import fun
+    ask = (f"Topic: {topic['name']} (Hindu / Sanatan Dharma). What it is: {topic.get('tradition') or topic.get('perception') or ''}\n"
+           "Use web search (several English searches, also try the Hindi / Sanskrit name) and return 5-8 pages from DIFFERENT websites that explain the meaning, origin, "
+           "scriptural basis, traditional reasons or research for this. Prefer: the original scripture text or a translation, Hindu organisations and temple trusts, "
+           "universities and research papers, Indian news explainers, encyclopedias. Never shops, astrology-selling pages, videos, social media, forums or Wikipedia. Return only real URLs you saw in the results.")
+    out = fun.claude_json("You find web pages for a fact-based explainer. Return only URLs that appeared in your web search results.", ask, FIND,
+                          R.CONFIG.get("membership_model", "sonnet"), timeout=420, purpose="sanatan find pages", web=True)
+    return [x for x in out.get("pages", []) if x["url"].startswith("http")]
 
 
 def sources_text(sources: list[dict]) -> str:
