@@ -371,6 +371,30 @@ def download_image(url: str, w: int = 0, raw: bool = False) -> Image.Image | Non
     return None
 
 
+def bing_pages(query: str, limit: int = 8) -> list[dict]:
+    """Ordinary Bing WEB search (pages, not an image-search scrape): real page links + site names, for their main picture (owner 3 Dec 2026: any good photo, just name the source)."""
+    import base64, html as H
+    from urllib.parse import quote, urlsplit, parse_qs
+    try:
+        page = requests.get(f"https://www.bing.com/search?q={quote(query)}&setlang=en-IN&cc=IN", headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/17 Safari/605.1.15"}, timeout=20).text
+    except requests.RequestException:
+        return []
+    out = []
+    for m in re.finditer(r'<li class="b_algo"[^>]*>.*?<h2[^>]*><a[^>]+href="([^"]+)"', page, re.S):
+        u = H.unescape(m.group(1))
+        if "bing.com/ck/a" in u:
+            enc = parse_qs(urlsplit(u).query).get("u", [""])[0]
+            try:
+                u = base64.urlsafe_b64decode(enc[2:] + "=" * (-len(enc[2:]) % 4)).decode()
+            except Exception:
+                continue
+        if u.startswith("http") and "bing.com" not in u:
+            out.append({"url": u, "site": urlsplit(u).netloc.removeprefix("www.")})
+        if len(out) >= limit:
+            break
+    return out
+
+
 def web_photo_candidates(topic: dict, post: dict, sources: list[dict]) -> list[dict]:
     """Owner 3 Dec 2026: 'download any image at run time, just give the source at the bottom; I check before posting'. Besides the free-licence search:
     the lead photo of the topic's Wikipedia pages, the main image of the source pages (UN, UNESCO, ISRO ...) and the photos of news articles about the topic.
@@ -401,6 +425,15 @@ def web_photo_candidates(topic: dict, post: dict, sources: list[dict]) -> list[d
             u = g.og_image(art["url"])
             if u and u.startswith("http"):
                 out.append({"url": u, "credit": site, "free": False, "w": 0, "raw": True})
+    names = [post["photo_query"]] + topic.get("photo", [])[:2] + [f"{topic['name']} photo"]
+    for q in names[:4]:
+        for hit in bing_pages(q, 6):
+            if hit["site"] in seen or "wikipedia.org" in hit["site"] or any(x in hit["site"] for x in ("youtube.", "facebook.", "instagram.", "twitter.", "x.com")):
+                continue
+            seen.add(hit["site"])
+            u = g.og_image(hit["url"])
+            if u and u.startswith("http"):
+                out.append({"url": u, "credit": hit["site"], "free": False, "w": 0, "raw": True})
     return out
 
 
@@ -418,7 +451,7 @@ def pick_photo(topic: dict, post: dict, tmp: str, sources: list[dict] | None = N
     cands.sort(key=lambda c: "wikimedia.org" in c["url"])   # sites that don't throttle first, Wikimedia (slow, 1.4 s apart) last
     photos, meta = [], []
     deadline = time.time() + 120   # hard limit for the whole download step (a throttled site must never hold the Reel for long)
-    for c in cands[:22]:
+    for c in cands[:34]:
         if time.time() > deadline:
             print("  photo downloads: time limit reached")
             break
