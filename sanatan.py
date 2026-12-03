@@ -74,6 +74,8 @@ actually say (texts, versions, history). Where texts or traditions differ, say s
 the belief or anyone, never blame a person or community. The hook is a myth-vs-reality curiosity the sources back ('Sita ki Agni Pariksha: sach kya hai?').
 KYUN topics (kind=kyun): 'why do we do this'. 'parampara' = the practice (S0). fact1 / fact2 = the reasons or meanings the sources give, each as 'kuch parampara / kathaon ke anusaar ...' (exactly as sourced), or what real research says if a study covers it. Never invent a reason.
 For myth / kyun topics the 'question' asks a ONE-WORD comment and 'pin_comment' is a share nudge ('Yeh us dost ko bhejo jo ... samajhta hai').
+SOURCES AND ANGLE: sources come from many places (Wikipedia, research papers, Hindu organisations, temple and scripture sites, news). Prefer the original text or the most authoritative page; never rely on one site when others cover it.
+When sources differ, say 'alag-alag parampara / granth mein ...' and show each version; never pick a winner and never put down any view. Choose the angle the sources support best: (1) meaning in the scriptures / tradition, (2) the traditional reason or story behind the practice, (3) what real research says, ONLY if a source studies this practice. Science is NOT required: a practice with no study is told through meaning and tradition.
 Heritage topics (kind=heritage): history and culture facts exactly as the sources state them; if the source says 'debated' or 'according to', keep that wording.
 HOOK: the hook decides whether anyone watches. Make it very strong but TRUE: lead with the most surprising concrete detail the sources give, e.g. '15 trials ne haldi ko parkha',
 'Ek study: 1,621 logon par haldi', 'Zero ka sabse purana saboot Bharat se', 'Panini: 2,500 saal purana code', 'Dadi ka nuskha, lab mein test hua' (only if the source shows it). Short, spoken
@@ -122,6 +124,35 @@ def pick_topics(state: dict, how_many: int = 3) -> list[dict]:
     boost = {"myth": 0, "kyun": 0, "ritual": 15, "heritage": 40}   # owner 3 Dec 2026: shareable myth-vs-reality / 'why do we do this' first
     ranked = sorted(topics, key=lambda t: (-age(t) - 0 + boost.get(t["kind"], 40)))
     return ranked[:how_many]
+
+
+DISCOVER = {"type": "object", "properties": {
+    "name": {"type": "string", "description": "short Roman name of the practice / symbol / belief, e.g. 'Nimbu mirchi ka totka'"},
+    "kind": {"type": "string", "enum": ["myth", "kyun"], "description": "myth = a widespread wrong or narrow belief about it; kyun = 'why do we do this'"},
+    "note": {"type": "string", "description": "Roman Hinglish, max 30 words: NEUTRAL description of the practice, or of what many people believe. No facts, dates, reasons or benefits."},
+    "pubmed": {"type": "string", "description": "English PubMed search words ONLY if medical research on this exact practice plausibly exists, else empty"},
+    "wiki": {"type": "array", "items": {"type": "string"}, "description": "1-2 English Wikipedia page titles that may cover it"},
+    "photo": {"type": "array", "items": {"type": "string"}, "description": "2-3 English picture searches for a respectful real photo or traditional artwork of it"}},
+    "required": ["name", "kind", "note", "pubmed", "wiki", "photo"], "additionalProperties": False}
+
+
+def discover_topic(state: dict) -> dict | None:
+    """Runtime topic search (owner 3 Dec 2026): Claude proposes ONE Hindu practice / ritual / symbol / belief that young Indians wonder about and would send to a friend.
+    It gives only the name and a neutral note, never facts: the facts come from the sources found afterwards (a topic with no real sources is skipped)."""
+    import fun
+    done = [t["name"] for t in load_topics()] + state.get("sanatan_found", [])[-60:]
+    user = ("Already covered (do not repeat or pick a close variant): " + "; ".join(done) + ".\n\nPropose ONE new topic: a Sanatan / Hindu practice, ritual, custom, symbol, festival habit or widespread misconception "
+            "that young Indians ask about ('why do we ...?') or get wrong, and that friends would forward. Examples of the kind: nimbu-mirchi, tilak, conch, ringing the temple bell, fasting on Ekadashi, "
+            "touching feet, rangoli, mehendi, Tulsi vivah, peepal pooja, sindoor, mangalsutra, shaving the head, 7 pheras. Skip anything about caste, other communities, politics or conflict.")
+    out = fun.claude_json("You pick topics for a respectful, proud Sanatan Dharma explainer Reel. Output the topic only, in the schema. Never state facts.", user, DISCOVER,
+                          R.CONFIG.get("membership_model", "sonnet"), purpose="sanatan topic search")
+    if not out.get("name") or out["name"].lower() in (n.lower() for n in done):
+        return None
+    slug = re.sub(r"[^a-z0-9]+", "_", out["name"].lower()).strip("_")[:40]
+    t = {"id": f"d_{slug}", "kind": out["kind"], "name": out["name"], "pubmed": out.get("pubmed", ""), "wiki": out.get("wiki", [])[:2], "seeds": [], "photo": out.get("photo", [])[:3],
+         "care": "Folk or traditional practice: give only what the sources state; say 'maanyata hai' / 'parampara ke anusaar'; claim science only if a source studies this exact practice. Never mock the belief."}
+    t["perception" if out["kind"] == "myth" else "tradition"] = out["note"]
+    return t
 
 
 # ---------------------------------------------------------------- sources
@@ -214,9 +245,39 @@ def gather(topic: dict) -> list[dict]:
         s = seed_page(u)
         if s:
             sources.append(s)
+    if os.environ.get("SANATAN_WEB", "1") != "0":
+        try:
+            sources += web_sources(topic)
+        except Exception as e:
+            print(f"  ! web sources failed: {str(e)[:100]}")
     for i, s in enumerate(sources):
         s["id"] = f"S{i}"
     return sources
+
+
+def web_sources(topic: dict, how_many: int = 4) -> list[dict]:
+    """Owner 3 Dec 2026: 'search the whole internet, not only Wikipedia': the top ordinary web pages (Hindu organisations, temples, scripture sites, news, books) about the topic."""
+    import carousel
+    skip = ("wikipedia.org", "youtube.", "facebook.", "instagram.", "twitter.", "x.com", "pinterest.", "quora.", "reddit.", "amazon.", "flipkart.", "wikimedia.")
+    words = [w for w in re.findall(r"[a-z]{4,}", topic["name"].lower()) if w not in ("ka", "ki", "ke")]
+    out, seen = [], set()
+    shop = re.compile(r"(?i)add to cart|your cart|free delivery|buy now|shipping|checkout|\bprice\b|% off|order now")
+    base = re.sub(r"(?i)\b(ka|ki|ke)\b", "", topic["name"]).strip()
+    for q in (f"{base} significance meaning Hindu tradition", f"why {base} Hindu belief explained", f"{base} origin reason Sanatan Dharma", f"{base} Hindu custom history"):
+        for hit in bing_pages(q, 8):
+            if hit["site"] in seen or any(x in hit["site"] for x in skip) or re.search(r"(?i)shop|store|buy|mart|ratna|astro", hit["site"]):
+                continue
+            seen.add(hit["site"])
+            try:
+                text = carousel.article_text(carousel.page_html(hit["url"]), limit=3000) or ""
+            except Exception:
+                continue
+            if len(text) < 500 or shop.search(text) or (words and sum(text.lower().count(w) for w in words) < 2):
+                continue
+            out.append({"label": f"{hit['site']}: {hit['url']}", "short": hit["site"], "type": "web", "text": text, "url": hit["url"]})
+            if len(out) >= how_many:
+                return out
+    return out
 
 
 def sources_text(sources: list[dict]) -> str:
@@ -709,7 +770,19 @@ def make(state: dict, feed: list, today: str, tmp: str) -> None:
     import status
     errors = []
     R.SERIES_KIND = "sanatan"   # the end card and the caption's follow line name THIS series, not 'aaj ke Bhagwan'
-    for topic in pick_topics(state, 3):
+    topics = pick_topics(state, 3)
+    if os.environ.get("SANATAN_TOPIC", "").strip() == "" and os.environ.get("SANATAN_DISCOVER", "1") != "0":
+        try:
+            found = discover_topic(state)
+            if found:
+                print(f"  sanatan: runtime topic search found: {found['name']} ({found['kind']})")
+                state["sanatan_found"] = (state.get("sanatan_found", []) + [found["name"]])[-80:]
+                topics = [found] + topics[:2]
+        except Exception as e:
+            if type(e).__name__ == "ClaudeLimit":
+                raise
+            print(f"  ! sanatan topic search failed ({str(e)[:100]}): the list is used")
+    for topic in topics:
         try:
             status.step(f"Sanatan Vigyan: {topic['name']}: reading sources", 2)
             sources = gather(topic)

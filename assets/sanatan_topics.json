@@ -657,6 +657,40 @@
     "rudraksha mala"
    ],
    "care": "Give the reasons as versions, exactly as the pages state them; no numerology claims beyond the page."
+  },
+  {
+   "id": "nimbu_mirchi",
+   "kind": "kyun",
+   "name": "Nimbu mirchi ka totka",
+   "tradition": "Kai gharon, dukaanon aur gaadiyon par nimbu aur hari mirchi dhaage mein taange jaate hain; maanyata hai ki isse buri nazar se raksha hoti hai.",
+   "pubmed": "",
+   "wiki": [
+    "Evil eye",
+    "Nimbu mirchi"
+   ],
+   "seeds": [],
+   "photo": [
+    "nimbu mirchi door India",
+    "lemon chilli totka shop"
+   ],
+   "care": "This is a folk belief: say 'maanyata hai' and give only what the sources state (meaning, origin stories, the Alakshmi / Shani-related belief if a source says it). Claim NO science unless a study really covers it. Never mock the belief."
+  },
+  {
+   "id": "hawan",
+   "kind": "kyun",
+   "name": "Hawan (havan)",
+   "tradition": "Hawan mein agni mein ghee, samidha aur anya samagri ki ahuti mantron ke saath di jaati hai.",
+   "pubmed": "havan homa smoke air microbial study",
+   "wiki": [
+    "Havan",
+    "Homa (ritual)"
+   ],
+   "seeds": [],
+   "photo": [
+    "havan kund fire ritual",
+    "yagna Vedic fire ritual India"
+   ],
+   "care": "Meaning and the Vedic basis as the sources state; research only if an abstract studies hawan smoke itself (small studies, careful words). No health or cure claims."
   }
  ]
 }
