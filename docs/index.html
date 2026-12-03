@@ -301,7 +301,7 @@ async function copyCaption(post) {
   }
 }
 
-async function share(post) {
+async function share(post, target) {
   const ready = allImages(post).map(src => files[src]);
   if (ready.some(f => !f)) {
     toast(post.video ? 'Preparing video… tap again' : ready.length > 1 ? 'Preparing slides… tap again' : 'Preparing image… tap again');
@@ -314,12 +314,12 @@ async function share(post) {
   // (the cover is usually the biggest file). Same files and names, time stamps set in slide order.
   const base = Date.now() - 60000;
   const list = ready.map((f, i) => new File([f], f.name, { type: f.type || 'image/jpeg', lastModified: base + i * 1000 }));
-  navigator.clipboard.writeText(post.caption).catch(() => {});
+  navigator.clipboard.writeText(target === 'yt' ? ytTitle(post) : post.caption).catch(() => {});   // YouTube asks for the title first
   if (list.length > 10) toast(`${list.length} slides: Instagram takes max 10 here. Tap "Save Images", then post from Instagram (+ → Select multiple)`);
   if (navigator.canShare && navigator.canShare({ files: list })) {
     try {
       await navigator.share({ files: list });
-      toast(post.video ? 'Caption copied: pick Reel, add a trending song, paste caption' : list.length > 1 ? `${list.length} slides sent — paste caption in Instagram` : 'Caption copied — after posting, tap 💬 Comment for the link');
+      toast(target === 'yt' ? 'YouTube title copied: paste it as the title, then come back and tap ▶️ YT Desc' : post.video ? 'Caption copied: pick Reel, add a trending song, paste caption' : list.length > 1 ? `${list.length} slides sent — paste caption in Instagram` : 'Caption copied — after posting, tap 💬 Comment for the link');
     } catch (e) {
       if (e.name !== 'AbortError') toast('Share failed: ' + e.message);
     }
@@ -462,7 +462,8 @@ function render() {
       ${p.video && p.media !== 'video' ? '<div class="tip">🖼️ Cover: when posting, pick the frame with the big opening line.</div>' : ''}
       <div class="caption">${esc(p.caption)}</div>
       <div class="actions">
-        <button class="primary" data-act="share">${p.media === 'video' ? '💾 Cover' : '📤 Post'}</button>
+        <button class="primary" data-act="share">${p.media === 'video' ? '💾 Cover' : p.video ? '📤 Post IG' : '📤 Post'}</button>
+        ${p.video && p.media !== 'video' ? '<button class="primary" data-act="shareyt">📤 Post YT</button>' : ''}
         ${p.overlay_text ? '<button data-act="overlay">🎬 Text</button>' : ''}
         <button data-act="copy">📋 Caption</button>
         ${p.video ? '<button data-act="ytt">▶️ YT Title</button><button data-act="ytd">▶️ YT Desc</button>' : ''}
@@ -484,6 +485,7 @@ feedEl.addEventListener('click', e => {
   const post = posts.find(p => p.id === card.dataset.id);
   const act = e.target.closest('[data-act]')?.dataset.act;
   if (act === 'share') { localSet('lastShare', String(Date.now())); share(post); postHint(); }
+  else if (act === 'shareyt') share(post, 'yt');
   else if (act === 'copy') copyCaption(post);
   else if (act === 'ytt') copyYt(post, 'title');
   else if (act === 'ytd') copyYt(post, 'desc');
