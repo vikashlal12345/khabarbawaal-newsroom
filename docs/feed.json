@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_devotion-2026-12-03",
+  "image": "posts/20261203-0924-reel_devotion-2026-12-03.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261203-092408-reel_devotion-2026-12-03.mp4",
+  "headline": "Thursday: Vishnu ji: Vishnu ji ka naam aaj din badal dega",
+  "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
+  "caption": "Aaj Guruvaar hai, Vishnu ji ka din 🙏\nNarayan ka naam umeed jagata hai.\nJab raasta na dikhe, bas Hari par bharosa rakho.\nJai Narayan likho 🙏\n\nFollow @khabarbawaal: roz subah 6 baje aaj ke Bhagwan ka aashirwad 🙏\n\n#vishnuji #narayan #jainarayan #guruvaarspecial #reelsindia",
+  "source": "KhabarBawaal Original",
+  "source_url": "",
+  "pin_comment": "Kisi apne ko bhejo jise aaj umeed chahiye 🙏",
+  "songs": [
+   {
+    "title": "Vishnu Sahasranamam",
+    "artist": "M.S. Subbulakshmi",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Jai Ganesh Jai Ganesh Deva",
+    "artist": "Super Cassettes Industries Private Limited, Anuradha Paudwal",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Sri Vishnu Sahasranamam",
+    "artist": "Rajalakshmee Sanjay",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Vishnu Sahasranamam (Version 1)",
+    "artist": "M.S.Subbulakshmi",
+    "lang": "hindi",
+    "mood": "devotional"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-03T09:24:08+00:00"
+ },
+ {
   "id": "reel_sanatan_test-2026-12-03",
   "image": "posts/20261203-0909-reel_devotion-2026-12-03.jpg",
   "kind": "reel",
