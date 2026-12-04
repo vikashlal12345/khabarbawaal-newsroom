@@ -374,8 +374,8 @@ def local_check(post: dict, sources: list[dict], kind: str) -> list[str]:
     for i, sc in enumerate(scenes):
         if sc["src"] not in ids:
             bad.append(f"scene {i + 1} has no valid source id")
-        if len(sc["text"].split()) > 14:
-            bad.append(f"scene {i + 1} is longer than 14 words: shorten it")
+        if len(sc["text"].split()) > 17:
+            bad.append(f"scene {i + 1} is longer than 17 words: shorten it to 12 or fewer")
     if kind == "ritual" and not any(ids.get(sc["src"], {}).get("type") in ("study", "official") for sc in scenes):
         bad.append("a ritual Reel needs at least one scene from a research abstract or an official page")
     if len(post["hashtags"]) < 3:
@@ -408,7 +408,7 @@ def write_post(topic: dict, sources: list[dict]) -> dict:
     if not post.get("usable"):
         raise RuntimeError(f"no source directly covers {topic['name']}")
     OPTIONAL = ("hook_sub",)
-    for attempt in range(3):
+    for attempt in range(4):
         post = finish_post(post, topic)
         problems = [f"{p}" for p in local_check(post, sources, topic["kind"])]
         verdict = fun.claude_json(JUDGE_SYSTEM, f"SOURCES:\n{sources_text(sources)}\n\nREEL TEXT (JSON):\n{json.dumps(judged(post), ensure_ascii=False)}", JUDGE,
@@ -434,7 +434,7 @@ def write_post(topic: dict, sources: list[dict]) -> dict:
         if not problems:
             return post
         print(f"  sanatan check round {attempt + 1}: {len(problems)} problem(s): {problems[:3]}")
-        if attempt == 2:
+        if attempt == 3:
             break
         post = fun.claude_json(SYSTEM, user + "\n\nYour first version had these problems, fix them (remove or soften the claim; do not add new facts; leave out a scene if unsure):\n- "
                                + "\n- ".join(problems), WRITE, model, purpose="sanatan write")
