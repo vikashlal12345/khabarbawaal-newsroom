@@ -40,25 +40,24 @@ MYTHS = ("peepal gives oxygen all night; tilak activates the pineal gland; the t
 WRITE = {"type": "object", "properties": {
     "hook": {"type": "string", "description": "Roman Hinglish, 3-7 words, the STRONGEST scroll-stopper: the most surprising TRUE detail of the best source (a number, a 'pehli baar' fact, a famous name, a myth the finding corrects) or a question the finding answers. Never 'X kya hai?' or 'X par research kya kehti hai?'"},
     "hook_sub": {"type": "string", "description": "Roman Hinglish, max 7 words, a teaser line that the sources support, or EMPTY"},
-    "parampara": {"type": "string", "description": "Roman Hinglish, max 16 words: what the tradition is (from S0 / Wikipedia, no invented dates)"},
-    "fact1": {"type": "string", "description": "Roman Hinglish, max 22 words: ONE concrete claim that the SOURCES state, in careful words"},
-    "fact1_src": {"type": "string", "description": "the source id of fact1, e.g. S2"},
-    "fact2": {"type": "string", "description": "Roman Hinglish, max 14 words: a second claim the sources state, or EMPTY (empty is better than a guess)"},
-    "fact2_src": {"type": "string", "description": "source id of fact2 or empty"},
-    "limit_note": {"type": "string", "description": "Roman Hinglish, max 8 words, the honest limit that the sources themselves state ('Studies chhoti hain'); EMPTY if the sources state none"},
+    "scenes": {"type": "array", "minItems": 5, "maxItems": 8, "description": "THE REEL, one confident line per screen, in this order: shastra (what a scripture says, only if a source gives it), parampara (what the tradition says / does), kaaran (the traditional reason), material (the material or object: its make), vigyan (the physical / scientific fact a source states), study (a real study, openly naming a different object if it is one), matlab (what it means for us). Use only the kinds the sources support; at least 5 scenes.", "items": {"type": "object", "properties": {
+        "label": {"type": "string", "enum": ["shastra", "parampara", "kaaran", "material", "vigyan", "study", "matlab"]},
+        "text": {"type": "string", "description": "Roman Hinglish, 6-12 words, ONE confident sentence like a documentary line ('Skanda Purana: ghanti bajane se paap kat'te hain', 'Tamba aur tin ki dhaatu: awaaz lambi aur goonjti hui'). Name the scripture / tradition / study that says it; NEVER a website or author."},
+        "src": {"type": "string", "description": "the source id that states it, e.g. S2"}},
+        "required": ["label", "text", "src"], "additionalProperties": False}},
     "question": {"type": "string", "description": "Roman Hinglish, max 9 words, a ONE-WORD comment ask, the word in CAPITALS ('Pata tha? HAAN ya NA likho')"},
     "pin_comment": {"type": "string", "description": "Roman Hinglish, max 14 words, a share nudge ('Apne parivar ko bhejo jo ...')"},
     "hashtags": {"type": "array", "items": {"type": "string"}, "description": "exactly 5 hashtags"},
     "keywords": {"type": "array", "items": {"type": "string"}, "description": "6-10 search words (English + Roman Hindi), no #"},
     "photo_query": {"type": "string", "description": "one English Wikimedia Commons search for a clear photo of the thing itself"},
     "usable": {"type": "boolean", "description": "true ONLY if at least one source directly studies / describes THIS practice (not a different herb, group, activity or a general review) and gives a "
-               "concrete finding or fact you could state in fact1. false otherwise (the topic is then skipped)"}},
-    "required": ["hook", "hook_sub", "parampara", "fact1", "fact1_src", "fact2", "fact2_src", "limit_note", "question",
+               "concrete finding or fact you could state as a scene. false otherwise (the topic is then skipped)"}},
+    "required": ["hook", "hook_sub", "scenes", "question",
                  "pin_comment", "hashtags", "keywords", "photo_query", "usable"], "additionalProperties": False}
 
 SYSTEM = f"""You write a 'Sanatan Vigyan' Instagram Reel for young Indians: one tradition, what REAL sources say about it, and a proud Sanatan message.
 Plain words for a 20-year-old: 'trials' not RCTs, 'logon' not participants, 'review of 17 studies' is fine, no technical terms. Language: Hinglish in English (Roman) letters ONLY. Never type a single Devanagari character, not even inside a quote. Tone: curious, warm, proud, never preachy.
-THE SOURCES BELOW ARE THE ONLY FACTS YOU MAY USE. Every claim in fact1 / fact2 must be stated by the source you name (S1, S2, ...); copy numbers, years and
+THE SOURCES BELOW ARE THE ONLY FACTS YOU MAY USE. Every scene must be stated by the source you name (S1, S2, ...); copy numbers, years and
 names exactly; do not add anything from your own memory.
 Careful words are mandatory for research: 'research suggests', 'ek study mein', 'dikha', 'sanket'. Say if the evidence is small, lab-only or an association.
 NEVER write: proved, proof, cure, heal, treat, guarantee, miracle, '100%', 'scientists confirm'. Never give medical advice or tell anyone to stop treatment.
@@ -66,19 +65,20 @@ Never use these viral myths: {MYTHS}.
 PARAMPARA comes from the 'Owner-approved tradition note' (S0) or the Wikipedia page; never from memory. Never say or hint that the tradition was created for the
 researched benefit, that ancestors 'knew' the science, or that the research proves the tradition right: the Reel only puts the tradition and what research says side by side.
 The hook must not claim that research explains why the tradition exists: it asks a curiosity question about the thing or the finding ('Haldi par research kya kehti hai?').
-Use ONLY what the sources say about the practice itself: if a study tested something else (a handshake, a different herb, a different group), do not apply it here.
+Use ONLY what the sources say about the practice itself (scripture and tradition lines count when a source states them): if a study tested something else (a handshake, a different herb, a different group), do not apply it here.
 Respect: no hate or put-down of any community, religion or science; no politics; no claims about living people unless a source says it. The Sanatan message
 is about pride in the tradition's wisdom ('hamari parampara mein gehri samajh hai'), not about being better than others.
-MYTH topics (kind=myth): the owner note S0 says what many people wrongly or narrowly believe. 'parampara' = that common belief in plain words (from S0). fact1 / fact2 = what the SOURCES
+MYTH topics (kind=myth): the owner note S0 says what many people wrongly or narrowly believe. the 'parampara' scene = that common belief in plain words (from S0); the other scenes = what the SOURCES
 actually say (texts, versions, history). Where texts or traditions differ, say so by naming each version exactly as the source gives it ('Valmiki Ramayana mein ... , Adhyatma Ramayana mein ...'); never decide theology, never mock
 the belief or anyone, never blame a person or community. The hook is a myth-vs-reality curiosity the sources back ('Sita ki Agni Pariksha: sach kya hai?').
-KYUN topics (kind=kyun): 'why do we do this'. 'parampara' = the practice (S0). fact1 / fact2 = the reasons or meanings the sources give, each as 'kuch parampara / kathaon ke anusaar ...' (exactly as sourced), or what real research says if a study covers it. Never invent a reason.
+KYUN topics (kind=kyun): 'why do we do this'. the 'parampara' scene = the practice (S0); the other scenes = the reasons or meanings the sources give, each as 'kuch parampara / kathaon ke anusaar ...' (exactly as sourced), or what real research says if a study covers it. Never invent a reason.
 For myth / kyun topics the 'question' asks a ONE-WORD comment and 'pin_comment' is a share nudge ('Yeh us dost ko bhejo jo ... samajhta hai').
-NEVER name a website, newspaper, channel or author inside any text line (hook, hook_sub, parampara, fact1, fact2, limit_note, question): the sources are printed separately at the bottom of every frame. Write the fact itself ('Parampara ke anusaar ...', 'Ek study mein ...' are fine; 'Navbharat Live ke anusaar ...' or 'Daily Jagran: ...' are NOT).
-SCIENCE LINE (owner 4 Dec 2026): for a custom, ritual or object, if ANY source explains the physical or scientific reason (the metal / material, the sound frequency, ringing time, resonance, shape, smoke, light) or reports a study of it, give it as its own line (fact2 if fact1 is the tradition's reason), in plain words, with the honest limit. A study of a closely related thing (a metal singing bowl for a temple bell) may be used ONLY if the line openly says it is a different object ('Alag cheez, par dhaatu ki dhwani par ek study mein ...'). Never claim germ-killing, chakra, healing or 'frequency cures'.
+NEVER name a website, newspaper, channel or author inside any text line (hook, hook_sub, any scene, question): the sources are printed separately at the bottom of every frame. Write the fact itself ('Parampara ke anusaar ...', 'Ek study mein ...' are fine; 'Navbharat Live ke anusaar ...' or 'Daily Jagran: ...' are NOT).
+SCIENCE LINE (owner 4 Dec 2026): for a custom, ritual or object, if ANY source explains the physical or scientific reason (the metal / material, the sound frequency, ringing time, resonance, shape, smoke, light) or reports a study of it, give it as its own 'vigyan' or 'study' scene, in plain words, with the honest limit as a short scene or inside the line ('abhi tak ghanti par seedha study nahi'). A study of a closely related thing (a metal singing bowl for a temple bell) may be used ONLY if the line openly says it is a different object ('Alag cheez, par dhaatu ki dhwani par ek study mein ...'). Never claim germ-killing, chakra, healing or 'frequency cures'.
 SOURCES AND ANGLE: sources come from many places (Wikipedia, research papers, Hindu organisations, temple and scripture sites, news). Prefer the original text or the most authoritative page; never rely on one site when others cover it.
 When sources differ, say 'alag-alag parampara / granth mein ...' and show each version; never pick a winner and never put down any view. Choose the angle the sources support best: (1) meaning in the scriptures / tradition, (2) the traditional reason or story behind the practice, (3) what real research says, ONLY if a source studies this practice. Science is NOT required: a practice with no study is told through meaning and tradition.
 Heritage topics (kind=heritage): history and culture facts exactly as the sources state them; if the source says 'debated' or 'according to', keep that wording.
+SCENES (owner 4 Dec 2026, after a short he liked: 'frame sentences with confidence'): write 5-8 SCENES, each ONE confident, short documentary-style line (6-12 words), a new idea per scene, in the order shastra -> parampara -> kaaran -> material -> vigyan -> study -> matlab (skip a kind no source supports). Take scripture and tradition lines from the sources (Purana, Veda, Shastra, kathas, temple custom: name the text exactly as the source does, 'Skanda Purana: ...', 'Parampara: ...'); the science and study scenes only what a source states. Confident does not mean exaggerated: attribute every benefit to the one who says it (scripture / tradition / a study), never state an unproven benefit as plain fact, no medical advice. Every scene needs the source id that states it. A string of 5+ scenes where only tradition lines exist is fine when no study covers the practice.
 HOOK: the hook decides whether anyone watches. Make it very strong but TRUE: lead with the most surprising concrete detail the sources give, e.g. '15 trials ne haldi ko parkha',
 'Ek study: 1,621 logon par haldi', 'Zero ka sabse purana saboot Bharat se', 'Panini: 2,500 saal purana code', 'Dadi ka nuskha, lab mein test hua' (only if the source shows it). Short, spoken
 words, no jargon, no clickbait that the sources do not back (the judge checks the hook like any claim).
@@ -95,7 +95,7 @@ JUDGE_SYSTEM = """You are a strict fact-checker for a health / history Reel. Com
 say; it is stronger than the sources (cause instead of association, 'proves', 'cures', a bigger number, a wider group of people); a year, number or name differs; it
 mixes lab or animal findings with human results; or it gives medical advice. A short neutral tradition description in 'parampara' is fine if it matches the 'Owner-approved tradition note' (S0) or the Wikipedia page. Also flag any line that
 implies the research proves the tradition right, applies a study of something else to this practice, or gives a benefit the sources do not state. The hook is a curiosity
-question: accept it unless it states an unsupported fact or claims the research explains the tradition. A line about a closely related object is acceptable when it openly says it is a different object and the source really states the finding. Check hook_sub, parampara, fact1, fact2, limit_note, caption too. Return ok=false with the problems, or ok=true."""
+question: accept it unless it states an unsupported fact or claims the research explains the tradition. A line about a closely related object is acceptable when it openly says it is a different object and the source really states the finding. Check hook_sub and every scene (field 'scene N') too. A scene may state what a scripture or the tradition says, exactly as a source gives it; attribute-style lines ('Skanda Purana: ...') are fine when a source says so. Return ok=false with the problems, or ok=true."""
 
 
 # ---------------------------------------------------------------- topics
@@ -353,25 +353,31 @@ def sources_text(sources: list[dict]) -> str:
 def local_check(post: dict, sources: list[dict], kind: str) -> list[str]:
     ids = {s["id"]: s for s in sources}
     bad = []
-    for k in ("hook", "hook_sub", "parampara", "fact1", "fact2", "limit_note", "question", "pin_comment"):
-        if FORBIDDEN.search(post.get(k, "")):
-            bad.append(f"{k}: forbidden word ({FORBIDDEN.search(post[k]).group(0)})")
-        if re.search(r"[ऀ-ॿ]", post.get(k, "")):
+    texts = [("hook", post.get("hook", "")), ("hook_sub", post.get("hook_sub", "")), ("question", post.get("question", "")), ("pin_comment", post.get("pin_comment", ""))] + \
+            [(f"scene {i + 1}", sc["text"]) for i, sc in enumerate(post.get("scenes", []))]
+    for k, t in texts:
+        if FORBIDDEN.search(t):
+            bad.append(f"{k}: forbidden word ({FORBIDDEN.search(t).group(0)})")
+        if re.search(r"[ऀ-ॿ]", t):
             bad.append(f"{k}: Devanagari letters")
     for sc in sources:
         nm = re.sub(r"\s*\(.*?\)|^https?://|\.(com|in|org|net|co)\b.*$|^www\.", "", sc.get("short", ""), flags=re.I).strip()
         if len(nm) >= 4 and sc.get("type") != "tradition":
-            for k in ("hook", "hook_sub", "parampara", "fact1", "fact2", "limit_note"):
-                if re.search(re.escape(nm), post.get(k, ""), re.I):
+            for k, t in texts[:2] + texts[4:]:
+                if re.search(re.escape(nm), t, re.I):
                     bad.append(f"{k}: names the source '{nm}': remove it (sources are shown at the bottom of the frame)")
     if len(post["hook"].split()) > 8:
         bad.append("hook is longer than 8 words: make it a short scroll-stopper (3-7 words)")
-    if post["fact1_src"] not in ids:
-        bad.append("fact1 has no valid source id")
-    if post.get("fact2") and post.get("fact2_src") not in ids:
-        bad.append("fact2 has no valid source id")
-    if kind == "ritual" and not any(ids.get(post.get(k, ""), {}).get("type") in ("study", "official") for k in ("fact1_src", "fact2_src")):
-        bad.append("a ritual Reel needs at least one claim from a research abstract or an official page")
+    scenes = post.get("scenes", [])
+    if len(scenes) < 4:
+        bad.append("fewer than 4 scenes: write 5-8")
+    for i, sc in enumerate(scenes):
+        if sc["src"] not in ids:
+            bad.append(f"scene {i + 1} has no valid source id")
+        if len(sc["text"].split()) > 14:
+            bad.append(f"scene {i + 1} is longer than 14 words: shorten it")
+    if kind == "ritual" and not any(ids.get(sc["src"], {}).get("type") in ("study", "official") for sc in scenes):
+        bad.append("a ritual Reel needs at least one scene from a research abstract or an official page")
     if len(post["hashtags"]) < 3:
         bad.append("hashtags missing")
     return bad
@@ -385,8 +391,7 @@ def finish_post(post: dict, topic: dict) -> dict:
     """Adds the approved message lines and the caption built ONLY from the verified lines."""
     m1, m2 = MESSAGES[sum(map(ord, topic["id"])) % len(MESSAGES)]
     post["message"], post["message2"] = m1, m2
-    lines = [post["parampara"], post["fact1"]] + ([post["fact2"]] if post["fact2"] else []) + ([post["limit_note"]] if post["limit_note"] else [])
-    post["caption"] = "\n".join(lines)
+    post["caption"] = "\n".join(sc["text"] for sc in post["scenes"])
     return post
 
 
@@ -402,21 +407,28 @@ def write_post(topic: dict, sources: list[dict]) -> dict:
     post = fun.claude_json(SYSTEM, user, WRITE, model, purpose="sanatan write")
     if not post.get("usable"):
         raise RuntimeError(f"no source directly covers {topic['name']}")
-    OPTIONAL = ("fact2", "limit_note", "hook_sub")
+    OPTIONAL = ("hook_sub",)
     for attempt in range(3):
         post = finish_post(post, topic)
         problems = [f"{p}" for p in local_check(post, sources, topic["kind"])]
         verdict = fun.claude_json(JUDGE_SYSTEM, f"SOURCES:\n{sources_text(sources)}\n\nREEL TEXT (JSON):\n{json.dumps(judged(post), ensure_ascii=False)}", JUDGE,
                                   model, purpose="sanatan judge")
         flagged = [(p["field"].split(":")[0].split("/")[0].strip(), p) for p in verdict["problems"]]
-        hard = [f"{f}: '{p['text'][:80]}' -> {p['why']}" for f, p in flagged if f not in OPTIONAL and f not in ("message", "message2", "hashtags", "caption")]
-        soft = [f for f, p in flagged if f in OPTIONAL]
-        if soft:   # an optional line the sources don't back is dropped, not argued about
-            for f in soft:
+        hard, dropped = [], 0
+        for f, p in flagged:
+            if f in OPTIONAL:
                 post[f] = ""
-                if f == "fact2":
-                    post["fact2_src"] = ""
-            print(f"  sanatan: dropped unsupported optional line(s): {sorted(set(soft))}")
+            elif f in ("message", "message2", "hashtags", "caption"):
+                continue
+            else:   # a scene the sources do not back is dropped (the Reel keeps at least 4); anything else must be fixed
+                key = re.sub(r"\W+", "", p["text"].lower())[:30]
+                hit = [sc for sc in post["scenes"] if key and key in re.sub(r"\W+", "", sc["text"].lower())]
+                if hit and len(post["scenes"]) - dropped > 4 and f.startswith(("scene", "scenes")):
+                    post["scenes"].remove(hit[0]); dropped += 1
+                else:
+                    hard.append(f"{f}: '{p['text'][:80]}' -> {p['why']}")
+        if dropped:
+            print(f"  sanatan: dropped {dropped} unsupported scene(s)")
             post = finish_post(post, topic)
         problems += hard
         if not problems:
@@ -424,7 +436,7 @@ def write_post(topic: dict, sources: list[dict]) -> dict:
         print(f"  sanatan check round {attempt + 1}: {len(problems)} problem(s): {problems[:3]}")
         if attempt == 2:
             break
-        post = fun.claude_json(SYSTEM, user + "\n\nYour first version had these problems, fix them (remove or soften the claim; do not add new facts; leave fact2 / limit_note empty if unsure):\n- "
+        post = fun.claude_json(SYSTEM, user + "\n\nYour first version had these problems, fix them (remove or soften the claim; do not add new facts; leave out a scene if unsure):\n- "
                                + "\n- ".join(problems), WRITE, model, purpose="sanatan write")
     raise RuntimeError(f"sanatan text not verified for {topic['name']}: {problems[:2]}")
 
@@ -785,24 +797,12 @@ def render_reel(photo: Image.Image, post: dict, kind: str, credit: str, source_n
     chip(s, "SANATAN VIGYAN")
     bottom_block(s, [(post["hook"].upper(), 128, WH)] + ([(post["hook_sub"], 58, YE)] if post["hook_sub"] else []), bottom=1660, top_min=900)
     screens.append((s, secs_for(post["hook"], post["hook_sub"], lo=3.6, hi=6.0)))
-    s = shade(base, 235, 620, 360)   # 2 parampara
-    chip(s, "LOGON KI SOCH" if kind == "myth" else "PARAMPARA")
-    bottom_block(s, [(post["parampara"], 74, WH)], top_min=820)
-    screens.append((s, secs_for(post["parampara"])))
-    s = shade(base, 240, 560, 340)   # 3 research / history
-    chip(s, {"ritual": "RESEARCH KYA KEHTI HAI", "myth": "SACH KYA HAI", "kyun": "KAARAN KYA HAI"}.get(kind, "ITIHAS KYA KEHTA HAI"))
-    spec = [(post["fact1"], 60, YE)] + ([(post["limit_note"], 44, GR)] if post["limit_note"] and not post["fact2"] else [])
-    bottom_block(s, spec, bottom=1680, top_min=700)
-    screens.append((s, secs_for(post["fact1"], post["limit_note"] if not post["fact2"] else "")))
-    if post["fact2"]:   # 3b a second claim gets its own frame (never two long texts on one frame)
-        s = shade(base, 240, 560, 340)
-        chip(s, "AUR KYA MILA" if kind not in ("myth", "kyun") else "EK AUR NAZARIYA")
-        bottom_block(s, [(post["fact2"], 60, WH)] + ([(post["limit_note"], 44, GR)] if post["limit_note"] else []), bottom=1680, top_min=700)
-        screens.append((s, secs_for(post["fact2"], post["limit_note"])))
-    s = shade(base, 235, 620, 360)   # 4 message
-    chip(s, "SANATAN KA MESSAGE")
-    bottom_block(s, [(post["message"], 82, WH), (post["message2"], 64, OR)], top_min=820)
-    screens.append((s, secs_for(post["message"], post["message2"], lo=3.0, hi=4.0)))
+    CHIPS = {"shastra": "SHASTRA KEHTE HAIN", "parampara": "PARAMPARA", "kaaran": "KAARAN", "material": "DHAATU AUR BANAAVAT", "vigyan": "VIGYAN", "study": "STUDY MEIN", "matlab": "MATLAB"}
+    for sc in post["scenes"]:   # one confident line per screen, like the short the owner liked (4 Dec 2026)
+        s = shade(base, 235, 620, 360)
+        chip(s, CHIPS.get(sc["label"], "SANATAN VIGYAN"))
+        bottom_block(s, [(sc["text"], 72, YE if sc["label"] in ("vigyan", "study") else WH)], bottom=1680, top_min=760)
+        screens.append((s, max(3.6, min(9.0, 2.2 + 0.34 * len(sc["text"].split())))))
     s = shade(base, 225)   # 5 question + sources
     y = text_block(s, [(post["question"], 74, WH)], 560)
     text_block(s, [(f"Follow {handle}", 54, OR)], y + 50)
@@ -872,7 +872,7 @@ def make(state: dict, feed: list, today: str, tmp: str) -> None:
             post = write_post(topic, sources)
             status.step("Finding a free photo", 4)
             photo, credit, free = pick_photo(topic, post, tmp, sources)
-            used = [s for s in sources if s["id"] in (post["fact1_src"], post.get("fact2_src", ""))]
+            used = [s for s in sources if s["id"] in {sc["src"] for sc in post["scenes"]} and s.get("type") != "tradition"]
             names = ", ".join(dict.fromkeys(s["short"] for s in used))
             out = os.path.join(tmp, "sanatan.mp4")
             status.step("Making the video + proofreading", 5)

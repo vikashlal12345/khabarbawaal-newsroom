@@ -278,58 +278,6 @@
   "created_at": "2026-12-04T02:34:03+00:00"
  },
  {
-  "id": "reel_devotion-2026-12-04",
-  "image": "posts/20261204-0139-reel_devotion-2026-12-04.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261204-013909-reel_devotion-2026-12-04.mp4",
-  "headline": "Sanatan Vigyan: Mandir ki ghanti: tin badla, awaaz badli?",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Mandir mein jaate hi log upar latki ghanti bajate hain; bachche bhi dekhkar bajate hain.\nBell metal (copper-tin) mein tin badhne se ghanti ki awaaz ka decay time badhta hai, jisse woh zyada sonorous hoti hai.\nAlag cheez: singing bowl ki awaaz par ek study mein 62 logon ne kam tension, gussa, thakaan aur udaas mood bataya.\n\nSources: PubMed 27694559 (2017), koreascience.or.kr\nPhoto: pixabay.com\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#SanatanVigyan #Mandir #Ghanti #Parampara #IndianCulture\n\n(mandir ghanti, temple bell, bell metal, kansa, Cu-Sn alloy, singing bowl, sanatan vigyan, ghanta awaaz)",
-  "source": "PubMed 27694559 (2017), koreascience.or.kr",
-  "source_url": "https://pubmed.ncbi.nlm.nih.gov/27694559/",
-  "pin_comment": "Apne parivar ko bhejo jo mandir mein sabse pehle ghanti bajata hai",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "⚠️ Photo from pixabay.com (licence not known): check that you may use it before posting.",
-    "Fact corrected to match the article: Frequency, tonal intensity and porosity findings are not in the sources; the sources only say more tin increases decay time and sonority.",
-    "Fact corrected to match the article: Sources do not describe a lab study of temple bells."
-   ],
-   "fixed": [
-    "Ek study mein copper-tin (Cu-Sn) ki ghantiyon ki awaaz naapi gayi: tin badhne se frequency aur tonal intensity badli, aur porosity se kam hui. → Bell metal (copper-tin) mein tin badhne se ghanti ki awaaz ka decay time badhta hai, jisse woh zyada sonorous hoti hai.",
-    "Ghanti ki dhaatu par ek lab study → Ghanti ki dhaatu (bell metal) ki baat"
-   ]
-  },
-  "created_at": "2026-12-04T01:39:09+00:00"
- },
- {
   "id": "reel_break_night-2026-12-03",
   "image": "posts/20261203-1336-reel_break_night-2026-12-03.jpg",
   "kind": "reel",
