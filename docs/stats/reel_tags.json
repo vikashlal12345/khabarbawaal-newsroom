@@ -4275,5 +4275,35 @@
   "type": "devotional",
   "topic": "sanatan",
   "sanatan": "mandir_ghanti"
+ },
+ {
+  "id": "reel_news_early-2026-12-04",
+  "key": "ramayanaboxofficecollectionday29",
+  "kind": "reel_news_early",
+  "secs": 18.4,
+  "at": "2026-12-04T02:34:03+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Sharvari's ‘Koffee With Karan’ debut outfit is where to",
+   "(under 1 h ago) Apoorva Lakhia says Salman Khan’s Bigg Boss 19 stint le",
+   "(2 h ago) Maatrubhumi & Eetha Movie Review and Release Live Updat",
+   "(2 h ago) 'Gunmaaster G9' day 7 vs 'Yeh Prem Mol Liya': Emraan fi",
+   "(2 h ago) 'Ramayana' day 29: Ranbir, Yash film crosses Rs 1,881 c"
+  ],
+  "n_stories": 5,
+  "strength": 4,
+  "pick_no": 5,
+  "age_h": 2.3,
+  "topic": "promo",
+  "kw": 5,
+  "relate": "rating",
+  "cover": "window",
+  "sharp": 38,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
