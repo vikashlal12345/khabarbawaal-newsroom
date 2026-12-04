@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_news_pm-2026-12-04",
+  "image": "posts/20261204-1034-reel_news_pm-2026-12-04.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261204-103421-reel_news_pm-2026-12-04.mp4",
+  "headline": "Shraddha’s Eetha controversy: Vithabai’s family moves HC against the film",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Shraddha Kapoor Eetha controversy: Vithabai family High Court mein 🎬\n\nShraddha Kapoor ki film Eetha ke khilaf Vithabai ke parivar ne Bombay High Court ka darwaza khatkhataya hai (khabar ke mutabik).\nBombay HC ne interim rahat nahi di aur mamla Information Ministry ko bheja hai.\nFilm ko lekar vivad ab court tak pahunch gaya hai.\n\nFilm ban chuki ho toh bhi kisi ke parivar ki aapatti sunni chahiye? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#shraddhakapoor #eetha #bollywoodnews #viral #reelsindia\n\n(Shraddha Kapoor Eetha, Eetha controversy, Vithabai family High Court, Eetha film HC, Shraddha Kapoor new film, Eetha Vithabai, Bollywood news today, Eetha release)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shraddha-kapoors-eetha-controversy-vithabai-bhau-mang-narayangaonkars-family-moves-bombay-hc-against-laxman-utekars-directorial/articleshow/136447348.cms",
+  "pin_comment": "Ye Shraddha Kapoor ke har fan ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Ji Ji Re Ji (From \"Eetha\")",
+    "artist": "Ajay-Atul, Amitabh Bhattacharya",
+    "lang": "hindi",
+    "mood": "film ka hi gaana, trending"
+   },
+   {
+    "title": "Vaari Jaavan",
+    "artist": "Shashwat Sachdev, Jasmine Sandlas",
+    "lang": "hindi",
+    "mood": "dramatic vibe, chart par upar"
+   },
+   {
+    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+    "artist": "Bappi Lahiri, Vikram Montrose",
+    "lang": "new",
+    "mood": "punchy beat for news"
+   },
+   {
+    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Junaid Wasi",
+    "lang": "new",
+    "mood": "serious, emotional undertone"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "⚠️ Sensitive story (death / crime / abuse / attack): check that no photo shows a victim, a child or a private person before posting.",
+    "Fact corrected to match the article: The '10 sites' claim attributed to Times of India is not in the article. Replaced it with what the article says.",
+    "Slide 1: The Maatrubhumi poster in the collage is cropped on the left, so its title shows as 'AATRUBHUMI' and the 'Salman Khan' text is cut off. The Eetha title is also cut off at the right edge."
+   ],
+   "fixed": [
+    "Times of India ke mutabik 10 sites ye khabar chala rahi hain. → Bombay HC ne interim rahat nahi di aur mamla Information Ministry ko bheja hai."
+   ]
+  },
+  "created_at": "2026-12-04T10:34:21+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-04",
   "image": "posts/20261204-0833-reel_break_noon-2026-12-04.jpg",
   "kind": "reel",
@@ -518,398 +569,5 @@
    "fixed": []
   },
   "created_at": "2026-12-03T12:33:57+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-03",
-  "image": "posts/20261203-1033-reel_news_pm-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-103306-reel_news_pm-2026-12-03.mp4",
-  "headline": "Bhansali Productions and Murad Khetani’s Cine1 Studios collaborate first time on Tiger Shroff starrer Hitman; releasing February 26, 2027",
-  "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
-  "caption": "Bhansali Productions and Murad Khetani’s Cine1 Studios collaborate first time on Tiger Shroff starrer Hitman; releasing February 26, 2027\nThe first look poster of the film sees Tiger in a dashing avatar.\nThe makers have unveiled the first-look poster of the film, offering a glimpse into its world.\nKya ye sahi hai? Comment karo HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #bollywood #trending #india #entertainment",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/bollywood/bhansali-productions-and-murad-khetanis-cine1-studios-collaborate-first-time-on-tiger-shroff-starrer-hitman-releasing-february-26-2027/",
-  "pin_comment": "Kisi dost ko bhejo jo ye jaanna chahta hai 👇",
-  "songs": [],
-  "proof": {
-   "state": "check",
-   "fixed": [],
-   "issues": [
-    "⚙️ AUTO MODE: Claude's limit was reached, so this Reel was made WITHOUT AI. The words are copied from the article and nothing was fact-checked or reworded: please read it before posting."
-   ]
-  },
-  "created_at": "2026-12-03T10:33:06+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-0959-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-095902-reel_devotion-2026-12-03.mp4",
-  "headline": "Thursday: Vishnu ji: Guruvaar ki subah... Bhagwan Vishnu ka aashirwaad aap par bana rahe",
-  "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI) · 🙏 JAI SHRI HARI",
-  "caption": "Guruvaar ki subah... Bhagwan Vishnu ka aashirwaad aap par bana rahe\nBhagwan Vishnu sansar ke paalanhaar hain. Sheshnag par virajman, Maa Lakshmi ke saath, sabka santulan banate hain.\n\nJai Shri Hari, family ko bhejo 🙏\n\nPainting: AI illustration (Z-Image)\nFollow @khabarbawaal: roz subah 6 baje aaj ke Bhagwan ka aashirwad 🙏\n\n#jaishrihari #vishnu #guruvar #bhakti #devotional",
-  "source": "KhabarBawaal Original",
-  "source_url": "",
-  "pin_comment": "Apni family ko bhejo, unka din ban jayega 🙏",
-  "songs": [
-   {
-    "title": "Laxmi Ji Ki Aarti",
-    "artist": "Anuradha Paudwal, Hariom Sharan",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Om Jai Jagdish Hare (From \"Aarti\")",
-    "artist": "Anuradha Paudwal",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Om Jai Jagdish Hare",
-    "artist": "Super Cassettes Industries Private Limited, Anuradha Paudwal",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Shri Vishnu Aarti - Jai Jagdish Hare",
-    "artist": "Ravindra Sathe",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "fixed": [],
-   "issues": [
-    "⚙️ AUTO MODE: Claude's limit was reached. This blessing was written in advance (traditional facts only) and the painting was picked without AI: please look at the painting before posting."
-   ]
-  },
-  "created_at": "2026-12-03T09:59:02+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-0954-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-095441-reel_devotion-2026-12-03.mp4",
-  "headline": "Sanatan Vigyan: Agni Pariksha: har Ramayana mein ek jaisi nahi?",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.\nWikipedia ke anusaar, epic ke kuch versions mein Rama Sita se Agni Pariksha karwate hain; doosre versions mein Agni ki banayi Maya Sita ko Ravana le jaata hai.\nThai version mein Sita khud aag par chalti hain, jalti nahi, aur angare kamal ban jaate hain.\n\nSources: Wikipedia (Sita)\nPhoto: Public domain, Wikimedia Commons\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Ramayana #SitaMata #SanatanVigyan #AgniPariksha #HinduCulture\n\n(Sita Agni Pariksha, Maya Sita, Ramayana versions, Thai Ramayana, Valmiki Ramayana, Sita mata, Ramayana sach, Sanatan)",
-  "source": "Wikipedia (Sita)",
-  "source_url": "https://en.wikipedia.org/wiki/Sita",
-  "pin_comment": "Yeh us dost ko bhejo jo Ramayana ke alag versions samajhna chahta hai",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-03T09:54:41+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-0945-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-094537-reel_devotion-2026-12-03.mp4",
-  "headline": "Sanatan Vigyan: Agni Pariksha: har Ramayana mein ek jaisi?",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.\nWikipedia ke anusaar kuch versions mein Rama Sita se Agni Pariksha karwate hain; kuch aur versions mein Maya Sita, Agni ki banayi chhaya, Ravana ke paas jaati hai.\nThai Ramayana mein Sita khud aag par chalti hain, jalti nahi, aur angare kamal ban jaate hain.\nSources versions ke fark batate hain, sahi-galat nahi\n\nSources: Wikipedia (Sita)\nPhoto: Sahibdin, Public domain, Wikimedia Commons\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Ramayana #SitaMata #SanatanVigyan #AgniPariksha #Sanatan\n\n(Sita Agni Pariksha, Ramayana versions, Maya Sita, Thai Ramayana, Valmiki Ramayana, Sita mata, Ramayana facts, Sanatan, Agni Pariksha sach)",
-  "source": "Wikipedia (Sita)",
-  "source_url": "https://en.wikipedia.org/wiki/Sita",
-  "pin_comment": "Yeh us dost ko bhejo jo Ramayana ke alag versions jaanna chahta hai",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-03T09:45:37+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-0939-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-093926-reel_devotion-2026-12-03.mp4",
-  "headline": "Sanatan Vigyan: Agni Pariksha: kya sirf ek hi version?",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.\nWikipedia ke anusaar kuch versions mein Rama Agni Pariksha maangte hain, kuch mein Maya Sita ko Ravan le jaata hai aur asli Sita Agni mein rehti hain.\nThai Ramayana mein Sita khud aag par chalti hain, aur angaare kamal ban jaate hain.\nWikipedia ke hisaab se, versions mein farq hai\n\nSources: Wikipedia (Sita)\nPhoto: Sahibdin, Public domain, Wikimedia Commons\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Ramayana #SitaMata #Sanatan #SanatanVigyan #IndianCulture\n\n(Sita, Agni Pariksha, Ramayana, Maya Sita, Thai Ramayana, Valmiki, Sanatan, Sita Mata, Ramayana versions)",
-  "source": "Wikipedia (Sita)",
-  "source_url": "https://en.wikipedia.org/wiki/Sita",
-  "pin_comment": "Yeh us dost ko bhejo jo Ramayana ke versions samajhta hai",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article says Maya Sita is abducted by Ravana, not that she goes to him"
-   ],
-   "fixed": [
-    "ravan ke paas → Ravan ke paas",
-    "kuch mein Maya Sita Ravan ke paas jaati hai aur asli Sita Agni mein rehti hain → kuch mein Maya Sita ko Ravan le jaata hai aur asli Sita Agni mein rehti hain"
-   ]
-  },
-  "created_at": "2026-12-03T09:39:26+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-0931-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-093109-reel_devotion-2026-12-03.mp4",
-  "headline": "Sanatan Vigyan: Agni Pariksha: har Ramayana mein hai?",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.\nWikipedia ke anusaar, epic ke kuch versions mein Rama war ke baad Sita se Agni Pariksha (aag ki pariksha) ko kehte hain.\nWikipedia kehta hai ki Agni Pariksha Sanskrit Ramayana mein bataya gaya 'trial by fire' hai.\nSource sirf 'kuch versions' kehta hai, naam nahi\n\nSources: Wikipedia (Sita), Wikipedia (Agni Pareeksha)\nPhoto: Sahibdin, Public domain, Wikimedia Commons\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Ramayana #Sita #SanatanVigyan #Hinduism #IndianCulture\n\n(Sita, Agni Pariksha, Ramayana, Sita Navami, Rama, Valmiki, trial by fire, Sanatan, Janaki)",
-  "source": "Wikipedia (Sita), Wikipedia (Agni Pareeksha)",
-  "source_url": "https://en.wikipedia.org/wiki/Sita",
-  "pin_comment": "Yeh us dost ko bhejo jo Ramayana ke alag versions samajhna chahta hai",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-03T09:31:09+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-0924-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-092408-reel_devotion-2026-12-03.mp4",
-  "headline": "Thursday: Vishnu ji: Vishnu ji ka naam aaj din badal dega",
-  "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
-  "caption": "Aaj Guruvaar hai, Vishnu ji ka din 🙏\nNarayan ka naam umeed jagata hai.\nJab raasta na dikhe, bas Hari par bharosa rakho.\nJai Narayan likho 🙏\n\nFollow @khabarbawaal: roz subah 6 baje aaj ke Bhagwan ka aashirwad 🙏\n\n#vishnuji #narayan #jainarayan #guruvaarspecial #reelsindia",
-  "source": "KhabarBawaal Original",
-  "source_url": "",
-  "pin_comment": "Kisi apne ko bhejo jise aaj umeed chahiye 🙏",
-  "songs": [
-   {
-    "title": "Vishnu Sahasranamam",
-    "artist": "M.S. Subbulakshmi",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Jai Ganesh Jai Ganesh Deva",
-    "artist": "Super Cassettes Industries Private Limited, Anuradha Paudwal",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Sri Vishnu Sahasranamam",
-    "artist": "Rajalakshmee Sanjay",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Vishnu Sahasranamam (Version 1)",
-    "artist": "M.S.Subbulakshmi",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-03T09:24:08+00:00"
- },
- {
-  "id": "reel_sanatan_test-2026-12-03",
-  "image": "posts/20261203-0909-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-090925-reel_devotion-2026-12-03.mp4",
-  "headline": "Sanatan Vigyan: Damascus steel ki jadein Bharat mein?",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Wootz steel dakshin Bharat mein bana ek khaas steel tha, jo poori duniya mein bheja gaya.\nWikipedia ke mutabik wootz steel mid-1st millennium BC mein dakshin Bharat mein bana aur poori duniya mein export hua.\nKodumanal ki khudai mein furnaces aur crucibles mile, jo steel banane ka kendra dikhate hain.\n\nSources: Wikipedia (Wootz steel)\nPhoto: Deccan Herald\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#WootzSteel #SanatanVigyan #IndianHistory #Bharat #Heritage\n\n(wootz steel, Damascus steel, Kodumanal, crucible steel, ancient India, Golconda, Bharat ka itihas, Tamil Nadu)",
-  "source": "Wikipedia (Wootz steel)",
-  "source_url": "https://en.wikipedia.org/wiki/Wootz_steel",
-  "pin_comment": "Apne us dost ko bhejo jo history ka fan hai 👇",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "⚠️ Photo from Deccan Herald (licence not known): check that you may use it before posting."
-   ],
-   "fixed": []
-  },
-  "created_at": "2026-12-03T09:09:26+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-03",
-  "image": "posts/20261203-0836-reel_break_noon-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-083625-reel_break_noon-2026-12-03.mp4",
-  "headline": "Spotify Wrapped 2026: Arijit Singh Is India's Most-Streamed Artist For 8th Year In A Row; 'Bairan' Tops Songs List",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Arijit Singh Spotify Wrapped 2026 India most-streamed artist, Bairan No. 1 song\nArijit Singh lagatar 8th saal Spotify India ke top artist bane.\nBanjaare ka Haryanvi track Bairan bana 2026 ka sabse zyada stream hua gaana.\nTop 10 songs mein 7 gaane film soundtrack ke bahar se hain.\nArijit ke is record ko 10 mein se kitne doge? Number likho 👇 🎶🔥\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ABP Live (link pinned in comments 👇)\n\n#reelsindia #ArijitSingh #SpotifyWrapped #Bairan #BollywoodNews\n\n(Arijit Singh, Spotify Wrapped 2026, Spotify Wrapped India, Bairan Banjaare, Bairan Haryanvi song, most streamed artist India, Arijit Singh Spotify record, Dhurandhar album Spotify)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/spotify-wrapped-2026-arijit-singh-is-india-s-most-streamed-artist-for-8th-year-in-a-row-haryanvi-track-bairan-leads-songs-1878615",
-  "pin_comment": "Apne Arijit Singh fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Tera Hoke Rahoon",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "Arijit ka jaadu, tribute vibe"
-   },
-   {
-    "title": "Khairiyat",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "Arijit hit, nostalgia"
-   },
-   {
-    "title": "Daddy Cool - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar",
-    "lang": "new",
-    "mood": "celebration, hype"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "new",
-    "mood": "melodic, trending naya gaana"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": [
-    "removed doubtful photo slide(s) [2]"
-   ]
-  },
-  "created_at": "2026-12-03T08:36:25+00:00"
  }
 ]

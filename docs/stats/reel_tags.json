@@ -4398,5 +4398,32 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_pm-2026-12-04",
+  "key": "shraddhakapooreethacontroversyvithabaifamilyhighcourtmein",
+  "kind": "reel_news_pm",
+  "secs": 18.4,
+  "at": "2026-12-04T10:34:21+00:00",
+  "type": "news",
+  "bar": 6,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Shraddha’s Eetha controversy: Vithabai’s family moves H"
+  ],
+  "n_stories": 1,
+  "strength": 2,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "cover": "window",
+  "sharp": 46,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

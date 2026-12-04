@@ -521,7 +521,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-03",
+  "reel_news_pm": "2026-12-04",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-04",
@@ -539,7 +539,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-03"
  },
- "inbox_since": "xYJz5DJlcAsq",
+ "inbox_since": "kvj3t2kyxREe",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -932,7 +932,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-and-kareena-kapoor-khan-to-recreate-chammak-challo-style-energy-for-king-song-report/",
   "https://www.indiablooms.com/news/rahul-gandhi-stunned-after-president-meeting-india-bloc-to-approach-cji-over-vote-chori-claims/details",
   "https://www.hindustantimes.com/trending/captain-smit-machchhar-flydubai-crew-honoured-by-uae-president-for-mid-air-heroism-101793151947981.html",
   "https://www.hindustantimes.com/entertainment/bollywood/ranbir-kapoor-and-sai-pallavi-pose-with-fans-yash-arrives-with-wife-radhika-pandit-at-ramayana-world-premiere-in-los-angeles-nitesh-tiwari-101793155886188.html",
@@ -1011,7 +1010,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-29-ranbir-kapoor-yash-film-crosses-rs-1881-cr-worldwide-as-supreme-court-dismisses-certification-plea-india-net-reaches-rs-1054-cr/articleshow/136436968.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ahaan-panday-shares-adorable-pictures-with-nephew-river-calls-himself-an-injured-understudy-after-surgery-fans-react-to-throwback-post/articleshow/136439109.cms",
   "https://news.abplive.com/entertainment/movies/maatrubhumi-x-review-fans-praise-salman-khan-s-entry-scene-others-call-the-film-torture-1878741",
-  "https://news.abplive.com/entertainment/celebrities/clean-toilets-before-hansal-mehta-slams-fwice-s-pakistan-content-stance-flags-poor-conditions-on-sets-1878773"
+  "https://news.abplive.com/entertainment/celebrities/clean-toilets-before-hansal-mehta-slams-fwice-s-pakistan-content-stance-flags-poor-conditions-on-sets-1878773",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shraddha-kapoors-eetha-controversy-vithabai-bhau-mang-narayangaonkars-family-moves-bombay-hc-against-laxman-utekars-directorial/articleshow/136447348.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1228,10 +1228,6 @@
   }
  ],
  "songs_recent": [
-  "Madhosh",
-  "Dilruba Dilnasheen",
-  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
-  "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
   "Shree Hanuman Chalisa",
   "Ram Siya Ram",
   "Ram Siya Ram (From \"Ram Siya Ram\")",
@@ -1267,7 +1263,11 @@
   "Azadi",
   "Alfaaz",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-  "Daddy Cool - KING Version (From \"KING\")"
+  "Daddy Cool - KING Version (From \"KING\")",
+  "Ji Ji Re Ji (From \"Eetha\")",
+  "Vaari Jaavan",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1341,6 +1341,10 @@
   },
   {
    "title": "'Clean Toilets Before...': Hansal Mehta Slams FWICE's Pakistan Content Stance, Flags Poor Conditions On Sets",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Shraddha’s Eetha controversy: Vithabai’s family moves HC against the film",
    "date": "2026-12-04"
   }
  ],
