@@ -697,7 +697,7 @@
    "kind": "kyun",
    "name": "Mandir mein ghanti bajana",
    "tradition": "Mandir mein jaate hi bahut log upar latki ghanti bajate hain; bachche bhi dekhkar bajate hain.",
-   "pubmed": "Tibetan singing bowl meditation mood anxiety tension",
+   "pubmed": "",
    "wiki": [
     "Bell metal",
     "Bell",
@@ -712,7 +712,10 @@
    "photo_url": "https://cdn.pixabay.com/photo/2021/12/30/16/45/bell-6904302_1280.jpg",
    "photo_credit": "pixabay.com",
    "hint": "acoustics of bell metal: copper-tin bronze alloy, how the metal gives the bell's frequency, ringing time and harmonics; and any study of how bell / metal-bowl sound affects people",
-   "care": "Folk and temple custom: tradition meaning from the sources; the SCIENCE line = what the sources say about the bell's metal (alloy), its sound frequency and ringing, and any study on the effect of such sound on people (a metal singing bowl is a different object: say so). No germ-killing, chakra or healing claims."
+   "care": "Folk and temple custom: tradition meaning from the sources; the SCIENCE line = what the sources say about the bell's metal (alloy), its sound frequency and ringing, and any study on the effect of such sound on people (a metal singing bowl is a different object: say so). No germ-killing, chakra or healing claims.",
+   "pmids": [
+    "27694559"
+   ]
   }
  ]
 }

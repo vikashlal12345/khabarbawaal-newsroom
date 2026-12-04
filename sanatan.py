@@ -191,6 +191,30 @@ def pubmed(query: str, n: int = 4) -> list[dict]:
     return out[:n]
 
 
+def pubmed_by_ids(ids: list[str]) -> list[dict]:
+    """Abstracts of exact PubMed papers the topic names (owner-curated, e.g. a study of the same kind of sound)."""
+    import time
+    out = []
+    for attempt in range(3):
+        try:
+            x = requests.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi", headers=UA, timeout=30, params={
+                "db": "pubmed", "id": ",".join(ids), "retmode": "xml"}).text
+            for art in ET.fromstring(x).findall(".//PubmedArticle"):
+                abstract = " ".join("".join(t.itertext()) for t in art.findall(".//Abstract/AbstractText")).strip()
+                if len(abstract) < 250:
+                    continue
+                year = (art.findtext(".//JournalIssue/PubDate/Year") or (art.findtext(".//JournalIssue/PubDate/MedlineDate") or "")[:4])
+                out.append({"label": f"PubMed {art.findtext('.//PMID')}: {''.join(art.find('.//ArticleTitle').itertext())[:140]} "
+                                     f"({art.findtext('.//Journal/Title') or ''}, {year})",
+                            "short": f"PubMed {art.findtext('.//PMID')} ({year})", "type": "study", "types": [p.text for p in art.findall(".//PublicationType")][:4],
+                            "text": abstract[:2300], "url": f"https://pubmed.ncbi.nlm.nih.gov/{art.findtext('.//PMID')}/"})
+            return out
+        except Exception as e:
+            print(f"  ! PubMed ids {ids} failed ({attempt + 1}): {str(e)[:80]}")
+            time.sleep(2.5 * (attempt + 1))
+    return out
+
+
 def wikipedia(title: str, chars: int = 2600) -> dict | None:
     import time
     for attempt in range(3):
@@ -228,6 +252,7 @@ def seed_page(url: str) -> dict | None:
         print(f"  ! page {url[:60]} failed: {str(e)[:80]}")
         return None
     if len(text or "") < 300:
+        print(f"  ! page {url[:70]}: too little text ({len(text or '')} chars): not used")
         return None
     return {"label": f"{host}: {url}", "short": host.replace("www.", ""), "type": "official", "text": text, "url": url}
 
@@ -240,6 +265,8 @@ def gather(topic: dict) -> list[dict]:
         sources.append({"label": "Owner note: what many people believe", "short": "common belief note", "type": "tradition", "text": topic["perception"], "url": ""})
     if topic.get("pubmed"):
         sources += pubmed(topic["pubmed"])
+    if topic.get("pmids"):
+        sources += pubmed_by_ids(topic["pmids"])
     for t in topic.get("wiki", [])[:2]:
         w = wikipedia(t, 14000 if topic["kind"] in ("myth", "kyun") else 3500)
         if w and all(w["label"] != s["label"] for s in sources):
