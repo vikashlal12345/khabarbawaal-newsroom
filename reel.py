@@ -305,17 +305,18 @@ def cover_hook_frame(photo: Image.Image, hook: str, tag: str, credit: str, t: fl
     lines, fnt, lh = fit_lines(printable(hook), RIGHT - LEFT + 60, 560, sizes=range(118, 64, -4), name="Anton-Regular.ttf")
     imgs = line_images(lines, fnt, lh, "#FFFFFF", COVER_PINK, highlight if highlight is not None else auto_highlight(hook),
                        stroke=9)
-    y = RH - 330 - len(imgs) * lh
+    y = SAFE_BOTTOM - 30 - len(imgs) * lh
     for j, img in enumerate(imgs):
         frame.alpha_composite(img, ((RW - img.width) // 2, y + j * lh))
     if tag:
         frame.alpha_composite(pill(printable(tag).upper(), font("Anton-Regular.ttf", 56), RED, "#FFFFFF", pad=(30, 8)), (50, 150))
     if shown_credit(credit):
-        ImageDraw.Draw(frame).text((50, RH - 185), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")   # above the @handle line (12 Nov 2026: a long credit ran into the handle, the proofreader flagged it on 3 of 8 Reels)
-    handle_tag(frame, 1790)
+        ImageDraw.Draw(frame).text((50, SAFE_BOTTOM - 22), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")   # above the @handle line (12 Nov 2026: a long credit ran into the handle, the proofreader flagged it on 3 of 8 Reels)
+    handle_tag(frame, SAFE_BOTTOM + 40)
     return frame
 
 
+SAFE_BOTTOM = 1500   # owner 4 Dec 2026 (Gemini review: Instagram's username / caption / audio bar covered the question): nothing important below y=1500 on news / breaking frames
 COVER_MAX_ENLARGE = 2.2   # a cover photo may be enlarged at most this much to fill the 1080x1920 screen
 
 
@@ -338,7 +339,7 @@ def cover_window_frame(photo: Image.Image, focus: tuple, hook: str, tag: str, cr
     mask = Image.new("L", (w_t, h_t), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, w_t - 1, h_t - 1), radius=0 if w_t == RW else 28, fill=255)
     frame.paste(img.convert("RGB"), (x, y0), mask)
-    lines, fnt, lh = fit_lines(printable(hook), RIGHT - LEFT + 60, max(300, RH - 330 - (y0 + h_t + 50)),
+    lines, fnt, lh = fit_lines(printable(hook), RIGHT - LEFT + 60, max(300, SAFE_BOTTOM - 30 - (y0 + h_t + 50)),
                                sizes=range(118, 64, -4), name="Anton-Regular.ttf")
     imgs = line_images(lines, fnt, lh, "#FFFFFF", COVER_PINK, highlight if highlight is not None else auto_highlight(hook), stroke=9)
     y = y0 + h_t + 50
@@ -347,8 +348,8 @@ def cover_window_frame(photo: Image.Image, focus: tuple, hook: str, tag: str, cr
     if tag:
         frame.alpha_composite(pill(printable(tag).upper(), font("Anton-Regular.ttf", 56), RED, "#FFFFFF", pad=(30, 8)), (50, 150))
     if shown_credit(credit):
-        ImageDraw.Draw(frame).text((50, RH - 185), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")   # above the @handle line (12 Nov 2026: a long credit ran into the handle, the proofreader flagged it on 3 of 8 Reels)
-    handle_tag(frame, 1790)
+        ImageDraw.Draw(frame).text((50, SAFE_BOTTOM - 22), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")   # above the @handle line (12 Nov 2026: a long credit ran into the handle, the proofreader flagged it on 3 of 8 Reels)
+    handle_tag(frame, SAFE_BOTTOM + 40)
     return frame
 
 
@@ -725,7 +726,7 @@ def news_reel(slides: list[tuple[Image.Image, str, str, bool]], end_text: str, h
             for j, img in enumerate(e_imgs):
                 frame.alpha_composite(img, (LEFT, y0 + j * e_lh))
             frame.alpha_composite(follow, ((RW - follow.width) // 2, int(y0 + len(e_imgs) * e_lh + 80)))
-            handle_tag(frame, 1600, fill="#111111", stroke=0)
+            handle_tag(frame, SAFE_BOTTOM, fill="#111111", stroke=0)
         enc.add(frame)
     enc.close()
     return checks + [frame.convert("RGB")] + hook_check   # hook last: slide numbers stay the photo numbers
@@ -2675,8 +2676,8 @@ BREAK_OPTION = {"type": "object", "properties": {
              "no emojis, a fact from the story"},
     "headline": {"type": "string", "description": "Max 6 words in the details frame's red bar, e.g. 'KRITI SANON KA "
                  "BADA ACTION'. No emojis"},
-    "bullets": {"type": "array", "items": {"type": "string"}, "description": "3-4 short lines (max 10 words each), "
-                "the key facts of the story in plain Hinglish, no emojis, each supported by the story text"},
+    "bullets": {"type": "array", "items": {"type": "string"}, "description": "EXACTLY 3 short lines (max 9 words each), "
+                "NEW facts that the hook and headline do not already say (the hook only teases), plain Hinglish, no emojis, each supported by the story text"},
     "question": {"type": "string", "description": "Max 9 words, a one-word comment vote that takes a side, the words to type in CAPITALS "
                  "('Sahi? HAAN ya NA likho', 'SRK ya SALMAN? Comment karo')"},
     "highlight": {"type": "array", "items": {"type": "string"}, "description": "1-3 words copied exactly from the "
@@ -2702,6 +2703,7 @@ BREAK_WRITE = {"type": "object", "properties": {k: v for k, v in BREAK_OPTION["p
                "required": [k for k in BREAK_OPTION["required"] if k not in ("pick", "photo_query", "wiki_title", "songs")],
                "additionalProperties": False}
 BREAK_EXTRA = """
+CURIOSITY GAP (owner 4 Dec 2026): the HOOK only teases (star + the surprise or a question, never the verdict); the headline and each of the 3 bullets add NEW information and never repeat the hook or one another; the question asks for a one-word side. Keep every line short: the frame must be readable in about 7 seconds.
 This is a BREAKING CARD REEL (owner, 19 Oct 2026: his own posts of this kind got 14,400 and 6,400 views): frame 1 = one \\
 big striking photo of the star with a huge hook, frame 2 = the news details. Pick the story that is BREAKING right now \\
 (today, the last hours) about the BIGGEST names (A-list actors, top cricketers, the PM, viral personalities): police \\
@@ -2737,16 +2739,26 @@ def breaking_reel(first: Image.Image, second: Image.Image, credit: str, tag: str
         head_f = font("Anton-Regular.ttf", head_size)
     head_img = pill(printable(headline).upper(), head_f, RED, "#FFFFFF", pad=(26, 10))
     blocks = []
-    for b in bullets[:4]:
+    bullets = list(bullets[:3])   # owner 4 Dec 2026: 3 short bullets at most (4 + a long question was 45+ words in 6-9 s)
+    blocks = []
+    for b in bullets:
         ls, bf, blh = fit_lines(printable(b), RIGHT - LEFT - 70, 150, sizes=range(46, 34, -2))
         blocks.append((line_images(ls, bf, blh, "#FFFFFF", YELLOW, set(), stroke=0), blh))
     q_lines, q_fnt, q_lh = fit_lines(printable(question), RIGHT - LEFT, 160, sizes=range(54, 38, -2))
     q_imgs = line_images(q_lines, q_fnt, q_lh, "#7CFF9B", "#7CFF9B", set(), stroke=0)
-    win_w, win_h = 1000, 520
+    win_w = 1000
+
+    def _room() -> int:   # height left for the photo window so that the question ends above the Instagram bottom bar
+        return (SAFE_BOTTOM - 250 - 40 - head_img.height - 40 - sum(len(im) * lh + 22 for im, lh in blocks) - 14
+                - len(q_imgs) * q_lh)
+    while _room() < 300 and len(blocks) > 2:   # too much text: drop the last bullet
+        blocks.pop()
+        bullets.pop()
+    win_h = max(260, min(520, _room()))
     mask = Image.new("L", (win_w, win_h), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, win_w - 1, win_h - 1), radius=26, fill=255)
-    words = len(" ".join(bullets[:4] + [question]).split())
-    d1, d2 = 3.0, min(12.0, max(7.0, read_secs(" ".join(bullets[:4] + [question]), 3.0)))   # owner 10 Nov 2026: 3 s + 0.25 s a word, 7-12 s (was 2.5 s, 6-9 s)
+    words = len(" ".join(bullets + [question]).split())
+    d1, d2 = 3.0, min(12.0, max(7.0, read_secs(" ".join(bullets + [question]), 3.0)))   # owner 10 Nov 2026: 3 s + 0.25 s a word, 7-12 s (was 2.5 s, 6-9 s)
     enc, frame, c1, c2 = Encoder(out_mp4), None, None, None
 
     def cover_of(img: Image.Image, w: int, h: int, z: float, cy: float = 0.28) -> Image.Image:
@@ -2790,8 +2802,8 @@ def breaking_reel(first: Image.Image, second: Image.Image, credit: str, tag: str
         for n, img in enumerate(q_imgs):
             frame.alpha_composite(img, (LEFT, y + n * q_lh))
         if shown_credit(credit):
-            d.text((50, 1700), printable(credit)[:60], font=cred, fill="#888888")
-        handle_tag(frame, 1790)
+            d.text((50, SAFE_BOTTOM + 20), printable(credit)[:60], font=cred, fill="#888888")
+        handle_tag(frame, SAFE_BOTTOM + 70)
         if i == int(d2 * FPS) - 2:
             c2 = frame.convert("RGB")
         enc.add(frame)
@@ -2910,7 +2922,7 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
     roman_only(opt, ["caption", "pin_comment", "hook", "headline", "question"])
     bl = {"bullets_text": "\n".join(opt["bullets"])}
     roman_only(bl, ["bullets_text"])
-    opt["bullets"] = [x for x in bl["bullets_text"].split("\n") if x.strip()][:4]
+    opt["bullets"] = [x for x in bl["bullets_text"].split("\n") if x.strip()][:3]
     songs_picked = checked_songs(opt.pop("songs", []), songs)
     out = os.path.join(tmp, "reel.mp4")
 
@@ -3787,7 +3799,7 @@ The Reel opens on a HOOK, then shows {n} photo screens, each with ONE line, then
 like a friend telling it, in this order (owner 4 Dec 2026): line 1 ANSWERS the hook with WHO and WHAT in plain words: it must name the star / film / person and the conflict, \
 and must NEVER open with a legal, technical or procedural detail (court order, ministry, notice period); line 2 says WHY it happened (the background, the cause, \
 the twist or the reaction){third}. Rules: line 1 must not repeat the hook word for word; every line is a complete fact taken from the article, max 12 words, \
-plain spoken Hinglish; it is NOT a description of the photo ('dono hanste dikhe', 'photo mein...'), does not repeat the hook or another line, and does not \
+plain spoken Hinglish; it is NOT a description of the photo ('dono hanste dikhe', 'photo mein...'), does not repeat the hook or another line (each line must tell the viewer something NEW that the hook and the earlier lines did not, so there is a reason to keep watching; the hook only teases), and does not \
 start a new unrelated topic; the lines must make sense read one after another. Only facts the article states; no invented words or reactions; an allegation or \
 report is 'kathit' / 'reportedly'. The photo notes only tell you what the photos roughly show: use them only to keep a line compatible with its photo, \
 never as the story."""
