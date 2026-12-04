@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_am-2026-12-04",
+  "image": "posts/20261204-0435-reel_break_am-2026-12-04.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261204-043523-reel_break_am-2026-12-04.mp4",
+  "headline": "Ahaan Panday shares adorable pictures with nephew River",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Ahaan Panday nephew River throwback photos shoulder surgery\nAhaan ne River ke saath throwback photos share kiye.\nCaption mein khud ko injured understudy bataya.\nSaiyaara ke baad major shoulder surgery hui thi.\nApne Ahaan Panday fan dost ko bhejo jo ye jodi dekhna chahe 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #ahaanpanday #saiyaara #bollywood #bollywoodnews\n\n(Ahaan Panday, Ahaan Panday nephew River, Ahaan Panday shoulder surgery, Ahaan Panday Saiyaara, Ahaan Panday throwback photos, Bay Perva, Bollywood news)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ahaan-panday-shares-adorable-pictures-with-nephew-river-calls-himself-an-injured-understudy-after-surgery-fans-react-to-throwback-post/articleshow/136439109.cms",
+  "pin_comment": "Apne Ahaan Panday fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "warm family bond"
+   },
+   {
+    "title": "Teri Meri Kahaani",
+    "artist": "Arijit Singh, Palak Muchhal",
+    "lang": "hindi",
+    "mood": "sweet throwback memories"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "love for family"
+   },
+   {
+    "title": "Karam Farma De (From \"Meethe Mein Kya Hai\")",
+    "artist": "Amit Trivedi, Kumaar",
+    "lang": "new",
+    "mood": "light, cheerful vibe"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-04T04:35:23+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-04",
   "image": "posts/20261204-0234-reel_news_early-2026-12-04.jpg",
   "kind": "reel",
@@ -842,101 +887,5 @@
   },
   "request": "Check for Govinda new song news and controversy",
   "created_at": "2026-12-03T06:18:09+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-03",
-  "image": "posts/20261203-0434-reel_break_am-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-043407-reel_break_am-2026-12-03.mp4",
-  "headline": "Bhuvan Bam Apologises After Parul University Performance, Calls Gesture An ‘Impromptu Mime Act’",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Bhuvan Bam maafi Parul University Lavari Show FIR NCW\n\nBhuvan ne kaha ki aisa dobara nahi hoga, aur dil se maafi maangi.\nVadodara Rural Police ne BNS ki dhara 296 mein FIR darj ki hai.\nNCW ne 7 din mein action taken report maangi hai.\n\nKya Bhuvan ki maafi kaafi hai? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ABP Live (link pinned in comments 👇)\n\n#bhuvanbam #reelsindia #bollywoodnews #ncw #viralnews\n\n(Bhuvan Bam, Bhuvan Bam maafi, Bhuvan Bam apology, Parul University, Lavari Show, Titu Mama, NCW Bhuvan Bam, Bhuvan Bam FIR, Sanjeeda Shaikh)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/bhuvan-bam-apologises-after-controversial-parul-university-performance-calls-gesture-an-impromptu-mime-act-1878548",
-  "pin_comment": "Apne Bhuvan Bam fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Teri Meri Kahaani",
-    "artist": "Arijit Singh, Palak Muchhal",
-    "lang": "hindi",
-    "mood": "serious tone, apology moment"
-   },
-   {
-    "title": "Jaan ‘Nisaar (Arijit)",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "soft, regretful vibe"
-   },
-   {
-    "title": "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
-    "artist": "Vishal Shelke, Ghulam Mohd. Khavar",
-    "lang": "new",
-    "mood": "dard bhara, maafi ka mood"
-   },
-   {
-    "title": "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
-    "artist": "Pritam, Amitabh Bhattacharya",
-    "lang": "new",
-    "mood": "emotional, calm serious tone"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: His words were in English ('will not happen again'); Hinglish text is a paraphrase, not a direct quote",
-    "Fact corrected to match the article: Paraphrase of an English statement should not be in quote marks"
-   ],
-   "fixed": [
-    "Bhuvan ne kaha: \"aisa dobara nahi hoga\" → Bhuvan ne kaha ki aisa dobara nahi hoga",
-    "Bole: 'aisa dobara nahi hoga' → Bole: aisa dobara nahi hoga"
-   ]
-  },
-  "created_at": "2026-12-03T04:34:07+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-03",
-  "image": "posts/20261203-0234-reel_news_early-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-023430-reel_news_early-2026-12-03.mp4",
-  "headline": "Koffee With Karan 9 Episode 8 Best Moments: Sharvari’s Breakup Revelation, Vedang’s Relationship Status, Lakshya’s Struggles And More",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Koffee With Karan 9 Episode 8 Sharvari breakup revelation 💔\nSharvari ne couch par apne breakup ke baare mein dil khola.\nVedang Raina ne relationship status bataya, Lakshya ne apne struggles share kiye.\nIs episode par ek emoji likho: dil, gussa ya hasi? 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: cine-tales (link pinned in comments 👇)\n\n#koffeewithkaran #sharvari #bollywood #karanjohar #reelsindia\n\n(Koffee With Karan 9, Sharvari breakup, Sharvari Koffee With Karan, Vedang Raina relationship status, Lakshya struggles, KWK Season 9 Episode 8, Karan Johar, Koffee With Karan best moments)",
-  "source": "cine-tales",
-  "source_url": "https://www.cine-tales.com/koffee-with-karan-9-episode-8-best-moments/",
-  "pin_comment": "Ye Sharvari ke fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Zihaal e Miskin",
-    "artist": "Javed-Mohsin, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "breakup dard, dil toot gaya"
-   },
-   {
-    "title": "Tu hai kahan",
-    "artist": "AUR",
-    "lang": "hindi",
-    "mood": "yaad aane wala sad vibe"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "Sharvari ki film, pyaar ka mood"
-   },
-   {
-    "title": "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
-    "artist": "Tanishk Bagchi, Saaveri Verma",
-    "lang": "new",
-    "mood": "relationship status wali baat"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-03T02:34:30+00:00"
  }
 ]

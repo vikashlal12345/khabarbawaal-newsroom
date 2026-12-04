@@ -4305,5 +4305,38 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-04",
+  "key": "ahaanpandaynephewriverthrowbackphotosshouldersurgery",
+  "kind": "reel_break_am",
+  "secs": 17.0,
+  "at": "2026-12-04T04:35:23+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Sharvari's ‘Koffee With Karan’ debut outfit is where to",
+   "(4 h ago) Maatrubhumi & Eetha Movie Review and Release Live Updat",
+   "(1 h ago) Shah Rukh Khan - Gauri Khan arrive in Lucknow for Rinku",
+   "(under 1 h ago) Lil Wayne's Viral Restaurant Collapse Video Is AI-Gener",
+   "(under 1 h ago) Amitabh Bachchan's Mumbai Bungalow Receives Fresh Bomb ",
+   "(under 1 h ago) Ahaan Panday shares adorable pictures with nephew River",
+   "(2 h ago) Apoorva Lakhia says Salman Khan’s Bigg Boss 19 stint le",
+   "(4 h ago) Viraj Ghelani says he turns to Vicky Kaushal when feeli",
+   "(under 1 h ago) EXCLUSIVE: Salman Khan's Maatrubhumi was issued a show-",
+   "(under 1 h ago) China’s objection, Army’s reservations, Rs. 120 cr + at"
+  ],
+  "n_stories": 14,
+  "strength": 7,
+  "pick_no": 6,
+  "age_h": 0.9,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 42,
+  "topic": "couple_family",
+  "kw": 7,
+  "relate": "share_friend",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]

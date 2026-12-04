@@ -380,7 +380,8 @@
   "67d135f06b79",
   "4170eea436b1",
   "7f327b8bd6c7",
-  "b6bacc0d071b"
+  "b6bacc0d071b",
+  "5f00438a9661"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -529,14 +530,14 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-04",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-03",
+  "reel_break_am": "2026-12-04",
   "reel_break_noon": "2026-12-03",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-03"
  },
- "inbox_since": "nzZdVy9qpaEe",
+ "inbox_since": "n8UY4y4DtaO6",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -929,7 +930,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/king-is-here-shah-rukh-khan-unveils-look-from-film-to-release-on-december-24-suhana-khan-deepika-padukone-abhishek-bachchan-rani-mukerji-101793075848559.html",
   "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-s-king-poster-sparks-online-debate-netizens-draw-parallels-with-dhurandhar-2-101793093090266.html",
   "https://www.hindustantimes.com/entertainment/bollywood/janhvi-kapoor-says-shikhar-pahariya-took-break-from-studies-in-london-and-moved-to-juhu-to-be-near-her-after-sridevi-s-death-101793099343035.html",
   "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-and-kareena-kapoor-khan-to-recreate-chammak-challo-style-energy-for-king-song-report/",
@@ -1008,7 +1008,8 @@
   "https://news.abplive.com/entertainment/spotify-wrapped-2026-arijit-singh-is-india-s-most-streamed-artist-for-8th-year-in-a-row-haryanvi-track-bairan-leads-songs-1878615",
   "https://www.bollywoodhungama.com/news/bollywood/bhansali-productions-and-murad-khetanis-cine1-studios-collaborate-first-time-on-tiger-shroff-starrer-hitman-releasing-february-26-2027/",
   "https://www.newsx.com/entertainment/watch-video-i-could-bond-better-with-them-lakshya-opens-up-about-attraction-to-older-women-after-karan-johars-revolving-door-remark-296819/",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-29-ranbir-kapoor-yash-film-crosses-rs-1881-cr-worldwide-as-supreme-court-dismisses-certification-plea-india-net-reaches-rs-1054-cr/articleshow/136436968.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-29-ranbir-kapoor-yash-film-crosses-rs-1881-cr-worldwide-as-supreme-court-dismisses-certification-plea-india-net-reaches-rs-1054-cr/articleshow/136436968.cms",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ahaan-panday-shares-adorable-pictures-with-nephew-river-calls-himself-an-injured-understudy-after-surgery-fans-react-to-throwback-post/articleshow/136439109.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1233,10 +1234,6 @@
   "Ram Siya Ram (From \"Ram Siya Ram\")",
   "Ram Siya Ram",
   "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-  "Shree Hanuman Chalisa",
-  "Ram Siya Ram (From \"Ram Siya Ram\")",
-  "Ram Siya Ram",
-  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
   "Madhosh",
   "Dilruba Dilnasheen",
   "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
@@ -1264,7 +1261,11 @@
   "Ram Ki Sita (From \"Ramayana\")",
   "Main Ram (From \"Ramayana\")",
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-  "Ez-Ez"
+  "Ez-Ez",
+  "Jo Tum Mere Ho",
+  "Teri Meri Kahaani",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Karam Farma De (From \"Meethe Mein Kya Hai\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1326,6 +1327,10 @@
   },
   {
    "title": "'Ramayana' day 29: Ranbir, Yash film crosses Rs 1,881 cr worldwide",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Ahaan Panday shares adorable pictures with nephew River",
    "date": "2026-12-04"
   }
  ],
