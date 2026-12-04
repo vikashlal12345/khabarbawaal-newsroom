@@ -697,13 +697,15 @@
    "kind": "kyun",
    "name": "Mandir mein ghanti bajana",
    "tradition": "Mandir mein jaate hi bahut log upar latki ghanti bajate hain; bachche bhi dekhkar bajate hain.",
-   "pubmed": "singing bowl sound meditation mood tension",
+   "pubmed": "Tibetan singing bowl meditation mood anxiety tension",
    "wiki": [
     "Bell metal",
     "Bell",
     "Singing bowl"
    ],
-   "seeds": [],
+   "seeds": [
+    "https://koreascience.or.kr/article/JAKO200123158719593.page?lang=en"
+   ],
    "photo": [
     "temple bell India brass"
    ],

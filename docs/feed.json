@@ -1,58 +1,5 @@
 [
  {
-  "id": "reel_devotion-2026-12-04",
-  "image": "posts/20261204-0115-reel_devotion-2026-12-04.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261204-011519-reel_devotion-2026-12-04.mp4",
-  "headline": "Sanatan Vigyan: Mandir ki ghanti: kaunsi dhaatu se banti hai?",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Mandir jaate hi log upar latki ghanti bajate hain; bachche bhi dekhkar bajate hain.\nItihaas mein ghantiyon ko dharmik rasmon se jodkar dekha gaya hai.\nGhanti aam taur par bell metal se banti hai: lagbhag 78% tamba, 22% tin; tin se awaaz zyada gunjti hai.\nChakra aur brain wale daave abhi pakke taur par sabit nahi hain\n\nSources: Wikipedia (Bell metal), Hindutone\nPhoto: pixabay.com\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Sanatan #SanatanVigyan #Mandir #Ghanti #Bharat\n\n(mandir ghanti, temple bell, ghanta, bell metal, kansa, ghanti kyun bajate hain, puja, aarti, Sanatan Vigyan)",
-  "source": "Wikipedia (Bell metal), Hindutone",
-  "source_url": "https://en.wikipedia.org/wiki/Bell_metal",
-  "pin_comment": "Apne parivar ko bhejo jo mandir mein sabse pehle ghanti bajata hai",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "⚠️ Photo from pixabay.com (licence not known): check that you may use it before posting.",
-    "Fact corrected to match the article: Claim about devta being informed / mind getting ready is not supported by the sources; replaced with what the Bell article says.",
-    "Fact corrected to match the article: Original flat claim is not backed by sources; sources only say reasons are not fully understood."
-   ],
-   "fixed": [
-    "Kuch parampara ke anusaar ghanti bajane se devta ko apne aane ki khabar milti hai aur man prarthana ke liye taiyaar hota hai. → Itihaas mein ghantiyon ko dharmik rasmon se jodkar dekha gaya hai.",
-    "Ghanti aam taur par bell metal se bante hain → Ghanti aam taur par bell metal se banti hai",
-    "Chakra aur brain wale daave scientific findings nahi hain → Chakra aur brain wale daave abhi pakke taur par sabit nahi hain"
-   ]
-  },
-  "created_at": "2026-12-04T01:15:19+00:00"
- },
- {
   "id": "reel_break_night-2026-12-03",
   "image": "posts/20261203-1336-reel_break_night-2026-12-03.jpg",
   "kind": "reel",

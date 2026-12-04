@@ -30,7 +30,7 @@ import reel as R
 ON = os.environ.get("SANATAN_REEL", "1") != "0"
 UA = {"User-Agent": "KhabarBawaalStudio/1.0 (github.com/vikashlal12345)"}
 TOPICS_FILE = Path(__file__).parent / "assets" / "sanatan_topics.json"
-ALLOWED_DOMAINS = ("nih.gov", "ncbi.nlm.nih.gov", "europepmc.org", "ebi.ac.uk", "wikipedia.org", "wikimedia.org", "nobelprize.org", "who.int",
+ALLOWED_DOMAINS = ("koreascience.or.kr", "nih.gov", "ncbi.nlm.nih.gov", "europepmc.org", "ebi.ac.uk", "wikipedia.org", "wikimedia.org", "nobelprize.org", "who.int",
                    "un.org", "unesco.org", "isro.gov.in", "pib.gov.in", "csir.res.in", "ayush.gov.in", "icmr.gov.in", "cdc.gov", "medlineplus.gov")
 FORBIDDEN = re.compile(r"(?i)\b(prove[sd]?|proof|cures?|cured|guarantee[sd]?|100\s*%|miracle|scientists? (say|confirm)|doctors? (hate|don't)|"
                        r"treats?|heals?|rog (door|khatam)|ilaaj|pakka fayda)\b")
@@ -248,6 +248,12 @@ def gather(topic: dict) -> list[dict]:
         s = seed_page(u)
         if s:
             sources.append(s)
+    seen_t, uniq = set(), []
+    for sc in sources:   # the same abstract twice (a PubMed paper found by two searches) is one source
+        k = sc["text"][:120]
+        if k not in seen_t:
+            seen_t.add(k); uniq.append(sc)
+    sources = uniq
     if os.environ.get("SANATAN_WEB", "1") != "0":
         try:
             sources += web_sources(topic)
