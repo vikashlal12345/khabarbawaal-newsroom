@@ -1,5 +1,55 @@
 [
  {
+  "id": "reel_devotion-2026-12-04",
+  "image": "posts/20261204-0126-reel_devotion-2026-12-04.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261204-012655-reel_devotion-2026-12-04.mp4",
+  "headline": "Sanatan Vigyan: Ghanti bajate ho, par kyun?",
+  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
+  "caption": "Mandir jaate hi log upar latki ghanti bajate hain; bachche bhi dekhkar bajate hain.\nMandir ki ghantiyan aam taur par bell metal se banti hain, jo bronze ki ek kism hai.\nBell metal: lagbhag 78% tamba, 22% tin; zyada tin se gunj badhti hai.\nChakra jaise daave scientific findings nahi hain\n\nSources: Wikipedia (Bell metal), HinduTone\nPhoto: pixabay.com\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Sanatan #SanatanVigyan #Mandir #Ghanti #HinduTradition\n\n(mandir ghanti, temple bell, ghanta, bell metal, kansa, puja, Sanatan Dharma, mandir ki ghanti kyun bajate hain)",
+  "source": "Wikipedia (Bell metal), HinduTone",
+  "source_url": "https://en.wikipedia.org/wiki/Bell_metal",
+  "pin_comment": "Apne us dost ko bhejo jo mandir mein sabse zor se ghanti bajata hai",
+  "songs": [
+   {
+    "title": "Shree Hanuman Chalisa",
+    "artist": "Hariharan, Lalit Sen",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
+    "artist": "Ritesh Mishra",
+    "lang": "hindi",
+    "mood": "devotional"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "⚠️ Photo from pixabay.com (licence not known): check that you may use it before posting.",
+    "Fact corrected to match the article: Claim about the bell informing the deity and aiding focus is not in the sources; replaced with the supported fact that bells are usually cast from bell metal (a type of bronze)."
+   ],
+   "fixed": [
+    "Parampara ke anusaar ghanti devta ko apne aane ki khabar deti hai, aur kai bhakt kehte hain isse dhyan ek jagah aata hai. → Mandir ki ghantiyan aam taur par bell metal se banti hain, jo bronze ki ek kism hai."
+   ]
+  },
+  "created_at": "2026-12-04T01:26:55+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-03",
   "image": "posts/20261203-1336-reel_break_night-2026-12-03.jpg",
   "kind": "reel",
