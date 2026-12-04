@@ -1,58 +1,5 @@
 [
  {
-  "id": "reel_devotion-2026-12-04",
-  "image": "posts/20261204-0133-reel_devotion-2026-12-04.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261204-013330-reel_devotion-2026-12-04.mp4",
-  "headline": "Sanatan Vigyan: Mandir ki ghanti ka metal kaunsa hota hai?",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Mandir mein jaate hi log upar latki ghanti bajate hain; bachche bhi dekhkar bajate hain.\nMandir mein ghanti bajana ek parampara hai.\nGhanti aam taur par bell metal se banti hain: lagbhag 78% copper, 22% tin, jisse awaaz der tak goonjti hai.\nGhanti par seedhi study nahi mili; ghanti ka asar sabit nahi\n\nSources: Wikipedia (Bell metal), Navbharat Live\nPhoto: pixabay.com\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#SanatanVigyan #MandirGhanti #HinduTradition #IndianCulture #Sanatan\n\n(mandir ghanti, temple bell, ghanta, bell metal, kansa, ghanti kyun bajate hain, Hindu temple, Sanatan parampara)",
-  "source": "Wikipedia (Bell metal), Navbharat Live",
-  "source_url": "https://en.wikipedia.org/wiki/Bell_metal",
-  "pin_comment": "Apne us dost ko bhejo jo mandir mein sabse zor se ghanti bajata hai",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "⚠️ Photo from pixabay.com (licence not known): check that you may use it before posting.",
-    "Fact corrected to match the article: The article gives no source for the claimed meaning of ringing the bell (presence before God, diverting the mind). Reworded to what the tradition note supports.",
-    "Fact corrected to match the article: The article only calls it a tradition; it gives no support for 'puraani' (old)."
-   ],
-   "fixed": [
-    "Parampara ke anusaar ghanti bajana bhagwan ke saamne apni hazri lagana hai, aur mann ko bahari vicharon se hata kar pooja par lagana. → Mandir mein ghanti bajana ek puraani parampara hai.",
-    "Ghanti aam taur par bell metal se bante hain → Ghanti aam taur par bell metal se banti hain",
-    "Mandir mein ghanti bajana ek puraani parampara hai. → Mandir mein ghanti bajana ek parampara hai."
-   ]
-  },
-  "created_at": "2026-12-04T01:33:30+00:00"
- },
- {
   "id": "reel_break_night-2026-12-03",
   "image": "posts/20261203-1336-reel_break_night-2026-12-03.jpg",
   "kind": "reel",

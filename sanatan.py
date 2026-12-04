@@ -398,7 +398,7 @@ def write_post(topic: dict, sources: list[dict]) -> dict:
     import fun
     model = R.CONFIG.get("membership_model", "sonnet")
     user = (f"Topic: {topic['name']} (kind: {topic['kind']}).\nCare notes for this topic: {topic.get('care', '')}\n\nSOURCES:\n{sources_text(sources)}\n\n"
-            "Write the Reel text now.")
+            "Write the Reel text now." + (f"\n\nOWNER REQUIREMENT FOR THIS TOPIC: {topic['must']}" if topic.get("must") else ""))
     post = fun.claude_json(SYSTEM, user, WRITE, model, purpose="sanatan write")
     if not post.get("usable"):
         raise RuntimeError(f"no source directly covers {topic['name']}")
