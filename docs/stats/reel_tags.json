@@ -4338,5 +4338,37 @@
   "relate": "share_friend",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_news_am-2026-12-04",
+  "key": "maatrubhumixreviewsalmankhanentryscene",
+  "kind": "reel_news_am",
+  "secs": 18.7,
+  "at": "2026-12-04T06:34:20+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Salman Khan’s Bigg Boss schedule affected Maatrubhumi s",
+   "(under 1 h ago) Eetha Movie Review: Shraddha Kapoor Delivers Her Career",
+   "(under 1 h ago) Amitabh Bachchan's home Jalsa receives new threat email",
+   "(2 h ago) 'Maatrubhumi' X Review: Fans Praise Salman Khan’s Entry",
+   "(2 h ago) Maatrubhumi and Eetha review, release live updates: Sal",
+   "(under 1 h ago) 'Eetha' Review: Shraddha Kapoor's Emotionally Arresting",
+   "(1 h ago) Amitabh Bachchan's Jalsa under threat again, new email "
+  ],
+  "n_stories": 7,
+  "strength": 6,
+  "pick_no": 4,
+  "age_h": 1.5,
+  "topic": "promo",
+  "kw": 7,
+  "relate": "predict",
+  "cover": "window",
+  "sharp": 46,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_news_am-2026-12-04",
+  "image": "posts/20261204-0634-reel_news_am-2026-12-04.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261204-063420-reel_news_am-2026-12-04.mp4",
+  "headline": "'Maatrubhumi' X Review: Fans Praise Salman Khan’s Entry Scene, Others Call The Film ‘Torture’",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Maatrubhumi X review Salman Khan entry scene 🎬\nSalman Khan ki Maatrubhumi: May War Rest in Peace release ho gayi.\nX par fans ne Salman ki entry scene ki tareef ki, kuch logon ne film ko 'torture' kaha.\nFilm Shraddha Kapoor ki Eetha ke saath box office par clash kar rahi hai.\nMaatrubhumi hit ya flop? Pehle bol do 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#salmankhan #maatrubhumi #eetha #bollywood #reelsindia\n\n(Maatrubhumi review, Salman Khan, Maatrubhumi X review, Salman Khan entry scene, Maatrubhumi vs Eetha, Maatrubhumi box office, Shraddha Kapoor Eetha)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/movies/maatrubhumi-x-review-fans-praise-salman-khan-s-entry-scene-others-call-the-film-torture-1878741",
+  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+    "artist": "Shashwat Sachdev, Shahzad Ali",
+    "lang": "hindi",
+    "mood": "mass hero entry vibe"
+   },
+   {
+    "title": "Pal Pal",
+    "artist": "Afusic, AliSoomroMusic",
+    "lang": "hindi",
+    "mood": "trending reaction backdrop"
+   },
+   {
+    "title": "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")",
+    "artist": "Sajid Khan",
+    "lang": "new",
+    "mood": "song from the film"
+   },
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Ed Sheeran",
+    "lang": "new",
+    "mood": "big-star new release"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Slide 1: The poster photo is cropped on the left. The film title reads 'AATRUBHUMI' and the tagline reads 'IAY WAR REST IN PEACE', so the first letters are cut off. This is slide 1, so it can't be dropped. Recrop or move the image so the full title shows."
+   ],
+   "fixed": []
+  },
+  "created_at": "2026-12-04T06:34:20+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-04",
   "image": "posts/20261204-0435-reel_break_am-2026-12-04.jpg",
   "kind": "reel",
@@ -841,51 +888,5 @@
    ]
   },
   "created_at": "2026-12-03T06:36:28+00:00"
- },
- {
-  "id": "cb0601a09a5c",
-  "image": "posts/20261203-0618-cb0601a09a5c.jpg",
-  "kind": "custom",
-  "media": "reel",
-  "video": "posts/20261203-061809-cb0601a09a5c.mp4",
-  "headline": "Sunita Ahuja breaks silence on Govinda-Komal Rani controversy, reshares Divya Khosla Kumar's 'polygamous society' post: 'I am seeing he is happy; God bless him'- Moneycontrol.com",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Sunita Ahuja on Govinda Komal Rani controversy 🔥\nSunita ne kaha: \"I see that he is happy; God bless him.\" Unhone ye bhi kaha ki wo is sab par focus nahi karna chahtin.\nSunita ne Divya Khosla Kumar ki 'polygamous society' wali post bhi reshare ki. Divya ne Govinda ko \"very senior and respected actor\" kaha.\nSunita Ahuja ka ye jawab sahi laga? HAAN ya NA likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki khabar + memes 🔥\nSource: Moneycontrol (link pinned in comments 👇)\n\n#Govinda #SunitaAhuja #BollywoodNews #Bollywood #reelsindia\n\n(Sunita Ahuja, Govinda, Komal Rani, Divya Khosla Kumar, Govinda controversy, Govinda Sunita Ahuja news, Govinda Komal Rani, Sunita Ahuja reaction)",
-  "source": "Moneycontrol",
-  "source_url": "https://www.moneycontrol.com/entertainment/bollywood/sunita-ahuja-breaks-silence-on-govinda-komal-rani-controversy-reshares-divya-khosla-kumar-s-polygamous-society-post-i-am-seeing-he-is-happy-god-bless-him-article-14040555.html",
-  "pin_comment": "Ye Govinda ke har fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Barsaat",
-    "artist": "Banjaare, Roni",
-    "lang": "hindi",
-    "mood": "dard bhari, sad relationship vibe"
-   },
-   {
-    "title": "Khat",
-    "artist": "Navjot Ahuja",
-    "lang": "hindi",
-    "mood": "emotional, rishte ka dard"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "pyaar aur dua ka mood"
-   },
-   {
-    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "dard-e-dil = Sunita ka dukh"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "request": "Check for Govinda new song news and controversy",
-  "created_at": "2026-12-03T06:18:09+00:00"
  }
 ]

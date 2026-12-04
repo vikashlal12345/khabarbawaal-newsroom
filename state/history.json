@@ -381,7 +381,8 @@
   "4170eea436b1",
   "7f327b8bd6c7",
   "b6bacc0d071b",
-  "5f00438a9661"
+  "5f00438a9661",
+  "26e6ad67e93e"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -522,7 +523,7 @@
   "reel_news_pm": "2026-12-03",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-03",
+  "reel_news_am": "2026-12-04",
   "reel_news_noon": "2026-11-01",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -537,7 +538,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-03"
  },
- "inbox_since": "n8UY4y4DtaO6",
+ "inbox_since": "XYXzuehZk0uO",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -930,7 +931,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-s-king-poster-sparks-online-debate-netizens-draw-parallels-with-dhurandhar-2-101793093090266.html",
   "https://www.hindustantimes.com/entertainment/bollywood/janhvi-kapoor-says-shikhar-pahariya-took-break-from-studies-in-london-and-moved-to-juhu-to-be-near-her-after-sridevi-s-death-101793099343035.html",
   "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-and-kareena-kapoor-khan-to-recreate-chammak-challo-style-energy-for-king-song-report/",
   "https://www.indiablooms.com/news/rahul-gandhi-stunned-after-president-meeting-india-bloc-to-approach-cji-over-vote-chori-claims/details",
@@ -1009,7 +1009,8 @@
   "https://www.bollywoodhungama.com/news/bollywood/bhansali-productions-and-murad-khetanis-cine1-studios-collaborate-first-time-on-tiger-shroff-starrer-hitman-releasing-february-26-2027/",
   "https://www.newsx.com/entertainment/watch-video-i-could-bond-better-with-them-lakshya-opens-up-about-attraction-to-older-women-after-karan-johars-revolving-door-remark-296819/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-29-ranbir-kapoor-yash-film-crosses-rs-1881-cr-worldwide-as-supreme-court-dismisses-certification-plea-india-net-reaches-rs-1054-cr/articleshow/136436968.cms",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ahaan-panday-shares-adorable-pictures-with-nephew-river-calls-himself-an-injured-understudy-after-surgery-fans-react-to-throwback-post/articleshow/136439109.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ahaan-panday-shares-adorable-pictures-with-nephew-river-calls-himself-an-injured-understudy-after-surgery-fans-react-to-throwback-post/articleshow/136439109.cms",
+  "https://news.abplive.com/entertainment/movies/maatrubhumi-x-review-fans-praise-salman-khan-s-entry-scene-others-call-the-film-torture-1878741"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1230,10 +1231,6 @@
   "Ram Siya Ram (From \"Ram Siya Ram\")",
   "Ram Siya Ram",
   "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-  "Shree Hanuman Chalisa",
-  "Ram Siya Ram (From \"Ram Siya Ram\")",
-  "Ram Siya Ram",
-  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
   "Madhosh",
   "Dilruba Dilnasheen",
   "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
@@ -1265,7 +1262,11 @@
   "Jo Tum Mere Ho",
   "Teri Meri Kahaani",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Karam Farma De (From \"Meethe Mein Kya Hai\")"
+  "Karam Farma De (From \"Meethe Mein Kya Hai\")",
+  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+  "Pal Pal",
+  "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Tu Mil Jaaye (From \"KING\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1331,6 +1332,10 @@
   },
   {
    "title": "Ahaan Panday shares adorable pictures with nephew River",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "'Maatrubhumi' X Review: Fans Praise Salman Khan’s Entry Scene, Others Call The Film ‘Torture’",
    "date": "2026-12-04"
   }
  ],
