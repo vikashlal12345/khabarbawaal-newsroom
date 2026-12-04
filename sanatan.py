@@ -30,7 +30,7 @@ import reel as R
 ON = os.environ.get("SANATAN_REEL", "1") != "0"
 UA = {"User-Agent": "KhabarBawaalStudio/1.0 (github.com/vikashlal12345)"}
 TOPICS_FILE = Path(__file__).parent / "assets" / "sanatan_topics.json"
-ALLOWED_DOMAINS = ("koreascience.or.kr", "nih.gov", "ncbi.nlm.nih.gov", "europepmc.org", "ebi.ac.uk", "wikipedia.org", "wikimedia.org", "nobelprize.org", "who.int",
+ALLOWED_DOMAINS = ("wisdomlib.org", "koreascience.or.kr", "nih.gov", "ncbi.nlm.nih.gov", "europepmc.org", "ebi.ac.uk", "wikipedia.org", "wikimedia.org", "nobelprize.org", "who.int",
                    "un.org", "unesco.org", "isro.gov.in", "pib.gov.in", "csir.res.in", "ayush.gov.in", "icmr.gov.in", "cdc.gov", "medlineplus.gov")
 FORBIDDEN = re.compile(r"(?i)\b(prove[sd]?|proof|cures?|cured|guarantee[sd]?|100\s*%|miracle|scientists? (say|confirm)|doctors? (hate|don't)|"
                        r"treats?|heals?|rog (door|khatam)|ilaaj|pakka fayda)\b")
@@ -243,7 +243,7 @@ def seed_page(url: str) -> dict | None:
         return None
     try:
         html = carousel.page_html(url)
-        text = carousel.article_text(html, limit=3000)
+        text = carousel.article_text(html, limit=9000 if "wisdomlib" in host else 3000)
         if len(text or "") < 300:   # some official pages (UNESCO) have no article tag: take the paragraphs
             body = re.sub(r"(?is)<(script|style|nav|header|footer|noscript)[^>]*>.*?</\1>", " ", html or "")
             paras = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", p)).strip() for p in re.findall(r"(?is)<(?:p|li)[^>]*>(.*?)</(?:p|li)>", body)]
