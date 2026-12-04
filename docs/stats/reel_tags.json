@@ -4332,34 +4332,6 @@
   "flow": 1
  },
  {
-  "id": "reel_break_noon-2026-12-04",
-  "key": "hansalmehtafwicepakistancontentbanparinstagrampost",
-  "kind": "reel_break_noon",
-  "secs": 17.0,
-  "at": "2026-12-04T08:33:59+00:00",
-  "type": "breaking",
-  "bar": 6,
-  "pool": [
-   "(under 1 h ago) Bigg Boss 20 Family Week: Qazi Touqeer and ScoutOP Rece",
-   "(under 1 h ago) Bokshi movie review: Bhargav Saikia’s horror film finds",
-   "(2 h ago) 'Clean Toilets Before...': Hansal Mehta Slams FWICE's P",
-   "(under 1 h ago) Vrushakarma review: Sparsh Shrivastava and Kiara steal ",
-   "(2 h ago) Vrushakarma Twitter Review: 9 tweets to read before wat"
-  ],
-  "n_stories": 5,
-  "strength": 5,
-  "pick_no": 3,
-  "age_h": 1.6,
-  "cover": "window",
-  "photos": 2,
-  "sharp": 53,
-  "topic": "gossip",
-  "kw": 9,
-  "relate": "verdict",
-  "hook_rule": "detail1",
-  "hook": "name_first"
- },
- {
   "id": "reel_news_pm-2026-12-04",
   "key": "shraddhakapooreethacontroversyvithabaifamilyhighcourtmein",
   "kind": "reel_news_pm",
@@ -4455,5 +4427,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-04",
+  "key": "javedakhtargautamgambhirrinkusinghpriyasarojshaadipartanz",
+  "kind": "reel_break_noon",
+  "secs": 17.0,
+  "at": "2026-12-04T17:06:36+00:00",
+  "type": "breaking",
+  "bar": 4,
+  "pool": [
+   "(4 h ago) Javed Akhtar takes a sarcastic dig at Gautam Gambhir, w",
+   "(2 h ago) Train Twitter Review: 9 Tweets to read before watching ",
+   "(2 h ago) ‘Makkal Kaavalan’ movie review: A brilliant Manikandan ",
+   "(4 h ago) 'Hope Rinku Singh Took Permission': Javed Akhtar Takes "
+  ],
+  "n_stories": 4,
+  "strength": 6,
+  "pick_no": 1,
+  "age_h": 3.5,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 47,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]

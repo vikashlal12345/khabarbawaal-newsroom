@@ -10597,52 +10597,52 @@
   },
   "reel_break_noon": {
    "posts": 0,
-   "requests": 12,
-   "input": 38,
-   "output": 9127,
-   "cache_read": 25577,
-   "cache_write": 278663,
-   "value_usd": 1.2086,
+   "requests": 24,
+   "input": 76,
+   "output": 19932,
+   "cache_read": 62299,
+   "cache_write": 555866,
+   "value_usd": 2.4293,
    "by_purpose": {
     "breaking pick": {
-     "requests": 1,
-     "tokens": 63025
+     "requests": 2,
+     "tokens": 127136
     },
     "story strength": {
-     "requests": 1,
-     "tokens": 46024
+     "requests": 2,
+     "tokens": 93243
     },
     "photo check": {
-     "requests": 3,
-     "tokens": 26718
+     "requests": 6,
+     "tokens": 58404
     },
     "people photos": {
-     "requests": 1,
-     "tokens": 8297
+     "requests": 2,
+     "tokens": 16527
     },
     "people crops": {
-     "requests": 1,
-     "tokens": 4849
+     "requests": 2,
+     "tokens": 9629
     },
     "cover photo": {
-     "requests": 1,
-     "tokens": 5487
+     "requests": 2,
+     "tokens": 11616
     },
     "breaking card write": {
-     "requests": 1,
-     "tokens": 50249
+     "requests": 2,
+     "tokens": 101747
     },
     "hook contest": {
-     "requests": 1,
-     "tokens": 49427
+     "requests": 2,
+     "tokens": 100523
     },
     "hook meaning": {
-     "requests": 1,
-     "tokens": 45744
+     "requests": 2,
+     "tokens": 92402
     },
     "proofreading": {
-     "requests": 1,
-     "tokens": 13585
+     "requests": 2,
+     "tokens": 26946
     }
    }
   },
