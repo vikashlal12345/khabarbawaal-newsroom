@@ -1,5 +1,59 @@
 [
  {
+  "id": "reel_devotion-2026-12-04",
+  "image": "posts/20261204-1452-reel_devotion-2026-12-04.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261204-145207-reel_devotion-2026-12-04.mp4",
+  "headline": "Sanatan Vigyan: Skanda Purana mein ghanti ka itna zikr?",
+  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
+  "caption": "Skanda Purana mein Vishnu kehte hain: pooja mein ghanti hamesha bajani chahiye\nSkanda Purana mein Vishnu kehte hain: ghanti bajane se yajnon jitna punya milta hai\nParampara: maana jaata hai ki bhakt ghanti bajakar devta ko apne aane ki khabar deta hai\nBell metal mein tin badhne par ghanti ki awaaz zyada der goonjti hai\nAlag cheez: singing bowl ki awaaz par 62 logon ne kam tension, gussa, thakaan dikhaya\n\nSources: PubMed 27694559 (2017), Wikipedia (Ghanta), wisdomlib.org, koreascience.or.kr\nPhoto: pixabay.com\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#SanatanVigyan #Mandir #Ghanti #SkandaPurana #HinduParampara\n\n(mandir ghanti, temple bell, ghanta, Skanda Purana, bell metal, tamba tin, singing bowl study, Sanatan parampara)",
+  "source": "PubMed 27694559 (2017), Wikipedia (Ghanta), wisdomlib.org, koreascience.or.kr",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/27694559/",
+  "pin_comment": "Apne us dost ko bhejo jo mandir mein sabse pehle ghanti bajata hai",
+  "songs": [
+   {
+    "title": "Shree Hanuman Chalisa",
+    "artist": "Hariharan, Lalit Sen",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Siya Ram",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "devotional"
+   },
+   {
+    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
+    "artist": "Ritesh Mishra",
+    "lang": "hindi",
+    "mood": "devotional"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "⚠️ Photo from pixabay.com (licence not known): check that you may use it before posting.",
+    "Fact corrected to match the article: Article (Skanda Purana) says sounding a bell gives merit of hundreds of crores of Yajnas; 'sab paap kat'te hain' is not supported.",
+    "Fact corrected to match the article: Article only says more tin increases decay time and makes the bell more sonorous; no lab study on frequency/strength is in sources.",
+    "Fact corrected to match the article: Article says 'it is said' the devotee informs the deity; should be attributed, not stated as fact."
+   ],
+   "fixed": [
+    "ghanti ki awaaz se sab paap kat'te hain → ghanti bajane se yajnon jitna punya milta hai",
+    "Ek lab study mein tin badhne par awaaz ki frequency aur taakat badli → Bell metal mein tin badhne par ghanti ki awaaz zyada der goonjti hai",
+    "Parampara: bhakt ghanti bajakar devta ko apne aane ki khabar deta hai → Parampara: maana jaata hai ki bhakt ghanti bajakar devta ko apne aane ki khabar deta hai"
+   ]
+  },
+  "created_at": "2026-12-04T14:52:07+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-04",
   "image": "posts/20261204-1335-reel_break_night-2026-12-04.jpg",
   "kind": "reel",
