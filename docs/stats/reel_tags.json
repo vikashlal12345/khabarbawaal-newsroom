@@ -4425,5 +4425,33 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-04",
+  "key": "salmankhansoorajbarjatyakhulasasalmanakelehain",
+  "kind": "reel_break_night",
+  "secs": 17.0,
+  "at": "2026-12-04T13:35:01+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: Kamya Punjabi puts Qazi Touqeer in Sidhar",
+   "(4 h ago) Salman Khan is 'very lonely', reveals Sooraj Barjatya",
+   "(under 1 h ago) Katrina Kaif and Vicky Kaushal make their first public ",
+   "(1 h ago) Maatrubhumi: HC objects to uniformed soldiers drinking ",
+   "(3 h ago) Imran Khan drops first post after citizenship row, hint"
+  ],
+  "n_stories": 5,
+  "strength": 9,
+  "pick_no": 2,
+  "age_h": 4.0,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 22,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "share_friend",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]

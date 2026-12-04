@@ -383,7 +383,8 @@
   "b6bacc0d071b",
   "5f00438a9661",
   "26e6ad67e93e",
-  "c2215f3da182"
+  "c2215f3da182",
+  "5e15f46773ef"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -537,9 +538,9 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-03"
+  "reel_break_night": "2026-12-04"
  },
- "inbox_since": "kvj3t2kyxREe",
+ "inbox_since": "x1hmOiQGjSJ3",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -932,7 +933,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.indiablooms.com/news/rahul-gandhi-stunned-after-president-meeting-india-bloc-to-approach-cji-over-vote-chori-claims/details",
   "https://www.hindustantimes.com/trending/captain-smit-machchhar-flydubai-crew-honoured-by-uae-president-for-mid-air-heroism-101793151947981.html",
   "https://www.hindustantimes.com/entertainment/bollywood/ranbir-kapoor-and-sai-pallavi-pose-with-fans-yash-arrives-with-wife-radhika-pandit-at-ramayana-world-premiere-in-los-angeles-nitesh-tiwari-101793155886188.html",
   "https://www.hindustantimes.com/entertainment/bollywood/yash-takes-pride-in-kannada-roots-at-ramayanas-los-angeles-premiere-namit-malhotra-says-film-wouldnt-have-happened-without-him-101793163003295.html",
@@ -1011,7 +1011,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ahaan-panday-shares-adorable-pictures-with-nephew-river-calls-himself-an-injured-understudy-after-surgery-fans-react-to-throwback-post/articleshow/136439109.cms",
   "https://news.abplive.com/entertainment/movies/maatrubhumi-x-review-fans-praise-salman-khan-s-entry-scene-others-call-the-film-torture-1878741",
   "https://news.abplive.com/entertainment/celebrities/clean-toilets-before-hansal-mehta-slams-fwice-s-pakistan-content-stance-flags-poor-conditions-on-sets-1878773",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shraddha-kapoors-eetha-controversy-vithabai-bhau-mang-narayangaonkars-family-moves-bombay-hc-against-laxman-utekars-directorial/articleshow/136447348.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shraddha-kapoors-eetha-controversy-vithabai-bhau-mang-narayangaonkars-family-moves-bombay-hc-against-laxman-utekars-directorial/articleshow/136447348.cms",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-is-very-lonely-reveals-sooraj-barjatya-says-actor-hides-soft-side-behind-tough-image-dilwale-insaan-hai-aur-dil-se-hi-haarte-har-baar/articleshow/136447805.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1244,10 +1245,6 @@
   "Ram Siya Ram",
   "Ram Siya Ram (From \"Ram Siya Ram\")",
   "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-  "Shree Hanuman Chalisa",
-  "Ram Siya Ram",
-  "Ram Siya Ram (From \"Ram Siya Ram\")",
-  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
   "Ram Ki Sita (From \"Ramayana\")",
   "Main Ram (From \"Ramayana\")",
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
@@ -1267,7 +1264,11 @@
   "Ji Ji Re Ji (From \"Eetha\")",
   "Vaari Jaavan",
   "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")"
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+  "Barbaad",
+  "Arz Kiya Hai | Coke Studio Bharat",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "Mangal Rang (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1345,6 +1346,10 @@
   },
   {
    "title": "Shraddha’s Eetha controversy: Vithabai’s family moves HC against the film",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Salman Khan is 'very lonely', reveals Sooraj Barjatya",
    "date": "2026-12-04"
   }
  ],

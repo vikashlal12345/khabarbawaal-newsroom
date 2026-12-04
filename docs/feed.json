@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_night-2026-12-04",
+  "image": "posts/20261204-1335-reel_break_night-2026-12-04.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261204-133501-reel_break_night-2026-12-04.mp4",
+  "headline": "Salman Khan is 'very lonely', reveals Sooraj Barjatya",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Salman Khan Sooraj Barjatya khulasa: Salman akele hain\n\nShubhankar Mishra ke podcast mein Sooraj Barjatya bole, Salman andar se akele hain.\nUnke mutabiq Salman bahar se sakht dikhte hain, par apno ke saath narm dil hain.\nSalman ne Koffee With Karan mein kaha tha ki shaadi na karna unka apna faisla hai.\n\nApne Salman fan dost ko ye Reel bhejo 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#salmankhan #soorajbarjatya #bollywood #bollywoodnews #reelsindia\n\n(Salman Khan, Sooraj Barjatya, Salman Khan lonely, Salman Khan shaadi, Maine Pyaar Kiya, Hum Aapke Hain Koun, Koffee With Karan, Salman Khan 60)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-is-very-lonely-reveals-sooraj-barjatya-says-actor-hides-soft-side-behind-tough-image-dilwale-insaan-hai-aur-dil-se-hi-haarte-har-baar/articleshow/136447805.cms",
+  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Barbaad",
+    "artist": "The Rish, Jubin Nautiyal",
+    "lang": "hindi",
+    "mood": "akelapan, dard bhara mood"
+   },
+   {
+    "title": "Arz Kiya Hai | Coke Studio Bharat",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "soft, dil ki baat"
+   },
+   {
+    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "dard aur akelapan"
+   },
+   {
+    "title": "Mangal Rang (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "calm, dil chhoone wala"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-04T13:35:01+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-04",
   "image": "posts/20261204-1034-reel_news_pm-2026-12-04.jpg",
   "kind": "reel",
@@ -328,246 +373,5 @@
    "fixed": []
   },
   "created_at": "2026-12-03T13:36:35+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-1302-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-130226-reel_devotion-2026-12-03.mp4",
-  "headline": "Sanatan Vigyan: Agni Pariksha: sirf ek version nahi",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.\nWikipedia ke anusaar kuch versions mein Rama Agni Pariksha maangte hain; doosre versions mein Agni ki banayi Maya Sita ko Ravana le jaata hai, asli Sita agni mein rehti hain.\nThai Ramayana mein Sita khud aag par chalti hain, angare kamal ban jaate hain.\n\nSources: Wikipedia (Sita)\nPhoto: tallengestore.com\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Ramayana #Sita #SanatanVigyan #Hinduism #IndianCulture\n\n(Sita, Agni Pariksha, Ramayana, Maya Sita, Valmiki, Thai Ramayana, Sanatan, myth vs reality)",
-  "source": "Wikipedia (Sita)",
-  "source_url": "https://en.wikipedia.org/wiki/Sita",
-  "pin_comment": "Yeh us dost ko bhejo jo Ramayana ke alag versions jaanna chahta hai",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "⚠️ Photo from tallengestore.com (licence not known): check that you may use it before posting.",
-    "Fact corrected to match the article: Article: Maya Sita, an illusion created by Agni, takes Sita's place and is abducted; real Sita hides in the fire. Original wording said Agni let her go to Ravana."
-   ],
-   "fixed": [
-    "doosre versions mein Agni ne Maya Sita ko Ravana ke paas jaane diya. → doosre versions mein Agni ki banayi Maya Sita ko Ravana le jaata hai, asli Sita agni mein rehti hain."
-   ]
-  },
-  "created_at": "2026-12-03T13:02:26+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-1253-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-125331-reel_devotion-2026-12-03.mp4",
-  "headline": "Sanatan Vigyan: Agni Pariksha: har Ramayana mein ek jaisi?",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.\nWikipedia ke anusaar kuch versions mein Rama Agni Pariksha maangte hain; doosre versions mein Agni Maya Sita ko asli Sita se badalte hain.\nThai Ramayana mein Sita apni marzi se aag par chalti hain, angaare kamal ban jaate hain.\nYeh Wikipedia ka saar hai, ek final faisla nahi\n\nSources: Wikipedia (Sita)\nPhoto: freepik.com\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#SitaMata #Ramayana #SanatanVigyan #AgniPariksha #HamariParampara\n\n(Sita, Agni Pariksha, Ramayana, Maya Sita, Thai Ramayana, Valmiki, Sita Navami, Sanatan, Ramayana versions)",
-  "source": "Wikipedia (Sita)",
-  "source_url": "https://en.wikipedia.org/wiki/Sita",
-  "pin_comment": "Yeh us dost ko bhejo jo Ramayana ke versions samajhna chahta hai",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "⚠️ Photo from freepik.com (licence not known): check that you may use it before posting."
-   ],
-   "fixed": []
-  },
-  "created_at": "2026-12-03T12:53:31+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-1245-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-124543-reel_devotion-2026-12-03.mp4",
-  "headline": "Sanatan Vigyan: Shivratri par raat bhar jaagna kyun?",
-  "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-  "caption": "Mahashivratri ki raat bahut se bhakt jaagkar Shiv ji ki puja aur jaagran karte hain.\nWikipedia ke anusaar Shaiva Hindu is raat jaagran ko \"andhkar aur agyaan par jeet\" ka pratik maante hain.\nShiva Purana ki kahani: shikari Gurudruha ki kahani Shivratri par bilva patte chadhane ki parampara se jodi jaati hai.\n\nSources: Wikipedia (Maha Shivaratri)\nPhoto: timesofindia.indiatimes.com\n\nFollow @khabarbawaal: roz subah 6 baje Sanatan Vigyan 🔱\n\n#Mahashivratri #SanatanVigyan #HarHarMahadev #Shiva #IndianCulture\n\n(Mahashivratri, Shivratri jaagran, night vigil, Shiva, Gurudruha, bilva, jagarana, Shiva Purana, Sanatan, Har Har Mahadev)",
-  "source": "Wikipedia (Maha Shivaratri)",
-  "source_url": "https://en.wikipedia.org/wiki/Maha_Shivaratri",
-  "pin_comment": "Yeh us dost ko bhejo jo Shivratri par poori raat jaagta hai",
-  "songs": [
-   {
-    "title": "Shree Hanuman Chalisa",
-    "artist": "Hariharan, Lalit Sen",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram (From \"Ram Siya Ram\")",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-    "artist": "Ritesh Mishra",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "⚠️ Photo from timesofindia.indiatimes.com (licence not known): check that you may use it before posting.",
-    "Fact corrected to match the article: Article only says the Gurudruha story is an early explanation for bilva leaf offerings; staying awake all night and leaves falling are not supported."
-   ],
-   "fixed": [
-    "Shiva Purana ki kahani: shikari Gurudruha poori raat jaaga aur bilva patte girte rahe. → Shiva Purana ki kahani: shikari Gurudruha ki kahani Shivratri par bilva patte chadhane ki parampara se jodi jaati hai.",
-    "Shaiva hindu is raat → Shaiva Hindu is raat"
-   ]
-  },
-  "created_at": "2026-12-03T12:45:43+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-1240-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-124020-reel_devotion-2026-12-03.mp4",
-  "headline": "Thursday: Vishnu ji: Guruvar ko Vishnu ji ki kripa kaise payein",
-  "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
-  "caption": "Guruvar ko Vishnu ji ki kripa payein 🙏\nShaanti aur dhairya unka sabse bada sandesh hai.\nAaj man shaant rakhein.\nJai Shri Hari likho 🙏\n\nFollow @khabarbawaal: roz subah 6 baje aaj ke Bhagwan ka aashirwad 🙏\n\n#vishnu #guruvar #lakshminarayan #jaishrihari #reelsindia",
-  "source": "KhabarBawaal Original",
-  "source_url": "",
-  "pin_comment": "Apni maa ko bhejo, unka din ban jayega 🙏",
-  "songs": [
-   {
-    "title": "Vishnu Sahasranamam",
-    "artist": "M.S. Subbulakshmi",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Jai Ganesh Jai Ganesh Deva",
-    "artist": "Super Cassettes Industries Private Limited, Anuradha Paudwal",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Sri Vishnu Sahasranamam",
-    "artist": "Rajalakshmee Sanjay",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Vishnu Sahasranamam (Version 1)",
-    "artist": "M.S.Subbulakshmi",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-03T12:40:20+00:00"
- },
- {
-  "id": "reel_devotion-2026-12-03",
-  "image": "posts/20261203-1233-reel_devotion-2026-12-03.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261203-123357-reel_devotion-2026-12-03.mp4",
-  "headline": "Thursday: Vishnu ji: Vishnu ji ki kripa se har mushkil aasan",
-  "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
-  "caption": "Vishnu ji ki kripa se har mushkil aasan 🙏\nJab raasta na dikhe... Hari ka naam lo.\nAaj ka din shubh ho.\nJai Shri Vishnu likho 🙏\n\nFollow @khabarbawaal: roz subah 6 baje aaj ke Bhagwan ka aashirwad 🙏\n\n#vishnu #harihari #thursday #devotional #reelsindia",
-  "source": "KhabarBawaal Original",
-  "source_url": "",
-  "pin_comment": "Kisi apne ko bhejo jo aaj pareshaan hai 🙏",
-  "songs": [
-   {
-    "title": "Vishnu Sahasranamam",
-    "artist": "M.S. Subbulakshmi",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Jai Ganesh Jai Ganesh Deva",
-    "artist": "Super Cassettes Industries Private Limited, Anuradha Paudwal",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Sri Vishnu Sahasranamam",
-    "artist": "Rajalakshmee Sanjay",
-    "lang": "hindi",
-    "mood": "devotional"
-   },
-   {
-    "title": "Vishnu Sahasranamam (Version 1)",
-    "artist": "M.S.Subbulakshmi",
-    "lang": "hindi",
-    "mood": "devotional"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Slide 3: The top of the deity's hair knot touches the 'JAI SHRI HARI' header text, so the two overlap slightly. The text is still readable.",
-    "Slide 4: The top of the deity's hair knot touches the 'JAI SHRI HARI' header text, so the two overlap slightly. The text is still readable."
-   ],
-   "fixed": []
-  },
-  "created_at": "2026-12-03T12:33:57+00:00"
  }
 ]
