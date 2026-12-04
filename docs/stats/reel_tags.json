@@ -4265,5 +4265,15 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_devotion-2026-12-04",
+  "key": "mandirmeinghustehibahutloguparlatkighantibajatehainbachchebh",
+  "kind": "reel_devotion",
+  "secs": 38.5,
+  "at": "2026-12-04T00:34:08+00:00",
+  "type": "devotional",
+  "topic": "sanatan",
+  "sanatan": "d_mandir_mein_ghanti_bajana"
  }
 ]

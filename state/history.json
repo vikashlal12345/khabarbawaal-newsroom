@@ -516,7 +516,7 @@
   "reel_meme": "2026-10-19",
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
-  "reel_devotion": "2026-12-03",
+  "reel_devotion": "2026-12-04",
   "reel_news_pm": "2026-12-03",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
@@ -1232,10 +1232,6 @@
   "Ram Siya Ram (From \"Ram Siya Ram\")",
   "Ram Siya Ram",
   "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
-  "Shree Hanuman Chalisa",
-  "Ram Siya Ram (From \"Ram Siya Ram\")",
-  "Ram Siya Ram",
-  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
   "Laxmi Ji Ki Aarti",
   "Om Jai Jagdish Hare (From \"Aarti\")",
   "Om Jai Jagdish Hare",
@@ -1263,7 +1259,11 @@
   "Madhosh",
   "Dilruba Dilnasheen",
   "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
-  "Saala Pyaar (From \"Mr. & Mrs. Grey\")"
+  "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
+  "Shree Hanuman Chalisa",
+  "Ram Siya Ram",
+  "Ram Siya Ram (From \"Ram Siya Ram\")",
+  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1349,5 +1349,8 @@
   "File:Mahalakshmi temple, Kolhapur.jpg",
   "File:Mahalakshmi Temple, Mumbai (11848).jpg"
  ],
- "cartoon_last": "cartoon\nFrame 1 (0–5 seconds)\nA young Indian guy sitting in his living room, wearing a formal sherwani and wedding turban (sehra), sweating nervously while staring at a glowing calendar on the wall circled in red for \"November 19\" with a PlayStation controller gripped tightly in his hands.\nOn-screen text: \"POV: Today is November 19th... GTA 6 finally launched, AND it's your wedding day.\"  \nFrame 2 (6–11 seconds)\nAn Indian bride in a heavy red bridal lehenga standing alone at a decorated wedding mandap, tapping her foot impatiently with an angry, raised eyebrow while holding a printed \"10-Day GTA 6 Gaming Contract\" paper.\nOn-screen text: \"The Bride: 'You told the priest to wait until you finish your first Vice City mission?!'\"\nFrame 3 (12–17 seconds)\nAn elderly Indian priest (pandit) sitting by the sacred fire, completely ignoring the wedding rituals while wearing a gaming headset and aggressively mashing buttons on a console controller with a huge grin.\nOn-screen text: \"The Pandit: 'Take your time son, even boAt declared a holiday today!'\""
+ "cartoon_last": "cartoon\nFrame 1 (0–5 seconds)\nA young Indian guy sitting in his living room, wearing a formal sherwani and wedding turban (sehra), sweating nervously while staring at a glowing calendar on the wall circled in red for \"November 19\" with a PlayStation controller gripped tightly in his hands.\nOn-screen text: \"POV: Today is November 19th... GTA 6 finally launched, AND it's your wedding day.\"  \nFrame 2 (6–11 seconds)\nAn Indian bride in a heavy red bridal lehenga standing alone at a decorated wedding mandap, tapping her foot impatiently with an angry, raised eyebrow while holding a printed \"10-Day GTA 6 Gaming Contract\" paper.\nOn-screen text: \"The Bride: 'You told the priest to wait until you finish your first Vice City mission?!'\"\nFrame 3 (12–17 seconds)\nAn elderly Indian priest (pandit) sitting by the sacred fire, completely ignoring the wedding rituals while wearing a gaming headset and aggressively mashing buttons on a console controller with a huge grin.\nOn-screen text: \"The Pandit: 'Take your time son, even boAt declared a holiday today!'\"",
+ "sanatan_found": [
+  "Mandir mein ghanti bajana"
+ ]
 }
