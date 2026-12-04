@@ -267,6 +267,15 @@ def auto_highlight(text: str) -> set[str]:
     return out
 
 
+def shown_credit(credit: str) -> str:
+    """Owner 4 Dec 2026: no photo-source line on news frames (the source is in the caption and the pinned comment); only a free-licence
+    credit (Wikipedia / Wikimedia Commons, CC) stays on the picture, because that licence asks for the name next to the photo."""
+    c = credit or ""
+    return c if re.search(r"(?i)wiki|commons|cc[ -]?by|godl", c) else ""
+
+
+
+
 def cover_hook_frame(photo: Image.Image, hook: str, tag: str, credit: str, t: float, highlight: set[str] | None = None,
                      dur: float = 2.5) -> Image.Image:
     """⭐ The standard opening of every photo Reel (owner, 19 Oct 2026: his own posts, big photo + big hook, got 14.4K
@@ -301,7 +310,7 @@ def cover_hook_frame(photo: Image.Image, hook: str, tag: str, credit: str, t: fl
         frame.alpha_composite(img, ((RW - img.width) // 2, y + j * lh))
     if tag:
         frame.alpha_composite(pill(printable(tag).upper(), font("Anton-Regular.ttf", 56), RED, "#FFFFFF", pad=(30, 8)), (50, 150))
-    if credit:
+    if shown_credit(credit):
         ImageDraw.Draw(frame).text((50, RH - 185), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")   # above the @handle line (12 Nov 2026: a long credit ran into the handle, the proofreader flagged it on 3 of 8 Reels)
     handle_tag(frame, 1790)
     return frame
@@ -337,7 +346,7 @@ def cover_window_frame(photo: Image.Image, focus: tuple, hook: str, tag: str, cr
         frame.alpha_composite(im, ((RW - im.width) // 2, y + j * lh))
     if tag:
         frame.alpha_composite(pill(printable(tag).upper(), font("Anton-Regular.ttf", 56), RED, "#FFFFFF", pad=(30, 8)), (50, 150))
-    if credit:
+    if shown_credit(credit):
         ImageDraw.Draw(frame).text((50, RH - 185), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")   # above the @handle line (12 Nov 2026: a long credit ran into the handle, the proofreader flagged it on 3 of 8 Reels)
     handle_tag(frame, 1790)
     return frame
@@ -698,9 +707,10 @@ def news_reel(slides: list[tuple[Image.Image, str, str, bool]], end_text: str, h
             x0, y0 = (big.width - RW) // 2, int((big.height - photo_h) * 0.35)
             frame.paste(big.crop((x0, y0, x0 + RW, y0 + photo_h)),
                         (int(RW * (1 - ease_out(lt / 0.35))) if n else 0, photo_y))
-            ImageDraw.Draw(frame).text((RW - 160, photo_y + photo_h - 16), f"Photo: {credit}",
-                                       font=font("Poppins-SemiBold.ttf", 24), fill="#FFFFFF", anchor="rd",
-                                       stroke_width=2, stroke_fill="#000000")
+            if shown_credit(credit):
+                ImageDraw.Draw(frame).text((RW - 160, photo_y + photo_h - 16), f"Photo: {credit}",
+                                           font=font("Poppins-SemiBold.ttf", 24), fill="#FFFFFF", anchor="rd",
+                                           stroke_width=2, stroke_fill="#000000")
             if logo:
                 frame.alpha_composite(logo, (60, 150))
             frame.alpha_composite(tag_img, (RW - tag_img.width - 60, 140))
@@ -2779,7 +2789,8 @@ def breaking_reel(first: Image.Image, second: Image.Image, credit: str, tag: str
         y += 14
         for n, img in enumerate(q_imgs):
             frame.alpha_composite(img, (LEFT, y + n * q_lh))
-        d.text((50, 1700), printable(credit)[:60], font=cred, fill="#888888")
+        if shown_credit(credit):
+            d.text((50, 1700), printable(credit)[:60], font=cred, fill="#888888")
         handle_tag(frame, 1790)
         if i == int(d2 * FPS) - 2:
             c2 = frame.convert("RGB")
@@ -3773,8 +3784,9 @@ def pick_hook(title: str, facts: str, current: str, tmp_note: str = "", card_tex
 
 STORY_LINES_SYSTEM = """You write the on-screen lines of a short Instagram news Reel for young Indians (Hinglish, English letters only, never Devanagari). \
 The Reel opens on a HOOK, then shows {n} photo screens, each with ONE line, then asks the viewer a question. The lines must tell ONE connected story in order, \
-like a friend telling it: line 1 ANSWERS the hook with the core fact (who did / said what: write the people's names); line 2 adds the NEXT fact \
-(what happened next, a detail, the twist, the reaction or the result){third}. Rules: every line is a complete fact taken from the article, max 12 words, \
+like a friend telling it, in this order (owner 4 Dec 2026): line 1 ANSWERS the hook with WHO and WHAT in plain words: it must name the star / film / person and the conflict, \
+and must NEVER open with a legal, technical or procedural detail (court order, ministry, notice period); line 2 says WHY it happened (the background, the cause, \
+the twist or the reaction){third}. Rules: line 1 must not repeat the hook word for word; every line is a complete fact taken from the article, max 12 words, \
 plain spoken Hinglish; it is NOT a description of the photo ('dono hanste dikhe', 'photo mein...'), does not repeat the hook or another line, and does not \
 start a new unrelated topic; the lines must make sense read one after another. Only facts the article states; no invented words or reactions; an allegation or \
 report is 'kathit' / 'reportedly'. The photo notes only tell you what the photos roughly show: use them only to keep a line compatible with its photo, \
@@ -3796,7 +3808,7 @@ def story_lines(item: dict, opt: dict, photos: list[tuple], article: str) -> lis
     lines, note = [], ""
     for attempt in (1, 2):   # a second try when a line is too long (the screen fits about 12 words)
         try:
-            res = fun.claude_json(STORY_LINES_SYSTEM.format(n=n, third=", line 3 the result or what it means" if n >= 3 else ""),
+            res = fun.claude_json(STORY_LINES_SYSTEM.format(n=n, third=", line 3 the RESULT (the verdict, the decision or what it means), the last thing before the viewer's question" if n >= 3 else ""),
                                   base + note, STORY_LINES_SCHEMA, CONFIG.get("membership_model", "sonnet"), purpose="news story lines")["lines"]
         except Exception as e:
             if type(e).__name__ == "ClaudeLimit":
