@@ -15,7 +15,7 @@ QUIET_START, QUIET_END = 23, 5                       # no posts 11 PM - 5 AM
 # preview planner stopped. No regular carousels (news, Top 5s, Thought, markets, night jobs still exist as --kind).
 REGULAR_HOURS: list[int] = []
 # 9 Reels (owner, 19 Oct 2026: poll + one news + one breaking card removed, no replacement).
-SPECIALS = {"reel_devotion": (6, 0),                       # 🙏 festival / Navratri goddess / god of the day
+SPECIALS = {# 🙏 reel_devotion (6:00, God / Sanatan Vigyan Reel) PAUSED 4 Dec 2026 (owner: no tokens to research more; continue after the Monday 7 Dec reset): kept as a MANUAL kind, put (6, 0) back to resume
             "reel_news_early": (8, 0),                     # 🔥 viral news
             "reel_break_am": (10, 0),                      # ⚡ breaking card
             "reel_news_am": (12, 0),                       # 🔥 viral news
@@ -26,7 +26,7 @@ SPECIALS = {"reel_devotion": (6, 0),                       # 🙏 festival / Nav
             "reel_break_night": (19, 0),                   # ⚡ breaking card (owner 10 Nov 2026: replaces the 8 PM viral news, the weakest news slot: 939 avg views, 1 of 3 stalled; breaking cards avg 1,927)
             "night_learn": (4, 0)}                         # night work, nothing posted: learning from stats
 PREVIEW_KINDS: tuple[str, ...] = ()                  # 📅 planned previews stopped (every news slot = most viral story)
-MANUAL = {"top10_viral", "top10_day", "night_roundup", "thought", "market_open", "market_preopen", "market_close",
+MANUAL = {"reel_devotion", "top10_viral", "top10_day", "night_roundup", "thought", "market_open", "market_preopen", "market_close",
           "reel_top5_am", "reel_top5", "night_ready", "night_calendar", "night_picture",
           "reel_news_noon", "reel_clip_am", "reel_clip", "reel_meme", "reel_poll", "reel_news",
           "reel_rotate", "reel_bachpan", "reel_flash", "reel_break_aft", "reel_news_aft", "reel_politics", "reel_official", "reel_news_night"}
