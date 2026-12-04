@@ -384,7 +384,8 @@
   "5f00438a9661",
   "26e6ad67e93e",
   "c2215f3da182",
-  "5e15f46773ef"
+  "5e15f46773ef",
+  "fdb45647e0ff"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -933,7 +934,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/trending/captain-smit-machchhar-flydubai-crew-honoured-by-uae-president-for-mid-air-heroism-101793151947981.html",
   "https://www.hindustantimes.com/entertainment/bollywood/ranbir-kapoor-and-sai-pallavi-pose-with-fans-yash-arrives-with-wife-radhika-pandit-at-ramayana-world-premiere-in-los-angeles-nitesh-tiwari-101793155886188.html",
   "https://www.hindustantimes.com/entertainment/bollywood/yash-takes-pride-in-kannada-roots-at-ramayanas-los-angeles-premiere-namit-malhotra-says-film-wouldnt-have-happened-without-him-101793163003295.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-to-appear-on-the-finale-episode-of-koffee-with-karan-9-with-karan-johars-children-yash-and-roohi-heres-what-we-know/articleshow/135888335.cms",
@@ -1012,7 +1012,8 @@
   "https://news.abplive.com/entertainment/movies/maatrubhumi-x-review-fans-praise-salman-khan-s-entry-scene-others-call-the-film-torture-1878741",
   "https://news.abplive.com/entertainment/celebrities/clean-toilets-before-hansal-mehta-slams-fwice-s-pakistan-content-stance-flags-poor-conditions-on-sets-1878773",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shraddha-kapoors-eetha-controversy-vithabai-bhau-mang-narayangaonkars-family-moves-bombay-hc-against-laxman-utekars-directorial/articleshow/136447348.cms",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-is-very-lonely-reveals-sooraj-barjatya-says-actor-hides-soft-side-behind-tough-image-dilwale-insaan-hai-aur-dil-se-hi-haarte-har-baar/articleshow/136447805.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-is-very-lonely-reveals-sooraj-barjatya-says-actor-hides-soft-side-behind-tough-image-dilwale-insaan-hai-aur-dil-se-hi-haarte-har-baar/articleshow/136447805.cms",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maatrubhumi-may-war-rest-in-peace-high-court-objects-to-uniformed-soldiers-drinking-in-salman-khan-films-madirapan-song-there-are-people-dying-on-the-borders/articleshow/136453168.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1229,10 +1230,6 @@
   }
  ],
  "songs_recent": [
-  "Shree Hanuman Chalisa",
-  "Ram Siya Ram",
-  "Ram Siya Ram (From \"Ram Siya Ram\")",
-  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
   "Ram Ki Sita (From \"Ramayana\")",
   "Main Ram (From \"Ramayana\")",
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
@@ -1268,7 +1265,11 @@
   "Shree Hanuman Chalisa",
   "Ram Siya Ram (From \"Ram Siya Ram\")",
   "Ram Siya Ram",
-  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram"
+  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
+  "Tabaahi (From \"Toxic\")",
+  "Shararat",
+  "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
+  "Aaya (From \"Ganesh : Dust To Stardust\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1350,6 +1351,10 @@
   },
   {
    "title": "Salman Khan is 'very lonely', reveals Sooraj Barjatya",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Maatrubhumi: HC objects to uniformed soldiers drinking in Salman’s Madirapan",
    "date": "2026-12-04"
   }
  ],

@@ -4267,36 +4267,6 @@
   "hook": "name_first"
  },
  {
-  "id": "reel_news_early-2026-12-04",
-  "key": "ramayanaboxofficecollectionday29",
-  "kind": "reel_news_early",
-  "secs": 18.4,
-  "at": "2026-12-04T02:34:03+00:00",
-  "type": "news",
-  "bar": 6,
-  "pool": [
-   "(under 1 h ago) Sharvari's ‘Koffee With Karan’ debut outfit is where to",
-   "(under 1 h ago) Apoorva Lakhia says Salman Khan’s Bigg Boss 19 stint le",
-   "(2 h ago) Maatrubhumi & Eetha Movie Review and Release Live Updat",
-   "(2 h ago) 'Gunmaaster G9' day 7 vs 'Yeh Prem Mol Liya': Emraan fi",
-   "(2 h ago) 'Ramayana' day 29: Ranbir, Yash film crosses Rs 1,881 c"
-  ],
-  "n_stories": 5,
-  "strength": 4,
-  "pick_no": 5,
-  "age_h": 2.3,
-  "topic": "promo",
-  "kw": 5,
-  "relate": "rating",
-  "cover": "window",
-  "sharp": 38,
-  "hook_rule": "detail1",
-  "hook": "question",
-  "photos": 2,
-  "short": true,
-  "flow": 1
- },
- {
   "id": "reel_break_am-2026-12-04",
   "key": "ahaanpandaynephewriverthrowbackphotosshouldersurgery",
   "kind": "reel_break_am",
@@ -4453,5 +4423,37 @@
   "type": "devotional",
   "topic": "sanatan",
   "sanatan": "mandir_ghanti"
+ },
+ {
+  "id": "reel_news_early-2026-12-04",
+  "key": "salmankhanmaatrubhumihighcourtmadirapansongparpil",
+  "kind": "reel_news_early",
+  "secs": 18.4,
+  "at": "2026-12-04T16:49:05+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Bigg Boss Tamil 10: Muniyamma misses out on auto task; ",
+   "(4 h ago) Imran Khan hints at something special amid 'Leave India",
+   "(3 h ago) Javed Akhtar takes a sarcastic dig at Gautam Gambhir, w",
+   "(5 h ago) Maatrubhumi: HC objects to uniformed soldiers drinking ",
+   "(1 h ago) Train Twitter Review: 9 Tweets to read before watching ",
+   "(6 h ago) Imran Khan drops first post after citizenship row, hint",
+   "(3 h ago) Sunidhi Chauhan backs Diljit Dosanjh amid alcohol song "
+  ],
+  "n_stories": 7,
+  "strength": 7,
+  "pick_no": 4,
+  "age_h": 4.6,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "cover": "portrait",
+  "sharp": 42,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
