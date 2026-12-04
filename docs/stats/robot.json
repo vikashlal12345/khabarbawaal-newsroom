@@ -10393,36 +10393,36 @@
   },
   "reel_devotion": {
    "posts": 0,
-   "requests": 22,
-   "input": 70,
-   "output": 22313,
-   "cache_read": 360516,
-   "cache_write": 707268,
-   "value_usd": 3.2802,
+   "requests": 27,
+   "input": 86,
+   "output": 27089,
+   "cache_read": 474421,
+   "cache_write": 850996,
+   "value_usd": 3.9736,
    "by_purpose": {
     "sanatan topic search": {
      "requests": 1,
      "tokens": 45567
     },
     "sanatan find pages": {
-     "requests": 4,
-     "tokens": 393864
+     "requests": 5,
+     "tokens": 493402
     },
     "sanatan write": {
-     "requests": 4,
-     "tokens": 236072
+     "requests": 5,
+     "tokens": 296554
     },
     "sanatan judge": {
-     "requests": 4,
-     "tokens": 225553
+     "requests": 5,
+     "tokens": 283836
     },
     "photo look": {
      "requests": 1,
      "tokens": 9866
     },
     "proofreading": {
-     "requests": 8,
-     "tokens": 179245
+     "requests": 10,
+     "tokens": 223367
     }
    }
   }
