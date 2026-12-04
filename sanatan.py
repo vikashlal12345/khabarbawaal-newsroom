@@ -74,6 +74,8 @@ actually say (texts, versions, history). Where texts or traditions differ, say s
 the belief or anyone, never blame a person or community. The hook is a myth-vs-reality curiosity the sources back ('Sita ki Agni Pariksha: sach kya hai?').
 KYUN topics (kind=kyun): 'why do we do this'. 'parampara' = the practice (S0). fact1 / fact2 = the reasons or meanings the sources give, each as 'kuch parampara / kathaon ke anusaar ...' (exactly as sourced), or what real research says if a study covers it. Never invent a reason.
 For myth / kyun topics the 'question' asks a ONE-WORD comment and 'pin_comment' is a share nudge ('Yeh us dost ko bhejo jo ... samajhta hai').
+NEVER name a website, newspaper, channel or author inside any text line (hook, hook_sub, parampara, fact1, fact2, limit_note, question): the sources are printed separately at the bottom of every frame. Write the fact itself ('Parampara ke anusaar ...', 'Ek study mein ...' are fine; 'Navbharat Live ke anusaar ...' or 'Daily Jagran: ...' are NOT).
+SCIENCE LINE (owner 4 Dec 2026): for a custom, ritual or object, if ANY source explains the physical or scientific reason (the metal / material, the sound frequency, ringing time, resonance, shape, smoke, light) or reports a study of it, give it as its own line (fact2 if fact1 is the tradition's reason), in plain words, with the honest limit. A study of a closely related thing (a metal singing bowl for a temple bell) may be used ONLY if the line openly says it is a different object ('Alag cheez, par dhaatu ki dhwani par ek study mein ...'). Never claim germ-killing, chakra, healing or 'frequency cures'.
 SOURCES AND ANGLE: sources come from many places (Wikipedia, research papers, Hindu organisations, temple and scripture sites, news). Prefer the original text or the most authoritative page; never rely on one site when others cover it.
 When sources differ, say 'alag-alag parampara / granth mein ...' and show each version; never pick a winner and never put down any view. Choose the angle the sources support best: (1) meaning in the scriptures / tradition, (2) the traditional reason or story behind the practice, (3) what real research says, ONLY if a source studies this practice. Science is NOT required: a practice with no study is told through meaning and tradition.
 Heritage topics (kind=heritage): history and culture facts exactly as the sources state them; if the source says 'debated' or 'according to', keep that wording.
@@ -93,7 +95,7 @@ JUDGE_SYSTEM = """You are a strict fact-checker for a health / history Reel. Com
 say; it is stronger than the sources (cause instead of association, 'proves', 'cures', a bigger number, a wider group of people); a year, number or name differs; it
 mixes lab or animal findings with human results; or it gives medical advice. A short neutral tradition description in 'parampara' is fine if it matches the 'Owner-approved tradition note' (S0) or the Wikipedia page. Also flag any line that
 implies the research proves the tradition right, applies a study of something else to this practice, or gives a benefit the sources do not state. The hook is a curiosity
-question: accept it unless it states an unsupported fact or claims the research explains the tradition. Check hook_sub, parampara, fact1, fact2, limit_note, caption too. Return ok=false with the problems, or ok=true."""
+question: accept it unless it states an unsupported fact or claims the research explains the tradition. A line about a closely related object is acceptable when it openly says it is a different object and the source really states the finding. Check hook_sub, parampara, fact1, fact2, limit_note, caption too. Return ok=false with the problems, or ok=true."""
 
 
 # ---------------------------------------------------------------- topics
@@ -132,8 +134,9 @@ DISCOVER = {"type": "object", "properties": {
     "note": {"type": "string", "description": "Roman Hinglish, max 30 words: NEUTRAL description of the practice, or of what many people believe. No facts, dates, reasons or benefits."},
     "pubmed": {"type": "string", "description": "English PubMed search words ONLY if medical research on this exact practice plausibly exists, else empty"},
     "wiki": {"type": "array", "items": {"type": "string"}, "description": "1-2 English Wikipedia page titles that may cover it"},
-    "photo": {"type": "array", "items": {"type": "string"}, "description": "2-3 English picture searches for a respectful real photo or traditional artwork of it"}},
-    "required": ["name", "kind", "note", "pubmed", "wiki", "photo"], "additionalProperties": False}
+    "photo": {"type": "array", "items": {"type": "string"}, "description": "2-3 English picture searches for a respectful real photo or traditional artwork of it"},
+    "hint": {"type": "string", "description": "English, one line: the physical / scientific facts worth looking up for this practice (the material or metal, sound frequency, smoke, light, posture, food ...) and any study of it, or empty"}},
+    "required": ["name", "kind", "note", "pubmed", "wiki", "photo", "hint"], "additionalProperties": False}
 
 
 def discover_topic(state: dict) -> dict | None:
@@ -149,7 +152,7 @@ def discover_topic(state: dict) -> dict | None:
     if not out.get("name") or out["name"].lower() in (n.lower() for n in done):
         return None
     slug = re.sub(r"[^a-z0-9]+", "_", out["name"].lower()).strip("_")[:40]
-    t = {"id": f"d_{slug}", "kind": out["kind"], "name": out["name"], "pubmed": out.get("pubmed", ""), "wiki": out.get("wiki", [])[:2], "seeds": [], "photo": out.get("photo", [])[:3],
+    t = {"id": f"d_{slug}", "kind": out["kind"], "name": out["name"], "pubmed": out.get("pubmed", ""), "wiki": out.get("wiki", [])[:2], "seeds": [], "photo": out.get("photo", [])[:3], "hint": out.get("hint", ""),
          "care": "Folk or traditional practice: give only what the sources state; say 'maanyata hai' / 'parampara ke anusaar'; claim science only if a source studies this exact practice. Never mock the belief."}
     t["perception" if out["kind"] == "myth" else "tradition"] = out["note"]
     return t
@@ -300,7 +303,9 @@ def find_pages(topic: dict) -> list[dict]:
     ask = (f"Topic: {topic['name']} (Hindu / Sanatan Dharma). What it is: {topic.get('tradition') or topic.get('perception') or ''}\n"
            "Use web search (several English searches, also try the Hindi / Sanskrit name) and return 5-8 pages from DIFFERENT websites that explain the meaning, origin, "
            "scriptural basis, traditional reasons or research for this. Prefer: the original scripture text or a translation, Hindu organisations and temple trusts, "
-           "universities and research papers, Indian news explainers, encyclopedias. Never shops, astrology-selling pages, videos, social media, forums or Wikipedia. Return only real URLs you saw in the results.")
+           "universities and research papers, Indian news explainers, encyclopedias."
+           + (f" Also find pages about: {topic['hint']}." if topic.get("hint") else "") + " "
+           " Never shops, astrology-selling pages, videos, social media, forums or Wikipedia. Return only real URLs you saw in the results.")
     out = fun.claude_json("You find web pages for a fact-based explainer. Return only URLs that appeared in your web search results.", ask, FIND,
                           R.CONFIG.get("membership_model", "sonnet"), timeout=420, purpose="sanatan find pages", web=True)
     return [x for x in out.get("pages", []) if x["url"].startswith("http")]
@@ -320,6 +325,12 @@ def local_check(post: dict, sources: list[dict], kind: str) -> list[str]:
             bad.append(f"{k}: forbidden word ({FORBIDDEN.search(post[k]).group(0)})")
         if re.search(r"[ऀ-ॿ]", post.get(k, "")):
             bad.append(f"{k}: Devanagari letters")
+    for sc in sources:
+        nm = re.sub(r"\s*\(.*?\)|^https?://|\.(com|in|org|net|co)\b.*$|^www\.", "", sc.get("short", ""), flags=re.I).strip()
+        if len(nm) >= 4 and sc.get("type") != "tradition":
+            for k in ("hook", "hook_sub", "parampara", "fact1", "fact2", "limit_note"):
+                if re.search(re.escape(nm), post.get(k, ""), re.I):
+                    bad.append(f"{k}: names the source '{nm}': remove it (sources are shown at the bottom of the frame)")
     if len(post["hook"].split()) > 8:
         bad.append("hook is longer than 8 words: make it a short scroll-stopper (3-7 words)")
     if post["fact1_src"] not in ids:
@@ -589,6 +600,11 @@ def pick_photo(topic: dict, post: dict, tmp: str, sources: list[dict] | None = N
     (Wikipedia lead photo, source pages, news articles), >= 1100 px, sharp, then the AI picks the most striking one that really shows the thing.
     Returns (photo, credit, free_licence)."""
     import time
+    if topic.get("photo_url"):   # the owner liked this exact picture (4 Dec 2026): used as it is, credited
+        fixed = download_image(topic["photo_url"], 0, True)
+        if fixed is not None and min(fixed.size) >= 600:
+            print(f"  photo: fixed picture {fixed.size} | {topic.get('photo_credit', 'internet')}")
+            return fixed, topic.get("photo_credit", "internet"), False
     queries = [post["photo_query"]] + topic.get("photo", [])
     cands = [{**c, "free": True} for c in openverse_images(queries[:3])[:8]] + [{**c, "raw": True, "free": True} for c in R.commons_images(queries[:3])[:5] if max(c["w"], c["h"]) >= 1500]
     try:
@@ -720,10 +736,11 @@ def chip(im: Image.Image, text: str) -> None:
     d.text((80, 80), text, font=f, fill=(20, 10, 0, 255))
 
 
-def secs_for(*texts: str, lo: float = 3.2, hi: float = 9.5) -> float:
-    """Reading time from the words on the frame (owner 2 Dec 2026: 'frames pass fast'): 2 s + 0.33 s a word (Hinglish is read slowly)."""
+def secs_for(*texts: str, lo: float = 3.6, hi: float = 16.0) -> float:
+    """Reading time from the words on the frame (owner 2 Dec 2026: 'frames pass fast'; 4 Dec 2026: 'large text passes a little fast'): 2.4 s + 0.42 s a word
+    (Hinglish in big letters is read slowly; the old 9.5 s ceiling cut long lines short)."""
     words = sum(len(t.split()) for t in texts)
-    return max(lo, min(hi, 2.0 + 0.33 * words))
+    return max(lo, min(hi, 2.4 + 0.42 * words))
 
 
 def render_reel(photo: Image.Image, post: dict, kind: str, credit: str, source_names: str, out: str) -> list[Image.Image]:
@@ -734,7 +751,7 @@ def render_reel(photo: Image.Image, post: dict, kind: str, credit: str, source_n
     s = shade(base, 240, 700, 420)   # 1 hook
     chip(s, "SANATAN VIGYAN")
     bottom_block(s, [(post["hook"].upper(), 128, WH)] + ([(post["hook_sub"], 58, YE)] if post["hook_sub"] else []), bottom=1660, top_min=900)
-    screens.append((s, secs_for(post["hook"], post["hook_sub"], lo=3.4, hi=5.2)))
+    screens.append((s, secs_for(post["hook"], post["hook_sub"], lo=3.6, hi=6.0)))
     s = shade(base, 235, 620, 360)   # 2 parampara
     chip(s, "LOGON KI SOCH" if kind == "myth" else "PARAMPARA")
     bottom_block(s, [(post["parampara"], 74, WH)], top_min=820)
@@ -770,8 +787,11 @@ def render_reel(photo: Image.Image, post: dict, kind: str, credit: str, source_n
     cf = R.font("Poppins-SemiBold.ttf", 25)
     for k, (img, dur) in enumerate(screens[:-1]):   # the source at the bottom of EVERY frame (owner 3 Dec 2026)
         dd = ImageDraw.Draw(img)
-        t = f"Photo: {credit}"[:80]
-        dd.text(((R.RW - dd.textlength(t, font=cf)) / 2, 1822), t, font=cf, fill=(215, 215, 215, 255), stroke_width=2, stroke_fill=(0, 0, 0, 255))
+        lines = wrap(dd, f"Source: {source_names}  ·  Photo: {credit}", cf, 960)[:2]   # owner 4 Dec 2026: the source credit sits at the bottom of the photo, not in the lines
+        y0 = 1822 - 32 * (len(lines) - 1)
+        for ln in lines:
+            dd.text(((R.RW - dd.textlength(ln, font=cf)) / 2, y0), ln, font=cf, fill=(215, 215, 215, 255), stroke_width=2, stroke_fill=(0, 0, 0, 255))
+            y0 += 32
     enc, last = R.Encoder(out), None
     W, H = R.RW, R.RH
     for img, dur in screens:
