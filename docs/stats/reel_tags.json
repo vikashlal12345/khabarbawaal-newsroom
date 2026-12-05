@@ -4587,5 +4587,33 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_pm-2026-12-05",
+  "key": "amitabhbachchanprabhaskalki2898adsequel60pakwaankatohfa",
+  "kind": "reel_news_pm",
+  "secs": 17.2,
+  "at": "2026-12-05T10:34:02+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(2 h ago) Amitabh Bachchan sends 60 varieties of food items to Ka",
+   "(under 1 h ago) Dhurandhar returns to theatres: Both films re-release M",
+   "(2 h ago) Jay Bhanushali Says He And Mahhi Vij Are Better Apart, "
+  ],
+  "n_stories": 3,
+  "strength": 7,
+  "pick_no": 1,
+  "age_h": 2.0,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "verdict",
+  "cover": "window",
+  "sharp": 52,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

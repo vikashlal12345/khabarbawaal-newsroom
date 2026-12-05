@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_news_pm-2026-12-05",
+  "image": "posts/20261205-1034-reel_news_pm-2026-12-05.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261205-103402-reel_news_pm-2026-12-05.mp4",
+  "headline": "Amitabh Bachchan sends 60 varieties of food items to Kalki 2898 AD co-star Prabhas, actor says he was on a diet but ended up overeating",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Amitabh Bachchan Prabhas Kalki 2898 AD sequel: 60 pakwaan ka tohfa 🍛\nBig B ne Kalki 2898 AD ke co-star Prabhas ko 60 tarah ke khane bheje.\nPrabhas bole ki woh diet par the, lekin overeating ho gayi.\nDono abhi Kalki ke sequel ki shooting kar rahe hain.\nAapka kya kehna hai? Ek word likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#amitabhbachchan #prabhas #kalki2898ad #bollywood #reelsindia\n\n(Amitabh Bachchan, Prabhas, Kalki 2898 AD, Kalki 2898 AD sequel, Amitabh Bachchan Prabhas food, Prabhas diet, Big B Prabhas, Bollywood news today)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/amitabh-bachchan-sends-60-varieties-of-food-items-to-kalki-2898-ad-co-star-prabhas-actor-says-he-was-on-a-diet-but-ended-up-overeating-101796457834357.html",
+  "pin_comment": "Ye apne Prabhas ya Amitabh fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "His Aura Hits You",
+    "artist": "Ravi Basrur, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "hype = Big B aur Prabhas"
+   },
+   {
+    "title": "Daddy Cool - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar, Boney M.",
+    "lang": "hindi",
+    "mood": "fun party vibe = pakwaan"
+   },
+   {
+    "title": "Bam Bam (From \"Ganesh : Dust To Stardust\")",
+    "artist": "Junaid Kumar, Ganesh Acharya",
+    "lang": "new",
+    "mood": "masti bhara, khane ki party"
+   },
+   {
+    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+    "artist": "Bappi Lahiri, Vikram Montrose",
+    "lang": "new",
+    "mood": "swag = do legends saath"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article doesn't say the food was sent to the Kalki 2 set"
+   ],
+   "fixed": [
+    "Prabhas ko Big B ne Kalki 2 set par 60 dishes bhejin → Prabhas ko Big B ne 60 dishes bhejin"
+   ]
+  },
+  "created_at": "2026-12-05T10:34:02+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-05",
   "image": "posts/20261205-0834-reel_break_noon-2026-12-05.jpg",
   "kind": "reel",
