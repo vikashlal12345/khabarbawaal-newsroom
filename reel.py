@@ -828,6 +828,7 @@ RELATE = {"type": "object", "description": "ONE ask that comes from THIS story's
           "predict = a guess for a film / match / result ('Ye film hit hogi ya flop? Pehle bol do'), "
           "finish_it = a short line from the viewer ('Trolls ko aur kya kehna chahiye tha? Ek line'), "
           "share_friend = 'Us dost ko bhejo jo ...' ONLY when none of the others fits (at most 1 Reel in 4), save = 'Save karo, kaam aayega' (useful or festival stories). "
+          "LOOK / FIRST LOOK / POSTER / OUTFIT / REVEAL stories have no two sides: ALWAYS rating ('Tiger ka ye look 10 mein se kitna? Number likho'), never the generic 'Kya ye sahi hai? HAAN ya NA' (owner 5 Dec 2026: a poster reveal got no comments). "
           "NEVER 'Team A ya Team B' or '1 ya 2' unless the story really has two sides that BOTH appear in the Reel (a clash between two people, two rival films); never invent sides "
           "(a married couple, a breakup, a reaction have no teams). For crime, accident, death or other serious stories use a plain one-word verdict ('Aapka kya kehna hai? Ek word likho'). "
           "The line is max 12 words, Hinglish in English letters, and must make sense to someone who sees only this Reel.",
@@ -2444,6 +2445,8 @@ def drop_routine(stories: list, keep: int = 6) -> list:
     stories = rest if len(rest) >= keep else stories
     rest = [x for x in stories if not HARD_PROMO.search(x["title"] + " " + (x.get("summary") or ""))]   # 10 Nov 2026: the 8 AM trailer story had no trailer word in its headline
     stories = rest if len(rest) >= keep else stories
+    rest = [x for x in stories if not HARD_PROMO.search(x["title"] + " " + (x.get("summary") or ""))]   # 5 Dec 2026 (the 3 Dec Hitman 'first look poster' Reel, 30-197 views): a promo goes even when only 3 other stories remain
+    stories = rest if len(rest) >= 3 else stories
     rest = [x for x in stories if not is_weak_crime(x)]
     stories = rest if len(rest) >= keep else stories
     rest = [x for x in stories if not is_weak_type(x)]   # announcements, throwbacks, technical talks (13 Nov 2026)
@@ -2923,6 +2926,12 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
     bl = {"bullets_text": "\n".join(opt["bullets"])}
     roman_only(bl, ["bullets_text"])
     opt["bullets"] = [x for x in bl["bullets_text"].split("\n") if x.strip()][:3]
+    kept = []
+    for x in opt["bullets"]:   # 5 Dec 2026: a bullet that repeats the headline, the hook or an earlier bullet is dropped (at least 2 stay)
+        if not any(near_dup(x, y) for y in [opt["headline"], opt["hook"]] + kept):
+            kept.append(x)
+    if len(kept) >= 2:
+        opt["bullets"] = kept
     songs_picked = checked_songs(opt.pop("songs", []), songs)
     out = os.path.join(tmp, "reel.mp4")
 
@@ -3755,6 +3764,16 @@ HOOK_DETAIL = ("\n\nHOOK STYLE FROM OUR BEST REELS (owner 17 Nov 2026; hooks of 
                "choose as best must too. Never a lie or a guessed detail: the detail must be in the story.")
 
 
+def complete_headline_words(title: str, limit: int = 9) -> str:
+    """The headline's own words as a last-resort hook: cut at a clause (; : ,) and never end on a half-said word ('... collaborate first')."""
+    head = re.split(r"\s+[|\-–—]\s+(?=[A-Z][\w .&]+$)", title)[0]
+    head = re.split(r"\s*[;:]\s*", head)[0]
+    words = head.split()[:limit]
+    while words and words[-1].lower().strip(",.") in {"and", "of", "with", "first", "the", "a", "an", "to", "for", "on", "in", "by", "as", "at", "from", "time", "after", "over", "their", "his", "her"}:
+        words.pop()
+    return " ".join(words)
+
+
 def pick_hook(title: str, facts: str, current: str, tmp_note: str = "", card_text: str = "") -> str:
     """🪝 Hook contest (owner, 19 Oct 2026): the AI writes 5 hooks from the full story and picks the strongest, using
     the pattern of the owner's best posts: the biggest name first, then the shock or twist, a fact from the story
@@ -3785,8 +3804,21 @@ def pick_hook(title: str, facts: str, current: str, tmp_note: str = "", card_tex
         order = [h for h in order if not card_text or hook_names_ok(h, card_text)]   # only names on the card
         best = next((h for h in order[:3] if hook_meaning_ok(h, title, facts)), None)   # and it must say the right thing
         if best is None:   # the writer's own hook, if it passes; else the headline's own words
-            safe = " ".join(re.split(r"\s+[|\-–—]\s+(?=[A-Z][\w .&]+$)", title)[0].split()[:9])
-            best = current if current and hook_meaning_ok(current, title, facts) else safe
+            safe = complete_headline_words(title)
+            best = current if current and hook_meaning_ok(current, title, facts) else None
+            if best is None:   # 5 Dec 2026 (the Hitman hook was the English headline cut mid-sentence): ask once for a short, complete Hinglish line; the headline's words only as the last resort
+                try:
+                    h = fun.claude_json("Rewrite this news headline as ONE short complete Hinglish hook (English letters, 4-8 words, no emojis, a finished thought, biggest name first). Only facts the headline states.",
+                                        f"Headline: {title}", {"type": "object", "properties": {"hook": {"type": "string"}}, "required": ["hook"], "additionalProperties": False},
+                                        CONFIG.get("membership_model", "sonnet"), purpose="hook rewrite")["hook"].strip()
+                    if h and len(h.split()) <= 9 and (not card_text or hook_names_ok(h, card_text)) and hook_meaning_ok(h, title, facts):
+                        best = h
+                except Exception as e:
+                    if type(e).__name__ == "ClaudeLimit":
+                        raise
+                    print(f"  ! hook rewrite failed ({str(e)[:60]})")
+                best = best or safe
+                TAGS["hook_fallback"] = 1
         print(f"  hook: '{best}' (was '{current}')")
         return best or current
     except Exception as e:
@@ -3804,6 +3836,24 @@ start a new unrelated topic; the lines must make sense read one after another. O
 report is 'kathit' / 'reportedly'. The photo notes only tell you what the photos roughly show: use them only to keep a line compatible with its photo, \
 never as the story."""
 STORY_LINES_SCHEMA = {"type": "object", "properties": {"lines": {"type": "array", "items": {"type": "string"}}}, "required": ["lines"], "additionalProperties": False}
+
+
+def _sig_words(text: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", text.lower()) if len(w) > 3}
+
+
+def near_dup(a: str, b: str) -> bool:
+    """5 Dec 2026 (the Hitman Reel said 'first look poster' three times): two lines that share most of their meaningful words say the same thing."""
+    x, y = _sig_words(a), _sig_words(b)
+    return bool(x and y) and len(x & y) >= 3 and len(x & y) / min(len(x), len(y)) >= 0.5
+
+
+def first_dup(texts: list[str]) -> tuple[int, int] | None:
+    for i in range(len(texts)):
+        for j in range(i):
+            if near_dup(texts[i], texts[j]):
+                return j, i
+    return None
 
 
 def story_lines(item: dict, opt: dict, photos: list[tuple], article: str) -> list[tuple]:
@@ -3828,9 +3878,14 @@ def story_lines(item: dict, opt: dict, photos: list[tuple], article: str) -> lis
             print(f"  ! story lines failed ({str(e)[:80]}): the photo captions stay")
             return photos
         lines = [plain_letters(re.sub(r"\s+", " ", str(t)).strip()) for t in res]
-        if len(lines) == n and all(3 <= len(t.split()) <= 13 for t in lines):
+        dup = first_dup([opt.get("hook", "")] + lines) if len(lines) == n else None
+        if len(lines) == n and all(3 <= len(t.split()) <= 13 for t in lines) and not dup:
             break
-        note = "\n\nYour last try was too long: " + " | ".join(f"({len(t.split())} words) {t}" for t in lines) + ". Rewrite each line in 12 words or fewer, same story order."
+        if dup:
+            note = (f"\n\nYour last try repeated itself (item {dup[0]} and item {dup[1]} say nearly the same thing; item 0 is the hook): "
+                    + " | ".join(lines) + ". Rewrite so every line gives a NEW fact from the article.")
+        else:
+            note = "\n\nYour last try was too long: " + " | ".join(f"({len(t.split())} words) {t}" for t in lines) + ". Rewrite each line in 12 words or fewer, same story order."
         lines = []
     if not lines:
         print("  ! story lines stayed too long / wrong count: the photo captions stay")
