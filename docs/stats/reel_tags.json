@@ -4560,5 +4560,32 @@
   "photos": 3,
   "short": false,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-05",
+  "key": "ranveersinghdhurandharrereleaseadityadharhint",
+  "kind": "reel_break_noon",
+  "secs": 17.0,
+  "at": "2026-12-05T08:34:27+00:00",
+  "type": "breaking",
+  "bar": 3,
+  "pool": [
+   "(under 1 h ago) Ranveer Singh gives a glimpse of Aditya Dhar guiding hi",
+   "(under 1 h ago) Restraining order on 'Maatrubhumi' song challenged in S",
+   "(under 1 h ago) Jay Bhanushali Says He And Mahhi Vij Are Better Apart, ",
+   "(under 1 h ago) One Year of Dhurandhar: Jio Studios and B62 Studios ann"
+  ],
+  "n_stories": 4,
+  "strength": 4,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 46,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]

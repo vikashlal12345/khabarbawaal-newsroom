@@ -538,7 +538,7 @@
   "reel_news_early": "2026-12-05",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-05",
-  "reel_break_noon": "2026-12-04",
+  "reel_break_noon": "2026-12-05",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -937,7 +937,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/bollywood-turns-up-at-guruji-mahasatsang-bhumi-pednekar-neil-nitin-mukesh-attend-chahatt-khanna-breaks-into-tears-during-aarti-101794891442335.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kareena-kapoor-hrithik-roshan-reunite-after-23-years-video-shared-by-karan-johar-sparks-excitement-but-heres-the-truth/articleshow/135918592.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ranveer-singhs-dhurandhar-misses-grammy-recognition-despite-eight-entires-including-phir-se-jaan-se-guzarte-hai-raye-leads-this-years-nominations/articleshow/135920917.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/nawazuddin-siddiqui-says-16-year-old-daughter-shora-knows-more-about-acting-than-him-101794919208510.html",
@@ -1016,7 +1015,8 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
   "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-jay-bhanushali-discusses-the-reason-behind-their-divorce-with-ex-wife-mahhi-vij-actress-gets-emotional-says-even-during-our-separation-you-were-there-for-me/articleshow/136471607.cms",
   "https://www.bollywoodhungama.com/news/bollywood/maharashtra-fda-suspends-licences-of-karan-johar-linked-neuma-and-malaika-aroras-scarlett-house-cafe-after-rats-cockroaches-and-reused-oil-found-report/",
-  "https://news.abplive.com/entertainment/celebrities/katrina-kaif-vicky-kaushal-step-out-with-son-vihaan-for-first-time-shield-him-from-paparazzi-watch-1878879"
+  "https://news.abplive.com/entertainment/celebrities/katrina-kaif-vicky-kaushal-step-out-with-son-vihaan-for-first-time-shield-him-from-paparazzi-watch-1878879",
+  "https://www.hindustantimes.com/entertainment/bollywood/ranveer-singh-gives-a-glimpse-of-aditya-dhar-guiding-him-through-hamzas-scenes-in-bts-pics-as-he-celebrates-one-year-of-dhurandhar-101796454746000.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1233,10 +1233,6 @@
   }
  ],
  "songs_recent": [
-  "Shree Hanuman Chalisa",
-  "Ram Siya Ram (From \"Ram Siya Ram\")",
-  "Ram Siya Ram",
-  "Ram Dhun - Siya Ram Jai Ram Jai Jai Ram",
   "Aarti Laxmi Ji Ki",
   "Om Jai Lakshmi Mata - Alka Yagnik",
   "Laxmi Mataji Ki Aarti",
@@ -1272,7 +1268,11 @@
   "Tera Hoke Rahoon",
   "Jo Tum Mere Ho",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")"
+  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
+  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+  "Alfaaz",
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Ram Ki Sita (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1370,6 +1370,10 @@
   },
   {
    "title": "Katrina Kaif, Vicky Kaushal Step Out With Son Vihaan For First Time, Shield Him From Paparazzi | WATCH",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Ranveer Singh gives a glimpse of Aditya Dhar guiding him through Hamza's scenes in BTS pics as he celebrates one year of Dhurandhar",
    "date": "2026-12-05"
   }
  ],
