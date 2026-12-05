@@ -4532,5 +4532,33 @@
   "hook": "name_first",
   "photos": 2,
   "short": true
+ },
+ {
+  "id": "reel_news_noon-2026-12-05",
+  "key": "katrinakaifvickykaushalsonvihaanfirstpublicappearance",
+  "kind": "reel_news_noon",
+  "secs": 22.5,
+  "at": "2026-12-05T07:17:44+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(2 h ago) Katrina Kaif, Vicky Kaushal Step Out With Son Vihaan Fo",
+   "(3 h ago) Salman Khan celebrates women's reservation bill, salute",
+   "(1 h ago) Chor Nikal Ke Bhaga 2: Yami Gautam, Sunny Kaushal reuni"
+  ],
+  "n_stories": 3,
+  "strength": 4,
+  "pick_no": 1,
+  "age_h": 2.5,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "cover": "window",
+  "sharp": 38,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 3,
+  "short": false,
+  "flow": 1
  }
 ]
