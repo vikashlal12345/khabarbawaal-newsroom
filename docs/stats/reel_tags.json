@@ -4507,5 +4507,36 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_news_am-2026-12-05",
+  "key": "jaybhanushalimahhivijbiggboss20emotionalmoment",
+  "kind": "reel_news_am",
+  "secs": 18.7,
+  "at": "2026-12-05T06:34:38+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: Jay Bhanushali discusses the reason behin",
+   "(under 1 h ago) Viral video: Jay Bhanushali BREAKS SILENCE on patch-up ",
+   "(2 h ago) Katrina Kaif, Vicky Kaushal Step Out With Son Vihaan Fo",
+   "(2 h ago) Salman Khan celebrates women's reservation bill, salute",
+   "(4 h ago) Sunidhi Chauhan backs Diljit Dosanjh amid restrictions ",
+   "(2 h ago) Rat, cockroaches in Karan Johar's Neuma, poor hygiene a"
+  ],
+  "n_stories": 6,
+  "strength": 8,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "couple_family",
+  "kw": 6,
+  "relate": "twist",
+  "cover": "window",
+  "sharp": 39,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

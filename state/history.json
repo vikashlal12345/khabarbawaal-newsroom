@@ -528,7 +528,7 @@
   "reel_news_pm": "2026-12-04",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-04",
+  "reel_news_am": "2026-12-05",
   "reel_news_noon": "2026-11-01",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -543,7 +543,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-04"
  },
- "inbox_since": "IxW0454WPpUv",
+ "inbox_since": "UTkqpehXr7fK",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -936,7 +936,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/priyanka-chopra-once-hid-abhishek-bachchans-phone-and-sent-an-i-miss-you-text-to-an-actress-who-replied-what-is-wrong-with-you-to-him/articleshow/135899923.cms",
   "https://www.bollywoodhungama.com/news/bollywood/avengers-doomsday-creates-history-emerges-as-the-first-film-to-open-midnight-show-bookings-one-month-before-release-shows-already-filling-fast/",
   "https://www.bollywoodhungama.com/news/bollywood/ananya-panday-addresses-debate-on-nepotism-says-i-am-very-proud-to-be-my-fathers-daughter/",
   "https://www.hindustantimes.com/entertainment/bollywood/bollywood-turns-up-at-guruji-mahasatsang-bhumi-pednekar-neil-nitin-mukesh-attend-chahatt-khanna-breaks-into-tears-during-aarti-101794891442335.html",
@@ -1015,7 +1014,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maatrubhumi-may-war-rest-in-peace-high-court-objects-to-uniformed-soldiers-drinking-in-salman-khan-films-madirapan-song-there-are-people-dying-on-the-borders/articleshow/136453168.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/javed-akhtar-takes-a-sarcastic-dig-at-gautam-gambhir-wonders-if-rinku-singh-took-head-coachs-permission-to-marry-priya-saroj-101796387703637.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collection-day-1-salman-khans-film-earns-rs-8-cr-gross-in-india-records-rs-6-75-cr-net-sikandar-had-a-stronger-opening/articleshow/136468312.cms",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+  "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-jay-bhanushali-discusses-the-reason-behind-their-divorce-with-ex-wife-mahhi-vij-actress-gets-emotional-says-even-during-our-separation-you-were-there-for-me/articleshow/136471607.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1232,10 +1232,6 @@
   }
  ],
  "songs_recent": [
-  "Azadi",
-  "Alfaaz",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-  "Daddy Cool - KING Version (From \"KING\")",
   "Ji Ji Re Ji (From \"Eetha\")",
   "Vaari Jaavan",
   "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
@@ -1271,7 +1267,11 @@
   "Gehra Hua",
   "Bairan",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Daavadol (From \" Mr. & Mrs. Grey\")"
+  "Daavadol (From \" Mr. & Mrs. Grey\")",
+  "Teri Meri Kahaani",
+  "Tera Mera Rishta - New Version (From \"Awarapan 2\")",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1357,6 +1357,10 @@
   },
   {
    "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Bigg Boss 20: Jay Bhanushali discusses the reason behind their divorce with ex-wife Mahhi Vij; actress gets emotional; says 'Even during our separation, you were there for me'",
    "date": "2026-12-05"
   }
  ],
