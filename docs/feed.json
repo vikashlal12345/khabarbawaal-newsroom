@@ -1,5 +1,55 @@
 [
  {
+  "id": "reel_break_am-2026-12-05",
+  "image": "posts/20261205-0433-reel_break_am-2026-12-05.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261205-043357-reel_break_am-2026-12-05.mp4",
+  "headline": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Trump US F-16 pilot rescued Strait of Hormuz crash 🇺🇸\nTrump ne kaha F-16 jet Middle East mein crash hua, par pilot \"fine\" hai.\nEk US official ke mutabik drone boat ne pilot ko bachaya, medical care mein hai.\nJet kyun gira, abhi saaf nahi.\nIs khabar par aapka kya kehna hai? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Al Jazeera (link pinned in comments 👇)\n\n#reelsindia #trump #iranwar #f16 #breakingnews\n\n(Trump F-16 crash, Strait of Hormuz, US Iran war, F-16 pilot rescued, CENTCOM, Trump Reagan Library, Iran war news, drone boat rescue)",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+  "pin_comment": "Is khabar par aapka kya kehna hai? Ek word likho 👇",
+  "songs": [
+   {
+    "title": "Gehra Hua",
+    "artist": "Shashwat Sachdev, Arijit Singh",
+    "lang": "hindi",
+    "mood": "tense, serious breaking news"
+   },
+   {
+    "title": "Bairan",
+    "artist": "Banjaare",
+    "lang": "hindi",
+    "mood": "dramatic crash-and-rescue feel"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "pilot bach gaya = relief"
+   },
+   {
+    "title": "Daavadol (From \" Mr. & Mrs. Grey\")",
+    "artist": "Haroon-Gavin, Siddhant Kaushal",
+    "lang": "new",
+    "mood": "upbeat after safe rescue"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The drone boat rescue comes from an anonymous US official, not confirmed fact, so it should be attributed.",
+    "Slide 1: The headline text sits over the lower part of Trump's face (mouth and chin), so it covers his face."
+   ],
+   "fixed": [
+    "Drone boat ne pilot ko rescue kiya → US official ke mutabik drone boat ne pilot ko rescue kiya"
+   ]
+  },
+  "created_at": "2026-12-05T04:33:57+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-05",
   "image": "posts/20261205-0234-reel_news_early-2026-12-05.jpg",
   "kind": "reel",

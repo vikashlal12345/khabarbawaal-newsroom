@@ -4483,5 +4483,29 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-05",
+  "key": "trumpusf16pilotrescuedstraitofhormuzcrash",
+  "kind": "reel_break_am",
+  "secs": 17.0,
+  "at": "2026-12-05T04:33:57+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Trump says US F-16 pilot rescued after crash near Strai"
+  ],
+  "n_stories": 1,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "cover": "portrait",
+  "photos": 2,
+  "sharp": 15,
+  "topic": "other",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]
