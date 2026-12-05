@@ -1,51 +1,4 @@
 {
- "2026-11-03": {
-  "reel_devotion-2026-11-03": {
-   "tag": "🎬 REEL · 🙏 JAI BAJRANGBALI",
-   "at": "2026-11-03T01:03:17+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-03": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-03T02:35:44+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-03": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-03T04:36:49+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-11-03": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-03T06:34:55+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-11-03": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-03T08:35:16+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-11-03": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-03T10:34:30+00:00",
-   "auto": false
-  },
-  "reel_news_aft-2026-11-03": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-03T12:35:54+00:00",
-   "auto": false
-  },
-  "reel_break_aft-2026-11-03": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-03T14:20:30+00:00",
-   "auto": false
-  },
-  "reel_news_night-2026-11-03": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-03T14:49:37+00:00",
-   "auto": false
-  }
- },
  "2026-11-04": {
   "reel_devotion-2026-11-04": {
    "tag": "🎬 REEL · 🙏 JAI GANESH DEVA",
@@ -1110,7 +1063,7 @@
   },
   "reel_news_early-2026-12-04": {
    "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-12-04T02:34:03+00:00",
+   "at": "2026-12-04T16:49:05+00:00",
    "auto": false
   },
   "reel_break_am-2026-12-04": {
@@ -1136,6 +1089,13 @@
   "reel_break_night-2026-12-04": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-04T13:35:01+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-05": {
+  "reel_news_early-2026-12-05": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-05T02:34:05+00:00",
    "auto": false
   }
  }
