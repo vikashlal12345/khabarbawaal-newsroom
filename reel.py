@@ -3878,11 +3878,11 @@ def story_lines(item: dict, opt: dict, photos: list[tuple], article: str) -> lis
             print(f"  ! story lines failed ({str(e)[:80]}): the photo captions stay")
             return photos
         lines = [plain_letters(re.sub(r"\s+", " ", str(t)).strip()) for t in res]
-        dup = first_dup([opt.get("hook", "")] + lines) if len(lines) == n else None
+        dup = first_dup(lines) if len(lines) == n else None   # lines only: line 1 must repeat the hook's names, so the hook is not compared
         if len(lines) == n and all(3 <= len(t.split()) <= 13 for t in lines) and not dup:
             break
         if dup:
-            note = (f"\n\nYour last try repeated itself (item {dup[0]} and item {dup[1]} say nearly the same thing; item 0 is the hook): "
+            note = (f"\n\nYour last try repeated itself (line {dup[0] + 1} and line {dup[1] + 1} say nearly the same thing): "
                     + " | ".join(lines) + ". Rewrite so every line gives a NEW fact from the article.")
         else:
             note = "\n\nYour last try was too long: " + " | ".join(f"({len(t.split())} words) {t}" for t in lines) + ". Rewrite each line in 12 words or fewer, same story order."
