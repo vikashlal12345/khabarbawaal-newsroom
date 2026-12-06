@@ -1,4 +1,2723 @@
 {
+ "2026-10-30": {
+  "other": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "night_learn": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "reel_devotion": {
+   "posts": 0,
+   "requests": 5,
+   "input": 14,
+   "output": 3439,
+   "cache_read": 5890,
+   "cache_write": 92707,
+   "value_usd": 0.4059,
+   "by_purpose": {
+    "devotion plan": {
+     "requests": 1,
+     "tokens": 27750
+    },
+    "flux pick": {
+     "requests": 1,
+     "tokens": 8012
+    },
+    "devotion writing": {
+     "requests": 1,
+     "tokens": 28888
+    },
+    "joke judge": {
+     "requests": 1,
+     "tokens": 26405
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 10995
+    }
+   }
+  },
+  "reel_news_early": {
+   "posts": 0,
+   "requests": 7,
+   "input": 20,
+   "output": 5218,
+   "cache_read": 10516,
+   "cache_write": 135882,
+   "value_usd": 0.5968,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 39326
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 10241
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 25966
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5658
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 28886
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 26669
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 14890
+    }
+   }
+  },
+  "reel_break_am": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 7633,
+   "cache_read": 18917,
+   "cache_write": 141773,
+   "value_usd": 0.6453,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 39919
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 28226
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5140
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 28851
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 28514
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 26605
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 11096
+    }
+   }
+  },
+  "reel_news_am": {
+   "posts": 0,
+   "requests": 7,
+   "input": 20,
+   "output": 5528,
+   "cache_read": 11106,
+   "cache_write": 134932,
+   "value_usd": 0.5961,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 38942
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 10246
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 25997
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5139
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 28884
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 26657
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 15721
+    }
+   }
+  },
+  "reel_break_noon": {
+   "posts": 0,
+   "requests": 21,
+   "input": 60,
+   "output": 9994,
+   "cache_read": 97838,
+   "cache_write": 310331,
+   "value_usd": 1.3511,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 3,
+     "tokens": 116414
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 15241
+    },
+    "cover photo": {
+     "requests": 3,
+     "tokens": 15504
+    },
+    "breaking card write": {
+     "requests": 3,
+     "tokens": 83962
+    },
+    "hook contest": {
+     "requests": 3,
+     "tokens": 82629
+    },
+    "hook meaning": {
+     "requests": 3,
+     "tokens": 77004
+    },
+    "proofreading": {
+     "requests": 3,
+     "tokens": 27469
+    }
+   }
+  },
+  "reel_news_pm": {
+   "posts": 0,
+   "requests": 8,
+   "input": 24,
+   "output": 6153,
+   "cache_read": 16331,
+   "cache_write": 148855,
+   "value_usd": 0.6586,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 42405
+    },
+    "photo check": {
+     "requests": 2,
+     "tokens": 19257
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 27769
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5787
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 31368
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 28364
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 16413
+    }
+   }
+  },
+  "reel_news_aft": {
+   "posts": 0,
+   "requests": 8,
+   "input": 24,
+   "output": 6825,
+   "cache_read": 15518,
+   "cache_write": 152697,
+   "value_usd": 0.6807,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 42682
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 9064
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 28384
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5797
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 31785
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 28762
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 28590
+    }
+   }
+  },
+  "reel_break_aft": {
+   "posts": 0,
+   "requests": 7,
+   "input": 20,
+   "output": 4637,
+   "cache_read": 10913,
+   "cache_write": 151643,
+   "value_usd": 0.654,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 42678
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 8672
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5857
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 33458
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33818
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30352
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12378
+    }
+   }
+  },
+  "reel_news_night": {
+   "posts": 0,
+   "requests": 8,
+   "input": 24,
+   "output": 7151,
+   "cache_read": 18320,
+   "cache_write": 148366,
+   "value_usd": 0.6669,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 44681
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 8284
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 29410
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 8248
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5825
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33356
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 29782
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 14275
+    }
+   }
+  }
+ },
+ "2026-10-31": {
+  "other": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "night_learn": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "reel_devotion": {
+   "posts": 0,
+   "requests": 5,
+   "input": 14,
+   "output": 3476,
+   "cache_read": 5876,
+   "cache_write": 103466,
+   "value_usd": 0.4491,
+   "by_purpose": {
+    "devotion plan": {
+     "requests": 1,
+     "tokens": 31073
+    },
+    "flux pick": {
+     "requests": 1,
+     "tokens": 8112
+    },
+    "devotion writing": {
+     "requests": 1,
+     "tokens": 33015
+    },
+    "joke judge": {
+     "requests": 1,
+     "tokens": 29753
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 10879
+    }
+   }
+  },
+  "reel_news_early": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 7955,
+   "cache_read": 21302,
+   "cache_write": 159083,
+   "value_usd": 0.7179,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 44565
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 29350
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 29317
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6471
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33371
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30050
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 15244
+    }
+   }
+  },
+  "reel_break_am": {
+   "posts": 0,
+   "requests": 9,
+   "input": 26,
+   "output": 7332,
+   "cache_read": 16805,
+   "cache_write": 157820,
+   "value_usd": 0.7063,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 45035
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 22809
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5384
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 33361
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33190
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30025
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12179
+    }
+   }
+  },
+  "reel_news_am": {
+   "posts": 0,
+   "requests": 7,
+   "input": 20,
+   "output": 6063,
+   "cache_read": 11058,
+   "cache_write": 150132,
+   "value_usd": 0.6622,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 44420
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 9331
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 29384
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5389
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 34048
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30137
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 14564
+    }
+   }
+  },
+  "reel_break_noon": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 6981,
+   "cache_read": 24589,
+   "cache_write": 163427,
+   "value_usd": 0.7261,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 42243
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 7364
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5931
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 34508
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33786
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30124
+    },
+    "proofreading": {
+     "requests": 3,
+     "tokens": 41069
+    }
+   }
+  },
+  "reel_news_pm": {
+   "posts": 0,
+   "requests": 8,
+   "input": 24,
+   "output": 7500,
+   "cache_read": 17883,
+   "cache_write": 158289,
+   "value_usd": 0.71,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 44777
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 9394
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 29350
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6470
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33767
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30107
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 29831
+    }
+   }
+  },
+  "reel_news_aft": {
+   "posts": 0,
+   "requests": 11,
+   "input": 34,
+   "output": 8755,
+   "cache_read": 20161,
+   "cache_write": 195306,
+   "value_usd": 0.871,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 44237
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 8729
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 29397
+    },
+    "quote video pick": {
+     "requests": 1,
+     "tokens": 29614
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 8182
+    },
+    "people crops": {
+     "requests": 1,
+     "tokens": 4156
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 7021
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33715
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30040
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 29165
+    }
+   }
+  },
+  "reel_break_aft": {
+   "posts": 0,
+   "requests": 11,
+   "input": 36,
+   "output": 8295,
+   "cache_read": 24032,
+   "cache_write": 164210,
+   "value_usd": 0.7423,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 44871
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 23727
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 8163
+    },
+    "people crops": {
+     "requests": 1,
+     "tokens": 4653
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5788
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 33407
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33715
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30022
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12227
+    }
+   }
+  },
+  "reel_news_night": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 7146,
+   "cache_read": 30033,
+   "cache_write": 157056,
+   "value_usd": 0.7028,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 44444
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 8399
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 29346
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6090
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33252
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30113
+    },
+    "proofreading": {
+     "requests": 3,
+     "tokens": 42619
+    }
+   }
+  }
+ },
+ "2026-11-01": {
+  "other": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "night_learn": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "reel_devotion": {
+   "posts": 0,
+   "requests": 6,
+   "input": 22,
+   "output": 5527,
+   "cache_read": 70511,
+   "cache_write": 110254,
+   "value_usd": 0.5035,
+   "by_purpose": {
+    "devotion plan": {
+     "requests": 1,
+     "tokens": 62919
+    },
+    "flux pick": {
+     "requests": 1,
+     "tokens": 8223
+    },
+    "devotion writing": {
+     "requests": 1,
+     "tokens": 32986
+    },
+    "joke judge": {
+     "requests": 1,
+     "tokens": 60273
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 21913
+    }
+   }
+  },
+  "reel_news_early": {
+   "posts": 0,
+   "requests": 18,
+   "input": 56,
+   "output": 14409,
+   "cache_read": 61158,
+   "cache_write": 296971,
+   "value_usd": 1.3382,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 4,
+     "tokens": 174914
+    },
+    "photo check": {
+     "requests": 6,
+     "tokens": 31854
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 29623
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6429
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33438
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30210
+    },
+    "proofreading": {
+     "requests": 4,
+     "tokens": 66126
+    }
+   }
+  },
+  "reel_break_am": {
+   "posts": 0,
+   "requests": 9,
+   "input": 26,
+   "output": 6988,
+   "cache_read": 17561,
+   "cache_write": 162878,
+   "value_usd": 0.7233,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 46514
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 22162
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5742
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 34850
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 34216
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 31145
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12824
+    }
+   }
+  },
+  "reel_news_am": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 6600,
+   "cache_read": 21982,
+   "cache_write": 165530,
+   "value_usd": 0.7302,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 44788
+    },
+    "photo check": {
+     "requests": 2,
+     "tokens": 16654
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 30364
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5832
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 34906
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30983
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 30613
+    }
+   }
+  },
+  "reel_break_noon": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 7374,
+   "cache_read": 19871,
+   "cache_write": 163381,
+   "value_usd": 0.7294,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 46463
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 24850
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6618
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 34734
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 34240
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 31120
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12629
+    }
+   }
+  },
+  "reel_news_pm": {
+   "posts": 0,
+   "requests": 18,
+   "input": 56,
+   "output": 15210,
+   "cache_read": 56979,
+   "cache_write": 323137,
+   "value_usd": 1.4507,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 2,
+     "tokens": 91789
+    },
+    "photo check": {
+     "requests": 2,
+     "tokens": 17273
+    },
+    "quote video": {
+     "requests": 2,
+     "tokens": 60659
+    },
+    "cover photo": {
+     "requests": 2,
+     "tokens": 11639
+    },
+    "hook contest": {
+     "requests": 2,
+     "tokens": 68166
+    },
+    "hook meaning": {
+     "requests": 2,
+     "tokens": 61967
+    },
+    "proofreading": {
+     "requests": 6,
+     "tokens": 83889
+    }
+   }
+  },
+  "reel_news_aft": {
+   "posts": 0,
+   "requests": 8,
+   "input": 24,
+   "output": 4300,
+   "cache_read": 15386,
+   "cache_write": 156831,
+   "value_usd": 0.6721,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 43255
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 6765
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 30250
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5928
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 33691
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 30680
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 25972
+    }
+   }
+  },
+  "reel_break_aft": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 7144,
+   "cache_read": 20441,
+   "cache_write": 163648,
+   "value_usd": 0.728,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 46657
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 25508
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5361
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 35035
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 34400
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 31213
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 13087
+    }
+   }
+  },
+  "reel_news_night": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 6254,
+   "cache_read": 20075,
+   "cache_write": 156454,
+   "value_usd": 0.6904,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 45907
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 7859
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 30791
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 8502
+    },
+    "people crops": {
+     "requests": 1,
+     "tokens": 4671
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5610
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 34198
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 31119
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 14154
+    }
+   }
+  },
+  "reel_news_noon": {
+   "posts": 0,
+   "requests": 9,
+   "input": 26,
+   "output": 8336,
+   "cache_read": 14831,
+   "cache_write": 199038,
+   "value_usd": 0.8811,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 48434
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 8143
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 31949
+    },
+    "quote video pick": {
+     "requests": 1,
+     "tokens": 31935
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5901
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36053
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32165
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 27651
+    }
+   }
+  },
+  "reel_flash": {
+   "posts": 0,
+   "requests": 11,
+   "input": 38,
+   "output": 11573,
+   "cache_read": 83992,
+   "cache_write": 204810,
+   "value_usd": 0.9436,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 100887
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 31043
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5876
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 36217
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36084
+    },
+    "hook meaning": {
+     "requests": 2,
+     "tokens": 65485
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 24821
+    }
+   }
+  }
+ },
+ "2026-11-02": {
+  "other": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "night_learn": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "reel_devotion": {
+   "posts": 0,
+   "requests": 5,
+   "input": 14,
+   "output": 3407,
+   "cache_read": 5837,
+   "cache_write": 111486,
+   "value_usd": 0.4806,
+   "by_purpose": {
+    "devotion plan": {
+     "requests": 1,
+     "tokens": 33816
+    },
+    "flux pick": {
+     "requests": 1,
+     "tokens": 7950
+    },
+    "devotion writing": {
+     "requests": 1,
+     "tokens": 35613
+    },
+    "joke judge": {
+     "requests": 1,
+     "tokens": 32542
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 10823
+    }
+   }
+  },
+  "reel_news_early": {
+   "posts": 0,
+   "requests": 8,
+   "input": 24,
+   "output": 5403,
+   "cache_read": 16851,
+   "cache_write": 167142,
+   "value_usd": 0.7244,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 46659
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 8606
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32029
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5265
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36387
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32765
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 27709
+    }
+   }
+  },
+  "reel_break_am": {
+   "posts": 0,
+   "requests": 12,
+   "input": 38,
+   "output": 9126,
+   "cache_read": 24227,
+   "cache_write": 210797,
+   "value_usd": 0.937,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 48435
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 28080
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 8372
+    },
+    "people crops": {
+     "requests": 1,
+     "tokens": 4154
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5892
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 36343
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36085
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32844
+    },
+    "roman letters": {
+     "requests": 1,
+     "tokens": 31596
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12387
+    }
+   }
+  },
+  "reel_news_am": {
+   "posts": 0,
+   "requests": 11,
+   "input": 36,
+   "output": 9435,
+   "cache_read": 25988,
+   "cache_write": 185200,
+   "value_usd": 0.8378,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 48046
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 7393
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 31978
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 8517
+    },
+    "people crops": {
+     "requests": 1,
+     "tokens": 4786
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6464
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36325
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32708
+    },
+    "proofreading": {
+     "requests": 3,
+     "tokens": 44442
+    }
+   }
+  },
+  "reel_break_noon": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 8092,
+   "cache_read": 19809,
+   "cache_write": 169916,
+   "value_usd": 0.7626,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 48807
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 26486
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5238
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 36127
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36597
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32708
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 11882
+    }
+   }
+  },
+  "reel_news_pm": {
+   "posts": 0,
+   "requests": 10,
+   "input": 32,
+   "output": 7287,
+   "cache_read": 31915,
+   "cache_write": 184565,
+   "value_usd": 0.8144,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 48183
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 9998
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 31944
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5283
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36087
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32793
+    },
+    "proofreading": {
+     "requests": 4,
+     "tokens": 59511
+    }
+   }
+  },
+  "reel_news_aft": {
+   "posts": 0,
+   "requests": 10,
+   "input": 30,
+   "output": 7976,
+   "cache_read": 17227,
+   "cache_write": 202607,
+   "value_usd": 0.8921,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 48698
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 7141
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 31961
+    },
+    "quote video pick": {
+     "requests": 1,
+     "tokens": 31790
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 8404
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5906
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 35409
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32333
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 26198
+    }
+   }
+  },
+  "reel_break_aft": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 7958,
+   "cache_read": 19084,
+   "cache_write": 168407,
+   "value_usd": 0.7551,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 48522
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 24823
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5220
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 35986
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36471
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32762
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 11693
+    }
+   }
+  },
+  "reel_news_night": {
+   "posts": 0,
+   "requests": 7,
+   "input": 20,
+   "output": 5587,
+   "cache_read": 18430,
+   "cache_write": 157198,
+   "value_usd": 0.6866,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 48132
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 9642
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32070
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5937
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36204
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32873
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 16377
+    }
+   }
+  }
+ },
+ "2026-11-03": {
+  "night_learn": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "reel_devotion": {
+   "posts": 0,
+   "requests": 4,
+   "input": 10,
+   "output": 2640,
+   "cache_read": 3458,
+   "cache_write": 106412,
+   "value_usd": 0.4525,
+   "by_purpose": {
+    "devotion plan": {
+     "requests": 1,
+     "tokens": 33771
+    },
+    "devotion writing": {
+     "requests": 1,
+     "tokens": 35641
+    },
+    "joke judge": {
+     "requests": 1,
+     "tokens": 32393
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 10715
+    }
+   }
+  },
+  "reel_news_early": {
+   "posts": 0,
+   "requests": 10,
+   "input": 32,
+   "output": 6563,
+   "cache_read": 26196,
+   "cache_write": 181036,
+   "value_usd": 0.7924,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 46622
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 9545
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32028
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 7737
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5761
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36198
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32881
+    },
+    "proofreading": {
+     "requests": 3,
+     "tokens": 43055
+    }
+   }
+  },
+  "reel_break_am": {
+   "posts": 0,
+   "requests": 9,
+   "input": 30,
+   "output": 10900,
+   "cache_read": 65665,
+   "cache_write": 174258,
+   "value_usd": 0.8126,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 99352
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 27456
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5921
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 36361
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36526
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32705
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12532
+    }
+   }
+  },
+  "reel_news_am": {
+   "posts": 0,
+   "requests": 8,
+   "input": 22,
+   "output": 5481,
+   "cache_read": 10434,
+   "cache_write": 192942,
+   "value_usd": 0.8276,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 47570
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 8175
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32054
+    },
+    "quote video pick": {
+     "requests": 1,
+     "tokens": 32162
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5287
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36122
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32678
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 14831
+    }
+   }
+  },
+  "reel_break_noon": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 6992,
+   "cache_read": 20343,
+   "cache_write": 169728,
+   "value_usd": 0.7511,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 48854
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 24837
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5395
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 36471
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36092
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32829
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12613
+    }
+   }
+  },
+  "reel_news_pm": {
+   "posts": 0,
+   "requests": 7,
+   "input": 20,
+   "output": 5927,
+   "cache_read": 11131,
+   "cache_write": 162515,
+   "value_usd": 0.7106,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 48572
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 9313
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32107
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5312
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36812
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32878
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 14599
+    }
+   }
+  },
+  "reel_news_aft": {
+   "posts": 0,
+   "requests": 12,
+   "input": 38,
+   "output": 8683,
+   "cache_read": 27462,
+   "cache_write": 217571,
+   "value_usd": 0.9599,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 47920
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 8998
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32004
+    },
+    "quote video pick": {
+     "requests": 1,
+     "tokens": 31999
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 8333
+    },
+    "people crops": {
+     "requests": 1,
+     "tokens": 4161
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5823
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36105
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32726
+    },
+    "proofreading": {
+     "requests": 3,
+     "tokens": 45685
+    }
+   }
+  },
+  "reel_break_aft": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 8424,
+   "cache_read": 19699,
+   "cache_write": 170084,
+   "value_usd": 0.7665,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 48537
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 26247
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6048
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 36478
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36506
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32626
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 11793
+    }
+   }
+  },
+  "reel_news_night": {
+   "posts": 0,
+   "requests": 11,
+   "input": 30,
+   "output": 5995,
+   "cache_read": 24279,
+   "cache_write": 253974,
+   "value_usd": 1.0784,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 47205
+    },
+    "photo check": {
+     "requests": 2,
+     "tokens": 17608
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32136
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5381
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36550
+    },
+    "hook meaning": {
+     "requests": 4,
+     "tokens": 130973
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 14425
+    }
+   }
+  }
+ },
+ "2026-11-04": {
+  "other": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "night_learn": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "reel_devotion": {
+   "posts": 0,
+   "requests": 5,
+   "input": 14,
+   "output": 3877,
+   "cache_read": 5820,
+   "cache_write": 111428,
+   "value_usd": 0.4851,
+   "by_purpose": {
+    "devotion plan": {
+     "requests": 1,
+     "tokens": 33768
+    },
+    "flux pick": {
+     "requests": 1,
+     "tokens": 7990
+    },
+    "devotion writing": {
+     "requests": 1,
+     "tokens": 35623
+    },
+    "joke judge": {
+     "requests": 1,
+     "tokens": 32489
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 11269
+    }
+   }
+  },
+  "reel_news_early": {
+   "posts": 0,
+   "requests": 7,
+   "input": 20,
+   "output": 5645,
+   "cache_read": 10561,
+   "cache_write": 161034,
+   "value_usd": 0.7017,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 46741
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 9354
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32004
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6010
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36624
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32717
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 13810
+    }
+   }
+  },
+  "reel_break_am": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 7458,
+   "cache_read": 20063,
+   "cache_write": 168744,
+   "value_usd": 0.7519,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 48218
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 25842
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5770
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 35941
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36324
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32729
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 11469
+    }
+   }
+  },
+  "reel_news_am": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 5745,
+   "cache_read": 20992,
+   "cache_write": 167786,
+   "value_usd": 0.7307,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 47215
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 26439
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32028
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5856
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 35971
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32679
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 14363
+    }
+   }
+  },
+  "reel_break_noon": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 8675,
+   "cache_read": 19758,
+   "cache_write": 170189,
+   "value_usd": 0.7695,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 48332
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 26699
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5386
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 36292
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36686
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32787
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12468
+    }
+   }
+  },
+  "reel_news_pm": {
+   "posts": 0,
+   "requests": 8,
+   "input": 24,
+   "output": 6101,
+   "cache_read": 17963,
+   "cache_write": 169268,
+   "value_usd": 0.7398,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 47379
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 9453
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32064
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5294
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36863
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32915
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 29388
+    }
+   }
+  },
+  "reel_news_aft": {
+   "posts": 0,
+   "requests": 8,
+   "input": 24,
+   "output": 6796,
+   "cache_read": 13688,
+   "cache_write": 162123,
+   "value_usd": 0.7178,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 48256
+    },
+    "photo check": {
+     "requests": 2,
+     "tokens": 14871
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32108
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5993
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36046
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32422
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12935
+    }
+   }
+  },
+  "reel_break_aft": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 7696,
+   "cache_read": 18813,
+   "cache_write": 169337,
+   "value_usd": 0.7563,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 48412
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 20803
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5981
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 37039
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36636
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32820
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 14183
+    }
+   }
+  },
+  "reel_news_night": {
+   "posts": 0,
+   "requests": 13,
+   "input": 42,
+   "output": 12862,
+   "cache_read": 49218,
+   "cache_write": 209084,
+   "value_usd": 0.97,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 2,
+     "tokens": 97448
+    },
+    "photo check": {
+     "requests": 6,
+     "tokens": 49961
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32094
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6475
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36809
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 32850
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 15569
+    }
+   }
+  }
+ },
+ "2026-11-05": {
+  "other": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "night_learn": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
+  },
+  "reel_devotion": {
+   "posts": 0,
+   "requests": 5,
+   "input": 14,
+   "output": 3586,
+   "cache_read": 5877,
+   "cache_write": 114239,
+   "value_usd": 0.4934,
+   "by_purpose": {
+    "devotion plan": {
+     "requests": 1,
+     "tokens": 34733
+    },
+    "flux pick": {
+     "requests": 1,
+     "tokens": 7899
+    },
+    "devotion writing": {
+     "requests": 1,
+     "tokens": 36519
+    },
+    "joke judge": {
+     "requests": 1,
+     "tokens": 33423
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 11142
+    }
+   }
+  },
+  "reel_news_early": {
+   "posts": 0,
+   "requests": 9,
+   "input": 26,
+   "output": 6127,
+   "cache_read": 17140,
+   "cache_write": 204776,
+   "value_usd": 0.8821,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 48903
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 8931
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 33023
+    },
+    "quote video pick": {
+     "requests": 1,
+     "tokens": 32783
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5425
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 37003
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 33687
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 28314
+    }
+   }
+  },
+  "reel_break_am": {
+   "posts": 0,
+   "requests": 10,
+   "input": 30,
+   "output": 6585,
+   "cache_read": 20595,
+   "cache_write": 204956,
+   "value_usd": 0.8878,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 49218
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 24788
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5338
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 37038
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36727
+    },
+    "hook meaning": {
+     "requests": 2,
+     "tokens": 67303
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 11754
+    }
+   }
+  },
+  "reel_news_am": {
+   "posts": 0,
+   "requests": 7,
+   "input": 20,
+   "output": 5707,
+   "cache_read": 9555,
+   "cache_write": 163939,
+   "value_usd": 0.7139,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 49550
+    },
+    "photo check": {
+     "requests": 1,
+     "tokens": 8034
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32990
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5959
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 36404
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 33305
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 12979
+    }
+   }
+  },
+  "reel_break_noon": {
+   "posts": 0,
+   "requests": 10,
+   "input": 32,
+   "output": 9084,
+   "cache_read": 27934,
+   "cache_write": 182970,
+   "value_usd": 0.8256,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 49450
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 29325
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5952
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 37633
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 37468
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 33840
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 26352
+    }
+   }
+  },
+  "reel_news_pm": {
+   "posts": 0,
+   "requests": 13,
+   "input": 40,
+   "output": 9687,
+   "cache_read": 29716,
+   "cache_write": 221135,
+   "value_usd": 0.9845,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 48812
+    },
+    "photo check": {
+     "requests": 2,
+     "tokens": 11554
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 33048
+    },
+    "quote video pick": {
+     "requests": 1,
+     "tokens": 33371
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 6760
+    },
+    "people crops": {
+     "requests": 1,
+     "tokens": 4661
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5895
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 38095
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 33601
+    },
+    "proofreading": {
+     "requests": 3,
+     "tokens": 44781
+    }
+   }
+  },
+  "reel_news_aft": {
+   "posts": 0,
+   "requests": 9,
+   "input": 28,
+   "output": 7274,
+   "cache_read": 18929,
+   "cache_write": 172378,
+   "value_usd": 0.7642,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 49834
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 25180
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 32876
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5971
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 37052
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 33764
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 13932
+    }
+   }
+  },
+  "reel_break_aft": {
+   "posts": 0,
+   "requests": 10,
+   "input": 32,
+   "output": 8357,
+   "cache_read": 24425,
+   "cache_write": 177549,
+   "value_usd": 0.7961,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 50014
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 23763
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5739
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 36929
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 37343
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 33612
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 22963
+    }
+   }
+  },
+  "reel_news_night": {
+   "posts": 0,
+   "requests": 8,
+   "input": 24,
+   "output": 6041,
+   "cache_read": 21341,
+   "cache_write": 162380,
+   "value_usd": 0.712,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 48614
+    },
+    "photo check": {
+     "requests": 2,
+     "tokens": 16254
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 33030
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 5334
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 37779
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 33764
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 15011
+    }
+   }
+  }
+ },
  "2026-11-06": {
   "other": {
    "posts": 0,
@@ -7901,2465 +10620,6 @@
     "proofreading": {
      "requests": 2,
      "tokens": 27881
-    }
-   }
-  },
-  "reel_break_night": {
-   "posts": 0,
-   "requests": 10,
-   "input": 30,
-   "output": 7836,
-   "cache_read": 20607,
-   "cache_write": 290880,
-   "value_usd": 1.2439,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 67043
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 49847
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 25360
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 7133
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 53838
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 53041
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 49136
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 13955
-    }
-   }
-  }
- },
- "2026-12-07": {
-  "night_learn": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "other": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "reel_news_early": {
-   "posts": 0,
-   "requests": 11,
-   "input": 30,
-   "output": 8374,
-   "cache_read": 13233,
-   "cache_write": 381654,
-   "value_usd": 1.6118,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 66586
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 49976
-    },
-    "photo check": {
-     "requests": 1,
-     "tokens": 6793
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 48323
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8366
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 7075
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 53534
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 48991
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 99287
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 14360
-    }
-   }
-  },
-  "reel_break_am": {
-   "posts": 0,
-   "requests": 12,
-   "input": 38,
-   "output": 10910,
-   "cache_read": 74585,
-   "cache_write": 343993,
-   "value_usd": 1.4928,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 67757
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 49743
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 26127
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8286
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6481
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 107404
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 53234
-    },
-    "hook meaning": {
-     "requests": 2,
-     "tokens": 98028
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 12466
-    }
-   }
-  },
-  "reel_news_am": {
-   "posts": 0,
-   "requests": 10,
-   "input": 28,
-   "output": 8752,
-   "cache_read": 12918,
-   "cache_write": 333574,
-   "value_usd": 1.4231,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 66841
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 49678
-    },
-    "photo check": {
-     "requests": 1,
-     "tokens": 9430
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 48316
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8313
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5881
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 53340
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 49035
-    },
-    "news story lines": {
-     "requests": 1,
-     "tokens": 50300
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 14138
-    }
-   }
-  },
-  "reel_break_noon": {
-   "posts": 0,
-   "requests": 11,
-   "input": 34,
-   "output": 9304,
-   "cache_read": 20818,
-   "cache_write": 293495,
-   "value_usd": 1.2692,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 68097
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 49676
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 25250
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8327
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5754
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 52926
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 52694
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 49034
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 11893
-    }
-   }
-  },
-  "reel_news_pm": {
-   "posts": 0,
-   "requests": 12,
-   "input": 36,
-   "output": 6987,
-   "cache_read": 21141,
-   "cache_write": 340618,
-   "value_usd": 1.4347,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 64224
-    },
-    "photo check": {
-     "requests": 1,
-     "tokens": 9115
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 48255
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8399
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4189
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6990
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 52605
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 48767
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 99212
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 27026
-    }
-   }
-  },
-  "reel_break_night": {
-   "posts": 0,
-   "requests": 9,
-   "input": 30,
-   "output": 7250,
-   "cache_read": 19261,
-   "cache_write": 239317,
-   "value_usd": 1.0316,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 65367
-    },
-    "photo check": {
-     "requests": 1,
-     "tokens": 15679
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 7154
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4733
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6411
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 53335
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 52919
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 48797
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 11463
-    }
-   }
-  }
- },
- "2026-12-08": {
-  "night_learn": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "other": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "reel_news_early": {
-   "posts": 0,
-   "requests": 14,
-   "input": 42,
-   "output": 11082,
-   "cache_read": 23597,
-   "cache_write": 392598,
-   "value_usd": 1.6838,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 67103
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 49897
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 25306
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 48379
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8372
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4823
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 7372
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 53250
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 49016
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 99844
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 13957
-    }
-   }
-  },
-  "reel_break_am": {
-   "posts": 0,
-   "requests": 11,
-   "input": 34,
-   "output": 8855,
-   "cache_read": 22574,
-   "cache_write": 293586,
-   "value_usd": 1.2652,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 67119
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 49497
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 24285
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8205
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6441
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 53839
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 52889
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 49125
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 13649
-    }
-   }
-  },
-  "reel_news_am": {
-   "posts": 0,
-   "requests": 11,
-   "input": 32,
-   "output": 8895,
-   "cache_read": 17912,
-   "cache_write": 338185,
-   "value_usd": 1.4435,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 67214
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 49631
-    },
-    "photo check": {
-     "requests": 1,
-     "tokens": 8028
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 48296
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8193
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6461
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 52888
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 48646
-    },
-    "news story lines": {
-     "requests": 1,
-     "tokens": 49759
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 25908
-    }
-   }
-  },
-  "reel_break_noon": {
-   "posts": 0,
-   "requests": 11,
-   "input": 34,
-   "output": 9780,
-   "cache_read": 28486,
-   "cache_write": 303044,
-   "value_usd": 1.313,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 68029
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 50226
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 34571
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 7064
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 53667
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 53406
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 49567
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 24814
-    }
-   }
-  },
-  "reel_news_pm": {
-   "posts": 0,
-   "requests": 18,
-   "input": 54,
-   "output": 16577,
-   "cache_read": 46239,
-   "cache_write": 513548,
-   "value_usd": 2.2248,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 2,
-     "tokens": 136264
-    },
-    "story strength": {
-     "requests": 2,
-     "tokens": 100330
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 25025
-    },
-    "quote video": {
-     "requests": 2,
-     "tokens": 97750
-    },
-    "cover photo": {
-     "requests": 2,
-     "tokens": 12283
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8245
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 53869
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 49531
-    },
-    "news story lines": {
-     "requests": 1,
-     "tokens": 50795
-    },
-    "proofreading": {
-     "requests": 3,
-     "tokens": 42326
-    }
-   }
-  },
-  "create": {
-   "posts": 2,
-   "requests": 18,
-   "input": 52,
-   "output": 12440,
-   "cache_read": 41913,
-   "cache_write": 590114,
-   "value_usd": 2.4963,
-   "by_purpose": {
-    "reel brief": {
-     "requests": 2,
-     "tokens": 98850
-    },
-    "reel style": {
-     "requests": 2,
-     "tokens": 98619
-    },
-    "reel news script": {
-     "requests": 2,
-     "tokens": 121009
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 39860
-    },
-    "writing": {
-     "requests": 1,
-     "tokens": 52333
-    },
-    "proofreading": {
-     "requests": 3,
-     "tokens": 55862
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 49757
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 13352
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 10973
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 53996
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 49908
-    }
-   }
-  }
- },
- "2026-12-09": {
-  "night_learn": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "other": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "reel_news_early": {
-   "posts": 0,
-   "requests": 13,
-   "input": 38,
-   "output": 9930,
-   "cache_read": 22636,
-   "cache_write": 399786,
-   "value_usd": 1.7006,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 67701
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 50841
-    },
-    "photo check": {
-     "requests": 1,
-     "tokens": 7277
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 49423
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8418
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4810
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5855
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55053
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 50223
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 101851
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 30938
-    }
-   }
-  },
-  "reel_break_am": {
-   "posts": 0,
-   "requests": 14,
-   "input": 44,
-   "output": 10859,
-   "cache_read": 31649,
-   "cache_write": 354209,
-   "value_usd": 1.5287,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 67373
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 50304
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 23137
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8535
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 5019
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6975
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 54477
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 54675
-    },
-    "hook meaning": {
-     "requests": 2,
-     "tokens": 100333
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 25933
-    }
-   }
-  },
-  "reel_news_am": {
-   "posts": 0,
-   "requests": 12,
-   "input": 40,
-   "output": 9504,
-   "cache_read": 34604,
-   "cache_write": 344967,
-   "value_usd": 1.4783,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 66948
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 50261
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 25310
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 49350
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6950
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 54153
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 49933
-    },
-    "news story lines": {
-     "requests": 1,
-     "tokens": 50825
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 35385
-    }
-   }
-  },
-  "reel_break_noon": {
-   "posts": 0,
-   "requests": 15,
-   "input": 50,
-   "output": 10839,
-   "cache_read": 39610,
-   "cache_write": 313418,
-   "value_usd": 1.3662,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 68810
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 50614
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 27984
-    },
-    "people photos": {
-     "requests": 2,
-     "tokens": 13774
-    },
-    "cover photo": {
-     "requests": 2,
-     "tokens": 13081
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4842
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 54588
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 53913
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 50139
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 26172
-    }
-   }
-  },
-  "reel_news_pm": {
-   "posts": 0,
-   "requests": 13,
-   "input": 40,
-   "output": 10262,
-   "cache_read": 28100,
-   "cache_write": 355403,
-   "value_usd": 1.5272,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 67440
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 50513
-    },
-    "photo check": {
-     "requests": 2,
-     "tokens": 14270
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 49401
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8298
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4785
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5775
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55538
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 50479
-    },
-    "news story lines": {
-     "requests": 1,
-     "tokens": 51405
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 35901
-    }
-   }
-  },
-  "reel_break_night": {
-   "posts": 0,
-   "requests": 12,
-   "input": 38,
-   "output": 10036,
-   "cache_read": 24159,
-   "cache_write": 303165,
-   "value_usd": 1.3156,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 67756
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 50498
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 26401
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8349
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4741
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6792
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 54727
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 54714
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 50207
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 13213
-    }
-   }
-  }
- },
- "2026-12-10": {
-  "night_learn": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "other": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "reel_news_early": {
-   "posts": 0,
-   "requests": 26,
-   "input": 78,
-   "output": 21139,
-   "cache_read": 68586,
-   "cache_write": 736980,
-   "value_usd": 3.1665,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 2,
-     "tokens": 134139
-    },
-    "story strength": {
-     "requests": 2,
-     "tokens": 102024
-    },
-    "photo check": {
-     "requests": 5,
-     "tokens": 49165
-    },
-    "quote video": {
-     "requests": 2,
-     "tokens": 99525
-    },
-    "quote video pick": {
-     "requests": 1,
-     "tokens": 49788
-    },
-    "people photos": {
-     "requests": 2,
-     "tokens": 16932
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 5005
-    },
-    "cover photo": {
-     "requests": 2,
-     "tokens": 13669
-    },
-    "hook contest": {
-     "requests": 2,
-     "tokens": 109978
-    },
-    "hook meaning": {
-     "requests": 2,
-     "tokens": 100985
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 103529
-    },
-    "proofreading": {
-     "requests": 3,
-     "tokens": 42044
-    }
-   }
-  },
-  "reel_break_am": {
-   "posts": 0,
-   "requests": 14,
-   "input": 44,
-   "output": 10461,
-   "cache_read": 28488,
-   "cache_write": 359809,
-   "value_usd": 1.5469,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 68565
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 51283
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 21010
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8350
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6296
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 55181
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55142
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 50964
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 52619
-    },
-    "details photo": {
-     "requests": 1,
-     "tokens": 4438
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 24954
-    }
-   }
-  },
-  "reel_news_am": {
-   "posts": 0,
-   "requests": 14,
-   "input": 38,
-   "output": 9540,
-   "cache_read": 20700,
-   "cache_write": 495393,
-   "value_usd": 2.0789,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 69193
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 51272
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 21744
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 50245
-    },
-    "quote video pick": {
-     "requests": 1,
-     "tokens": 50049
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5765
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55556
-    },
-    "hook meaning": {
-     "requests": 2,
-     "tokens": 102525
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 103654
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 15668
-    }
-   }
-  },
-  "reel_break_noon": {
-   "posts": 0,
-   "requests": 28,
-   "input": 84,
-   "output": 18593,
-   "cache_read": 111286,
-   "cache_write": 830521,
-   "value_usd": 3.5196,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 68903
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 51379
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 26408
-    },
-    "people photos": {
-     "requests": 2,
-     "tokens": 16728
-    },
-    "cover photo": {
-     "requests": 2,
-     "tokens": 14005
-    },
-    "breaking card write": {
-     "requests": 2,
-     "tokens": 110528
-    },
-    "hook contest": {
-     "requests": 2,
-     "tokens": 108699
-    },
-    "hook meaning": {
-     "requests": 6,
-     "tokens": 303764
-    },
-    "hook rewrite": {
-     "requests": 1,
-     "tokens": 49705
-    },
-    "card sync": {
-     "requests": 2,
-     "tokens": 157574
-    },
-    "details photo": {
-     "requests": 2,
-     "tokens": 10420
-    },
-    "proofreading": {
-     "requests": 3,
-     "tokens": 38078
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4293
-    }
-   }
-  },
-  "reel_news_pm": {
-   "posts": 0,
-   "requests": 13,
-   "input": 40,
-   "output": 10531,
-   "cache_read": 28661,
-   "cache_write": 360284,
-   "value_usd": 1.5493,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 67370
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 51487
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 24175
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 50375
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8208
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 7054
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55688
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 51139
-    },
-    "news story lines": {
-     "requests": 1,
-     "tokens": 52402
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 31618
-    }
-   }
-  },
-  "reel_break_night": {
-   "posts": 0,
-   "requests": 13,
-   "input": 40,
-   "output": 9790,
-   "cache_read": 22790,
-   "cache_write": 356246,
-   "value_usd": 1.5252,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 69033
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 51503
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 20553
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8621
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6423
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 55692
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55336
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 51048
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 52996
-    },
-    "details photo": {
-     "requests": 1,
-     "tokens": 4398
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 13263
-    }
-   }
-  }
- },
- "2026-12-11": {
-  "other": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "night_learn": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "reel_news_early": {
-   "posts": 0,
-   "requests": 13,
-   "input": 40,
-   "output": 10119,
-   "cache_read": 21338,
-   "cache_write": 351690,
-   "value_usd": 1.5102,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 68129
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 51493
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 20509
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 50373
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8440
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4193
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6937
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55704
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 51188
-    },
-    "news story lines": {
-     "requests": 1,
-     "tokens": 52272
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 13949
-    }
-   }
-  },
-  "reel_break_am": {
-   "posts": 0,
-   "requests": 14,
-   "input": 44,
-   "output": 11047,
-   "cache_read": 24189,
-   "cache_write": 359675,
-   "value_usd": 1.5517,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 68928
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 51361
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 20799
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8370
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4887
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6342
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 55782
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55251
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 51134
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 53112
-    },
-    "details photo": {
-     "requests": 1,
-     "tokens": 5416
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 13573
-    }
-   }
-  },
-  "reel_news_am": {
-   "posts": 0,
-   "requests": 14,
-   "input": 44,
-   "output": 10511,
-   "cache_read": 31202,
-   "cache_write": 361241,
-   "value_usd": 1.5533,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 68140
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 51351
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 25359
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 50372
-    },
-    "quote video pick": {
-     "requests": 1,
-     "tokens": 50559
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8347
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4719
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6938
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55717
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 51125
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 30371
-    }
-   }
-  },
-  "reel_break_noon": {
-   "posts": 0,
-   "requests": 11,
-   "input": 34,
-   "output": 7197,
-   "cache_read": 16141,
-   "cache_write": 301027,
-   "value_usd": 1.2778,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 66491
-    },
-    "photo check": {
-     "requests": 1,
-     "tokens": 8794
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8181
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4779
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6859
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 54734
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 54493
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 50866
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 52608
-    },
-    "details photo": {
-     "requests": 1,
-     "tokens": 4945
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 11649
-    }
-   }
-  },
-  "reel_news_pm": {
-   "posts": 0,
-   "requests": 13,
-   "input": 38,
-   "output": 7273,
-   "cache_read": 23664,
-   "cache_write": 405549,
-   "value_usd": 1.6973,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 66528
-    },
-    "photo check": {
-     "requests": 1,
-     "tokens": 6893
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 50264
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8374
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4166
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6544
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55813
-    },
-    "hook meaning": {
-     "requests": 2,
-     "tokens": 102535
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 103883
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 31524
-    }
-   }
-  },
-  "reel_break_night": {
-   "posts": 0,
-   "requests": 14,
-   "input": 44,
-   "output": 10436,
-   "cache_read": 28893,
-   "cache_write": 372919,
-   "value_usd": 1.599,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 2,
-     "tokens": 137258
-    },
-    "photo check": {
-     "requests": 2,
-     "tokens": 15421
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8436
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4821
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 9541
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5905
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 55228
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55625
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 51421
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 52649
-    },
-    "details photo": {
-     "requests": 1,
-     "tokens": 4749
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 11238
-    }
-   }
-  }
- },
- "2026-12-12": {
-  "night_learn": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "other": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "reel_news_early": {
-   "posts": 0,
-   "requests": 15,
-   "input": 46,
-   "output": 10658,
-   "cache_read": 27070,
-   "cache_write": 412822,
-   "value_usd": 1.7607,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 68965
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 52294
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 25207
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 51027
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8373
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4216
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 6536
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5759
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 56430
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 51892
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 105057
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 14840
-    }
-   }
-  },
-  "reel_break_am": {
-   "posts": 0,
-   "requests": 18,
-   "input": 52,
-   "output": 11651,
-   "cache_read": 30348,
-   "cache_write": 569609,
-   "value_usd": 2.3982,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 70209
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 52054
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 21530
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8604
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 6386
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5748
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 55795
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55526
-    },
-    "hook meaning": {
-     "requests": 4,
-     "tokens": 207033
-    },
-    "hook rewrite": {
-     "requests": 1,
-     "tokens": 50388
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 53961
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 24426
-    }
-   }
-  },
-  "reel_news_am": {
-   "posts": 0,
-   "requests": 17,
-   "input": 54,
-   "output": 13897,
-   "cache_read": 47658,
-   "cache_write": 485660,
-   "value_usd": 2.0866,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 70210
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 52232
-    },
-    "photo check": {
-     "requests": 2,
-     "tokens": 21851
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 51298
-    },
-    "quote video pick": {
-     "requests": 1,
-     "tokens": 51470
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8416
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4727
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 6594
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 7452
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 56494
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 52001
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 105517
-    },
-    "proofreading": {
-     "requests": 3,
-     "tokens": 59007
-    }
-   }
-  },
-  "reel_break_noon": {
-   "posts": 0,
-   "requests": 16,
-   "input": 52,
-   "output": 12455,
-   "cache_read": 36135,
-   "cache_write": 381120,
-   "value_usd": 1.6529,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 70596
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 52328
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 28247
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 7171
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4827
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 8990
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 7095
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 56493
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55624
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 51843
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 53631
-    },
-    "details photo": {
-     "requests": 1,
-     "tokens": 5203
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 27714
-    }
-   }
-  },
-  "reel_news_pm": {
-   "posts": 0,
-   "requests": 15,
-   "input": 46,
-   "output": 9621,
-   "cache_read": 29477,
-   "cache_write": 415264,
-   "value_usd": 1.7602,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 70032
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 52336
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 22614
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 51026
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8245
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4823
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6365
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 55335
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 51687
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 104290
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 27655
-    }
-   }
-  },
-  "reel_break_night": {
-   "posts": 0,
-   "requests": 14,
-   "input": 44,
-   "output": 11622,
-   "cache_read": 28185,
-   "cache_write": 375934,
-   "value_usd": 1.623,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 70465
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 53681
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 28593
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 57232
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 57984
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 53334
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 8237
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6430
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8588
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 4752
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 54668
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 11821
-    }
-   }
-  }
- },
- "2026-12-13": {
-  "night_learn": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "other": {
-   "posts": 0,
-   "requests": 0,
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0,
-   "value_usd": 0.0,
-   "by_purpose": {}
-  },
-  "reel_news_early": {
-   "posts": 0,
-   "requests": 14,
-   "input": 40,
-   "output": 11764,
-   "cache_read": 26317,
-   "cache_write": 473825,
-   "value_usd": 2.0155,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 70544
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 54026
-    },
-    "photo check": {
-     "requests": 2,
-     "tokens": 17799
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 52623
-    },
-    "quote video pick": {
-     "requests": 1,
-     "tokens": 52420
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 58837
-    },
-    "hook meaning": {
-     "requests": 2,
-     "tokens": 106700
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 6481
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6343
-    },
-    "news story lines": {
-     "requests": 1,
-     "tokens": 54757
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 31416
-    }
-   }
-  },
-  "reel_break_am": {
-   "posts": 0,
-   "requests": 13,
-   "input": 36,
-   "output": 9656,
-   "cache_read": 18688,
-   "cache_write": 374307,
-   "value_usd": 1.5956,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 71961
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 54138
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 17558
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 57989
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 57604
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 53669
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 9172
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6287
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 55546
-    },
-    "details photo": {
-     "requests": 1,
-     "tokens": 6138
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 12625
-    }
-   }
-  },
-  "reel_news_am": {
-   "posts": 0,
-   "requests": 16,
-   "input": 48,
-   "output": 11763,
-   "cache_read": 37356,
-   "cache_write": 488776,
-   "value_usd": 2.0765,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 71211
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 54152
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 25233
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 52894
-    },
-    "quote video pick": {
-     "requests": 1,
-     "tokens": 53073
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 57739
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 53683
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 9278
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 7079
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 109121
-    },
-    "proofreading": {
-     "requests": 3,
-     "tokens": 44480
-    }
-   }
-  },
-  "reel_break_noon": {
-   "posts": 0,
-   "requests": 13,
-   "input": 40,
-   "output": 10181,
-   "cache_read": 23206,
-   "cache_write": 371453,
-   "value_usd": 1.59,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 71807
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 54212
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 23191
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 57583
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 57483
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 53678
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 9220
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6337
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 55010
-    },
-    "details photo": {
-     "requests": 1,
-     "tokens": 4550
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 11809
-    }
-   }
-  },
-  "reel_news_pm": {
-   "posts": 0,
-   "requests": 18,
-   "input": 50,
-   "output": 10849,
-   "cache_read": 34219,
-   "cache_write": 646487,
-   "value_usd": 2.698,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 70963
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 54266
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 29188
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 53005
-    },
-    "quote video pick": {
-     "requests": 1,
-     "tokens": 52966
-    },
-    "hook contest": {
-     "requests": 2,
-     "tokens": 115667
-    },
-    "hook meaning": {
-     "requests": 3,
-     "tokens": 161206
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 7655
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6457
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 109118
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 31114
-    }
-   }
-  },
-  "reel_break_night": {
-   "posts": 0,
-   "requests": 13,
-   "input": 40,
-   "output": 11797,
-   "cache_read": 23887,
-   "cache_write": 374311,
-   "value_usd": 1.6177,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 72096
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 54208
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 25551
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 58066
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 58304
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 53656
-    },
-    "viral photo": {
-     "requests": 1,
-     "tokens": 7886
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 6274
-    },
-    "card sync": {
-     "requests": 1,
-     "tokens": 55690
-    },
-    "details photo": {
-     "requests": 1,
-     "tokens": 5266
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 13038
     }
    }
   }

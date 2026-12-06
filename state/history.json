@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
   "[BREAKING] Veteran Actor Nana Patekar Dies At 75 After Cardiac Arrest In Goa",
   "[VIRAL] Chinese Runner Disqualified From Berlin Marathon After Being Caught Riding Bicycle Mid-Race, Dropped By Sponsor",
   "[POLITICS] India Slams Pakistan At UN: 'Lost Control Of Its Frankenstein' On Terrorism Doublespeak",
@@ -475,7 +474,8 @@
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
   "[POLITICS] Rebel MPs in the spotlight",
   "[VIRAL] Viral video of the day: KhabarBawaal ka sharper version is here, watch till end",
-  "[BOLLYWOOD] Rashmika Mandanna Turns Heads in Head-to-Toe Gucci at Abu Dhabi Grand Prix"
+  "[BOLLYWOOD] Rashmika Mandanna Turns Heads in Head-to-Toe Gucci at Abu Dhabi Grand Prix",
+  "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -541,11 +541,11 @@
   "summary": "",
   "posts": 0,
   "likes": 0,
-  "updated": "2026-12-12T22:31:18+00:00",
+  "updated": "2026-12-05T22:31:23+00:00",
   "waiting": "0/10 linked posts with results"
  },
  "specials_done": {
-  "night_learn": "2026-12-13",
+  "night_learn": "2026-12-06",
   "market_close": "2026-10-09",
   "top10_day": "2026-10-12",
   "night_ready": "2026-10-15",
@@ -563,25 +563,25 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-13",
+  "reel_news_pm": "2026-12-06",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-13",
+  "reel_news_am": "2026-12-06",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-13",
+  "reel_news_early": "2026-12-06",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-13",
-  "reel_break_noon": "2026-12-13",
+  "reel_break_am": "2026-12-06",
+  "reel_break_noon": "2026-12-06",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-13"
+  "reel_break_night": "2026-12-05"
  },
- "inbox_since": "0fyw1jN61n9m",
+ "inbox_since": "O2tOfkHeKeyd",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -1053,7 +1053,49 @@
   "https://news.abplive.com/entertainment/celebrities/bigg-boss-20-salman-khan-schools-amrapali-dubey-over-fixed-show-contract-remarks-calls-her-insecure-watch-1880063",
   "https://news.abplive.com/entertainment/celebrities/guru-randhawa-s-jetpack-stunt-ends-in-a-fall-at-delhi-concert-video-goes-viral-watch-1880060",
   "https://news.abplive.com/entertainment/celebrities/at-91-he-motivated-a-60-year-old-salman-khan-reveals-how-father-salim-khan-inspired-him-after-maatrubhumi-s-failure-1880076",
-  "https://www.hindustantimes.com/entertainment/bollywood/anushka-sharma-says-class-is-permanent-as-virat-kohli-scores-his-56th-odi-century-101797165952309.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/anushka-sharma-says-class-is-permanent-as-virat-kohli-scores-his-56th-odi-century-101797165952309.html",
+  "https://www.hindustantimes.com/entertainment/bollywood/sidharth-malhotra-and-kiara-advani-request-privacy-after-daughter-saraayah-face-appears-in-airport-video-101795003264041.html",
+  "https://www.bollywoodhungama.com/news/bollywood/yeh-prem-mol-liya-trailer-out-sooraj-barjatya-brings-a-tale-of-a-modern-marriage-with-ayushmann-khurrana-and-sharvari/",
+  "https://news.abplive.com/entertainment/celebrities/lara-dutta-mahesh-bhupati-s-daughter-saira-wins-tennis-championship-in-uae-actor-shares-proud-moment-1876586",
+  "https://www.bollywoodhungama.com/news/features/alia-bhatt-becomes-cover-star-of-times-first-ever-time-100-next-india-list-talks-about-women-centric-films-says-i-am-not-going-to-stop-choosing-films-that-are-women-led/",
+  "https://news.abplive.com/entertainment/celebrities/main-akeli-ho-gayi-thi-ankita-lokhande-says-vicky-jain-wasn-t-there-for-her-during-bigg-boss-1876633",
+  "https://www.bollywoodhungama.com/news/features/priyanka-chopra-jonas-shares-video-of-daughter-malti-marie-chants-gayatri-mantra-actor-calls-it-beautiful-see-postx/",
+  "https://english.mathrubhumi.com/movies-music/news/general-knowledge-ananya-birlas-call-to-alia-bhatt-takes-a-hilarious-turn-on-koffee-with-karan-9-lx6fzyir",
+  "https://news.abplive.com/entertainment/celebrities/alia-bhatt-supports-deepika-padukone-s-8-hour-shift-demand-says-it-cannot-be-arbitrary-1876709",
+  "https://indianexpress.com/article/entertainment/tamil/keerthy-suresh-addresses-uncomfortable-moment-with-sathyavan-savithiri-co-star-mysskin-10970255/",
+  "https://www.hindustantimes.com/entertainment/bollywood/sameera-reddy-says-south-cinema-gave-her-far-more-respect-money-and-stardom-than-bollywood-interview-101795087996258.html",
+  "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-receives-death-threat-in-the-name-of-baba-siddiques-alleged-killers-police-launch-investigation-101795141254625.html",
+  "https://www.hindustantimes.com/entertainment/bollywood/sharad-kapoor-says-josh-co-star-shah-rukh-khan-called-him-after-his-emotional-appeal-for-work-reveals-plan-to-meet-aryan-khan-101795140320242.html",
+  "https://news.abplive.com/entertainment/celebrities/samantha-ruth-prabhu-raj-nidimoru-welcome-first-child-name-baby-boy-dev-nidimoru-1876797",
+  "https://www.thehindu.com/entertainment/movies/om-operation-mole-mammootty-dhanush-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723402.ece",
+  "https://www.hindustantimes.com/entertainment/bollywood/anil-kapoor-meets-french-president-emmanuel-macron-in-paris-gets-a-tour-of-his-office-101795178665304.html",
+  "https://scroll.in/article/1097218/nikhil-gupta-sentenced-for-20-years-in-plot-to-assassinate-sikh-separatist-leader-in-new-york",
+  "https://www.dnaindia.com/bollywood/report-ramayana-box-office-collection-day-16-yash-film-beats-kgf-2-to-become-his-biggest-blockbuster-in-india-3224422",
+  "https://www.bollywoodhungama.com/news/bollywood/salman-khan-apologises-to-shraddha-kapoor-over-maatrubhumi-and-eetha-box-office-clash-i-feel-really-really-bad-about-it/",
+  "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-gauahar-khan-calls-amrapali-dubey-indian-beauty-says-every-time-i-see-her-on-screen-even-without-makeup-the-screen-is-lit/articleshow/136043962.cms",
+  "https://news.abplive.com/entertainment/dadasaheb-phalke-awards-2026-dhurandhar-saiyaara-lead-ranveer-singh-aneet-padda-take-top-honours-1876921",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/suniel-shetty-hails-son-in-law-kl-rahul-after-historic-century-against-new-zealand-says-never-defined-by-conditions-or-batting-position/articleshow/136053944.cms",
+  "https://news.abplive.com/entertainment/celebrities/tiger-shroff-makes-first-appearance-after-firing-incident-performs-deva-shree-ganesha-at-global-peace-honours-2026-watch-viral-video-1876977",
+  "https://www.deccanherald.com/india/rajasthan/nine-including-two-children-killed-as-speeding-cruiser-rams-into-truck-in-rajasthan-4227149",
+  "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-pays-tribute-to-26-11-pahalgam-attack-and-delhi-blasts-victims-at-global-peace-honours-1877014",
+  "https://www.bollywoodhungama.com/news/bollywood/dharma-productions-and-dopamine-studios-announce-new-monster-thriller-kaaliya-starring-kartik-aaryan-set-to-release-on-may-5-2028/",
+  "https://www.thehindu.com/news/national/diljit-dosanjh-questions-ban-on-his-songs-calls-decision-double-standards/article71731138.ece",
+  "https://www.deccanherald.com/entertainment/ramayana-box-office-film-crosses-rs-1000-crore-at-domestic-box-office-4227486",
+  "https://www.hindustantimes.com/entertainment/bollywood/ar-rahman-says-he-turned-down-10-12-films-big-filmmakers-for-ramayana-reveals-spending-3-years-on-film-score-hans-zimmer-101795396688258.html",
+  "https://news.abplive.com/entertainment/celebrities/ms-dhoni-rajinikanth-attend-anirudh-ravichander-kavya-maran-s-wedding-reception-in-chennai-see-pics-1877109",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-19-ranbir-kapoor-yash-film-crosses-rs-1704-cr-worldwide-earns-rs-12-70-cr-on-monday/articleshow/136116648.cms",
+  "https://note.com/kabuya66/n/n25ceb405562f?hl=en",
+  "https://news.abplive.com/entertainment/celebrities/aamir-khan-begins-cricket-training-for-lalkaara-moves-to-colaba-with-wife-gauri-spratt-1877506",
+  "https://news.abplive.com/entertainment/celebrities/arjun-kapoor-sahiba-bali-fuel-dating-rumours-with-gurpurab-selfie-fans-call-it-a-soft-launch-1877497",
+  "https://www.indiatoday.in/entertainment/ott/story/twinkle-khanna-pulls-akshay-kumar-leg-over-6-am-bhajans-unpaid-koffee-with-karan-9-appearance-3047055-2026-11-26",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/raza-murad-slapped-ranveer-singh-24-times-during-a-scene-in-padmaavat-his-cheek-was-swollen/articleshow/136170044.cms",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tanishaa-mukerji-says-yashs-ravana-in-ramayana-left-her-bit-dissatisfied-but-adds-he-really-matched-ranbir-ravan-didnt-need-to-be-just-anger-and-arrogance/articleshow/136170371.cms",
+  "https://newsd.in/emraan-hashmi-removes-genelia-deshmukhs-earring-with-lips-viral-video-gets-mixed-reactions/",
+  "https://www.news18.com/movies/bollywood/shah-rukh-khans-legal-team-sends-notice-to-influencer-over-viral-video-featuring-him-and-anant-ambani-ws-l-10441541.html",
+  "https://www.idiva.com/entertainment/bollywood/tara-sutaria-veer-pahariya-spark-reconciliation-rumours-after-his-comment-on-her-birthday-video/18099034",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumars-son-aarav-bhatia-channels-royal-elegance-in-black-velvet-ananya-panday-says-she-is-obsessed-while-fans-feel-he-resembles-rajesh-khanna/articleshow/136176388.cms",
+  "https://www.news9live.com/entertainment/celebrity/aaradhya-bachchan-princess-look-shweta-abhishek-jaya-bachchan-rare-family-photo-3027928",
+  "https://www.news18.com/movies/bollywood/aamir-khan-shifts-to-luxury-apartment-in-colaba-with-gauri-spratt-as-he-prepares-for-lalkaara-report-ws-kl-10440144.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1309,7 +1351,25 @@
   "Jo Tum Mere Ho",
   "Sahiba",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Tu Mil Jaaye (From \"KING\")"
+  "Tu Mil Jaaye (From \"KING\")",
+  "His Aura Hits You",
+  "Bam Bam (From \"Ganesh : Dust To Stardust\")",
+  "Tu hai kahan",
+  "Rula Ke Gaya Ishq",
+  "Azadi",
+  "Lae Dooba by Sunidhi Chauhan",
+  "Heeriye (feat. Arijit Singh)",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
+  "Daavadol (From \" Mr. & Mrs. Grey\")",
+  "Ez-Ez",
+  "Bulaye Chhathi Maa (From \"Yeh Prem Mol Liya\")",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Boom Shaka",
+  "Nafrat",
+  "Aaya (From \"Ganesh : Dust To Stardust\")",
+  "Heeriye (feat. Arijit Singh)",
+  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1404,6 +1464,102 @@
   {
    "title": "Anushka Sharma says 'class is permanent' as Virat Kohli scores his 56th ODI century",
    "date": "2026-12-13"
+  },
+  {
+   "title": "'Ramayana' day 29: Ranbir, Yash film crosses Rs 1,881 cr worldwide",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Ahaan Panday shares adorable pictures with nephew River",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "'Maatrubhumi' X Review: Fans Praise Salman Khan’s Entry Scene, Others Call The Film ‘Torture’",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "'Clean Toilets Before...': Hansal Mehta Slams FWICE's Pakistan Content Stance, Flags Poor Conditions On Sets",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Shraddha’s Eetha controversy: Vithabai’s family moves HC against the film",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Salman Khan is 'very lonely', reveals Sooraj Barjatya",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Maatrubhumi: HC objects to uniformed soldiers drinking in Salman’s Madirapan",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Javed Akhtar takes a sarcastic dig at Gautam Gambhir, wonders if Rinku Singh took head coach's ‘permission’ to marry Priya Saroj",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "'Maatrubhumi' day 1: Salman's film earns Rs 8 cr gross in India; records Rs 6.75 cr net",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Bigg Boss 20: Jay Bhanushali discusses the reason behind their divorce with ex-wife Mahhi Vij; actress gets emotional; says 'Even during our separation, you were there for me'",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Maharashtra FDA suspends licences of Karan Johar-linked Neuma and Malaika Arora's Scarlett House Cafe after rats, cockroaches and reused oil found: Report",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Katrina Kaif, Vicky Kaushal Step Out With Son Vihaan For First Time, Shield Him From Paparazzi | WATCH",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Ranveer Singh gives a glimpse of Aditya Dhar guiding him through Hamza's scenes in BTS pics as he celebrates one year of Dhurandhar",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Amitabh Bachchan sends 60 varieties of food items to Kalki 2898 AD co-star Prabhas, actor says he was on a diet but ended up overeating",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Bigg Boss 20 Weekend Ka Vaar: Elimination Speculation Grows as Contestants Face Danger Zone",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Raveena Tandon Reacts To Women's Reservation Bill, Says 'Acche Din Aa Gaye'",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Shah Rukh Khan and Kareena Kapoor's Daddy Cool gets international love as it plays at Barcelona vs Celta Vigo match",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "In a first since World War II, US Army firing squad carries out execution of Fort Hood shooter",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Mimi Chakraborty Drops Wedding Photos; Husband Siddharth Dutta Takes Her Surname After Marriage",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Salman Khan's Plea Against Ban On 'Maatrubhumi' Song 'Madirapan' To Be Heard By Supreme Court On December 7",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Salman Khan reveals family tradition of sharing meals with household staff",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Javed Akhtar calls Gavaskar ‘national icon’, slams Gambhir",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Ibrahim Ali Khan makes Koffee with Karan debut; reveals he wears hearing aids",
+   "date": "2026-12-06"
   }
  ],
  "claude_limit": {

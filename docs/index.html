@@ -168,9 +168,8 @@
     </div>
   </div>
 </div>
-<div class="tabs"><button id="tab-feed" class="on">Posts</button><button id="tab-posted">✅ Posted</button><button id="tab-activity">⏳ Activity</button><button id="tab-remix">🎬 Remix</button></div>
+<div class="tabs"><button id="tab-feed" class="on">Posts</button><button id="tab-posted">✅ Posted</button><button id="tab-activity">⏳ Activity</button></div>
 <div id="activity"></div>
-<div id="remix"></div>
 <div id="post-hint" class="post-hint"></div>
 <main id="feed"></main>
 <div id="toast"></div>
@@ -426,7 +425,7 @@ function img(src, alt, later = false) {
 
 function render() {
   observer.disconnect(); videoNear.disconnect(); videoPlay.disconnect();   // the old cards are replaced below
-  if (tab === 'activity' || tab === 'remix') { feedEl.innerHTML = ''; return; }   // the ⏳ Activity tab shows only the activity list
+  if (tab === 'activity') { feedEl.innerHTML = ''; return; }   // the ⏳ Activity tab shows only the activity list
   updateTabs();
   posts = shown().filter(p => isLinked(p) === (tab === 'posted'));
   if (!posts.length) {
@@ -867,34 +866,10 @@ fetch('manifest.json').then(r => r.json()).then(m => {
 document.getElementById('refresh').addEventListener('click', load);
 function showTab(name) {
   tab = name;
-  for (const t of ['feed', 'posted', 'activity', 'remix']) document.getElementById('tab-' + t).classList.toggle('on', tab === t);
-  render(); renderActivity(); renderRemix(); window.scrollTo(0, 0);
+  for (const t of ['feed', 'posted', 'activity']) document.getElementById('tab-' + t).classList.toggle('on', tab === t);
+  render(); renderActivity(); window.scrollTo(0, 0);
 }
-for (const t of ['feed', 'posted', 'activity', 'remix']) document.getElementById('tab-' + t).addEventListener('click', () => showTab(t));
-// 🎬 Remix (owner 13 Dec 2026): stats/remix_list.json is written at 7:00 IST (remix_list.py): official OTT Reels that are working + a line for YOUR Remix.
-// Open the Reel, tap Instagram's Remix button (skip it if the button is missing), paste the line. Nothing is downloaded.
-let remixData = null;
-const remixDone = it => { try { return localStorage.getItem('remixdone-' + it.link) === '1'; } catch { return false; } };
-async function renderRemix() {
-  const box = document.getElementById('remix');
-  if (!remixData) { try { const r = await fetch('stats/remix_list.json?t=' + Date.now(), { cache: 'no-store' }); remixData = r.ok ? await r.json() : { items: [] }; } catch { remixData = { items: [] }; } }
-  const items = remixData.items || [], left = items.filter(i => !remixDone(i)).length;
-  document.getElementById('tab-remix').textContent = left ? `🎬 Remix (${left})` : '🎬 Remix';
-  if (tab !== 'remix') { box.innerHTML = ''; return; }
-  box.innerHTML = '<div class="act-head">🎬 Remix ideas <small>every morning 7 AM · open the Reel, tap Remix (skip if no button), paste the line</small></div>' +
-    (items.length ? '' : '<div class="act-row"><span>Nothing yet. Official OTT Reels with a line for your Remix appear here every morning at 7 AM.</span></div>') +
-    items.map((it, i) => `<div class="act-row ${remixDone(it) ? 'ok' : ''}"><b>@${esc(it.page)} · ${esc(it.likes)} likes (${esc(it.ratio)}x usual)</b><br>
-      <span>${esc(it.scene)}</span><br><span>✍️ <b>${esc(it.line)}</b></span><br><small>${esc(it.why)}</small><br>
-      <a href="${esc(it.link)}" target="_blank" rel="noopener" style="margin-right:8px">▶️ Open Reel</a>
-      <button data-i="${i}" data-k="line">📋 Line</button> <button data-i="${i}" data-k="cap">📋 Caption</button> <button data-i="${i}" data-k="done">${remixDone(it) ? '↩️ Undo' : '✅ Done'}</button></div>`).join('');
-  box.querySelectorAll('button[data-i]').forEach(b => b.onclick = async () => {
-    const it = items[+b.dataset.i];
-    if (b.dataset.k === 'done') { try { localStorage.setItem('remixdone-' + it.link, remixDone(it) ? '0' : '1'); } catch {} renderRemix(); return; }
-    const text = b.dataset.k === 'line' ? it.line : it.caption + '\n\n' + it.hashtags;
-    try { await navigator.clipboard.writeText(text); toast('Copied'); } catch { prompt('Copy this:', text); }
-  });
-}
-renderRemix();
+for (const t of ['feed', 'posted', 'activity']) document.getElementById('tab-' + t).addEventListener('click', () => showTab(t));
 // ⏳ Activity: each step of 🎬 Reels and ➕ Create requests, sent by the robot to a private ntfy.sh
 // topic (status.py) and checked every 10 s while the app is open. Kept 24 hours on this phone.
 let statusTopic = null, statusSince = '24h', reelTimes = [];

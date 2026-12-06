@@ -239,11 +239,6 @@ def handle_tag(frame: Image.Image, y: int, fill="#FFFFFF", stroke=3) -> None:
 
 
 HOOK_SECS, FOLLOW_SECS, COVER_SECS = 1.8, 1.5, 2.2
-def cover_read_secs(hook: str) -> float:
-    """First frame (owner 10 Dec 2026: 'first frame is very fast'): long enough to read the hook, 1.5 s + 0.35 s a word, 3.5-5 s (was a fixed 3 s)."""
-    return round(min(5.0, max(3.5, 1.5 + 0.35 * len((hook or "").split()))), 2)
-
-
 NEWS_COVER_SECS, NEWS_PHOTO_SECS = 3.0, 5.5   # news Reels (owner 27 Oct 2026: the cover could not be read; photo frames 5.5 s)
 
 
@@ -692,7 +687,7 @@ def news_reel(slides: list[tuple[Image.Image, str, str, bool]], end_text: str, h
         # hook_video = (path, start, secs): the official video plays under the line instead (🎥 10 PM Reel)
         stills = video_stills(*hook_video) if hook_video else None
         still = hook_photo if hook_photo is not None else next((x[0] for x in slides if not x[3]), slides[0][0])
-        cs = cover_secs or cover_read_secs(hook)
+        cs = cover_secs or NEWS_COVER_SECS
         for i in range(int((hook_video[2] if hook_video else cs) * FPS)):
             still = next(stills, still) if stills else still
             frame = hook_frame(still, layer, i / FPS) if hook_video else \
@@ -2291,31 +2286,7 @@ def covered_before(title: str, hours: int = 12) -> bool:
         text = (p.get("headline", "") + " " + (p.get("caption", "") or "")[:200]).lower()
         if sum(w in text for w in words) >= 3:
             return True
-    return told_in_days(title, 3) or stale_reaction(title)
-
-
-REACTION = re.compile(r"(?i)\b(reacts?|reacted|reaction|slams?|slammed|responds?|responded|hits back|breaks silence|lashes out|takes a dig|reply|replies|replied|opens up on|comments on)\b")
-
-
-def stale_reaction(title: str, days: int = 4) -> bool:
-    """Owner, 13 Dec 2026 (Shobhaa De reacting to a Sara Ali Khan / Koffee With Karan story told 2 days earlier ran at 8 AM): a 'X reacts to / slams / responds to ...' headline that shares 2+
-    distinctive words with a Reel of the last `days` days is the same story again; skipped."""
-    from datetime import date, timedelta
-    if not REACTION.search(title):
-        return False
-    try:
-        st = json.loads((Path(__file__).parent / "state" / "history.json").read_text())
-    except Exception:
-        return False
-    words = {w for w in re.findall(r"[a-z]{4,}", title.lower())} - GENERIC - {"reacts", "reacted", "reaction", "slams", "slammed", "responds", "responded", "reply", "replies", "replied", "lashes", "comments", "opens", "breaks", "silence", "back"}
-    since = (date.today() - timedelta(days=days)).isoformat()
-    for r in st.get("reel_news_recent", []):
-        if r.get("date", "") < since:
-            continue
-        old = {w for w in re.findall(r"[a-z]{4,}", (r.get("title") or "").lower())} - GENERIC
-        if len(words & old) >= 2:
-            return True
-    return False
+    return told_in_days(title, 3)
 
 
 def told_in_days(title: str, days: int = 3) -> bool:
@@ -2396,14 +2367,11 @@ def is_child_story(title: str) -> bool:
     return bool(CHILD_WORDS.search(title) and not FEELINGS.search(title))
 
 
-LIST_STORY = re.compile(r"(?i)\b(year in search|year in review|year[- ]ender|what india (?:googled|searched|watched)|most[- ]searched|googled in 20\d\d|top \d+|best of 20\d\d|\d+ (?:best|biggest) \w+ of 20\d\d|list of)\b")
-
-
 def is_weak_type(s: dict) -> bool:
     """Owner, 13 Nov 2026 (the 8 AM throwback got 256 views, the 10 AM production-designer talk 428, the 4 PM film announcement 365 while SRK / Sai Pallavi stories were in the
     list): film announcements, throwbacks and technical talks are not the stories that get forwarded. Headline only."""
     t = s["title"]
-    return bool(ANNOUNCE.search(t) or THROWBACK.search(t) or TECHNICAL.search(t) or LOW_VIEWS.search(t) or is_child_story(t) or LIST_STORY.search(t))   # 10 Dec 2026: a 'what India googled' list has no single hero (the 9 Dec 7 PM card mixed Dhurandhar, Diljit and an unrelated poster)
+    return bool(ANNOUNCE.search(t) or THROWBACK.search(t) or TECHNICAL.search(t) or LOW_VIEWS.search(t) or is_child_story(t))
 
 
 STRENGTH_SYSTEM = ("You are a Bollywood editor for an Instagram page for Indians aged 18-34. From a short list of stories, score how likely each is to be WATCHED TO THE END and SENT TO A FRIEND "
@@ -2569,24 +2537,6 @@ def rank_by_sites(stories: list, hours: int = 6) -> None:
         print(f"  ! site ranking skipped: {str(e)[:80]}")
 
 
-def mega_famous(h: dict) -> bool:
-    """A mega story stays mega only when it names a famous person (emergency.STARS) or the AI strength check gives it 7+ (a death of a famous person scores by fame, not by the page's own death rule)."""
-    import emergency
-    if emergency.STARS.search(h["title"]):
-        return True
-    import fun
-    try:
-        res = fun.claude_json(STRENGTH_SYSTEM, f"Stories:\n1. {h['title']}\n\nTopics the page already told in the last 5 days:\n(none)\n\nScore it. A person most young Indians have never heard of scores 1-3, even if many sites run the story.", STRENGTH_SCHEMA, CONFIG.get("membership_model", "sonnet"), purpose="mega strength")["scores"]
-        sc = next((r["score"] for r in res if r["n"] == 1), 0)
-        print(f"  mega strength {sc}: {h['title'][:60]}")
-        return sc >= 7
-    except Exception as e:
-        if type(e).__name__ == "ClaudeLimit":
-            raise
-        print(f"  ! mega strength check failed ({str(e)[:60]}): kept")
-        return True
-
-
 def add_hot(stories: list, raw: list, state: dict, used: list) -> list:
     """🔥 The stories that are hot at THIS moment (flash.hot_now: many sites right now, or a new development on our own hit) go first in the picker's
     list, marked HOT, after the same filters as every story (already used, avoided, told in the last 12 h)."""
@@ -2609,10 +2559,6 @@ def add_hot(stories: list, raw: list, state: dict, used: list) -> list:
             mega = []
     except Exception as e:
         print(f"  ! series-first check skipped: {str(e)[:60]}")
-    if mega and not mega_famous(mega[0]):   # owner 13 Dec 2026: an unknown person's obituary (10 sites) became the 7 PM Reel; a mega story needs a famous name or a strong AI score
-        print(f"  🌋 mega story dropped (no famous name, weak score): {mega[0]['title'][:70]}")
-        hot = [h for h in hot if h is not mega[0]]
-        mega = []
     if mega:   # 🌋 a story the whole country talks about (owner 17 Nov 2026): it IS the Reel, whatever the slot's usual filters
         print(f"  🌋 MEGA story: {mega[0]['title'][:80]}")
         TAGS["mega"] = 1
@@ -2647,8 +2593,8 @@ def make_news_reel(kind: str, state: dict, feed: list, today: str, tmp: str) -> 
             only = [x for x in stories if x.get("category") == "entertainment" or emergency.STARS.search(x["title"])]
             if len(only) >= 2:
                 stories = only
-        stories = fresh_only(stories, 20 if kind == "reel_news_early" else FRESH_HOURS)   # 8 AM (5 of 6 Reels stalled, 16 Nov 2026): the overnight pool is thin, so the day's strongest unused story of the last 14 h competes
-        rank_by_sites(stories, 20 if kind == "reel_news_early" else 6)
+        stories = fresh_only(stories, 14 if kind == "reel_news_early" else FRESH_HOURS)   # 8 AM (5 of 6 Reels stalled, 16 Nov 2026): the overnight pool is thin, so the day's strongest unused story of the last 14 h competes
+        rank_by_sites(stories, 14 if kind == "reel_news_early" else 6)
         if not REMAKE.get("link"):
             stories = add_hot(stories, raw, state, used)
         intro = ""
@@ -2819,7 +2765,7 @@ def breaking_reel(first: Image.Image, second: Image.Image, credit: str, tag: str
     mask = Image.new("L", (win_w, win_h), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, win_w - 1, win_h - 1), radius=26, fill=255)
     words = len(" ".join(bullets + [question]).split())
-    d1, d2 = cover_read_secs(hook), min(12.0, max(7.0, read_secs(" ".join(bullets + [question]), 3.0)))   # owner 10 Nov 2026: 3 s + 0.25 s a word, 7-12 s (was 2.5 s, 6-9 s)
+    d1, d2 = 3.0, min(12.0, max(7.0, read_secs(" ".join(bullets + [question]), 3.0)))   # owner 10 Nov 2026: 3 s + 0.25 s a word, 7-12 s (was 2.5 s, 6-9 s)
     enc, frame, c1, c2 = Encoder(out_mp4), None, None, None
 
     def cover_of(img: Image.Image, w: int, h: int, z: float, cy: float = 0.28) -> Image.Image:
@@ -2942,91 +2888,6 @@ def make_breaking_reel(kind: str, state: dict, feed: list, today: str, tmp: str)
     raise last_err
 
 
-SYNC_SCHEMA = {"type": "object", "properties": {
-    "consistent": {"type": "boolean", "description": "false ONLY when the hook's main person / film / subject is not mentioned or clearly implied by the headline and bullets (the card talks about something else)"},
-    "caption": {"type": "string"}, "pin_comment": {"type": "string"},
-    "hashtags": {"type": "array", "items": {"type": "string"}}, "keywords": {"type": "array", "items": {"type": "string"}},
-    "why": {"type": "string"}},
-    "required": ["consistent", "caption", "pin_comment", "hashtags", "keywords", "why"], "additionalProperties": False}
-
-
-def sync_card(opt: dict, facts: str) -> None:
-    """🔗 One last look (owner 10 Dec 2026: the 9 Dec 7 PM Reel opened on Dhurandhar / Ranveer, the card said Ramayan and Jailer 2, the caption, hashtags and pinned
-    comment were about Diljit's concerts): the caption, pinned comment, hashtags and search words are written again from what is ON the card, about the SAME
-    subject as the hook. The caption's last line (the relatable ask) is kept. A card whose hook is about something its own lines never mention raises, so another story is tried."""
-    import fun
-    card = {"hook": opt["hook"], "headline": opt["headline"], "bullets": opt["bullets"], "question": opt["question"]}
-    old = {"caption": opt.get("caption", ""), "pin_comment": opt.get("pin_comment", ""), "hashtags": opt.get("hashtags", []), "keywords": opt.get("keywords", [])}
-    try:
-        res = fun.claude_json(
-            "You are the last editor of an Instagram Reel card for Indians aged 18-34. The Reel shows ONLY: the hook (big, on the first photo), then the headline, 3 bullets and the one-word "
-            "question. Make the caption, pinned comment, hashtags and search words match EXACTLY what the Reel shows, about the SAME person / film / subject as the hook. Rules: (1) caption = a first "
-            "line with the searchable names + the event, then 2-3 short Hinglish fact lines taken from the card's bullets or the story text, same subject only; keep the LAST line of the old "
-            "caption word for word (it is the viewer's ask); (2) pin_comment: max 14 words, no hashtags, a share nudge naming the person / film the HOOK is about ('Apne ___ fan dost ko bhejo 👇'); "
-            "(3) hashtags: exactly 5, include #reelsindia, only names / films / events that are on the card; (4) keywords: 6-10 search words, only things on the card or in the story, no '#'; "
-            "(5) never add a name, number or claim that is not in the story text; Roman letters only (no Devanagari). Set consistent=false ONLY when the hook's main subject is "
-            "not mentioned or clearly implied by the headline and bullets.",
-            f"Card: {json.dumps(card, ensure_ascii=False)}\n\nOld caption / pinned comment / hashtags / keywords: {json.dumps(old, ensure_ascii=False)}\n\nStory text:\n{facts[:4000]}",
-            SYNC_SCHEMA, CONFIG.get("membership_model", "sonnet"), purpose="card sync")
-    except Exception as e:
-        if type(e).__name__ == "ClaudeLimit" or fun.is_limit(str(e)):
-            raise
-        print(f"  ! card sync failed ({str(e)[:100]}): the writer's caption stays")
-        return
-    print(f"  card sync: consistent={res['consistent']} ({res['why'][:110]})")
-    if not res["consistent"]:
-        raise RuntimeError("the card's hook is about something its own lines never mention: this story is skipped")
-    lines = [x for x in str(res["caption"]).strip().split("\n") if x.strip()]
-    last = [x for x in str(old["caption"]).rstrip().split("\n") if x.strip()][-1:] or []
-    if len(lines) >= 2 and last:
-        if lines[-1] != last[0]:   # the ask line stays
-            lines = lines[:-1] + last if near_dup(lines[-1], last[0]) or "👇" in lines[-1] else lines + last
-        opt["caption"] = unescape("\n".join(lines))
-    if str(res["pin_comment"]).strip() and len(str(res["pin_comment"]).split()) <= 16:
-        opt["pin_comment"] = unescape(str(res["pin_comment"]).strip())
-    tags = [("#" + t.lstrip("#").replace(" ", "")) for t in res["hashtags"] if t.strip()]
-    if len(tags) == 5 and "#reelsindia" in [t.lower() for t in tags]:
-        opt["hashtags"] = tags
-    kws = [re.sub(r"\s+", " ", plain_letters(str(k)).replace("#", "")).strip(" ,.()") for k in res["keywords"]]
-    kws = [k for k in dict.fromkeys(kws) if 2 < len(k) < 60][:10]
-    if len(kws) >= 3:
-        opt["keywords"] = kws
-        TAGS["kw"] = len(kws)
-
-
-def pick_details_photo(photos: list, cover_i: int, card_text: str, tmp: str) -> int:
-    """🖼️ The details frame's photo (owner 10 Dec 2026: it showed a collage of Diljit Dosanjh and an unrelated 'I AM HOME' cover for a card about movies): the AI looks at the other REAL
-    photos with the card's text and keeps one that clearly shows the person / film the card is about, never a collage of different people, an album / song cover or another story's picture.
-    None fits -> the cover photo is shown again (a sharp photo of the right person beats a wrong one). Check failed -> the old choice."""
-    import fun
-    cands = [k for k in range(len(photos)) if k != cover_i]
-    if not cands:
-        return cover_i
-    folder = os.path.join(tmp, "details_check")
-    os.makedirs(folder, exist_ok=True)
-    for k in cands:
-        small = photos[k].convert("RGB")
-        small.thumbnail((640, 640))
-        small.save(os.path.join(folder, f"photo{k + 1}.jpg"), quality=85)
-    schema = {"type": "object", "properties": {"best": {"type": "integer", "description": "photo number that fits, 0 when none fits"}, "why": {"type": "string"}},
-              "required": ["best", "why"], "additionalProperties": False}
-    try:
-        res = fun.claude_json(
-            "You choose the photo for the details frame of a Bollywood news card. Open every photo with the Read tool. Pick the ONE that clearly shows the person / film the card is about, "
-            "with the person clearly visible. A REAL photo of the person AT the story's event or place (even dark, softer, or with other people around her) is GOOD and beats a studio, "
-            "red-carpet or portrait picture. Reject: ANY split, two-panel or side-by-side picture (even of the same person), a collage of different people, an album / song / poster cover with other names on it, a picture of another story or "
-            "other people, a text screenshot, a crowd where she cannot be found. Answer 0 when none fits.",
-            f"Card text: {card_text}\n\nPhotos: " + ", ".join(f"photo{k + 1}.jpg" for k in cands),
-            schema, CONFIG.get("membership_model", "sonnet"), purpose="details photo", folder=folder)
-    except Exception as e:
-        if type(e).__name__ == "ClaudeLimit" or fun.is_limit(str(e)):
-            raise
-        print(f"  ! details photo check failed ({str(e)[:80]}): the old choice stays")
-        return cands[0]
-    print(f"  details photo: {res['best']} ({res['why'][:110]})")
-    return res["best"] - 1 if (res["best"] - 1) in cands else cover_i
-
-
 def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs) -> None:
     import fun
     import generate as g
@@ -3034,14 +2895,21 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
     import status
     used = state.get("reel_news_used", [])
     # the first frame wants a tall, sharp photo of the star; the second frame another one
+    if not any(str(x[1]).startswith("Wikimedia") for x in photos):
+        photos.extend((im, f"{cr}", t, w) for im, cr, t, w in extra_cover_candidates(opt.get("wiki_title", ""), story["title"], tmp,
+                                                                                       [x for x in photos if not x[3]]))
     photos.sort(key=lambda x: (x[0].height / x[0].width < 0.9, -min(x[0].size)))
     photos.sort(key=lambda x: x[3])   # real photos first, X post screenshots last (stable: keeps the size order)
     real_n = sum(1 for x in photos if not x[3])
+    cover_i = pick_cover_photo([x[0] for x in photos[:real_n]], story["title"], tmp)   # 📸 photo contest, real photos only
+    if not photos[cover_i][0].info.get("person", True):   # 6 Dec 2026 (the Nidal Hasan card opened on the Supreme Court building): real people first, never scenery
+        raise RuntimeError("the best cover photo shows no person: this story is skipped")
     TAGS["pick_no"] = opt.get("pick")
     TAGS["age_h"] = story_age(story)
     if str(story.get("hot", "")).startswith("BIG POLITICS"):
         state["big_politics_day"] = __import__("schedule").ist_now().date().isoformat()
-    TAGS.update({"type": "breaking", "photos": 2})
+    TAGS.update({"type": "breaking", "cover": cover_kind(photos[cover_i][0], photos[cover_i][1]), "photos": 2, "sharp": round(photo_sharpness(photos[cover_i][0]))})
+    other_i = next((k for k in range(real_n) if k != cover_i), cover_i)   # the details frame: another real photo
     import carousel
     facts = carousel.story_text(it["link"], it["title"], story.get("summary", ""))
     if len(facts.strip()) < 300 or carousel.unrelated_text(facts, it["title"]):   # 30 Oct 2026: the 2 PM card tried the same unreadable story 3 times; 13 Nov 2026: a page with only a cookie notice
@@ -3059,31 +2927,6 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
     opt["hook"] = pick_hook(story["title"], facts, opt["hook"],   # 🪝 hook contest: only names that are on the card
                             card_text=" ".join([opt["headline"]] + opt["bullets"] + [opt["question"]]))
     TAGS["hook"] = hook_style(opt["hook"])
-    # 12 Dec 2026: the cover is chosen AFTER the hook, and must show the person the hook is about
-    vp = viral_photo(story["title"], opt.get("wiki_title", ""), tmp, hook=opt["hook"])   # 📸 the photo every site runs (11 Dec 2026): it is the cover
-    if vp:
-        photos.insert(0, vp)
-        real_n += 1
-        pick_cover_photo([vp[0]], cover_about(story["title"], opt["hook"]), tmp)   # face position for the tall crop
-        cover_i = 0
-    else:
-        cover_i = pick_cover_photo([x[0] for x in photos[:real_n]], cover_about(story["title"], opt["hook"]), tmp)   # 📸 photo contest, real photos only
-    cov = photos[cover_i][0]
-    if opt.get("wiki_title") and (not cov.info.get("person", True) or (not vp and photo_sharpness(cov) < 20)):   # 12 Dec 2026: the story's own photos are too weak: recent news photos of the star, a portrait only if no photo shows the person
-        fb = fallback_covers(opt["wiki_title"], story["title"], tmp, portrait=not cov.info.get("person", True))
-        if fb:
-            photos[real_n:real_n] = fb
-            real_n += len(fb)
-            cover_i = pick_cover_photo([x[0] for x in photos[:real_n]], cover_about(story["title"], opt["hook"]), tmp)
-    if not photos[cover_i][0].info.get("person", True):   # 6 Dec 2026 (the Nidal Hasan card opened on the Supreme Court building): real people first, never scenery
-        raise RuntimeError("the best cover photo shows no person: this story is skipped")
-    if photos[cover_i][0].info.get("fits_hook") is False:   # 12 Dec 2026: the cover does not show who the hook is about: the hook is written again for the cover
-        print(f"  hook does not fit the cover ({photos[cover_i][0].info.get('shows', '')}): new hook")
-        opt["hook"] = pick_hook(story["title"], facts, opt["hook"], tmp_note=f" The COVER PHOTO shows: {photos[cover_i][0].info.get('shows', '')}. The hook MUST be about the people / moment visible in that photo (still a fact from the story).",
-                                card_text=" ".join([opt["headline"]] + opt["bullets"] + [opt["question"]]))
-        TAGS["hook"] = hook_style(opt["hook"])
-    TAGS.update({"cover": cover_kind(photos[cover_i][0], photos[cover_i][1]), "sharp": round(photo_sharpness(photos[cover_i][0]))})
-    other_i = next((k for k in range(real_n) if k != cover_i), cover_i)   # the details frame: another real photo (checked against the card text below)
     opt["caption"] = unescape(opt["caption"])
     roman_only(opt, ["caption", "pin_comment", "hook", "headline", "question"])
     bl = {"bullets_text": "\n".join(opt["bullets"])}
@@ -3095,9 +2938,6 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
             kept.append(x)
     if len(kept) >= 2:
         opt["bullets"] = kept
-    sync_card(opt, facts)   # 10 Dec 2026: caption, pinned comment, hashtags and search words = the card's own subject
-    if real_n > 1:
-        other_i = pick_details_photo([x[0] for x in photos[:real_n]], cover_i, " | ".join([opt["hook"], opt["headline"]] + opt["bullets"]), tmp)
     songs_picked = checked_songs(opt.pop("songs", []), songs)
     out = os.path.join(tmp, "reel.mp4")
 
@@ -3735,95 +3575,22 @@ def star_portrait(wiki_title: str) -> tuple[Image.Image, str] | None:
     return img, (f"Wikimedia: {credit}" if credit else "Wikimedia Commons")
 
 
-def cover_about(title: str, hook: str) -> str:
-    """12 Dec 2026 (the 12 PM Reel hooked on Jackie Shroff over a Madhuri Dixit portrait): the cover contest is told the hook, the cover must show the person the hook is about."""
-    return (f"{title}\nOPENING HOOK (the big words on this cover): \"{hook}\". The cover photo MUST show the person (or thing) this hook is about, the first one it names, "
-            "whenever any photo shows them; a photo of another person from the story is only a fallback.")
-
-
-def viral_photo(title: str, name: str, tmp: str, bar: int = 3, hook: str = "") -> tuple | None:
-    """📸 The photo of the moment (owner 11 Dec 2026: the Angelina Jolie Varanasi Reel opened on a studio portrait while the aarti photo going viral in every news article and on
-    Instagram was in our own list, dropped for being small and dark): the lead photos of the newest articles on the story are compared; a photo that appears (same moment, any crop or video frame, judged by the AI)
-    on `bar`+ different sites is THE viral photo, the cover even when softer. The AI must confirm it shows the person (not a collage / graphic). Returns (img, site, '', False) or None."""
-    from concurrent.futures import ThreadPoolExecutor
-    import create_post as cp
-    import generate as g
-    import requests
-    try:
-        arts, seen_sites = [], set()
-        for a in cp.bing_articles(title[:90], limit=14, newest=True):
-            site = a["site"].lower()
-            if site not in seen_sites:
-                seen_sites.add(site)
-                arts.append(a)
-
-        def lead(a):
-            try:
-                url = cp.read_article(a["url"]).get("image", "")
-                if not url:
-                    return None
-                r = requests.get(url, headers={"User-Agent": g.UA}, timeout=15)
-                im = Image.open(__import__("io").BytesIO(r.content))
-                im.load()
-                if im.width < 400 or im.height < 300 or text_like(im):
-                    return None
-                return a["site"], im.convert("RGB")
-            except Exception:
-                return None
-        with ThreadPoolExecutor(6) as ex:
-            got = [x for x in ex.map(lead, arts[:12]) if x]
-        if len(got) < bar:
-            print(f"  viral photo: only {len(got)} lead photo(s) found")
-            return None
-        import fun
-        folder = os.path.join(tmp, "viral_check")
-        os.makedirs(folder, exist_ok=True)
-        for n, (site, im) in enumerate(got, 1):
-            small = im.copy()
-            small.thumbnail((640, 640))
-            small.save(os.path.join(folder, f"photo{n}.jpg"), quality=85)
-        schema = {"type": "object", "properties": {
-            "best": {"type": "integer", "description": "photo number of the best photo of the most repeated moment, 0 when none"},
-            "sites": {"type": "integer", "description": "how many of the photos show that same moment (same scene, any crop or video frame)"},
-            "shows_person": {"type": "boolean"}, "why": {"type": "string"}},
-            "required": ["best", "sites", "shows_person", "why"], "additionalProperties": False}
-        res = fun.claude_json(
-            "These are the lead photos of the newest news articles about ONE story (one per news site). Open every photo with the Read tool. News sites often run the SAME viral moment "
-            "(the same scene, as a different crop, size or video frame). Find the moment that appears in the MOST photos and that clearly shows the person the story is about "
-            "(a real photo of them at the story's event or place; not a film poster, graphic, logo or another person). Give the number of the best photo of that moment "
-            "(the clearest face and fullest view of the person; it must be ONE single picture: never a split, two-panel or collage picture, even if that is the only version of the moment, then choose another photo of the moment) and how many photos show that moment. Answer best=0 when no moment with the person appears in 3 or more photos.",
-            f"Story: {title}\nPerson: {name or 'see the story'}\n" + (f"The cover's opening hook is: \"{hook}\": prefer the moment that shows the person it is about.\n" if hook else "") + "Photos: " + ", ".join(f"photo{n}.jpg ({site})" for n, (site, _) in enumerate(got, 1)),
-            schema, CONFIG.get("membership_model", "sonnet"), purpose="viral photo", folder=folder)
-        k = res["best"] - 1
-        print(f"  viral photo: {res['sites']} of {len(got)} photos show one moment ({res['why'][:100]})")
-        if not (0 <= k < len(got)) or res["sites"] < bar or not res["shows_person"]:
-            return None
-        site, im = got[k]
-        print(f"  viral photo: chosen from {site} ({im.width}x{im.height})")
-        TAGS["viral_photo"] = res["sites"]
-        return im, site, "", False
-    except Exception as e:
-        print(f"  ! viral photo search failed ({str(e)[:90]})")
-        return None
-
-
-def fallback_covers(wiki_title: str, story_title: str, tmp: str, portrait: bool) -> list[tuple]:
-    """Owner 12 Dec 2026 ('take the recent photo from the news the story is about, never a stock picture, like Angelina Jolie in Varanasi'): the story's OWN news photos
-    are always the cover contest. Only when they are too weak (no person in them, or very soft) this adds: up to 2 recent news photos ABOUT the star (`person_photos`) and,
-    only when the story has no photo of the person at all, the star's free Wikipedia portrait as the very last resort. Returns [(img, credit, '', False)]."""
-    if not wiki_title:
+def extra_cover_candidates(wiki_title: str, story_title: str, tmp: str, current: list) -> list[tuple]:
+    """When none of the story's own photos is really sharp (best sharpness < 38), look for better covers: the star's free Wikipedia portrait
+    and up to 2 recent news photos ABOUT the star (`person_photos`: their name in the headline, AI-checked for one sharp whole face).
+    Owner, 30 Oct 2026: the Rakul Preet cover was a soft video frame again. Returns [(img, credit, '', False)]; nothing when the photos are fine."""
+    if not wiki_title or any(full_quality(x[0]) for x in current):   # owner 18 Nov 2026: a FULL-screen, very sharp photo cover does best: look for one whenever none exists
         return []
     out = []
+    pt = star_portrait(wiki_title)
+    if pt:
+        out.append((pt[0], pt[1], "", False))
     try:
         for img, site in person_photos(wiki_title, story_title[:60], tmp, want=2):
             out.append((img, site, "", False))
     except Exception as e:
         print(f"  ! extra cover photos: {str(e)[:80]}")
-    if portrait:
-        pt = star_portrait(wiki_title)
-        if pt:
-            out.append((pt[0], pt[1], "", False))
-    print(f"  cover: the story's own photos are too weak: {len(out)} fallback photo(s) for {wiki_title}")
+    print(f"  cover: the story's photos are soft: {len(out)} extra candidate(s) for {wiki_title}")
     return out
 
 
@@ -3924,9 +3691,7 @@ def pick_cover_photo(photos: list[Image.Image], about: str, tmp: str, _gated: bo
               "face_y": {"type": "number", "description": "0-1: vertical position of the main person's face"},
               "people": {"type": "integer", "description": "how many people are clearly visible in that photo (count people at the edges too)"},
               "shows_person": {"type": "boolean", "description": "true when that photo clearly shows a person's face from the story; false for a building, logo, map, object, landscape or crowd with no clear face"},
-              "fits_hook": {"type": "boolean", "description": "when the story text gives an OPENING HOOK: true only if the chosen photo shows the person (or thing) that hook is about; true when there is no hook"},
-              "shows": {"type": "string", "description": "in plain words, who / what the chosen photo shows (e.g. three singers on a stage at a concert)"},
-              "why": {"type": "string"}}, "required": ["best", "face_x", "face_y", "people", "shows_person", "fits_hook", "shows", "why"], "additionalProperties": False}
+              "why": {"type": "string"}}, "required": ["best", "face_x", "face_y", "people", "shows_person", "why"], "additionalProperties": False}
     try:
         res = fun.claude_json("You pick the COVER photo of a short news Reel for young Indians. Open every photo with the "
                               "Read tool. The best cover stops a scroll: a sharp close-up of the main person with a clear "
@@ -3951,8 +3716,6 @@ def pick_cover_photo(photos: list[Image.Image], about: str, tmp: str, _gated: bo
     k = k if 0 <= k < min(len(photos), 6) else 0
     photos[k].info["focus"] = (min(1.0, max(0.0, float(res["face_x"]))), min(1.0, max(0.0, float(res["face_y"]))))
     photos[k].info["person"] = bool(res.get("shows_person", True))
-    photos[k].info["fits_hook"] = bool(res.get("fits_hook", True))
-    photos[k].info["shows"] = str(res.get("shows", ""))[:160]
     photos[k].info["people"] = int(res.get("people") or 1)   # owner 23 Nov 2026 (Dhoni / Rajinikanth reception Reel): a group photo is shown whole, never cut by a tall crop
     return k
 
@@ -4045,9 +3808,7 @@ def pick_hook(title: str, facts: str, current: str, tmp_note: str = "", card_tex
             "bilkul priceless', '<Name> ne sabka dil jeet liya', '<A> ko <B> se alag nahi kar sakte', 'Bro ne poora show loot liya': only for "
             "warm, funny or proud moments of the story (never for sad, serious or negative news), and still only what really happened in the "
             "story: the feeling word is the opinion, the moment is the fact. " + tmp_note + (" The hook must be about the SAME person and fact as the card below: no name that is "
-                                    "not on the card." if card_text else "") + " CONTEXT (owner 12 Dec 2026: 'Jackie ka kanyadaan kisne kiya?' had no event in it, 'Yashvardhan ke chashme mein ye chehra kiska?' and 'Ranbir ke Ram ab seedha aapke ghar aayenge' left strangers lost): "
-            "a stranger must understand what this is about from the hook alone. When a hook is a question or a teaser about a person, ALSO name the film, show, event or place it is about "
-            "('Subhash Ghai ke concert mein Jackie ka kanyadaan raaz'); never a riddle with no noun that says what or where; a name only fans know needs its film / show next to it.",
+                                    "not on the card." if card_text else ""),
             f"Headline: {title}\n\nStory:\n{facts[:3500]}\n\n" + (f"THE CARD (the hook must match it):\n{card_text}\n\n"
                                                                        if card_text else "") + f"Current hook: {current}{viral_memory()}{HOOK_DETAIL}",
             HOOKS_SCHEMA, CONFIG.get("membership_model", "sonnet"), purpose="hook contest")
@@ -4080,7 +3841,7 @@ def pick_hook(title: str, facts: str, current: str, tmp_note: str = "", card_tex
 
 STORY_LINES_SYSTEM = """You write the on-screen lines of a short Instagram news Reel for young Indians (Hinglish, English letters only, never Devanagari). \
 The Reel opens on a HOOK, then shows {n} photo screens, each with ONE line, then asks the viewer a question. The lines must tell ONE connected story in order, \
-like a friend telling it, in this order (owner 4 Dec 2026): line 1 ANSWERS the hook with WHO and WHAT in plain words: it must name the star / film / person and the conflict, AND the CONTEXT a stranger needs (owner 12 Dec 2026: the Reel's first lines never said it was Subhash Ghai's 50-year concert): which event, film, show or place this happens at, \
+like a friend telling it, in this order (owner 4 Dec 2026): line 1 ANSWERS the hook with WHO and WHAT in plain words: it must name the star / film / person and the conflict, \
 and must NEVER open with a legal, technical or procedural detail (court order, ministry, notice period); line 2 says WHY it happened (the background, the cause, \
 the twist or the reaction){third}. Rules: line 1 must not repeat the hook word for word; every line is a complete fact taken from the article, max 12 words, \
 plain spoken Hinglish; it is NOT a description of the photo ('dono hanste dikhe', 'photo mein...'), does not repeat the hook or another line (each line must tell the viewer something NEW that the hook and the earlier lines did not, so there is a reason to keep watching; the hook only teases), and does not \
@@ -4163,29 +3924,18 @@ def finish_news_reel(item: dict, opt: dict, photos: list[tuple], songs: dict, tm
     cover, cover_credit = None, None
     if not hook_video and opt.get("hook"):   # ⭐ the standard cover: the best photo + the best hook (owner, 19 Oct 2026)
         real = [x for x in photos if not x[3]]   # an X post screenshot is never the cover (6 Dec 2026: with no real photo it became a zoomed tweet crop over the hook)
-        article_text = article if article else __import__("carousel").story_text(item["link"], item["title"], item.get("summary", ""))
-        opt["hook"] = pick_hook(item["title"], article_text, opt["hook"],   # 12 Dec 2026: the hook is chosen FIRST, the cover must show the person it is about
-                                card_text=" ".join([item["title"]] + [x[2] for x in photos] + [opt.get("end_text", "")]))
-        vp = viral_photo(item["title"], opt.get("wiki_title", ""), tmp, hook=opt["hook"])   # 📸 the photo every site runs is the cover (11 Dec 2026)
-        if vp:
-            real.insert(0, vp)
+        real = real + extra_cover_candidates(opt.get("wiki_title", ""), item["title"], tmp, real)
         if not real:
             raise RuntimeError("no real photo for the cover (only X post screenshots)")
-        _c = real[pick_cover_photo([x[0] for x in real[:1]] if vp else [x[0] for x in real], cover_about(item["title"], opt["hook"]), tmp)]
-        if opt.get("wiki_title") and (not _c[0].info.get("person", True) or (not vp and photo_sharpness(_c[0]) < 20)):   # 12 Dec 2026: the story's own photos are too weak: recent news photos of the star, a portrait only if no photo shows the person
-            fb = fallback_covers(opt["wiki_title"], item["title"], tmp, portrait=not _c[0].info.get("person", True))
-            if fb:
-                real = real + fb
-                _c = real[pick_cover_photo([x[0] for x in real], cover_about(item["title"], opt["hook"]), tmp)]
+        _c = real[pick_cover_photo([x[0] for x in real], item["title"], tmp)]
         if not _c[0].info.get("person", True):   # 6 Dec 2026: never a building / object as the cover
             raise RuntimeError("the best cover photo shows no person: this story is skipped")
         cover, cover_credit = _c[0], _c[1]
-        if cover.info.get("fits_hook") is False:   # 12 Dec 2026: the cover does not show who the hook is about: the hook is written again for the cover
-            print(f"  hook does not fit the cover ({cover.info.get('shows', '')}): new hook")
-            opt["hook"] = pick_hook(item["title"], article_text, opt["hook"], tmp_note=f" The COVER PHOTO shows: {cover.info.get('shows', '')}. The hook MUST be about the people / moment visible in that photo (still a fact from the story).",
-                                    card_text=" ".join([item["title"]] + [x[2] for x in photos] + [opt.get("end_text", "")]))
         TAGS["cover"] = cover_kind(cover, cover_credit)
         TAGS["sharp"] = round(photo_sharpness(cover))
+        article_text = article if article else __import__("carousel").story_text(item["link"], item["title"], item.get("summary", ""))
+        opt["hook"] = pick_hook(item["title"], article_text, opt["hook"],
+                                card_text=" ".join([item["title"]] + [x[2] for x in photos] + [opt.get("end_text", "")]))
         TAGS["hook"] = hook_style(opt["hook"])
     short = SERIES_KIND in SHORT_NEWS   # 30 Oct 2026: the 4 PM Reel is the short test (2 photos, ~14 s)
     photos = photos[:2] if short else photos[:3]   # shorter Reels (owner, 14 Oct 2026): 3 photos max
@@ -4202,7 +3952,7 @@ def finish_news_reel(item: dict, opt: dict, photos: list[tuple], songs: dict, tm
         return news_reel([(images[s["n"]][0], s["credit"], s["text"], images[s["n"]][1]) for s in d["slides"]],
                          d["post"]["end_text"], d["post"]["highlight"], d["post"]["tag"], out,
                          hook=d["post"].get("hook", ""), hook_video=hook_video, hook_photo=cover, hook_credit=cover_credit,
-                         end=2.5 if short else 3.0, photo_secs=5.0 if short else None)   # owner 12 Nov 2026: cover and photos +0.5 s, end card unchanged
+                         end=2.5 if short else 3.0, photo_secs=5.0 if short else None, cover_secs=3.0 if short else None)   # owner 12 Nov 2026: cover and photos +0.5 s, end card unchanged
 
     def drop(d, numbers):   # proofreader flagged weak photos; keep at least 2
         keep = [s for i, s in enumerate(d["slides"], 1) if i not in numbers]

@@ -1,87 +1,46 @@
 {
- "week": "2026-W50",
- "created": "2026-12-13T16:25:11+00:00",
- "summary": "The week was flat. The 34 Reels averaged about 145 views (median 151), and followers only moved from 207 to 208. Almost every Reel stops near 200 views, and only the Ibrahim and Sara Koffee With Karan Reel broke out, with 593 views and 8.8 s watched.",
- "followers": 208,
+ "week": "2026-W49",
+ "created": "2026-12-06T10:41:44+00:00",
+ "summary": "Not a good week. The average Reel got 347 views, but the middle one got only 160. Followers stayed at 207 all week. Heartfelt stories like the Bigg Boss wife letter (1,698) and Salman with his father (1,227) did well. Business and industry news barely got seen.",
+ "followers": 207,
  "items": [
   {
-   "id": "20261213-1",
-   "title": "Rank follow-up box office and sequel-talk stories last",
-   "why": "The weakest Reels were a Munna Bhai 3 confirmation (27 views), a Maatrubhumi day-7 box office card (31), a Javed Akhtar Reel (38) and an Imran Khan court-notice Reel (39). The day-1 box office Reel got 229, so only the later follow-up days flop.",
-   "change": "In the story pickers, rank low: box office updates after day 1, sequel or casting talk from a third person, court notices, and veteran opinion stories. Use them only when nothing personal about a star is left.",
+   "id": "20261206-1",
+   "title": "Skip industry, business and review stories",
+   "why": "5 of the 8 weakest Reels were this kind: FWICE Pakistan ban 22 views, Dhurandhar re-release 30, Bhansali studio tie-up 32, Mithun on Kapil show 34, Maatrubhumi X review 36. Promo-type stories averaged only 91 views.",
+   "change": "Add re-release, studio tie-up or collaboration, industry body letters and bans, and 'X review' or 'entry scene' stories to the list of stories the news and breaking pickers drop whenever 3 or more other stories exist.",
    "status": "new"
   },
   {
-   "id": "20261213-2",
-   "title": "Stop using 'Haan ya Na' verdict questions",
-   "why": "The 17 Reels with a verdict question averaged 117 views and almost no shares. 'Rate it out of 10' got 154 views and the best sends per reach (0.08%), and 'own life' questions got 265.",
-   "change": "Make the rating question the default on news and breaking Reels. Add an 'own life' line such as 'Tumhare ghar mein kaun aisa hai?' where it fits. Use the verdict question only when neither works.",
+   "id": "20261206-2",
+   "title": "Use '10 mein se kitna?' ratings as the default question",
+   "why": "Rating questions averaged 621 views and 6.8 s watched. Verdict questions got 216, predict 157, share-a-friend 146 and emoji only 55.",
+   "change": "Set the news and breaking writers to use a rating question by default and let 'verdict' be used only now and then. Stop using the emoji and share-a-friend asks on the card.",
    "status": "new"
   },
   {
-   "id": "20261213-3",
-   "title": "Open with the star's name, not a question",
-   "why": "Hooks that start with the star's name averaged 159 views and 5.7 s watched. Question hooks averaged 121 views and 5.2 s watched.",
-   "change": "In the hook contest, give the name-first hooks a bonus and keep a question hook only when it is a curiosity gap that still names the star in its first 3 words.",
+   "id": "20261206-3",
+   "title": "Fix the weak 2 PM slot with warm, personal stories",
+   "why": "Reels posted at 2 PM averaged just 92 views across 7 Reels, the worst busy hour. Hours 9 and 16 averaged about 800.",
+   "change": "For the 2 PM breaking slot, make the picker take only family, couple, or emotional-confession stories (like the Hifsa letter or Salman's father story) when 2 or more exist. Otherwise it uses the normal list.",
    "status": "new"
   },
   {
-   "id": "20261213-4",
-   "title": "End the 14-second test and go back to about 18 seconds",
-   "why": "Reels of 16 s or less averaged 111 views from 8 Reels. Reels of 17-21 s averaged 143 from 33 Reels, and watch time was about the same (5.3 s against 5.6 s).",
-   "change": "Remove 4 PM, 6 PM and the other news slots from the SHORT_NEWS set so they use the normal 17-21 s timing again.",
+   "id": "20261206-4",
+   "title": "Open more Reels with a question hook",
+   "why": "Question-style hooks averaged 431 views against 245 for name-first hooks. Watch time was also better, at 6.0 s against 5.2 s.",
+   "change": "In the hook contest, make at least 3 of the 5 hooks a short question or curiosity line, such as 'Salman papa ke liye kyun rukte the?', and favour them when they pass the name and meaning checks.",
    "status": "new"
   },
   {
-   "id": "20261213-5",
-   "title": "Make Reels from siblings and family moments on Koffee With Karan",
-   "why": "The Ibrahim and Sara Koffee With Karan Reel was the week's best (593 views, 8.8 s watched). A second Ibrahim Reel got 209 and couple/family stories averaged 174 views, the highest topic.",
-   "change": "In the flash and picker rules, rank a star's sibling, parent or childhood clips from a talk show first, and keep skipping the same quote when another site has already run it.",
+   "id": "20261206-5",
+   "title": "Give people a reason to follow on the last screen",
+   "why": "The Reels got about 11,000 views this week, but followers stayed at 207. The last screen only says 'Follow @khabarbawaal' with a time line.",
+   "change": "Change the Follow card on news and breaking Reels to a promise that matches the story, such as 'Roz Bollywood ki dil wali kahaniyan: Follow', and keep it 1.5 s long.",
    "status": "new"
   }
  ],
  "history": [
-  {
-   "week": "2026-W49",
-   "created": "2026-12-06T10:41:44+00:00",
-   "items": [
-    {
-     "id": "20261206-1",
-     "title": "Skip industry, business and review stories",
-     "why": "5 of the 8 weakest Reels were this kind: FWICE Pakistan ban 22 views, Dhurandhar re-release 30, Bhansali studio tie-up 32, Mithun on Kapil show 34, Maatrubhumi X review 36. Promo-type stories averaged only 91 views.",
-     "change": "Add re-release, studio tie-up or collaboration, industry body letters and bans, and 'X review' or 'entry scene' stories to the list of stories the news and breaking pickers drop whenever 3 or more other stories exist.",
-     "status": "new"
-    },
-    {
-     "id": "20261206-2",
-     "title": "Use '10 mein se kitna?' ratings as the default question",
-     "why": "Rating questions averaged 621 views and 6.8 s watched. Verdict questions got 216, predict 157, share-a-friend 146 and emoji only 55.",
-     "change": "Set the news and breaking writers to use a rating question by default and let 'verdict' be used only now and then. Stop using the emoji and share-a-friend asks on the card.",
-     "status": "new"
-    },
-    {
-     "id": "20261206-3",
-     "title": "Fix the weak 2 PM slot with warm, personal stories",
-     "why": "Reels posted at 2 PM averaged just 92 views across 7 Reels, the worst busy hour. Hours 9 and 16 averaged about 800.",
-     "change": "For the 2 PM breaking slot, make the picker take only family, couple, or emotional-confession stories (like the Hifsa letter or Salman's father story) when 2 or more exist. Otherwise it uses the normal list.",
-     "status": "new"
-    },
-    {
-     "id": "20261206-4",
-     "title": "Open more Reels with a question hook",
-     "why": "Question-style hooks averaged 431 views against 245 for name-first hooks. Watch time was also better, at 6.0 s against 5.2 s.",
-     "change": "In the hook contest, make at least 3 of the 5 hooks a short question or curiosity line, such as 'Salman papa ke liye kyun rukte the?', and favour them when they pass the name and meaning checks.",
-     "status": "new"
-    },
-    {
-     "id": "20261206-5",
-     "title": "Give people a reason to follow on the last screen",
-     "why": "The Reels got about 11,000 views this week, but followers stayed at 207. The last screen only says 'Follow @khabarbawaal' with a time line.",
-     "change": "Change the Follow card on news and breaking Reels to a promise that matches the story, such as 'Roz Bollywood ki dil wali kahaniyan: Follow', and keep it 1.5 s long.",
-     "status": "new"
-    }
-   ]
-  },
   {
    "week": "2026-W47",
    "created": "2026-11-22T10:03:29+00:00",
