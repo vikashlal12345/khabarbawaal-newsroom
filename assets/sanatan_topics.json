@@ -1,0 +1,722 @@
+{
+ "_about": "Sanatan Vigyan topics: ONLY names and search hints, never facts. At run time sanatan.py fetches real sources for the topic (PubMed / Europe PMC abstracts, Wikipedia, the seed pages) and the writer may use only what those sources say. kind: ritual = health / science angle (needs a research abstract), heritage = history of Indian science and culture (needs a Wikipedia or seed page).",
+ "topics": [
+  {
+   "id": "namaste",
+   "kind": "heritage",
+   "name": "Namaste",
+   "pubmed": "",
+   "wiki": [
+    "Namaste"
+   ],
+   "seeds": [],
+   "photo": [
+    "namaste greeting",
+    "anjali mudra"
+   ],
+   "care": "Heritage only: what Wikipedia says about the greeting. No health claims.",
+   "tradition": "Namaste: do haath jodkar abhivadan karne ki Bharat ki purani parampara hai."
+  },
+  {
+   "id": "upvas",
+   "kind": "ritual",
+   "name": "Upvas / Ekadashi",
+   "pubmed": "(\"intermittent fasting\"[tiab] OR \"religious fasting\"[tiab]) AND (autophagy OR humans)",
+   "wiki": [
+    "Fasting",
+    "Ekadashi",
+    "Autophagy"
+   ],
+   "seeds": [
+    "https://www.nobelprize.org/prizes/medicine/2016/press-release/"
+   ],
+   "photo": [
+    "fasting thali",
+    "Ekadashi"
+   ],
+   "care": "Nobel 2016 was for the mechanism of autophagy, NOT for proving fasting is healthy. Never give medical advice; add doctor line.",
+   "tradition": "Ekadashi jaise vratom mein bahut se log anna ya bhojan se upvas rakhte hain."
+  },
+  {
+   "id": "haldi",
+   "kind": "ritual",
+   "name": "Haldi",
+   "pubmed": "\"curcumin\"[tiab] AND (osteoarthritis[tiab] OR inflammation[tiab])",
+   "wiki": [
+    "Turmeric",
+    "Curcumin"
+   ],
+   "seeds": [],
+   "photo": [
+    "turmeric powder",
+    "haldi"
+   ],
+   "care": "Say promising, never cure. Poor absorption is a known limit.",
+   "tradition": "Haldi Bharat ke khane, puja aur shubh kaaryon mein roz istemal hoti hai."
+  },
+  {
+   "id": "tulsi",
+   "kind": "ritual",
+   "name": "Tulsi",
+   "pubmed": "(\"Ocimum sanctum\"[tiab] OR \"holy basil\"[tiab] OR \"tulsi\"[tiab])",
+   "wiki": [
+    "Ocimum tenuiflorum"
+   ],
+   "seeds": [],
+   "photo": [
+    "tulsi plant",
+    "holy basil"
+   ],
+   "care": "Lab (antimicrobial) vs human evidence must be told apart.",
+   "tradition": "Tulsi ko ghar ke aangan mein lagakar roz puja karne ki parampara hai."
+  },
+  {
+   "id": "surya_namaskar",
+   "kind": "ritual",
+   "name": "Surya Namaskar",
+   "pubmed": "(\"Surya Namaskar\"[tiab] OR \"sun salutation\"[tiab] OR \"Suryanamaskar\"[tiab])",
+   "wiki": [
+    "Surya Namaskar"
+   ],
+   "seeds": [],
+   "photo": [
+    "surya namaskar",
+    "sun salutation"
+   ],
+   "care": "Small studies; no weight-loss promises.",
+   "tradition": "Surya Namaskar yog ka ek kram hai, jo suraj ko pranam ke roop mein kiya jaata hai."
+  },
+  {
+   "id": "om",
+   "kind": "ritual",
+   "name": "Om chanting",
+   "pubmed": "(\"OM chanting\"[tiab] OR \"mantra chanting\"[tiab] OR \"Om meditation\"[tiab])",
+   "wiki": [
+    "Om"
+   ],
+   "seeds": [],
+   "photo": [
+    "om symbol",
+    "meditation sunrise"
+   ],
+   "care": "Pilot studies, small samples: say 'ek study mein'.",
+   "tradition": "Om ko mantron ki shuruaat mein bolne ki parampara hai."
+  },
+  {
+   "id": "group_chanting",
+   "kind": "ritual",
+   "name": "Saath mein bhajan / mantra",
+   "pubmed": "(\"group chanting\"[tiab] OR \"mantra chanting\"[tiab] OR \"group singing\"[tiab])",
+   "wiki": [
+    "Kirtan",
+    "Bhajan"
+   ],
+   "seeds": [],
+   "photo": [
+    "kirtan",
+    "bhajan group"
+   ],
+   "care": "Say chanting / singing together, not kirtan-specific unless the abstract says so.",
+   "tradition": "Mandiron aur satsang mein log saath mein bhajan aur mantra gaate hain."
+  },
+  {
+   "id": "tamba",
+   "kind": "ritual",
+   "name": "Tamba (copper) ka paani",
+   "pubmed": "(\"copper vessel\"[tiab] OR \"copper pot\"[tiab] OR \"stored in copper\"[tiab] OR \"copper device\"[tiab])",
+   "wiki": [
+    "Copper"
+   ],
+   "seeds": [],
+   "photo": [
+    "copper vessel water",
+    "tamba lota"
+   ],
+   "care": "Lab studies; not a substitute for clean water.",
+   "tradition": "Bharat ke gharon mein tambe ke lote aur bartan ka istemal hota aaya hai."
+  },
+  {
+   "id": "pranayama",
+   "kind": "ritual",
+   "name": "Pranayama",
+   "pubmed": "(\"pranayama\"[tiab] OR \"yogic breathing\"[tiab])",
+   "wiki": [
+    "Pranayama"
+   ],
+   "seeds": [],
+   "photo": [
+    "pranayama",
+    "yoga breathing"
+   ],
+   "care": "Only claims in the fetched abstracts.",
+   "tradition": "Pranayama yog mein saans ko niyantrit karne ka abhyas hai."
+  },
+  {
+   "id": "dhyan",
+   "kind": "ritual",
+   "name": "Dhyan (meditation)",
+   "pubmed": "(\"mindfulness meditation\"[tiab] OR \"transcendental meditation\"[tiab])",
+   "wiki": [
+    "Meditation",
+    "Dhyana in Hinduism"
+   ],
+   "seeds": [],
+   "photo": [
+    "meditation sunrise",
+    "dhyana"
+   ],
+   "care": "Mindfulness trials are not the same as every Indian practice: stay with what the abstract tested.",
+   "tradition": "Dhyan (meditation) Bharatiya adhyatmik parampara ka hissa hai."
+  },
+  {
+   "id": "ashwagandha",
+   "kind": "ritual",
+   "name": "Ashwagandha",
+   "pubmed": "(\"Withania somnifera\"[tiab] OR \"ashwagandha\"[tiab])",
+   "wiki": [
+    "Withania somnifera"
+   ],
+   "seeds": [],
+   "photo": [
+    "ashwagandha",
+    "Withania somnifera"
+   ],
+   "care": "Small trials; never say safe for everyone.",
+   "tradition": "Ashwagandha ayurveda mein istemal hone wali ek jadi-booti hai."
+  },
+  {
+   "id": "amla",
+   "kind": "ritual",
+   "name": "Amla",
+   "pubmed": "(\"Emblica officinalis\"[tiab] OR \"amla\"[tiab] OR \"Phyllanthus emblica\"[tiab])",
+   "wiki": [
+    "Phyllanthus emblica"
+   ],
+   "seeds": [],
+   "photo": [
+    "amla fruit",
+    "Indian gooseberry"
+   ],
+   "care": "Say what the trial measured.",
+   "tradition": "Amla ayurveda aur Bharatiya rasoi mein istemal hone wala phal hai."
+  },
+  {
+   "id": "maalish",
+   "kind": "ritual",
+   "name": "Tel maalish",
+   "pubmed": "\"oil massage\"[tiab] AND (preterm[tiab] OR infant[tiab] OR neonate[tiab])",
+   "wiki": [
+    "Massage"
+   ],
+   "seeds": [],
+   "photo": [
+    "baby massage oil India",
+    "abhyanga"
+   ],
+   "care": "Infant studies only for infants; no adult claims beyond abstracts.",
+   "tradition": "Bharat mein bachchon aur badon ki tel maalish ki parampara hai."
+  },
+  {
+   "id": "shankh",
+   "kind": "ritual",
+   "name": "Shankh bajana",
+   "pubmed": "(\"conch\"[tiab] OR \"shankha\"[tiab])",
+   "wiki": [
+    "Shankha"
+   ],
+   "seeds": [],
+   "photo": [
+    "shankha conch",
+    "conch shell blowing"
+   ],
+   "care": "Only if an abstract exists; else skip.",
+   "tradition": "Puja aur aarti mein shankh bajane ki parampara hai."
+  },
+  {
+   "id": "early_dinner",
+   "kind": "ritual",
+   "name": "Raat ko jaldi khana",
+   "pubmed": "(\"early time-restricted eating\"[tiab] OR \"early dinner\"[tiab])",
+   "wiki": [
+    "Time-restricted eating"
+   ],
+   "seeds": [],
+   "photo": [
+    "Indian dinner thali"
+   ],
+   "care": "Say what the trial found; not a diet plan.",
+   "tradition": "Bahut se Bharatiya parivaron mein raat ka khana jaldi khane ki aadat rahi hai."
+  },
+  {
+   "id": "datun",
+   "kind": "ritual",
+   "name": "Datun (neem)",
+   "pubmed": "(\"neem chewing stick\"[tiab] OR \"chewing stick\"[tiab] OR \"miswak\"[tiab])",
+   "wiki": [
+    "Azadirachta indica",
+    "Chewing stick"
+   ],
+   "seeds": [],
+   "photo": [
+    "neem twig datun",
+    "neem leaves"
+   ],
+   "care": "Oral hygiene studies only.",
+   "tradition": "Bharat mein neem ki datun se daant saaf karne ki parampara rahi hai."
+  },
+  {
+   "id": "laughter",
+   "kind": "ritual",
+   "name": "Hasya yoga",
+   "pubmed": "\"laughter yoga\"[tiab]",
+   "wiki": [
+    "Laughter yoga"
+   ],
+   "seeds": [],
+   "photo": [
+    "laughter yoga"
+   ],
+   "care": "Laughter yoga was created in 1995 by Dr Madan Kataria: say it only if the fetched text says so.",
+   "tradition": "Hasya yog ek abhyas hai jisme log saath mein hansne ki kasrat karte hain."
+  },
+  {
+   "id": "yoga_day",
+   "kind": "heritage",
+   "name": "International Yoga Day",
+   "pubmed": "",
+   "wiki": [
+    "International Day of Yoga"
+   ],
+   "seeds": [
+    "https://www.un.org/en/observances/yoga-day",
+    "https://ich.unesco.org/en/RL/yoga-01163"
+   ],
+   "photo": [
+    "International Yoga Day"
+   ],
+   "care": "Resolution 69/131; 175 co-sponsors at introduction, 177 final."
+  },
+  {
+   "id": "zero",
+   "kind": "heritage",
+   "name": "Shunya (zero)",
+   "pubmed": "",
+   "wiki": [
+    "0",
+    "Bakhshali manuscript",
+    "Brahmagupta"
+   ],
+   "seeds": [],
+   "photo": [
+    "Bakhshali manuscript"
+   ],
+   "care": "State dates exactly as the page says."
+  },
+  {
+   "id": "aryabhata",
+   "kind": "heritage",
+   "name": "Aryabhata",
+   "pubmed": "",
+   "wiki": [
+    "Aryabhata"
+   ],
+   "seeds": [
+    "https://www.isro.gov.in/"
+   ],
+   "photo": [
+    "Aryabhata statue"
+   ],
+   "care": "Only claims in the page."
+  },
+  {
+   "id": "sushruta",
+   "kind": "heritage",
+   "name": "Sushruta Samhita",
+   "pubmed": "",
+   "wiki": [
+    "Sushruta Samhita",
+    "Sushruta"
+   ],
+   "seeds": [],
+   "photo": [
+    "Sushruta"
+   ],
+   "care": "Dates are debated: use the page's wording."
+  },
+  {
+   "id": "iron_pillar",
+   "kind": "heritage",
+   "name": "Delhi ka Loha Stambh",
+   "pubmed": "",
+   "wiki": [
+    "Iron pillar of Delhi"
+   ],
+   "seeds": [],
+   "photo": [
+    "Iron pillar of Delhi"
+   ],
+   "care": "Use the page's wording on age and rust resistance."
+  },
+  {
+   "id": "konark",
+   "kind": "heritage",
+   "name": "Konark Surya Mandir",
+   "pubmed": "",
+   "wiki": [
+    "Konark Sun Temple"
+   ],
+   "seeds": [],
+   "photo": [
+    "Konark Sun Temple wheel"
+   ],
+   "care": "Sundial wheel claim only as stated."
+  },
+  {
+   "id": "kailasa",
+   "kind": "heritage",
+   "name": "Ellora ka Kailasa Mandir",
+   "pubmed": "",
+   "wiki": [
+    "Kailasa Temple, Ellora"
+   ],
+   "seeds": [],
+   "photo": [
+    "Kailasa Temple Ellora"
+   ],
+   "care": "Only claims in the page."
+  },
+  {
+   "id": "nalanda",
+   "kind": "heritage",
+   "name": "Nalanda",
+   "pubmed": "",
+   "wiki": [
+    "Nalanda"
+   ],
+   "seeds": [],
+   "photo": [
+    "Nalanda ruins"
+   ],
+   "care": "Only claims in the page."
+  },
+  {
+   "id": "baudhayana",
+   "kind": "heritage",
+   "name": "Baudhayana Sulba Sutra",
+   "pubmed": "",
+   "wiki": [
+    "Baudhayana sutras",
+    "Pythagorean theorem"
+   ],
+   "seeds": [],
+   "photo": [
+    "Baudhayana"
+   ],
+   "care": "Say 'ek ullekh milta hai', not that India invented it first, unless the page says so."
+  },
+  {
+   "id": "vedic_chant",
+   "kind": "heritage",
+   "name": "Vedic chanting",
+   "pubmed": "",
+   "wiki": [
+    "Vedic chant"
+   ],
+   "seeds": [
+    "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062"
+   ],
+   "photo": [
+    "Vedic chanting"
+   ],
+   "care": "UNESCO wording only."
+  },
+  {
+   "id": "kumbh",
+   "kind": "heritage",
+   "name": "Kumbh Mela",
+   "pubmed": "",
+   "wiki": [
+    "Kumbh Mela"
+   ],
+   "seeds": [
+    "https://ich.unesco.org/en/RL/kumbh-mela-01258"
+   ],
+   "photo": [
+    "Kumbh Mela"
+   ],
+   "care": "UNESCO wording only."
+  },
+  {
+   "id": "ramlila",
+   "kind": "heritage",
+   "name": "Ramlila",
+   "pubmed": "",
+   "wiki": [
+    "Ramlila"
+   ],
+   "seeds": [
+    "https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110"
+   ],
+   "photo": [
+    "Ramlila"
+   ],
+   "care": "UNESCO wording only."
+  },
+  {
+   "id": "chess",
+   "kind": "heritage",
+   "name": "Shatranj (chess)",
+   "pubmed": "",
+   "wiki": [
+    "Chaturanga",
+    "Chess"
+   ],
+   "seeds": [],
+   "photo": [
+    "Chaturanga"
+   ],
+   "care": "Origins are debated: say what the page says."
+  },
+  {
+   "id": "wootz",
+   "kind": "heritage",
+   "name": "Wootz steel",
+   "pubmed": "",
+   "wiki": [
+    "Wootz steel"
+   ],
+   "seeds": [],
+   "photo": [
+    "Wootz steel"
+   ],
+   "care": "Only claims in the page."
+  },
+  {
+   "id": "pingala",
+   "kind": "heritage",
+   "name": "Pingala aur binary",
+   "pubmed": "",
+   "wiki": [
+    "Pingala"
+   ],
+   "seeds": [],
+   "photo": [
+    "Pingala"
+   ],
+   "care": "Say what the page says about binary-like patterns."
+  },
+  {
+   "id": "panini",
+   "kind": "heritage",
+   "name": "Panini ka vyakaran",
+   "pubmed": "",
+   "wiki": [
+    "Pāṇini",
+    "Aṣṭādhyāyī"
+   ],
+   "seeds": [],
+   "photo": [
+    "Panini"
+   ],
+   "care": "Only claims in the page."
+  },
+  {
+   "id": "sita_agni",
+   "kind": "myth",
+   "name": "Sita mata ki Agni Pariksha",
+   "perception": "Bahut log samajhte hain ki Sita mata ko Agni Pariksha deni padi aur wahi ek sach hai.",
+   "pubmed": "",
+   "wiki": [
+    "Sita",
+    "Ramayana",
+    "Adhyatma Ramayana"
+   ],
+   "seeds": [],
+   "photo": [
+    "Sita Ashoka Vatika painting",
+    "Sita Agni Pariksha painting",
+    "Rama Sita Raja Ravi Varma",
+    "Sita devi painting"
+   ],
+   "care": "Never settle theology. Different Ramayanas say different things (Valmiki, Adhyatma Ramayana, Ramcharitmanas, others): name each version exactly as the sources describe it. Respectful, no blame on anyone."
+  },
+  {
+   "id": "purnima",
+   "kind": "kyun",
+   "name": "Purnima ka vrat",
+   "tradition": "Purnima (poornima) par bahut se log vrat rakhte hain, snaan karte hain aur puja karte hain.",
+   "pubmed": "full moon sleep human study",
+   "wiki": [
+    "Purnima",
+    "Full moon"
+   ],
+   "seeds": [],
+   "photo": [
+    "full moon temple India",
+    "Purnima snan Ganga"
+   ],
+   "care": "Tradition and science side by side only if a source studies it; lunar sleep studies are small. Tides at full moon are standard science if a source says it."
+  },
+  {
+   "id": "shivratri_jagran",
+   "kind": "kyun",
+   "name": "Mahashivratri par jaagna",
+   "tradition": "Mahashivratri ki raat bahut se bhakt jaagkar Shiv ji ki puja aur jaagran karte hain.",
+   "pubmed": "",
+   "wiki": [
+    "Maha Shivaratri"
+   ],
+   "seeds": [],
+   "photo": [
+    "Maha Shivaratri",
+    "Shiva lingam abhishek"
+   ],
+   "care": "Reasons only as the sources give them (stories, meaning of jaagran). Several traditions give several reasons: name them as versions."
+  },
+  {
+   "id": "shiv_tiger_skin",
+   "kind": "myth",
+   "name": "Shiv ji aur baagh ki khaal",
+   "perception": "Bahut log Shiv ji ko baagh ki khaal pehne ya uspar baithe dikhate hain, par iska matlab aam taur par galat samjha jaata hai.",
+   "pubmed": "",
+   "wiki": [
+    "Shiva",
+    "Vyaghrambara",
+    "Krittivasa"
+   ],
+   "seeds": [],
+   "photo": [
+    "Shiva statue tiger skin",
+    "Shiva iconography"
+   ],
+   "care": "Only what the pages say about iconography (tiger skin, deer skin, elephant skin) and the meaning given. Name the story / text exactly. Never mock anyone."
+  },
+  {
+   "id": "surya_arghya",
+   "kind": "kyun",
+   "name": "Surya ko jal chadhana",
+   "tradition": "Bharat mein subah suraj ko jal (arghya) chadhane ki parampara hai.",
+   "pubmed": "morning sunlight circadian rhythm sleep",
+   "wiki": [
+    "Arghya",
+    "Surya"
+   ],
+   "seeds": [],
+   "photo": [
+    "Surya arghya sunrise",
+    "Chhath Puja sunrise"
+   ],
+   "care": "NEVER say to look at the sun. Research on morning light is about light exposure, not about the water ritual: keep them apart. Tradition meaning only from the pages."
+  },
+  {
+   "id": "swastika",
+   "kind": "myth",
+   "name": "Swastika",
+   "perception": "Bahut log swastika ko sirf ek vidhesi, nafrat wale chinh se jodte hain.",
+   "pubmed": "",
+   "wiki": [
+    "Swastika"
+   ],
+   "seeds": [],
+   "photo": [
+    "swastika Hindu temple",
+    "swastika rangoli"
+   ],
+   "care": "Only claims in the page: ancient symbol in Hinduism, Buddhism, Jainism and other cultures; the Nazi use is a different thing. No politics."
+  },
+  {
+   "id": "tetis_koti",
+   "kind": "myth",
+   "name": "33 koti devta",
+   "perception": "Bahut log samajhte hain ki Hindu dharm mein 33 crore devta hain.",
+   "pubmed": "",
+   "wiki": [
+    "Trayastrimsa",
+    "Thirty-three gods"
+   ],
+   "seeds": [],
+   "photo": [
+    "Vedic deities",
+    "Hindu pantheon painting"
+   ],
+   "care": "Say what the pages say about 'koti' (type / supreme) and the Vedic list of 33. Never mock belief."
+  },
+  {
+   "id": "japa_108",
+   "kind": "kyun",
+   "name": "108 manke ki mala",
+   "tradition": "Japa mala mein aam taur par 108 manke hote hain aur mantra ka jaap inhi par gina jaata hai.",
+   "pubmed": "",
+   "wiki": [
+    "Japamala",
+    "108 (number)"
+   ],
+   "seeds": [],
+   "photo": [
+    "japa mala",
+    "rudraksha mala"
+   ],
+   "care": "Give the reasons as versions, exactly as the pages state them; no numerology claims beyond the page."
+  },
+  {
+   "id": "nimbu_mirchi",
+   "kind": "kyun",
+   "name": "Nimbu mirchi ka totka",
+   "tradition": "Kai gharon, dukaanon aur gaadiyon par nimbu aur hari mirchi dhaage mein taange jaate hain; maanyata hai ki isse buri nazar se raksha hoti hai.",
+   "pubmed": "",
+   "wiki": [
+    "Evil eye",
+    "Nimbu mirchi"
+   ],
+   "seeds": [],
+   "photo": [
+    "nimbu mirchi door India",
+    "lemon chilli totka shop"
+   ],
+   "care": "This is a folk belief: say 'maanyata hai' and give only what the sources state (meaning, origin stories, the Alakshmi / Shani-related belief if a source says it). Claim NO science unless a study really covers it. Never mock the belief."
+  },
+  {
+   "id": "hawan",
+   "kind": "kyun",
+   "name": "Hawan (havan)",
+   "tradition": "Hawan mein agni mein ghee, samidha aur anya samagri ki ahuti mantron ke saath di jaati hai.",
+   "pubmed": "havan homa smoke air microbial study",
+   "wiki": [
+    "Havan",
+    "Homa (ritual)"
+   ],
+   "seeds": [],
+   "photo": [
+    "havan kund fire ritual",
+    "yagna Vedic fire ritual India"
+   ],
+   "care": "Meaning and the Vedic basis as the sources state; research only if an abstract studies hawan smoke itself (small studies, careful words). No health or cure claims."
+  },
+  {
+   "id": "mandir_ghanti",
+   "kind": "kyun",
+   "name": "Mandir mein ghanti bajana",
+   "tradition": "Mandir mein jaate hi bahut log upar latki ghanti bajate hain; bachche bhi dekhkar bajate hain.",
+   "pubmed": "",
+   "wiki": [
+    "Ghanta",
+    "Bell metal"
+   ],
+   "seeds": [
+    "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc371685.html",
+    "https://koreascience.or.kr/article/JAKO200123158719593.page?lang=en"
+   ],
+   "photo": [
+    "temple bell India brass"
+   ],
+   "photo_url": "https://cdn.pixabay.com/photo/2021/12/30/16/45/bell-6904302_1280.jpg",
+   "photo_credit": "pixabay.com",
+   "hint": "acoustics of bell metal: copper-tin bronze alloy, how the metal gives the bell's frequency, ringing time and harmonics; and any study of how bell / metal-bowl sound affects people",
+   "care": "Folk and temple custom: tradition meaning from the sources; the SCIENCE line = what the sources say about the bell's metal (alloy), its sound frequency and ringing, and any study on the effect of such sound on people (a metal singing bowl is a different object: say so). No germ-killing, chakra or healing claims.",
+   "pmids": [
+    "27694559"
+   ],
+   "must": "Owner 4 Dec 2026: strong, confident documentary lines like a viral short, ONE per scene. The Skanda Purana text (the wisdomlib page, Margashirsha-mahatmya chapter 6, Vishnu speaking) SAYS: bells must be sounded at worship; ringing a bell at worship destroys sins gathered over hundreds of births; 'all defects and sins perish by the sound of a bell'; sounding a bell gives the merit of hundreds of crores of yajnas; a house with no bell and no conch is not a devotee's. Write 2 scenes from it as 'Skanda Purana mein Vishnu kehte hain: ...' (label shastra). Then parampara (the Wikipedia Ghanta page: the devotee announces arrival to the deity), material (bell metal copper-tin), vigyan (the KoreaScience finding: sound frequency and tonal strength change with the tin content), study (PubMed 27694559: open with 'Alag cheez: singing bowl ki awaaz par ...', 62 people felt less tension, anger, fatigue, low mood), matlab. Attribute scripture lines to the Purana, never as a proved fact; never say temple bells themselves were tested on people."
+  }
+ ]
+}
