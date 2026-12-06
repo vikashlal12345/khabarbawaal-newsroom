@@ -549,9 +549,9 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-05"
+  "reel_break_night": "2026-12-06"
  },
- "inbox_since": "O2tOfkHeKeyd",
+ "inbox_since": "TLQvl1qqoWWM",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -944,7 +944,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/sidharth-malhotra-and-kiara-advani-request-privacy-after-daughter-saraayah-face-appears-in-airport-video-101795003264041.html",
   "https://www.bollywoodhungama.com/news/bollywood/yeh-prem-mol-liya-trailer-out-sooraj-barjatya-brings-a-tale-of-a-modern-marriage-with-ayushmann-khurrana-and-sharvari/",
   "https://news.abplive.com/entertainment/celebrities/lara-dutta-mahesh-bhupati-s-daughter-saira-wins-tennis-championship-in-uae-actor-shares-proud-moment-1876586",
   "https://www.bollywoodhungama.com/news/features/alia-bhatt-becomes-cover-star-of-times-first-ever-time-100-next-india-list-talks-about-women-centric-films-says-i-am-not-going-to-stop-choosing-films-that-are-women-led/",
@@ -1023,7 +1022,8 @@
   "https://news.abplive.com/entertainment/movies/salman-khan-s-plea-against-ban-on-maatrubhumi-song-madirapan-to-be-heard-by-supreme-court-on-december-7-1878991",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/we-follow-what-we-were-taught-salman-khan-reveals-family-tradition-of-sharing-meals-with-household-staff-credits-salim-khan-and-salma-khan-for-instilling-values/articleshow/136493685.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-calls-sunil-gavaskar-national-icon-says-gautam-gambhir-should-apologise-or-resign-over-remarks-on-ex-cricketers/articleshow/136495698.cms",
-  "https://english.mathrubhumi.com/movies-music/bollywood/ibrahim-ali-khan-makes-koffee-with-karan-debut-reveals-he-wears-hearing-aids-db772t1l"
+  "https://english.mathrubhumi.com/movies-music/bollywood/ibrahim-ali-khan-makes-koffee-with-karan-debut-reveals-he-wears-hearing-aids-db772t1l",
+  "https://news.abplive.com/entertainment/ott/nitin-gadkari-joins-kapil-sharma-s-show-with-wife-kanchan-comedian-jokes-about-hema-malini-and-highways-watch-1879079"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1240,10 +1240,6 @@
   }
  ],
  "songs_recent": [
-  "His Aura Hits You",
-  "Daddy Cool - KING Version (From \"KING\")",
-  "Bam Bam (From \"Ganesh : Dust To Stardust\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
   "Tu hai kahan",
   "Rula Ke Gaya Ishq",
   "Mangal Rang (From \"Ramayana\")",
@@ -1279,7 +1275,11 @@
   "Heeriye (feat. Arijit Singh)",
   "Jo Tum Mere Ho",
   "Tu Mil Jaaye (From \"KING\")",
-  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")"
+  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
+  "Alfaaz",
+  "Pal Pal",
+  "Baliye (From \"Moonwalk\")",
+  "Ram Ki Sita (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1397,6 +1397,10 @@
   },
   {
    "title": "Ibrahim Ali Khan makes Koffee with Karan debut; reveals he wears hearing aids",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Nitin Gadkari Joins Kapil Sharma's Show With Wife Kanchan; Comedian Jokes About Hema Malini And Highways: WATCH",
    "date": "2026-12-06"
   }
  ],

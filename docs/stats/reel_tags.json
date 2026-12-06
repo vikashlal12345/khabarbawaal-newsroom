@@ -4787,5 +4787,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-06",
+  "key": "nitingadkarikapilsharmashowpromowithwifekanchan",
+  "kind": "reel_break_night",
+  "secs": 16.7,
+  "at": "2026-12-06T13:33:57+00:00",
+  "type": "breaking",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) Nitin Gadkari Joins Kapil Sharma's Show With Wife Kanch",
+   "(1 h ago) Eetha box office collection day 3 (updated live): Shrad",
+   "(4 h ago) Tanushree Dutta warns of legal action over sabotage cla",
+   "(2 h ago) ‘Will make an omelette’: Prakash Raj reacts as eggs thr"
+  ],
+  "n_stories": 4,
+  "strength": 7,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "cover": "portrait",
+  "photos": 2,
+  "sharp": 20,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]
