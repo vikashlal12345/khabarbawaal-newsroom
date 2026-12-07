@@ -1,66 +1,4 @@
 {
- "2026-11-05": {
-  "reel_devotion-2026-11-05": {
-   "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
-   "at": "2026-11-05T00:36:02+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-05": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-05T02:34:59+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-05": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-05T04:35:01+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-11-05": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-05T06:34:06+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-11-05": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-05T08:36:23+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-11-05": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-05T10:36:38+00:00",
-   "auto": false
-  },
-  "reel_news_aft-2026-11-05": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-05T12:35:44+00:00",
-   "auto": false
-  },
-  "reel_break_aft-2026-11-05": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-05T14:19:59+00:00",
-   "auto": false
-  },
-  "reel_news_night-2026-11-05": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-05T14:49:59+00:00",
-   "auto": false
-  },
-  "ayodhya_aarti-2026-11-05": {
-   "tag": "🎬 REEL · SARYU AARTI 🙏",
-   "at": "2026-11-05T15:19:21+00:00",
-   "auto": false
-  },
-  "ayodhya_raat-2026-11-05": {
-   "tag": "🎬 REEL · AYODHYA RAAT 🪔",
-   "at": "2026-11-05T15:19:22+00:00",
-   "auto": false
-  },
-  "ayodhya_subah-2026-11-05": {
-   "tag": "🎬 REEL · AYODHYA SUBAH 🌅",
-   "at": "2026-11-05T15:19:23+00:00",
-   "auto": false
-  }
- },
  "2026-11-06": {
   "reel_devotion-2026-11-06": {
    "tag": "🎬 REEL · 🙏 SHUKRAVAR KI SHUBHKAMNA",
@@ -1111,6 +1049,13 @@
   "reel_break_night-2026-12-06": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-06T13:33:57+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-07": {
+  "reel_news_early-2026-12-07": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-07T02:33:42+00:00",
    "auto": false
   }
  }
