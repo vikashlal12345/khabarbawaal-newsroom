@@ -4959,5 +4959,29 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-07",
+  "key": "imrankhanbombayhighcourtleaveindianoticemaafiauraglisunwai",
+  "kind": "reel_break_night",
+  "secs": 17.0,
+  "at": "2026-12-07T13:34:02+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Imran Khan gets relief from Bombay High Court in ‘Leave"
+  ],
+  "n_stories": 1,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 35,
+  "topic": "other",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]

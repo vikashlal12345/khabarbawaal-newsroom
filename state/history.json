@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[VIRAL] Uber CEO Says Employees Must Respond To Weekend Emails, Warns Against Coasting",
   "[VIRAL] Chinese Boss Ma Yanli Gifts Two Top Employees BMWs After Seeing Scooter Commute",
   "[POLITICS] 10 Of 20 Rebel TMC MPs Skip Kolkata Meeting Over Speaker's Disqualification Notice",
   "[BOLLYWOOD] Drishyam 3 Nears ₹250 Crore In Week One, Beats Drishyam 2 Lifetime Haul",
@@ -475,7 +474,8 @@
   "[VIRAL] Chinese Runner Disqualified From Berlin Marathon After Being Caught Riding Bicycle Mid-Race, Dropped By Sponsor",
   "[POLITICS] India Slams Pakistan At UN: 'Lost Control Of Its Frankenstein' On Terrorism Doublespeak",
   "[BOLLYWOOD] Kangana Ranaut Moves Delhi High Court Against AI-Generated Obscene Content About Her Online",
-  "[VIRAL] 61-Year-Old DonnaJean Wilde Holds Plank For 5 Hours, Sets Women's World Record"
+  "[VIRAL] 61-Year-Old DonnaJean Wilde Holds Plank For 5 Hours, Sets Women's World Record",
+  "[WEB SERIES] Mirzapur's Compounder And Munna Bhaiya Reunite For New 'Empire' Style Web Show"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -579,9 +579,9 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-06"
+  "reel_break_night": "2026-12-07"
  },
- "inbox_since": "RFd7jdQIagMI",
+ "inbox_since": "vyaA0P0Jm8KB",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -1591,6 +1591,10 @@
   },
   {
    "title": "Ranveer Singh, Rashmika Mandanna join Matt Damon, Neymar at star-studded Abu Dhabi Grand Prix!",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Imran Khan gets relief from Bombay High Court in ‘Leave India’ notice case, next hearing on January 4",
    "date": "2026-12-07"
   }
  ],
