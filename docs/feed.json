@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_am-2026-12-07",
+  "image": "posts/20261207-0633-reel_news_am-2026-12-07.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261207-063349-reel_news_am-2026-12-07.mp4",
+  "headline": "Saif Ali Khan flaunts six-pack abs in towel-clad video, Kareena Kapoor Khan reacts",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Saif Ali Khan Kareena Kapoor Khan reaction six pack video 😍\nSaif ne towel mein apne six-pack abs ka video dala.\nKareena Kapoor Khan ne us par apna reaction diya.\nIs jodi ki playful nok-jhok fans ko hamesha pasand aati hai.\nSaif-Kareena ki jodi ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#saifalikhan #kareenakapoorkhan #bollywood #bollywoodnews #reelsindia\n\n(Saif Ali Khan, Kareena Kapoor Khan, Saif Kareena video, Saif Ali Khan six pack, Kareena reaction, Saif Ali Khan towel video, Bollywood couple, Saif Kareena latest)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/saif-ali-khan-flaunts-six-pack-abs-in-towel-clad-video-kareena-kapoor-khan-reacts/",
+  "pin_comment": "Apne Saif-Kareena fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Soulmate",
+    "artist": "Badshah, Arijit Singh",
+    "lang": "hindi",
+    "mood": "romantic couple vibe"
+   },
+   {
+    "title": "Ishq De Fanniyar - Female",
+    "artist": "Jyotica Tangri, Shaarib Toshi",
+    "lang": "hindi",
+    "mood": "playful love, chart hit"
+   },
+   {
+    "title": "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "filmy love story feel"
+   },
+   {
+    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Junaid Wasi",
+    "lang": "new",
+    "mood": "light, fun romantic mood"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-07T06:33:49+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-07",
   "image": "posts/20261207-0434-reel_break_am-2026-12-07.jpg",
   "kind": "reel",
@@ -278,50 +323,5 @@
    "fixed": []
   },
   "created_at": "2026-12-06T06:34:09+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-06",
-  "image": "posts/20261206-0452-reel_break_am-2026-12-06.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261206-045238-reel_break_am-2026-12-06.mp4",
-  "headline": "Salman Khan's Plea Against Ban On 'Maatrubhumi' Song 'Madirapan' To Be Heard By Supreme Court On December 7",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Salman Khan Maatrubhumi song Supreme Court 7 December 🇮🇳\nPunjab-Haryana High Court ne 'Madirapan Karenge Saare' gaana hatane ko kaha.\nSalman Khan Ventures ne Supreme Court mein appeal ki, stay maangi.\nSunwai 7 December ko hogi.\nGaana hatna chahiye ya nahi? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ABP Live (link pinned in comments 👇)\n\n#salmankhan #maatrubhumi #supremecourt #bollywoodnews #reelsindia\n\n(Salman Khan, Maatrubhumi, Madirapan Karenge Saare, Supreme Court, Salman Khan Supreme Court, Punjab Haryana High Court, Maatrubhumi May War Rest in Peace, Salman Khan film song ban)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/movies/salman-khan-s-plea-against-ban-on-maatrubhumi-song-madirapan-to-be-heard-by-supreme-court-on-december-7-1878991",
-  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "film ka hi gaana, vivaad ka centre"
-   },
-   {
-    "title": "Daavadol (From \" Mr. & Mrs. Grey\")",
-    "artist": "Haroon-Gavin, Siddhant Kaushal",
-    "lang": "new",
-    "mood": "swag wala beat, Salman ka style"
-   },
-   {
-    "title": "Tabaahi (From \"Toxic\")",
-    "artist": "Raj Shekhar, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "drama aur tension ka mood"
-   },
-   {
-    "title": "Ez-Ez",
-    "artist": "Hanumankind, Raj Ranjodh",
-    "lang": "hindi",
-    "mood": "high energy, tough attitude"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-06T04:52:38+00:00"
  }
 ]

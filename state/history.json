@@ -397,7 +397,8 @@
   "137efa6b8785",
   "c8900ee4f58a",
   "e5f133c76563",
-  "ef62695f3e2a"
+  "ef62695f3e2a",
+  "fcec2db8be8c"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -538,7 +539,7 @@
   "reel_news_pm": "2026-12-06",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-06",
+  "reel_news_am": "2026-12-07",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -553,7 +554,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-06"
  },
- "inbox_since": "bHylrbrU9HUh",
+ "inbox_since": "lZDk4mwSXWHP",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -946,7 +947,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/alia-bhatt-becomes-cover-star-of-times-first-ever-time-100-next-india-list-talks-about-women-centric-films-says-i-am-not-going-to-stop-choosing-films-that-are-women-led/",
   "https://news.abplive.com/entertainment/celebrities/main-akeli-ho-gayi-thi-ankita-lokhande-says-vicky-jain-wasn-t-there-for-her-during-bigg-boss-1876633",
   "https://www.bollywoodhungama.com/news/features/priyanka-chopra-jonas-shares-video-of-daughter-malti-marie-chants-gayatri-mantra-actor-calls-it-beautiful-see-postx/",
   "https://english.mathrubhumi.com/movies-music/news/general-knowledge-ananya-birlas-call-to-alia-bhatt-takes-a-hilarious-turn-on-koffee-with-karan-9-lx6fzyir",
@@ -1025,7 +1025,8 @@
   "https://english.mathrubhumi.com/movies-music/bollywood/ibrahim-ali-khan-makes-koffee-with-karan-debut-reveals-he-wears-hearing-aids-db772t1l",
   "https://news.abplive.com/entertainment/ott/nitin-gadkari-joins-kapil-sharma-s-show-with-wife-kanchan-comedian-jokes-about-hema-malini-and-highways-watch-1879079",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/madhuri-dixits-husband-dr-sriram-nene-reacts-to-user-saying-they-insulated-their-kids-from-bollywood-as-son-ryans-startup-gets-selected-by-y-combinator-we-came-from-humble-means-and-worked-hard/articleshow/136508400.cms",
-  "https://www.hindustantimes.com/entertainment/bollywood/javed-akhtar-calls-aamir-khan-most-script-savvy-khan-says-he-has-attempted-more-variations-than-salman-khan-and-shah-rukh-khan-101796614677749.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/javed-akhtar-calls-aamir-khan-most-script-savvy-khan-says-he-has-attempted-more-variations-than-salman-khan-and-shah-rukh-khan-101796614677749.html",
+  "https://www.bollywoodhungama.com/news/features/saif-ali-khan-flaunts-six-pack-abs-in-towel-clad-video-kareena-kapoor-khan-reacts/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1242,10 +1243,6 @@
   }
  ],
  "songs_recent": [
-  "Daddy Cool - KING Version (From \"KING\")",
-  "Tu Mil Jaaye (From \"KING\")",
-  "Heeriye (feat. Arijit Singh)",
-  "Peek A Boo",
   "Arz Kiya Hai | Coke Studio Bharat",
   "Khat",
   "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
@@ -1281,7 +1278,11 @@
   "Alfaaz",
   "His Aura Hits You",
   "Daddy Cool - KING Version (From \"KING\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Soulmate",
+  "Ishq De Fanniyar - Female",
+  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1379,6 +1380,10 @@
   },
   {
    "title": "Javed Akhtar calls Aamir Khan most script-savvy Khan, says he has attempted more variations than Salman Khan and Shah Rukh Khan",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Saif Ali Khan flaunts six-pack abs in towel-clad video, Kareena Kapoor Khan reacts",
    "date": "2026-12-07"
   }
  ],

@@ -4873,5 +4873,36 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_news_am-2026-12-07",
+  "key": "saifalikhankareenakapoorkhanreactionsixpackvideo",
+  "kind": "reel_news_am",
+  "secs": 18.4,
+  "at": "2026-12-07T06:33:49+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Bigg Boss Bangla 3 grand finale: Watch time, finalists ",
+   "(3 h ago) Chinese diplomat praises Ramayana saying both civilisat",
+   "(under 1 h ago) Saif Ali Khan flaunts six-pack abs in towel-clad video,",
+   "(4 h ago) Ramayana Box Office: Film earns Rs 8.55 crore on day 32",
+   "(under 1 h ago) Shraddha Kapoor gets emotional as fans praise her perfo",
+   "(under 1 h ago) Charles O'Rear, Who Captured Windows XP's Iconic 'Bliss"
+  ],
+  "n_stories": 6,
+  "strength": 8,
+  "pick_no": 3,
+  "age_h": -2.1,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "cover": "window",
+  "sharp": 42,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
