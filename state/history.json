@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[VIRAL] 61-Year-Old DonnaJean Wilde Holds Plank For 5 Hours, Sets Women's World Record",
   "[WEB SERIES] Mirzapur's Compounder And Munna Bhaiya Reunite For New 'Empire' Style Web Show",
   "[VIRAL] Uber CEO Says Employees Must Respond To Weekend Emails, Warns Against Coasting",
   "[VIRAL] Chinese Boss Ma Yanli Gifts Two Top Employees BMWs After Seeing Scooter Commute",
@@ -475,7 +474,8 @@
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
   "[BREAKING] Veteran Actor Nana Patekar Dies At 75 After Cardiac Arrest In Goa",
   "[VIRAL] Chinese Runner Disqualified From Berlin Marathon After Being Caught Riding Bicycle Mid-Race, Dropped By Sponsor",
-  "[POLITICS] India Slams Pakistan At UN: 'Lost Control Of Its Frankenstein' On Terrorism Doublespeak"
+  "[POLITICS] India Slams Pakistan At UN: 'Lost Control Of Its Frankenstein' On Terrorism Doublespeak",
+  "[BOLLYWOOD] Kangana Ranaut Moves Delhi High Court Against AI-Generated Obscene Content About Her Online"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -575,13 +575,13 @@
   "reel_news_early": "2026-12-07",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-07",
-  "reel_break_noon": "2026-12-06",
+  "reel_break_noon": "2026-12-07",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-06"
  },
- "inbox_since": "lZDk4mwSXWHP",
+ "inbox_since": "KSM94GNbrIcp",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -1373,7 +1373,10 @@
   "Alfaaz",
   "Pal Pal",
   "Soulmate",
-  "Ishq De Fanniyar - Female"
+  "Ishq De Fanniyar - Female",
+  "Humnava Mere",
+  "Jitni Dafa",
+  "Main Ram (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1579,6 +1582,10 @@
   },
   {
    "title": "Saif Ali Khan flaunts six-pack abs in towel-clad video, Kareena Kapoor Khan reacts",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Sourav Joshi apologises after younger brother's video of pushing grandfather into pool sparks backlash",
    "date": "2026-12-07"
   }
  ],
