@@ -4842,5 +4842,36 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-07",
+  "key": "javedakhtaraamirkhanshahrukhsalmanscriptsavvykhan",
+  "kind": "reel_break_am",
+  "secs": 16.5,
+  "at": "2026-12-07T04:34:14+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Bigg Boss Bangla 3 Winner Rajveer Dey Was Once Mr India",
+   "(3 h ago) Eetha Box Office: Film earns Rs 13 crore on Day 3",
+   "(under 1 h ago) Javed Akhtar calls Aamir Khan most script-savvy Khan, s",
+   "(under 1 h ago) ‘Bigg Boss 20’: Uditi Singh Evicted After Showdown With",
+   "(1 h ago) 'Bigg Boss 20': Gauahar Khan Backs Uditi Singh Amid Qaz",
+   "(2 h ago) Ramayana Box Office: Film earns Rs 8.55 crore on day 32",
+   "(2 h ago) 'Bigg Boss Bangla 3' Winner: Wild Card Rajveer Dey Lift",
+   "(4 h ago) BO day 3: Salman's Maatrubhumi earns Rs 21.50 crore net"
+  ],
+  "n_stories": 8,
+  "strength": 6,
+  "pick_no": 3,
+  "age_h": 0.5,
+  "cover": "portrait",
+  "photos": 2,
+  "sharp": 11,
+  "topic": "gossip",
+  "kw": 9,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]

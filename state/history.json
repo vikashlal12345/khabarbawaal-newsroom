@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[POLITICS] India Slams Pakistan At UN: 'Lost Control Of Its Frankenstein' On Terrorism Doublespeak",
   "[BOLLYWOOD] Kangana Ranaut Moves Delhi High Court Against AI-Generated Obscene Content About Her Online",
   "[VIRAL] 61-Year-Old DonnaJean Wilde Holds Plank For 5 Hours, Sets Women's World Record",
   "[WEB SERIES] Mirzapur's Compounder And Munna Bhaiya Reunite For New 'Empire' Style Web Show",
@@ -475,7 +474,8 @@
   "[BOLLYWOOD] Rashmika Mandanna Turns Heads in Head-to-Toe Gucci at Abu Dhabi Grand Prix",
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
-  "[BREAKING] Veteran Actor Nana Patekar Dies At 75 After Cardiac Arrest In Goa"
+  "[BREAKING] Veteran Actor Nana Patekar Dies At 75 After Cardiac Arrest In Goa",
+  "[VIRAL] Chinese Runner Disqualified From Berlin Marathon After Being Caught Riding Bicycle Mid-Race, Dropped By Sponsor"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -574,7 +574,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-07",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-06",
+  "reel_break_am": "2026-12-07",
   "reel_break_noon": "2026-12-06",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -1569,6 +1569,10 @@
   },
   {
    "title": "Madhuri Dixit's husband Dr Nene says they come from humble beginnings, worked hard",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Javed Akhtar calls Aamir Khan most script-savvy Khan, says he has attempted more variations than Salman Khan and Shah Rukh Khan",
    "date": "2026-12-07"
   }
  ],
