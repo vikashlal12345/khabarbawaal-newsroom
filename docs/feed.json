@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_news_pm-2026-12-07",
+  "image": "posts/20261207-1034-reel_news_pm-2026-12-07.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261207-103412-reel_news_pm-2026-12-07.mp4",
+  "headline": "Ranveer Singh, Rashmika Mandanna join Matt Damon, Neymar at star-studded Abu Dhabi Grand Prix!",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Ranveer Singh Rashmika Mandanna Abu Dhabi Grand Prix 🏎️\nRanveer Singh aur Rashmika Mandanna Abu Dhabi Grand Prix mein pahunche.\nWahan Matt Damon aur Neymar jaise global stars bhi maujood the.\nStar-studded raat ki yeh photos ab har jagah chal rahi hain.\nIs star-studded look ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#ranveersingh #rashmikamandanna #abudhabigp #bollywood #reelsindia\n\n(Ranveer Singh, Rashmika Mandanna, Abu Dhabi Grand Prix, Matt Damon, Neymar, F1 Abu Dhabi, Ranveer Singh Rashmika, Abu Dhabi Grand Prix 2026)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/ranveer-singh-rashmika-mandanna-join-matt-damon-neymar-at-star-studded-abu-dhabi-grand-prix/",
+  "pin_comment": "Apne Ranveer Singh fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "His Aura Hits You",
+    "artist": "Ravi Basrur, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "swag entry, star aura"
+   },
+   {
+    "title": "Ashke",
+    "artist": "Karan Aujla & MXRCI",
+    "lang": "hindi",
+    "mood": "stylish party vibe"
+   },
+   {
+    "title": "Daddy Cool - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar, Boney M.",
+    "lang": "new",
+    "mood": "glam celebration mood"
+   },
+   {
+    "title": "Aaya (From \"Ganesh : Dust To Stardust\")",
+    "artist": "Junaid Kumar, Sameer",
+    "lang": "new",
+    "mood": "hype entry track"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article says they attended the same event; it does not say they met.",
+    "Fact corrected to match the article: Article does not say they were together with Matt Damon, only that all attended."
+   ],
+   "fixed": [
+    "Wahan unki mulaqat Matt Damon aur Neymar jaise global stars se hui. → Wahan Matt Damon aur Neymar jaise global stars bhi maujood the.",
+    "Ranveer Singh aur Rashmika Abu Dhabi F1 mein Matt Damon ke saath → Ranveer Singh aur Rashmika Abu Dhabi F1 mein, Matt Damon bhi wahan the"
+   ]
+  },
+  "created_at": "2026-12-07T10:34:12+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-07",
   "image": "posts/20261207-0834-reel_break_noon-2026-12-07.jpg",
   "kind": "reel",
@@ -274,54 +325,5 @@
    ]
   },
   "created_at": "2026-12-06T10:34:28+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-06",
-  "image": "posts/20261206-0834-reel_break_noon-2026-12-06.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261206-083440-reel_break_noon-2026-12-06.mp4",
-  "headline": "Javed Akhtar calls Gavaskar ‘national icon’, slams Gambhir",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Javed Akhtar Gautam Gambhir Sunil Gavaskar controversy 🏏\nAkhtar ne X par Gavaskar ko national icon bataya.\nGambhir se maafi ya istifa ki maang ki.\nVivaad NZ ke khilaf drawn Test series ke baad shuru hua.\nGambhir ko maafi maangni chahiye? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #GautamGambhir #SunilGavaskar #JavedAkhtar #TeamIndia\n\n(Javed Akhtar, Gautam Gambhir, Sunil Gavaskar, Gambhir controversy, India coach Gambhir, Gambhir apologise or resign, India vs New Zealand Test, Javed Akhtar X post)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-calls-sunil-gavaskar-national-icon-says-gautam-gambhir-should-apologise-or-resign-over-remarks-on-ex-cricketers/articleshow/136495698.cms",
-  "pin_comment": "Apne Gavaskar fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Boom Shaka",
-    "artist": "Dhanda Nyoliwala, KR$NA",
-    "lang": "hindi",
-    "mood": "hype clash vibe"
-   },
-   {
-    "title": "Nafrat",
-    "artist": "Darshan Raval",
-    "lang": "hindi",
-    "mood": "tension, aitraaz"
-   },
-   {
-    "title": "Aaya (From \"Ganesh : Dust To Stardust\")",
-    "artist": "Junaid Kumar, Sameer",
-    "lang": "new",
-    "mood": "bold entry beat"
-   },
-   {
-    "title": "Judi Jodi (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "dignified legend tone"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Slide 2: The photo looks AI-generated (a staged portrait of Javed Akhtar in a library). The credit line says 'Photo: Wikimedia: Vikas Tanwar', which does not match it. Use the real photo or remove the credit."
-   ],
-   "fixed": [
-    "alti-matum → ultimatum"
-   ]
-  },
-  "created_at": "2026-12-06T08:34:40+00:00"
  }
 ]

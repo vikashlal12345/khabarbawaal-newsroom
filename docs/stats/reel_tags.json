@@ -4933,5 +4933,31 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_news_pm-2026-12-07",
+  "key": "ranveersinghrashmikamandannaabudhabigrandprix",
+  "kind": "reel_news_pm",
+  "secs": 18.1,
+  "at": "2026-12-07T10:34:12+00:00",
+  "type": "news",
+  "bar": 6,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Ranveer Singh, Rashmika Mandanna join Matt Damon, Neyma"
+  ],
+  "n_stories": 1,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "rating",
+  "cover": "window",
+  "sharp": 42,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
