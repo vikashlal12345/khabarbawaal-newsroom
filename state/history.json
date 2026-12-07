@@ -553,9 +553,9 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-06"
+  "reel_break_night": "2026-12-07"
  },
- "inbox_since": "RFd7jdQIagMI",
+ "inbox_since": "vyaA0P0Jm8KB",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -948,7 +948,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://english.mathrubhumi.com/movies-music/news/general-knowledge-ananya-birlas-call-to-alia-bhatt-takes-a-hilarious-turn-on-koffee-with-karan-9-lx6fzyir",
   "https://news.abplive.com/entertainment/celebrities/alia-bhatt-supports-deepika-padukone-s-8-hour-shift-demand-says-it-cannot-be-arbitrary-1876709",
   "https://indianexpress.com/article/entertainment/tamil/keerthy-suresh-addresses-uncomfortable-moment-with-sathyavan-savithiri-co-star-mysskin-10970255/",
   "https://www.hindustantimes.com/entertainment/bollywood/sameera-reddy-says-south-cinema-gave-her-far-more-respect-money-and-stardom-than-bollywood-interview-101795087996258.html",
@@ -1027,7 +1026,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/javed-akhtar-calls-aamir-khan-most-script-savvy-khan-says-he-has-attempted-more-variations-than-salman-khan-and-shah-rukh-khan-101796614677749.html",
   "https://www.bollywoodhungama.com/news/features/saif-ali-khan-flaunts-six-pack-abs-in-towel-clad-video-kareena-kapoor-khan-reacts/",
   "https://www.dnaindia.com/television/report-sourav-joshi-apologises-after-younger-brother-s-video-of-pushing-grandfather-into-pool-sparks-backlash-3225157",
-  "https://www.bollywoodhungama.com/news/features/ranveer-singh-rashmika-mandanna-join-matt-damon-neymar-at-star-studded-abu-dhabi-grand-prix/"
+  "https://www.bollywoodhungama.com/news/features/ranveer-singh-rashmika-mandanna-join-matt-damon-neymar-at-star-studded-abu-dhabi-grand-prix/",
+  "https://www.bollywoodhungama.com/news/bollywood/imran-khan-gets-relief-from-bombay-high-court-in-leave-india-notice-case-next-hearing-on-january-4/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1244,10 +1244,6 @@
   }
  ],
  "songs_recent": [
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-  "Daavadol (From \" Mr. & Mrs. Grey\")",
-  "Tabaahi (From \"Toxic\")",
-  "Ez-Ez",
   "Teri Meri Kahaani",
   "Pal Pal Dil Ke Paas - Title Track",
   "Bulaye Chhathi Maa (From \"Yeh Prem Mol Liya\")",
@@ -1283,7 +1279,11 @@
   "His Aura Hits You",
   "Ashke",
   "Daddy Cool - KING Version (From \"KING\")",
-  "Aaya (From \"Ganesh : Dust To Stardust\")"
+  "Aaya (From \"Ganesh : Dust To Stardust\")",
+  "Arz Kiya Hai | Coke Studio Bharat",
+  "Zaalima",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1393,6 +1393,10 @@
   },
   {
    "title": "Ranveer Singh, Rashmika Mandanna join Matt Damon, Neymar at star-studded Abu Dhabi Grand Prix!",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Imran Khan gets relief from Bombay High Court in ‘Leave India’ notice case, next hearing on January 4",
    "date": "2026-12-07"
   }
  ],
