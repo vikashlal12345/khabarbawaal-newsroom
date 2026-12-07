@@ -395,7 +395,8 @@
   "adc92e5eb045",
   "3c8e38e11f05",
   "137efa6b8785",
-  "c8900ee4f58a"
+  "c8900ee4f58a",
+  "e5f133c76563"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -542,7 +543,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-06",
+  "reel_news_early": "2026-12-07",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-06",
   "reel_break_noon": "2026-12-06",
@@ -944,7 +945,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/bollywood/yeh-prem-mol-liya-trailer-out-sooraj-barjatya-brings-a-tale-of-a-modern-marriage-with-ayushmann-khurrana-and-sharvari/",
   "https://news.abplive.com/entertainment/celebrities/lara-dutta-mahesh-bhupati-s-daughter-saira-wins-tennis-championship-in-uae-actor-shares-proud-moment-1876586",
   "https://www.bollywoodhungama.com/news/features/alia-bhatt-becomes-cover-star-of-times-first-ever-time-100-next-india-list-talks-about-women-centric-films-says-i-am-not-going-to-stop-choosing-films-that-are-women-led/",
   "https://news.abplive.com/entertainment/celebrities/main-akeli-ho-gayi-thi-ankita-lokhande-says-vicky-jain-wasn-t-there-for-her-during-bigg-boss-1876633",
@@ -1023,7 +1023,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/we-follow-what-we-were-taught-salman-khan-reveals-family-tradition-of-sharing-meals-with-household-staff-credits-salim-khan-and-salma-khan-for-instilling-values/articleshow/136493685.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-calls-sunil-gavaskar-national-icon-says-gautam-gambhir-should-apologise-or-resign-over-remarks-on-ex-cricketers/articleshow/136495698.cms",
   "https://english.mathrubhumi.com/movies-music/bollywood/ibrahim-ali-khan-makes-koffee-with-karan-debut-reveals-he-wears-hearing-aids-db772t1l",
-  "https://news.abplive.com/entertainment/ott/nitin-gadkari-joins-kapil-sharma-s-show-with-wife-kanchan-comedian-jokes-about-hema-malini-and-highways-watch-1879079"
+  "https://news.abplive.com/entertainment/ott/nitin-gadkari-joins-kapil-sharma-s-show-with-wife-kanchan-comedian-jokes-about-hema-malini-and-highways-watch-1879079",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/madhuri-dixits-husband-dr-sriram-nene-reacts-to-user-saying-they-insulated-their-kids-from-bollywood-as-son-ryans-startup-gets-selected-by-y-combinator-we-came-from-humble-means-and-worked-hard/articleshow/136508400.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1240,10 +1241,6 @@
   }
  ],
  "songs_recent": [
-  "Tu hai kahan",
-  "Rula Ke Gaya Ishq",
-  "Mangal Rang (From \"Ramayana\")",
-  "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")",
   "Azadi",
   "Lae Dooba by Sunidhi Chauhan",
   "Aao Ri Chirraiya (From \"Mysaa\")",
@@ -1279,7 +1276,11 @@
   "Alfaaz",
   "Pal Pal",
   "Baliye (From \"Moonwalk\")",
-  "Ram Ki Sita (From \"Ramayana\")"
+  "Ram Ki Sita (From \"Ramayana\")",
+  "Tera Hoke Rahoon",
+  "Sahiba",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1303,38 +1304,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "'Ramayana' day 29: Ranbir, Yash film crosses Rs 1,881 cr worldwide",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Ahaan Panday shares adorable pictures with nephew River",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "'Maatrubhumi' X Review: Fans Praise Salman Khan’s Entry Scene, Others Call The Film ‘Torture’",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "'Clean Toilets Before...': Hansal Mehta Slams FWICE's Pakistan Content Stance, Flags Poor Conditions On Sets",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Shraddha’s Eetha controversy: Vithabai’s family moves HC against the film",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Salman Khan is 'very lonely', reveals Sooraj Barjatya",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Maatrubhumi: HC objects to uniformed soldiers drinking in Salman’s Madirapan",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Javed Akhtar takes a sarcastic dig at Gautam Gambhir, wonders if Rinku Singh took head coach's ‘permission’ to marry Priya Saroj",
-   "date": "2026-12-04"
-  },
   {
    "title": "'Maatrubhumi' day 1: Salman's film earns Rs 8 cr gross in India; records Rs 6.75 cr net",
    "date": "2026-12-05"
@@ -1402,6 +1371,10 @@
   {
    "title": "Nitin Gadkari Joins Kapil Sharma's Show With Wife Kanchan; Comedian Jokes About Hema Malini And Highways: WATCH",
    "date": "2026-12-06"
+  },
+  {
+   "title": "Madhuri Dixit's husband Dr Nene says they come from humble beginnings, worked hard",
+   "date": "2026-12-07"
   }
  ],
  "claude_limit": {
