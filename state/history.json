@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[BOLLYWOOD] Kangana Ranaut Moves Delhi High Court Against AI-Generated Obscene Content About Her Online",
   "[VIRAL] 61-Year-Old DonnaJean Wilde Holds Plank For 5 Hours, Sets Women's World Record",
   "[WEB SERIES] Mirzapur's Compounder And Munna Bhaiya Reunite For New 'Empire' Style Web Show",
   "[VIRAL] Uber CEO Says Employees Must Respond To Weekend Emails, Warns Against Coasting",
@@ -475,7 +474,8 @@
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
   "[BREAKING] Veteran Actor Nana Patekar Dies At 75 After Cardiac Arrest In Goa",
-  "[VIRAL] Chinese Runner Disqualified From Berlin Marathon After Being Caught Riding Bicycle Mid-Race, Dropped By Sponsor"
+  "[VIRAL] Chinese Runner Disqualified From Berlin Marathon After Being Caught Riding Bicycle Mid-Race, Dropped By Sponsor",
+  "[POLITICS] India Slams Pakistan At UN: 'Lost Control Of Its Frankenstein' On Terrorism Doublespeak"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -566,7 +566,7 @@
   "reel_news_pm": "2026-12-06",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-06",
+  "reel_news_am": "2026-12-07",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -581,7 +581,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-06"
  },
- "inbox_since": "bHylrbrU9HUh",
+ "inbox_since": "lZDk4mwSXWHP",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -1371,7 +1371,9 @@
   "Heeriye (feat. Arijit Singh)",
   "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
   "Alfaaz",
-  "Pal Pal"
+  "Pal Pal",
+  "Soulmate",
+  "Ishq De Fanniyar - Female"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1573,6 +1575,10 @@
   },
   {
    "title": "Javed Akhtar calls Aamir Khan most script-savvy Khan, says he has attempted more variations than Salman Khan and Shah Rukh Khan",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Saif Ali Khan flaunts six-pack abs in towel-clad video, Kareena Kapoor Khan reacts",
    "date": "2026-12-07"
   }
  ],
