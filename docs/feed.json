@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_am-2026-12-07",
+  "image": "posts/20261207-0434-reel_break_am-2026-12-07.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261207-043414-reel_break_am-2026-12-07.mp4",
+  "headline": "Javed Akhtar calls Aamir Khan most script-savvy Khan, says he has attempted more variations than Salman Khan and Shah Rukh Khan",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Javed Akhtar Aamir Khan Shah Rukh Salman script-savvy Khan 🎬\nJaved saab ne Komal Nahta se baat karte hue Aamir ko chuna.\nKaaran: Aamir ne sabse zyada variations attempt kiye hain.\nPaison wale sawaal par bole, \"Chartered Accountant se poochho.\"\nJaved saab ka jawab sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #JavedAkhtar #AamirKhan #Bollywood #ThreeKhans\n\n(Javed Akhtar, Aamir Khan, Shah Rukh Khan, Salman Khan, three Khans, Komal Nahta interview, Dhurandhar The Revenge, Javed Akhtar Sholay, Javed Akhtar interview)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/javed-akhtar-calls-aamir-khan-most-script-savvy-khan-says-he-has-attempted-more-variations-than-salman-khan-and-shah-rukh-khan-101796614677749.html",
+  "pin_comment": "Apne Aamir ya SRK fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Alfaaz",
+    "artist": "Hamza Malik, Zain Zohaib",
+    "lang": "hindi",
+    "mood": "chart #1, swag vibe"
+   },
+   {
+    "title": "His Aura Hits You",
+    "artist": "Ravi Basrur, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "hero aura = Khan power"
+   },
+   {
+    "title": "Daddy Cool - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar",
+    "lang": "new",
+    "mood": "Khan swag, SRK vibe"
+   },
+   {
+    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+    "artist": "Bappi Lahiri, Vikram Montrose",
+    "lang": "new",
+    "mood": "mass hero energy"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-07T04:34:14+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-07",
   "image": "posts/20261207-0233-reel_news_early-2026-12-07.jpg",
   "kind": "reel",
@@ -278,50 +323,5 @@
    "fixed": []
   },
   "created_at": "2026-12-06T04:52:38+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-06",
-  "image": "posts/20261206-0321-reel_news_early-2026-12-06.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261206-032136-reel_news_early-2026-12-06.mp4",
-  "headline": "Shah Rukh Khan and Kareena Kapoor's Daddy Cool gets international love as it plays at Barcelona vs Celta Vigo match",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Shah Rukh Khan Kareena Kapoor Daddy Cool Barcelona match 🔥\nKING ka gaana Daddy Cool Barcelona vs Celta Vigo match mein bajaya gaya.\nYe Boney M ke 1976 hit ka naya version hai, vocals Arijit Singh aur Shilpa Rao ke.\nKING 24 December 2026 ko release hogi.\nIs khabar par ek emoji likho: dil, aag ya taali? 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#shahrukhkhan #king #bollywood #kareenakapoor #reelsindia\n\n(Shah Rukh Khan, Kareena Kapoor, Daddy Cool, KING movie, Barcelona vs Celta Vigo, Camp Nou, Daddy Cool Barcelona, SRK King song, Arijit Singh Shilpa Rao)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-and-kareena-kapoors-daddy-cool-gets-international-love-as-it-plays-at-barcelona-vs-celta-vigo-match-101796525074846.html",
-  "pin_comment": "Apne Shah Rukh fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Daddy Cool - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar, Boney M.",
-    "lang": "new",
-    "mood": "seedha isi gaane ka moment"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "new",
-    "mood": "KING ka dusra hit"
-   },
-   {
-    "title": "Heeriye (feat. Arijit Singh)",
-    "artist": "Jasleen Royal, Arijit Singh",
-    "lang": "hindi",
-    "mood": "Arijit vibe, feel-good"
-   },
-   {
-    "title": "Peek A Boo",
-    "artist": "Vishal Mishra",
-    "lang": "hindi",
-    "mood": "fun, upbeat chart hit"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-06T03:21:36+00:00"
  }
 ]

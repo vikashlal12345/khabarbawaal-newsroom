@@ -396,7 +396,8 @@
   "3c8e38e11f05",
   "137efa6b8785",
   "c8900ee4f58a",
-  "e5f133c76563"
+  "e5f133c76563",
+  "ef62695f3e2a"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -545,7 +546,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-07",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-06",
+  "reel_break_am": "2026-12-07",
   "reel_break_noon": "2026-12-06",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -945,7 +946,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/lara-dutta-mahesh-bhupati-s-daughter-saira-wins-tennis-championship-in-uae-actor-shares-proud-moment-1876586",
   "https://www.bollywoodhungama.com/news/features/alia-bhatt-becomes-cover-star-of-times-first-ever-time-100-next-india-list-talks-about-women-centric-films-says-i-am-not-going-to-stop-choosing-films-that-are-women-led/",
   "https://news.abplive.com/entertainment/celebrities/main-akeli-ho-gayi-thi-ankita-lokhande-says-vicky-jain-wasn-t-there-for-her-during-bigg-boss-1876633",
   "https://www.bollywoodhungama.com/news/features/priyanka-chopra-jonas-shares-video-of-daughter-malti-marie-chants-gayatri-mantra-actor-calls-it-beautiful-see-postx/",
@@ -1024,7 +1024,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-calls-sunil-gavaskar-national-icon-says-gautam-gambhir-should-apologise-or-resign-over-remarks-on-ex-cricketers/articleshow/136495698.cms",
   "https://english.mathrubhumi.com/movies-music/bollywood/ibrahim-ali-khan-makes-koffee-with-karan-debut-reveals-he-wears-hearing-aids-db772t1l",
   "https://news.abplive.com/entertainment/ott/nitin-gadkari-joins-kapil-sharma-s-show-with-wife-kanchan-comedian-jokes-about-hema-malini-and-highways-watch-1879079",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/madhuri-dixits-husband-dr-sriram-nene-reacts-to-user-saying-they-insulated-their-kids-from-bollywood-as-son-ryans-startup-gets-selected-by-y-combinator-we-came-from-humble-means-and-worked-hard/articleshow/136508400.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/madhuri-dixits-husband-dr-sriram-nene-reacts-to-user-saying-they-insulated-their-kids-from-bollywood-as-son-ryans-startup-gets-selected-by-y-combinator-we-came-from-humble-means-and-worked-hard/articleshow/136508400.cms",
+  "https://www.hindustantimes.com/entertainment/bollywood/javed-akhtar-calls-aamir-khan-most-script-savvy-khan-says-he-has-attempted-more-variations-than-salman-khan-and-shah-rukh-khan-101796614677749.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1241,10 +1242,6 @@
   }
  ],
  "songs_recent": [
-  "Azadi",
-  "Lae Dooba by Sunidhi Chauhan",
-  "Aao Ri Chirraiya (From \"Mysaa\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
   "Daddy Cool - KING Version (From \"KING\")",
   "Tu Mil Jaaye (From \"KING\")",
   "Heeriye (feat. Arijit Singh)",
@@ -1280,6 +1277,10 @@
   "Tera Hoke Rahoon",
   "Sahiba",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Alfaaz",
+  "His Aura Hits You",
+  "Daddy Cool - KING Version (From \"KING\")",
   "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
@@ -1374,6 +1375,10 @@
   },
   {
    "title": "Madhuri Dixit's husband Dr Nene says they come from humble beginnings, worked hard",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Javed Akhtar calls Aamir Khan most script-savvy Khan, says he has attempted more variations than Salman Khan and Shah Rukh Khan",
    "date": "2026-12-07"
   }
  ],
