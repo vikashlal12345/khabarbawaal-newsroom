@@ -398,7 +398,8 @@
   "c8900ee4f58a",
   "e5f133c76563",
   "ef62695f3e2a",
-  "fcec2db8be8c"
+  "fcec2db8be8c",
+  "f7e41b10c0d1"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -548,13 +549,13 @@
   "reel_news_early": "2026-12-07",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-07",
-  "reel_break_noon": "2026-12-06",
+  "reel_break_noon": "2026-12-07",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-06"
  },
- "inbox_since": "lZDk4mwSXWHP",
+ "inbox_since": "KSM94GNbrIcp",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -947,7 +948,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/main-akeli-ho-gayi-thi-ankita-lokhande-says-vicky-jain-wasn-t-there-for-her-during-bigg-boss-1876633",
   "https://www.bollywoodhungama.com/news/features/priyanka-chopra-jonas-shares-video-of-daughter-malti-marie-chants-gayatri-mantra-actor-calls-it-beautiful-see-postx/",
   "https://english.mathrubhumi.com/movies-music/news/general-knowledge-ananya-birlas-call-to-alia-bhatt-takes-a-hilarious-turn-on-koffee-with-karan-9-lx6fzyir",
   "https://news.abplive.com/entertainment/celebrities/alia-bhatt-supports-deepika-padukone-s-8-hour-shift-demand-says-it-cannot-be-arbitrary-1876709",
@@ -1026,7 +1026,8 @@
   "https://news.abplive.com/entertainment/ott/nitin-gadkari-joins-kapil-sharma-s-show-with-wife-kanchan-comedian-jokes-about-hema-malini-and-highways-watch-1879079",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/madhuri-dixits-husband-dr-sriram-nene-reacts-to-user-saying-they-insulated-their-kids-from-bollywood-as-son-ryans-startup-gets-selected-by-y-combinator-we-came-from-humble-means-and-worked-hard/articleshow/136508400.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/javed-akhtar-calls-aamir-khan-most-script-savvy-khan-says-he-has-attempted-more-variations-than-salman-khan-and-shah-rukh-khan-101796614677749.html",
-  "https://www.bollywoodhungama.com/news/features/saif-ali-khan-flaunts-six-pack-abs-in-towel-clad-video-kareena-kapoor-khan-reacts/"
+  "https://www.bollywoodhungama.com/news/features/saif-ali-khan-flaunts-six-pack-abs-in-towel-clad-video-kareena-kapoor-khan-reacts/",
+  "https://www.dnaindia.com/television/report-sourav-joshi-apologises-after-younger-brother-s-video-of-pushing-grandfather-into-pool-sparks-backlash-3225157"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1243,10 +1244,6 @@
   }
  ],
  "songs_recent": [
-  "Arz Kiya Hai | Coke Studio Bharat",
-  "Khat",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-  "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
   "Zaalima",
   "Dilruba Dilnasheen",
   "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
@@ -1282,7 +1279,11 @@
   "Soulmate",
   "Ishq De Fanniyar - Female",
   "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")"
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+  "Humnava Mere",
+  "Jitni Dafa",
+  "Main Ram (From \"Ramayana\")",
+  "Aao Ri Chirraiya (From \"Mysaa\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1384,6 +1385,10 @@
   },
   {
    "title": "Saif Ali Khan flaunts six-pack abs in towel-clad video, Kareena Kapoor Khan reacts",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Sourav Joshi apologises after younger brother's video of pushing grandfather into pool sparks backlash",
    "date": "2026-12-07"
   }
  ],

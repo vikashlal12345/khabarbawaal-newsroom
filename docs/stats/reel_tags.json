@@ -4904,5 +4904,34 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-07",
+  "key": "souravjoshiapologyvideokunaligrandfatherpoolclip",
+  "kind": "reel_break_noon",
+  "secs": 14.7,
+  "at": "2026-12-07T08:34:27+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Bigg Boss Bangla 3 winner Rajveer Dey proposes to co-co",
+   "(under 1 h ago) Sourav Joshi apologises after younger brother's video o",
+   "(2 h ago) Eetha vs Maatrubhumi box office collection day 3: Shrad",
+   "(1 h ago) Eetha Box Office Collections: Shraddha Kapoor’s film se",
+   "(under 1 h ago) ‘Makkal Kaavalan’ row: Controversy erupts over censorin",
+   "(1 h ago) Vrushakarma India Box Office Collections: Naga Chaitany"
+  ],
+  "n_stories": 6,
+  "strength": 3,
+  "pick_no": 2,
+  "age_h": 0.5,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 31,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]
