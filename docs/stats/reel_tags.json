@@ -5139,5 +5139,22 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "c7cb3060b06c",
+  "key": "rashmikamandannaf1abudhabigrandprixphotosviral",
+  "kind": "c7cb3060b06c",
+  "secs": 22.5,
+  "at": "2026-12-08T14:04:41+00:00",
+  "type": "news",
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "rating",
+  "cover": "full",
+  "sharp": 21,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 3,
+  "short": false
  }
 ]
