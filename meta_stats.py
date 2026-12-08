@@ -137,6 +137,40 @@ def main() -> int:
                           v.get("shares"), v.get("saved"), round((v.get("ig_reels_avg_watch_time") or 0) / 1000, 1), "|", (x.get("caption") or "").replace("\n", " ")[:80])
                 return 0
         return 1
+    if "--followtype" in sys.argv:   # 8 Dec 2026: python meta_stats.py --followtype : reach / views of the whole account split by followers vs non-followers, week by week, and the skip rate of the latest Reels (read by a human, saves nothing)
+        import time
+        for h in HOSTS:
+            st, acc = get(h, IG_ID, {"fields": "username"})
+            if st != 200:
+                continue
+            now = int(time.time())
+            print("ACCOUNT reach / views by follow_type, 7-day windows (newest last):")
+            for k in range(6, 0, -1):
+                a, b = now - 7 * 86400 * k, now - 7 * 86400 * (k - 1)
+                line = [datetime.fromtimestamp(a, timezone.utc).strftime("%d %b")]
+                for metric in ("reach", "views"):
+                    st2, body = get(h, f"{IG_ID}/insights", {"metric": metric, "period": "day", "metric_type": "total_value", "breakdown": "follow_type", "since": a, "until": b})
+                    if st2 != 200:
+                        line.append(f"{metric}: HTTP {st2} {err(body)}")
+                        continue
+                    tv = (body.get("data") or [{}])[0].get("total_value", {})
+                    parts = {(r.get("dimension_values") or ["?"])[0]: r.get("value") for r in (tv.get("breakdowns") or [{}])[0].get("results", [])}
+                    line.append(f"{metric}: total {tv.get('value')} {parts}")
+                print("  ", " | ".join(line))
+            print("LATEST REELS: skip rate and watch time")
+            st, media = get(h, f"{IG_ID}/media", {"fields": "id,caption,media_product_type,timestamp", "limit": 25})
+            n = 0
+            for x in media.get("data", []):
+                if x.get("media_product_type") != "REELS" or n >= 14:
+                    continue
+                n += 1
+                row = {}
+                for ms in ("reels_skip_rate", "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "views", "reach"):
+                    st2, ins = get(h, f"{x['id']}/insights", {"metric": ms})
+                    row[ms] = ((ins.get("data") or [{}])[0].get("values") or [{}])[0].get("value") if st2 == 200 else f"HTTP {st2} {err(ins)[:50]}"
+                print("  REEL", x["timestamp"][:16], row, "|", (x.get("caption") or "").replace("\n", " ")[:50])
+            return 0
+        return 1
     if "--look" in sys.argv:   # python meta_stats.py --look name : prints that page's last 30 posts (public numbers) for a human to read
         name = sys.argv[sys.argv.index("--look") + 1].replace("look:", "").lstrip("@")
         for h in HOSTS:
