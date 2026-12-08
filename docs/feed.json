@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_early-2026-12-08",
+  "image": "posts/20261208-0234-reel_news_early-2026-12-08.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261208-023411-reel_news_early-2026-12-08.mp4",
+  "headline": "Dinesh Vijan reveals Salman Khan called him when he realized Maatrubhumi is clashing with Eetha: “The way he has conducted himself, I think there are very few people like him”",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Salman Khan Dinesh Vijan Maatrubhumi Eetha clash 🎬\nProducer Dinesh Vijan ne bataya ki Maatrubhumi aur Eetha ke clash ka pata chalte hi Salman Khan ne unhe phone kiya.\nVijan ke mutabiq Salman ne jis tarah khud ko sambhala, aise log bahut kam hain.\nShraddha Kapoor aur Vijan ne box-office takkar ki baat ko khaarij kiya.\nSalman ke is kadam ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#salmankhan #shraddhakapoor #maatrubhumi #bollywood #reelsindia\n\n(Salman Khan, Dinesh Vijan, Maatrubhumi, Eetha, Shraddha Kapoor, Maatrubhumi vs Eetha clash, Salman Khan call, Bollywood news)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/dinesh-vijan-reveals-salman-khan-called-him-when-he-realized-maatrubhumi-is-clashing-with-eetha-the-way-he-has-conducted-himself-i-think-there-are-very-few-people-like-him/",
+  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Gehra Hua",
+    "artist": "Shashwat Sachdev, Arijit Singh",
+    "lang": "hindi",
+    "mood": "respect aur swag wali vibe"
+   },
+   {
+    "title": "Dhurandhar - Title Track",
+    "artist": "Shashwat Sachdev, Hanumankind",
+    "lang": "hindi",
+    "mood": "heavy hero entry feel"
+   },
+   {
+    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "film ka apna song"
+   },
+   {
+    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "upbeat, clash ke baad masti"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-08T02:34:11+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-07",
   "image": "posts/20261207-1334-reel_break_night-2026-12-07.jpg",
   "kind": "reel",
@@ -229,50 +274,5 @@
    "fixed": []
   },
   "created_at": "2026-12-07T04:34:14+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-07",
-  "image": "posts/20261207-0233-reel_news_early-2026-12-07.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261207-023342-reel_news_early-2026-12-07.mp4",
-  "headline": "Madhuri Dixit's husband Dr Nene says they come from humble beginnings, worked hard",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Madhuri Dixit Dr Nene son Ryan Nene Y Combinator ka poora sach 🌟\nMadhuri Dixit aur Dr Shriram Nene ke bete Ryan Nene ne startup Interlatent co-found kiya hai.\nStartup Y Combinator ke Winter 2027 batch mein select hua hai.\nDr Nene kehte hain ki unki shuruaat bahut saadgi se hui thi aur unhone mehnat ki.\nIs parivaar ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#MadhuriDixit #Bollywood #YCombinator #BollywoodNews #reelsindia\n\n(Madhuri Dixit, Dr Shriram Nene, Ryan Nene, Interlatent, Y Combinator Winter 2027, Madhuri Dixit son startup, Madhuri Dixit family, Dr Nene humble beginnings)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/madhuri-dixits-husband-dr-sriram-nene-reacts-to-user-saying-they-insulated-their-kids-from-bollywood-as-son-ryans-startup-gets-selected-by-y-combinator-we-came-from-humble-means-and-worked-hard/articleshow/136508400.cms",
-  "pin_comment": "Ye Madhuri ke har fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Tera Hoke Rahoon",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "family pride, warm feeling"
-   },
-   {
-    "title": "Sahiba",
-    "artist": "Aditya Rikhari",
-    "lang": "hindi",
-    "mood": "soft, loving family moment"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "parents' love for son"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "hype for a big win"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-07T02:33:42+00:00"
  }
 ]

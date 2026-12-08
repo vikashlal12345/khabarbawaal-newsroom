@@ -1,51 +1,4 @@
 {
- "2026-11-06": {
-  "reel_devotion-2026-11-06": {
-   "tag": "🎬 REEL · 🙏 SHUKRAVAR KI SHUBHKAMNA",
-   "at": "2026-11-06T00:35:07+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-06": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-06T02:35:08+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-06": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-06T04:35:54+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-11-06": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-06T06:34:42+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-11-06": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-06T08:34:50+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-11-06": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-06T10:34:11+00:00",
-   "auto": false
-  },
-  "reel_news_aft-2026-11-06": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-06T12:35:30+00:00",
-   "auto": false
-  },
-  "reel_break_aft-2026-11-06": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-06T13:37:06+00:00",
-   "auto": false
-  },
-  "reel_news_night-2026-11-06": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-06T14:35:50+00:00",
-   "auto": false
-  }
- },
  "2026-11-07": {
   "reel_devotion-2026-11-07": {
    "tag": "🎬 REEL · 🙏 JAI SHANI DEV",
@@ -1081,6 +1034,13 @@
   "reel_break_night-2026-12-07": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-07T13:34:02+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-08": {
+  "reel_news_early-2026-12-08": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-08T02:34:11+00:00",
    "auto": false
   }
  }

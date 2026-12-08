@@ -4983,5 +4983,38 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_early-2026-12-08",
+  "key": "salmankhandineshvijanmaatrubhumieethaclash",
+  "kind": "reel_news_early",
+  "secs": 18.7,
+  "at": "2026-12-08T02:34:11+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(1 h ago) 'Eetha' box office collection day 4: Shraddha Kapoor's ",
+   "(under 1 h ago) Rani Mukerji gets emotional remembering late mother Kri",
+   "(2 h ago) How Salman Khan's body doubles fill in for him when he ",
+   "(under 1 h ago) Shraddha Kapoor dismisses talks of clash with Salman Kh",
+   "(under 1 h ago) 'Gunmaaster G9' vs 'Yeh Prem Mol Liya' box office colle",
+   "(2 h ago) Esha Deol says sister Ahana shies away from limelight, ",
+   "(2 h ago) 'Maatrubhumi' box office collections day 4",
+   "(7 h ago) Dinesh Vijan reveals Salman Khan called him when he rea"
+  ],
+  "n_stories": 8,
+  "strength": 9,
+  "pick_no": 8,
+  "age_h": 6.9,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "rating",
+  "cover": "portrait",
+  "sharp": 42,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
