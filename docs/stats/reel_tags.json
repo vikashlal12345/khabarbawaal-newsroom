@@ -5042,5 +5042,40 @@
   "relate": "rating",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_news_am-2026-12-08",
+  "key": "abhishekbachchankingsuhanakhanshahrukhkhan",
+  "kind": "reel_news_am",
+  "secs": 18.4,
+  "at": "2026-12-08T06:34:00+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) New reality formats gain ground, but Bigg Boss remains ",
+   "(2 h ago) Sanjay Dutt, Arshad Warsi warmly hug co-star Khurshed L",
+   "(3 h ago) SRK to work with SS Rajamouli and Sukumar next?",
+   "(under 1 h ago) Is Shraddha Kapoor Dating Rahul Mody? Actress Talks Abo",
+   "(2 h ago) Amitabh Bachchan Shares Pics Of Abhishek Bachchan’s Vis",
+   "(3 h ago) 'Stree 3' UPDATE: Dinesh Vijan confirms script is ready",
+   "(3 h ago) Actor Jugal Hansraj set to release final book in his yo",
+   "(under 1 h ago) History comes full circle for Aamir Khan and Ashutosh G",
+   "(under 1 h ago) “I have done King primarily for Suhana Khan… she is sen",
+   "(under 1 h ago) Akshara Singh Picks Rumoured Ex-BF Pawan Singh As Best "
+  ],
+  "n_stories": 12,
+  "strength": 8,
+  "pick_no": 9,
+  "age_h": -0.4,
+  "topic": "couple_family",
+  "kw": 7,
+  "relate": "emoji",
+  "cover": "window",
+  "sharp": 40,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_news_am-2026-12-08",
+  "image": "posts/20261208-0634-reel_news_am-2026-12-08.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261208-063400-reel_news_am-2026-12-08.mp4",
+  "headline": "“I have done King primarily for Suhana Khan… she is sensational in the film,” shares Abhishek Bachchan",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Abhishek Bachchan King Suhana Khan Shah Rukh Khan 🎬\n\nAbhishek ne bataya ki King unhone mainly Suhana Khan ke liye ki.\nUnke mutabiq Suhana film mein 'sensational' hain.\nFilm Shah Rukh Khan ki hai.\n\nIs khabar par ek emoji likho: dil, taali ya aag? 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#SuhanaKhan #AbhishekBachchan #ShahRukhKhan #KingMovie #reelsindia\n\n(Abhishek Bachchan, Suhana Khan, Shah Rukh Khan, King movie, Abhishek Bachchan King, Suhana Khan King, SRK King)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/i-have-done-king-primarily-for-suhana-khan-she-is-sensational-in-the-film-shares-abhishek-bachchan/",
+  "pin_comment": "Apne SRK fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Tabaahi (From \"Toxic\")",
+    "artist": "Raj Shekhar, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "swag aur big-film hype"
+   },
+   {
+    "title": "Dilruba Dilnasheen",
+    "artist": "Rito Riba, Siddhant Kaushal",
+    "lang": "hindi",
+    "mood": "star kid ki tareef"
+   },
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Ed Sheeran",
+    "lang": "new",
+    "mood": "King film ka hi gaana"
+   },
+   {
+    "title": "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
+    "artist": "Vishal Shelke, Ghulam Mohd. Khavar",
+    "lang": "new",
+    "mood": "light, feel-good vibe"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article quotes him saying he did the film 'primarily' for Suhana, not only for her"
+   ],
+   "fixed": [
+    "Abhishek Bachchan ne King sirf Suhana ke liye ki → Abhishek Bachchan ne King mainly Suhana ke liye ki"
+   ]
+  },
+  "created_at": "2026-12-08T06:34:00+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-08",
   "image": "posts/20261208-0434-reel_break_am-2026-12-08.jpg",
   "kind": "reel",
@@ -229,50 +278,5 @@
    "fixed": []
   },
   "created_at": "2026-12-07T08:34:27+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-07",
-  "image": "posts/20261207-0633-reel_news_am-2026-12-07.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261207-063349-reel_news_am-2026-12-07.mp4",
-  "headline": "Saif Ali Khan flaunts six-pack abs in towel-clad video, Kareena Kapoor Khan reacts",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Saif Ali Khan Kareena Kapoor Khan reaction six pack video 😍\nSaif ne towel mein apne six-pack abs ka video dala.\nKareena Kapoor Khan ne us par apna reaction diya.\nIs jodi ki playful nok-jhok fans ko hamesha pasand aati hai.\nSaif-Kareena ki jodi ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#saifalikhan #kareenakapoorkhan #bollywood #bollywoodnews #reelsindia\n\n(Saif Ali Khan, Kareena Kapoor Khan, Saif Kareena video, Saif Ali Khan six pack, Kareena reaction, Saif Ali Khan towel video, Bollywood couple, Saif Kareena latest)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/saif-ali-khan-flaunts-six-pack-abs-in-towel-clad-video-kareena-kapoor-khan-reacts/",
-  "pin_comment": "Apne Saif-Kareena fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Soulmate",
-    "artist": "Badshah, Arijit Singh",
-    "lang": "hindi",
-    "mood": "romantic couple vibe"
-   },
-   {
-    "title": "Ishq De Fanniyar - Female",
-    "artist": "Jyotica Tangri, Shaarib Toshi",
-    "lang": "hindi",
-    "mood": "playful love, chart hit"
-   },
-   {
-    "title": "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "filmy love story feel"
-   },
-   {
-    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Junaid Wasi",
-    "lang": "new",
-    "mood": "light, fun romantic mood"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-07T06:33:49+00:00"
  }
 ]

@@ -401,7 +401,8 @@
   "fcec2db8be8c",
   "f7e41b10c0d1",
   "ef4d429716c1",
-  "43f34efc7fc4"
+  "43f34efc7fc4",
+  "c81b07bfff75"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -542,7 +543,7 @@
   "reel_news_pm": "2026-12-07",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-07",
+  "reel_news_am": "2026-12-08",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -557,7 +558,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-07"
  },
- "inbox_since": "azeQVbjbPzNg",
+ "inbox_since": "t29RSku4L27h",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -950,7 +951,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/sameera-reddy-says-south-cinema-gave-her-far-more-respect-money-and-stardom-than-bollywood-interview-101795087996258.html",
   "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-receives-death-threat-in-the-name-of-baba-siddiques-alleged-killers-police-launch-investigation-101795141254625.html",
   "https://www.hindustantimes.com/entertainment/bollywood/sharad-kapoor-says-josh-co-star-shah-rukh-khan-called-him-after-his-emotional-appeal-for-work-reveals-plan-to-meet-aryan-khan-101795140320242.html",
   "https://news.abplive.com/entertainment/celebrities/samantha-ruth-prabhu-raj-nidimoru-welcome-first-child-name-baby-boy-dev-nidimoru-1876797",
@@ -1029,7 +1029,8 @@
   "https://www.bollywoodhungama.com/news/features/ranveer-singh-rashmika-mandanna-join-matt-damon-neymar-at-star-studded-abu-dhabi-grand-prix/",
   "https://www.bollywoodhungama.com/news/bollywood/imran-khan-gets-relief-from-bombay-high-court-in-leave-india-notice-case-next-hearing-on-january-4/",
   "https://www.bollywoodhungama.com/news/features/dinesh-vijan-reveals-salman-khan-called-him-when-he-realized-maatrubhumi-is-clashing-with-eetha-the-way-he-has-conducted-himself-i-think-there-are-very-few-people-like-him/",
-  "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-remembers-sushant-singh-rajput-as-kedarnath-completes-8-years-says-so-much-of-what-i-am-today-is-because-of-him-101796699967129.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-remembers-sushant-singh-rajput-as-kedarnath-completes-8-years-says-so-much-of-what-i-am-today-is-because-of-him-101796699967129.html",
+  "https://www.bollywoodhungama.com/news/features/i-have-done-king-primarily-for-suhana-khan-she-is-sensational-in-the-film-shares-abhishek-bachchan/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1246,10 +1247,6 @@
   }
  ],
  "songs_recent": [
-  "Heeriye (feat. Arijit Singh)",
-  "Jo Tum Mere Ho",
-  "Tu Mil Jaaye (From \"KING\")",
-  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
   "Alfaaz",
   "Pal Pal",
   "Baliye (From \"Moonwalk\")",
@@ -1285,7 +1282,11 @@
   "Kabhi Shaam Dhale",
   "Jaan ‘Nisaar (Arijit)",
   "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")"
+  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
+  "Tabaahi (From \"Toxic\")",
+  "Dilruba Dilnasheen",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Saala Pyaar (From \"Mr. & Mrs. Grey\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1375,6 +1376,10 @@
   },
   {
    "title": "Sara Ali Khan remembers Sushant Singh Rajput as Kedarnath completes 8 years, says ‘so much of what I am today is because of him’",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "“I have done King primarily for Suhana Khan… she is sensational in the film,” shares Abhishek Bachchan",
    "date": "2026-12-08"
   }
  ],
