@@ -5016,5 +5016,31 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-08",
+  "key": "saraalikhansushantsinghrajputkedarnath8saal",
+  "kind": "reel_break_am",
+  "secs": 16.2,
+  "at": "2026-12-08T04:34:21+00:00",
+  "type": "breaking",
+  "bar": 3,
+  "pool": [
+   "(1 h ago) Michael Jackson’s ‘Thriller’ Jacket Sells For $13.3 Mil",
+   "(1 h ago) SRK to work with SS Rajamouli and Sukumar next?",
+   "(1 h ago) Sara Ali Khan remembers Sushant Singh Rajput as Kedarna"
+  ],
+  "n_stories": 3,
+  "strength": 6,
+  "pick_no": 3,
+  "age_h": 1.0,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 27,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]

@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_am-2026-12-08",
+  "image": "posts/20261208-0434-reel_break_am-2026-12-08.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261208-043421-reel_break_am-2026-12-08.mp4",
+  "headline": "Sara Ali Khan remembers Sushant Singh Rajput as Kedarnath completes 8 years, says ‘so much of what I am today is because of him’",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Sara Ali Khan Sushant Singh Rajput Kedarnath 8 saal 💔\nSara ne Instagram par Kedarnath ke set ki BTS photos share ki.\nUnhone likha, \"So much of what I am today is because of you.\"\nDirector Abhishek Kapoor aur writer Kanika Dhillon ko bhi shukriya kaha.\nSara ke is note ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #saraalikhan #sushantsinghrajput #kedarnath #bollywood\n\n(Sara Ali Khan, Sushant Singh Rajput, Kedarnath 8 years, Kedarnath anniversary, Sara Ali Khan Instagram post, Abhishek Kapoor, Kanika Dhillon, Sara Ali Khan Sushant tribute)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-remembers-sushant-singh-rajput-as-kedarnath-completes-8-years-says-so-much-of-what-i-am-today-is-because-of-him-101796699967129.html",
+  "pin_comment": "Apne Sara Ali Khan fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Kabhi Shaam Dhale",
+    "artist": "Jaani, Mohammad Faiz",
+    "lang": "hindi",
+    "mood": "yaadon wala emotional tribute vibe"
+   },
+   {
+    "title": "Jaan ‘Nisaar (Arijit)",
+    "artist": "Arijit Singh",
+    "lang": "hindi",
+    "mood": "dil chhoone wali yaad"
+   },
+   {
+    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Mayur Puri",
+    "lang": "new",
+    "mood": "purani yaadon ki narmi"
+   },
+   {
+    "title": "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
+    "artist": "Tanishk Bagchi, Saaveri Verma",
+    "lang": "new",
+    "mood": "pyaar aur yaad ka mood"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-08T04:34:21+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-08",
   "image": "posts/20261208-0234-reel_news_early-2026-12-08.jpg",
   "kind": "reel",
@@ -229,50 +274,5 @@
    "fixed": []
   },
   "created_at": "2026-12-07T06:33:49+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-07",
-  "image": "posts/20261207-0434-reel_break_am-2026-12-07.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261207-043414-reel_break_am-2026-12-07.mp4",
-  "headline": "Javed Akhtar calls Aamir Khan most script-savvy Khan, says he has attempted more variations than Salman Khan and Shah Rukh Khan",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Javed Akhtar Aamir Khan Shah Rukh Salman script-savvy Khan 🎬\nJaved saab ne Komal Nahta se baat karte hue Aamir ko chuna.\nKaaran: Aamir ne sabse zyada variations attempt kiye hain.\nPaison wale sawaal par bole, \"Chartered Accountant se poochho.\"\nJaved saab ka jawab sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #JavedAkhtar #AamirKhan #Bollywood #ThreeKhans\n\n(Javed Akhtar, Aamir Khan, Shah Rukh Khan, Salman Khan, three Khans, Komal Nahta interview, Dhurandhar The Revenge, Javed Akhtar Sholay, Javed Akhtar interview)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/javed-akhtar-calls-aamir-khan-most-script-savvy-khan-says-he-has-attempted-more-variations-than-salman-khan-and-shah-rukh-khan-101796614677749.html",
-  "pin_comment": "Apne Aamir ya SRK fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Alfaaz",
-    "artist": "Hamza Malik, Zain Zohaib",
-    "lang": "hindi",
-    "mood": "chart #1, swag vibe"
-   },
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "hero aura = Khan power"
-   },
-   {
-    "title": "Daddy Cool - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar",
-    "lang": "new",
-    "mood": "Khan swag, SRK vibe"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "mass hero energy"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-07T04:34:14+00:00"
  }
 ]

@@ -400,7 +400,8 @@
   "ef62695f3e2a",
   "fcec2db8be8c",
   "f7e41b10c0d1",
-  "ef4d429716c1"
+  "ef4d429716c1",
+  "43f34efc7fc4"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -549,14 +550,14 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-08",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-07",
+  "reel_break_am": "2026-12-08",
   "reel_break_noon": "2026-12-07",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-07"
  },
- "inbox_since": "LMkwuGb4uZuw",
+ "inbox_since": "azeQVbjbPzNg",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -949,7 +950,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://indianexpress.com/article/entertainment/tamil/keerthy-suresh-addresses-uncomfortable-moment-with-sathyavan-savithiri-co-star-mysskin-10970255/",
   "https://www.hindustantimes.com/entertainment/bollywood/sameera-reddy-says-south-cinema-gave-her-far-more-respect-money-and-stardom-than-bollywood-interview-101795087996258.html",
   "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-receives-death-threat-in-the-name-of-baba-siddiques-alleged-killers-police-launch-investigation-101795141254625.html",
   "https://www.hindustantimes.com/entertainment/bollywood/sharad-kapoor-says-josh-co-star-shah-rukh-khan-called-him-after-his-emotional-appeal-for-work-reveals-plan-to-meet-aryan-khan-101795140320242.html",
@@ -1028,7 +1028,8 @@
   "https://www.dnaindia.com/television/report-sourav-joshi-apologises-after-younger-brother-s-video-of-pushing-grandfather-into-pool-sparks-backlash-3225157",
   "https://www.bollywoodhungama.com/news/features/ranveer-singh-rashmika-mandanna-join-matt-damon-neymar-at-star-studded-abu-dhabi-grand-prix/",
   "https://www.bollywoodhungama.com/news/bollywood/imran-khan-gets-relief-from-bombay-high-court-in-leave-india-notice-case-next-hearing-on-january-4/",
-  "https://www.bollywoodhungama.com/news/features/dinesh-vijan-reveals-salman-khan-called-him-when-he-realized-maatrubhumi-is-clashing-with-eetha-the-way-he-has-conducted-himself-i-think-there-are-very-few-people-like-him/"
+  "https://www.bollywoodhungama.com/news/features/dinesh-vijan-reveals-salman-khan-called-him-when-he-realized-maatrubhumi-is-clashing-with-eetha-the-way-he-has-conducted-himself-i-think-there-are-very-few-people-like-him/",
+  "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-remembers-sushant-singh-rajput-as-kedarnath-completes-8-years-says-so-much-of-what-i-am-today-is-because-of-him-101796699967129.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1245,10 +1246,6 @@
   }
  ],
  "songs_recent": [
-  "Boom Shaka",
-  "Nafrat",
-  "Aaya (From \"Ganesh : Dust To Stardust\")",
-  "Judi Jodi (From \"Ramayana\")",
   "Heeriye (feat. Arijit Singh)",
   "Jo Tum Mere Ho",
   "Tu Mil Jaaye (From \"KING\")",
@@ -1284,7 +1281,11 @@
   "Gehra Hua",
   "Dhurandhar - Title Track",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-  "Jhumka Patola (From \"Yeh Prem Mol Liya\")"
+  "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
+  "Kabhi Shaam Dhale",
+  "Jaan ‘Nisaar (Arijit)",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1370,6 +1371,10 @@
   },
   {
    "title": "Dinesh Vijan reveals Salman Khan called him when he realized Maatrubhumi is clashing with Eetha: “The way he has conducted himself, I think there are very few people like him”",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Sara Ali Khan remembers Sushant Singh Rajput as Kedarnath completes 8 years, says ‘so much of what I am today is because of him’",
    "date": "2026-12-08"
   }
  ],
