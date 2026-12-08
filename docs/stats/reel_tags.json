@@ -5077,5 +5077,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-08",
+  "key": "amitabhbachchanprabhaskalki2setsparwapas",
+  "kind": "reel_break_noon",
+  "secs": 16.0,
+  "at": "2026-12-08T08:34:55+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) New reality formats gain ground, but Bigg Boss remains ",
+   "(under 1 h ago) Amitabh Bachchan praises Prabhas as they reunite for Ka",
+   "(under 1 h ago) Ramayana Box Office Collection: Ranbir Kapoor, Yash, Sa",
+   "(2 h ago) Amitabh Bachchan completes Kalki 2, drops photo from se"
+  ],
+  "n_stories": 4,
+  "strength": 6,
+  "pick_no": 2,
+  "age_h": -3.2,
+  "cover": "portrait",
+  "photos": 2,
+  "sharp": 24,
+  "topic": "couple_family",
+  "kw": 9,
+  "relate": "share_friend",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]
