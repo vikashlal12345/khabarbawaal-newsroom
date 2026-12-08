@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[VIRAL] Chinese Boss Ma Yanli Gifts Two Top Employees BMWs After Seeing Scooter Commute",
   "[POLITICS] 10 Of 20 Rebel TMC MPs Skip Kolkata Meeting Over Speaker's Disqualification Notice",
   "[BOLLYWOOD] Drishyam 3 Nears ₹250 Crore In Week One, Beats Drishyam 2 Lifetime Haul",
   "[TECH] Trump Honours Satya Nadella With Medal Hours After US Suspends Microsoft's Green Card Sponsorship",
@@ -475,7 +474,8 @@
   "[POLITICS] India Slams Pakistan At UN: 'Lost Control Of Its Frankenstein' On Terrorism Doublespeak",
   "[BOLLYWOOD] Kangana Ranaut Moves Delhi High Court Against AI-Generated Obscene Content About Her Online",
   "[VIRAL] 61-Year-Old DonnaJean Wilde Holds Plank For 5 Hours, Sets Women's World Record",
-  "[WEB SERIES] Mirzapur's Compounder And Munna Bhaiya Reunite For New 'Empire' Style Web Show"
+  "[WEB SERIES] Mirzapur's Compounder And Munna Bhaiya Reunite For New 'Empire' Style Web Show",
+  "[VIRAL] Uber CEO Says Employees Must Respond To Weekend Emails, Warns Against Coasting"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -572,7 +572,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-07",
+  "reel_news_early": "2026-12-08",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-07",
   "reel_break_noon": "2026-12-07",
@@ -1377,7 +1377,9 @@
   "Humnava Mere",
   "Jitni Dafa",
   "Main Ram (From \"Ramayana\")",
-  "Ashke"
+  "Ashke",
+  "Gehra Hua",
+  "Dhurandhar - Title Track"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1596,6 +1598,10 @@
   {
    "title": "Imran Khan gets relief from Bombay High Court in ‘Leave India’ notice case, next hearing on January 4",
    "date": "2026-12-07"
+  },
+  {
+   "title": "Dinesh Vijan reveals Salman Khan called him when he realized Maatrubhumi is clashing with Eetha: “The way he has conducted himself, I think there are very few people like him”",
+   "date": "2026-12-08"
   }
  ],
  "claude_limit": {
