@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_break_noon-2026-12-08",
+  "image": "posts/20261208-0834-reel_break_noon-2026-12-08.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261208-083455-reel_break_noon-2026-12-08.mp4",
+  "headline": "Amitabh Bachchan praises Prabhas as they reunite for Kalki 2: “Stratospheric superstar”",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Amitabh Bachchan Prabhas Kalki 2 sets par wapas 🎬\nAmitabh ne blog par likha ki Kalki 2 ka chhota shoot schedule Prabhas ke saath khatam hua.\nUnhone Prabhas ko \"most humble and loving presence\" kaha.\nBete Abhishek Bachchan bhi sets par unse milne aaye.\nApne Prabhas ya Big B fan dost ko ye Reel bhejo 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #AmitabhBachchan #Prabhas #Kalki2 #Bollywood\n\n(Amitabh Bachchan, Prabhas, Kalki 2, Kalki 2898 AD, Amitabh Bachchan blog, Abhishek Bachchan, Nag Ashwin, Kalki 2 shooting, Bollywood news)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/amitabh-bachchan-praises-prabhas-as-they-reunite-for-kalki-2-stratospheric-superstar/",
+  "pin_comment": "Apne Prabhas ya Big B fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "warm bond, respect between stars"
+   },
+   {
+    "title": "Dhun",
+    "artist": "Mithoon, Arijit Singh",
+    "lang": "hindi",
+    "mood": "soft reunion feel"
+   },
+   {
+    "title": "Mangal Rang (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "grand, uplifting big-star moment"
+   },
+   {
+    "title": "Daavadol (From \" Mr. & Mrs. Grey\")",
+    "artist": "Haroon-Gavin, Siddhant Kaushal",
+    "lang": "new",
+    "mood": "light, happy celebration vibe"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": [
+    "Big B Kalki 2 sets par lauute, Prabhas ke saath → Big B Kalki 2 sets par laute, Prabhas ke saath"
+   ]
+  },
+  "created_at": "2026-12-08T08:34:55+00:00"
+ },
+ {
   "id": "reel_news_am-2026-12-08",
   "image": "posts/20261208-0634-reel_news_am-2026-12-08.jpg",
   "kind": "reel",
@@ -233,50 +280,5 @@
    ]
   },
   "created_at": "2026-12-07T10:34:12+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-07",
-  "image": "posts/20261207-0834-reel_break_noon-2026-12-07.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261207-083427-reel_break_noon-2026-12-07.mp4",
-  "headline": "Sourav Joshi apologises after younger brother's video of pushing grandfather into pool sparks backlash",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Sourav Joshi apology video, Kunali grandfather pool clip 🙏\nChhote bhai Kunali ne dada ko swimming pool mein dhakela, clip par backlash aaya.\nSourav ne video mein haath jod ke maafi maangi aur daily vlog par sawaal uthaya.\nUnhone kaha ki ye dada ke prati unke respect ko nahi dikhata.\nSourav ko maafi milni chahiye? HAAN ya NA likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: DNA India (link pinned in comments 👇)\n\n#reelsindia #souravjoshi #youtuber #viral #vlogger\n\n(Sourav Joshi, Sourav Joshi apology, Kunali Joshi, Sourav Joshi vlog, Sourav Joshi grandfather pool video, Avantika Bhatt, Sorry guys Ab mujhse nahi hoga, YouTuber apology)",
-  "source": "DNA India",
-  "source_url": "https://www.dnaindia.com/television/report-sourav-joshi-apologises-after-younger-brother-s-video-of-pushing-grandfather-into-pool-sparks-backlash-3225157",
-  "pin_comment": "Apne Sourav Joshi fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Humnava Mere",
-    "artist": "Jubin Nautiyal",
-    "lang": "hindi",
-    "mood": "maafi aur pachhtava wala vibe"
-   },
-   {
-    "title": "Jitni Dafa",
-    "artist": "Yasser Desai",
-    "lang": "hindi",
-    "mood": "sorry-bhara emotional mood"
-   },
-   {
-    "title": "Main Ram (From \"Ramayana\")",
-    "artist": "Prateek Walia, Kumar Vishwas",
-    "lang": "new",
-    "mood": "badon ka samman = shaant tone"
-   },
-   {
-    "title": "Aao Ri Chirraiya (From \"Mysaa\")",
-    "artist": "Jakes Bejoy, Neha Sandeep Shitole",
-    "lang": "new",
-    "mood": "dada-pota family feel"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-07T08:34:27+00:00"
  }
 ]

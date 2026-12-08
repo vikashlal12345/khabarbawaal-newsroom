@@ -402,7 +402,8 @@
   "f7e41b10c0d1",
   "ef4d429716c1",
   "43f34efc7fc4",
-  "c81b07bfff75"
+  "c81b07bfff75",
+  "b2e43ed2b13f"
  ],
  "recent_headlines": [
   "[BOLLYWOOD] Soundarya Rajinikanth Defends Katrina Kaif Amid Trolling Over Her Postpartum Weight Gain",
@@ -552,7 +553,7 @@
   "reel_news_early": "2026-12-08",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-08",
-  "reel_break_noon": "2026-12-07",
+  "reel_break_noon": "2026-12-08",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -951,7 +952,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-receives-death-threat-in-the-name-of-baba-siddiques-alleged-killers-police-launch-investigation-101795141254625.html",
   "https://www.hindustantimes.com/entertainment/bollywood/sharad-kapoor-says-josh-co-star-shah-rukh-khan-called-him-after-his-emotional-appeal-for-work-reveals-plan-to-meet-aryan-khan-101795140320242.html",
   "https://news.abplive.com/entertainment/celebrities/samantha-ruth-prabhu-raj-nidimoru-welcome-first-child-name-baby-boy-dev-nidimoru-1876797",
   "https://www.thehindu.com/entertainment/movies/om-operation-mole-mammootty-dhanush-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723402.ece",
@@ -1030,7 +1030,8 @@
   "https://www.bollywoodhungama.com/news/bollywood/imran-khan-gets-relief-from-bombay-high-court-in-leave-india-notice-case-next-hearing-on-january-4/",
   "https://www.bollywoodhungama.com/news/features/dinesh-vijan-reveals-salman-khan-called-him-when-he-realized-maatrubhumi-is-clashing-with-eetha-the-way-he-has-conducted-himself-i-think-there-are-very-few-people-like-him/",
   "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-remembers-sushant-singh-rajput-as-kedarnath-completes-8-years-says-so-much-of-what-i-am-today-is-because-of-him-101796699967129.html",
-  "https://www.bollywoodhungama.com/news/features/i-have-done-king-primarily-for-suhana-khan-she-is-sensational-in-the-film-shares-abhishek-bachchan/"
+  "https://www.bollywoodhungama.com/news/features/i-have-done-king-primarily-for-suhana-khan-she-is-sensational-in-the-film-shares-abhishek-bachchan/",
+  "https://www.bollywoodhungama.com/news/features/amitabh-bachchan-praises-prabhas-as-they-reunite-for-kalki-2-stratospheric-superstar/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1247,10 +1248,6 @@
   }
  ],
  "songs_recent": [
-  "Alfaaz",
-  "Pal Pal",
-  "Baliye (From \"Moonwalk\")",
-  "Ram Ki Sita (From \"Ramayana\")",
   "Tera Hoke Rahoon",
   "Sahiba",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
@@ -1286,7 +1283,11 @@
   "Tabaahi (From \"Toxic\")",
   "Dilruba Dilnasheen",
   "Tu Mil Jaaye (From \"KING\")",
-  "Saala Pyaar (From \"Mr. & Mrs. Grey\")"
+  "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
+  "Jo Tum Mere Ho",
+  "Dhun",
+  "Mangal Rang (From \"Ramayana\")",
+  "Daavadol (From \" Mr. & Mrs. Grey\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1380,6 +1381,10 @@
   },
   {
    "title": "“I have done King primarily for Suhana Khan… she is sensational in the film,” shares Abhishek Bachchan",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Amitabh Bachchan praises Prabhas as they reunite for Kalki 2: “Stratospheric superstar”",
    "date": "2026-12-08"
   }
  ],
