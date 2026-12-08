@@ -1,5 +1,60 @@
 [
  {
+  "id": "reel_news_pm-2026-12-08",
+  "image": "posts/20261208-1036-reel_news_pm-2026-12-08.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261208-103649-reel_news_pm-2026-12-08.mp4",
+  "headline": "History comes full circle for Aamir Khan and Ashutosh Gowariker; Lalkaara to go on floors on the EXACT same date as Lagaan, 27 years later",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Aamir Khan Ashutosh Gowariker Lalkaara Lagaan same date 🏏\nAamir Khan ki agli film Lalkaara ki shooting 4 January 2027 se shuru hone ki ummeed hai.\nEk source ke mutabik, ye wahi date hai jis din Lagaan ki shooting shuru hui thi.\nAshutosh Gowariker ke saath ye jodi phir ek period sports drama laa rahi hai.\nAapka kya kehna hai? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#aamirkhan #lagaan #lalkaara #bollywood #reelsindia\n\n(Aamir Khan Lalkaara, Lagaan 25 years, Ashutosh Gowariker, Aamir Khan next film, Lalkaara shooting, Lagaan nostalgia, Aamir Khan Ashutosh Gowariker reunion)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/bollywood/history-comes-full-circle-for-aamir-khan-and-ashutosh-gowariker-lalkaara-to-go-on-floors-on-the-exact-same-date-as-lagaan-27-years-later/",
+  "pin_comment": "Apne Lagaan fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Azadi",
+    "artist": "Dub Sharma, DIVINE",
+    "lang": "hindi",
+    "mood": "hype, comeback wali energy"
+   },
+   {
+    "title": "Ez-Ez",
+    "artist": "Hanumankind, Raj Ranjodh",
+    "lang": "hindi",
+    "mood": "mass entry vibe"
+   },
+   {
+    "title": "Baliye (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "Rahman, Lagaan ki yaad"
+   },
+   {
+    "title": "Ram Ki Sita (From \"Ramayana\")",
+    "artist": "Vivek Mishra, Kumar Vishwas",
+    "lang": "new",
+    "mood": "emotional, purani yaadon jaisa"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article gives a 25-year reunion gap (not 27); slide 1 says 25 saal. Reworded to what the article supports.",
+    "Fact corrected to match the article: Lagaan released in 2001; article says 25 years after Lagaan",
+    "Fact corrected to match the article: Article says shoot is expected to start on that date, per a source",
+    "Fact corrected to match the article: Claim is from an unnamed source; attribute it"
+   ],
+   "fixed": [
+    "Ye Lagaan wali EXACT date hai, 27 saal baad. → Ye Lagaan wali EXACT date hai, jis din Lagaan ki shooting shuru hui thi.",
+    "Lagaan 27 years → Lagaan 25 years",
+    "Aamir Khan ki agli film Lalkaara ki shooting shuru ho rahi hai. → Aamir Khan ki agli film Lalkaara ki shooting 4 January 2027 se shuru hone ki ummeed hai.",
+    "Ye Lagaan wali EXACT date hai, jis din Lagaan ki shooting shuru hui thi. → Ek source ke mutabik, ye wahi date hai jis din Lagaan ki shooting shuru hui thi."
+   ]
+  },
+  "created_at": "2026-12-08T10:36:49+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-08",
   "image": "posts/20261208-0834-reel_break_noon-2026-12-08.jpg",
   "kind": "reel",
@@ -229,56 +284,5 @@
    "fixed": []
   },
   "created_at": "2026-12-07T13:34:02+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-07",
-  "image": "posts/20261207-1034-reel_news_pm-2026-12-07.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261207-103412-reel_news_pm-2026-12-07.mp4",
-  "headline": "Ranveer Singh, Rashmika Mandanna join Matt Damon, Neymar at star-studded Abu Dhabi Grand Prix!",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Ranveer Singh Rashmika Mandanna Abu Dhabi Grand Prix 🏎️\nRanveer Singh aur Rashmika Mandanna Abu Dhabi Grand Prix mein pahunche.\nWahan Matt Damon aur Neymar jaise global stars bhi maujood the.\nStar-studded raat ki yeh photos ab har jagah chal rahi hain.\nIs star-studded look ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#ranveersingh #rashmikamandanna #abudhabigp #bollywood #reelsindia\n\n(Ranveer Singh, Rashmika Mandanna, Abu Dhabi Grand Prix, Matt Damon, Neymar, F1 Abu Dhabi, Ranveer Singh Rashmika, Abu Dhabi Grand Prix 2026)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/ranveer-singh-rashmika-mandanna-join-matt-damon-neymar-at-star-studded-abu-dhabi-grand-prix/",
-  "pin_comment": "Apne Ranveer Singh fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "swag entry, star aura"
-   },
-   {
-    "title": "Ashke",
-    "artist": "Karan Aujla & MXRCI",
-    "lang": "hindi",
-    "mood": "stylish party vibe"
-   },
-   {
-    "title": "Daddy Cool - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar, Boney M.",
-    "lang": "new",
-    "mood": "glam celebration mood"
-   },
-   {
-    "title": "Aaya (From \"Ganesh : Dust To Stardust\")",
-    "artist": "Junaid Kumar, Sameer",
-    "lang": "new",
-    "mood": "hype entry track"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article says they attended the same event; it does not say they met.",
-    "Fact corrected to match the article: Article does not say they were together with Matt Damon, only that all attended."
-   ],
-   "fixed": [
-    "Wahan unki mulaqat Matt Damon aur Neymar jaise global stars se hui. → Wahan Matt Damon aur Neymar jaise global stars bhi maujood the.",
-    "Ranveer Singh aur Rashmika Abu Dhabi F1 mein Matt Damon ke saath → Ranveer Singh aur Rashmika Abu Dhabi F1 mein, Matt Damon bhi wahan the"
-   ]
-  },
-  "created_at": "2026-12-07T10:34:12+00:00"
  }
 ]
