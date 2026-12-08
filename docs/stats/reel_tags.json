@@ -5104,5 +5104,40 @@
   "relate": "share_friend",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_pm-2026-12-08",
+  "key": "aamirkhanashutoshgowarikerlalkaaralagaansamedate",
+  "kind": "reel_news_pm",
+  "secs": 18.7,
+  "at": "2026-12-08T10:36:49+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(2 h ago) 'Maatrubhumi' box office collection Day 5 (Live)",
+   "(1 h ago) The New York Times acquires Letterboxd for $330 Million",
+   "(3 h ago) Ramayana Box Office Collection: Ranbir Kapoor, Yash, Sa",
+   "(under 1 h ago) Exclusive: Tanuj Virwani on embracing microdramas, admi",
+   "(1 h ago) ‘Why, Vani?’: How a Telugu indie film sold out at IFFI ",
+   "(2 h ago) Sudha Kongara’s Parasakthi movie payment dispute: Madra",
+   "(2 h ago) Eetha Box Office Collection Day 5 (Live)",
+   "(3 h ago) History comes full circle for Aamir Khan and Ashutosh G",
+   "(3 h ago) Did you know? Mithun travelled on a bicycle",
+   "(3 h ago) Viral video: Sanjay Dutt gives jadoo ki jhappi to Rusto"
+  ],
+  "n_stories": 10,
+  "strength": 8,
+  "pick_no": 8,
+  "age_h": 2.8,
+  "topic": "gossip",
+  "kw": 7,
+  "relate": "verdict",
+  "cover": "window",
+  "sharp": 41,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
