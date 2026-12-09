@@ -5156,5 +5156,34 @@
   "hook": "name_first",
   "photos": 3,
   "short": false
+ },
+ {
+  "id": "reel_news_early-2026-12-09",
+  "key": "sonakshisinhafacereaderkapilsharmashow",
+  "kind": "reel_news_early",
+  "secs": 18.7,
+  "at": "2026-12-09T02:34:56+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(2 h ago) 'Eetha' box office collection day 5: Shraddha Kapoor's ",
+   "(under 1 h ago) When a face reader warned Sonakshi Sinha about her Boll",
+   "(2 h ago) Kabir Khan says Salman Khan won't do Bajrangi Bhaijaan ",
+   "(7 h ago) Shraddha Kapoor calls Kriti Sanon her favourite actress"
+  ],
+  "n_stories": 4,
+  "strength": 7,
+  "pick_no": 2,
+  "age_h": 0.8,
+  "topic": "gossip",
+  "kw": 7,
+  "relate": "emoji",
+  "cover": "window",
+  "sharp": 44,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

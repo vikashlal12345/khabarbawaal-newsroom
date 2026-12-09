@@ -405,7 +405,8 @@
   "c81b07bfff75",
   "b2e43ed2b13f",
   "3aab7cc195f5",
-  "5aad6c2ee9ba"
+  "5aad6c2ee9ba",
+  "7abbdfb5ffb7"
  ],
  "recent_headlines": [
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
@@ -552,7 +553,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-08",
+  "reel_news_early": "2026-12-09",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-08",
   "reel_break_noon": "2026-12-08",
@@ -954,7 +955,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/samantha-ruth-prabhu-raj-nidimoru-welcome-first-child-name-baby-boy-dev-nidimoru-1876797",
   "https://www.thehindu.com/entertainment/movies/om-operation-mole-mammootty-dhanush-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723402.ece",
   "https://www.hindustantimes.com/entertainment/bollywood/anil-kapoor-meets-french-president-emmanuel-macron-in-paris-gets-a-tour-of-his-office-101795178665304.html",
   "https://scroll.in/article/1097218/nikhil-gupta-sentenced-for-20-years-in-plot-to-assassinate-sikh-separatist-leader-in-new-york",
@@ -1033,7 +1033,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-remembers-sushant-singh-rajput-as-kedarnath-completes-8-years-says-so-much-of-what-i-am-today-is-because-of-him-101796699967129.html",
   "https://www.bollywoodhungama.com/news/features/i-have-done-king-primarily-for-suhana-khan-she-is-sensational-in-the-film-shares-abhishek-bachchan/",
   "https://www.bollywoodhungama.com/news/features/amitabh-bachchan-praises-prabhas-as-they-reunite-for-kalki-2-stratospheric-superstar/",
-  "https://www.bollywoodhungama.com/news/bollywood/history-comes-full-circle-for-aamir-khan-and-ashutosh-gowariker-lalkaara-to-go-on-floors-on-the-exact-same-date-as-lagaan-27-years-later/"
+  "https://www.bollywoodhungama.com/news/bollywood/history-comes-full-circle-for-aamir-khan-and-ashutosh-gowariker-lalkaara-to-go-on-floors-on-the-exact-same-date-as-lagaan-27-years-later/",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bahut-badi-galti-when-a-face-reader-warned-sonakshi-sinha-about-her-bollywood-career/articleshow/136577334.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1250,10 +1251,6 @@
   }
  ],
  "songs_recent": [
-  "Soulmate",
-  "Ishq De Fanniyar - Female",
-  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
   "Humnava Mere",
   "Jitni Dafa",
   "Main Ram (From \"Ramayana\")",
@@ -1289,7 +1286,11 @@
   "Dilruba Dilnasheen",
   "Luxury",
   "Daddy Cool - KING Version (From \"KING\")",
-  "Tu Mil Jaaye (From \"KING\")"
+  "Tu Mil Jaaye (From \"KING\")",
+  "Madhosh",
+  "Shararat",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Judi Jodi (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1313,42 +1314,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Raveena Tandon Reacts To Women's Reservation Bill, Says 'Acche Din Aa Gaye'",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Shah Rukh Khan and Kareena Kapoor's Daddy Cool gets international love as it plays at Barcelona vs Celta Vigo match",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "In a first since World War II, US Army firing squad carries out execution of Fort Hood shooter",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Mimi Chakraborty Drops Wedding Photos; Husband Siddharth Dutta Takes Her Surname After Marriage",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Salman Khan's Plea Against Ban On 'Maatrubhumi' Song 'Madirapan' To Be Heard By Supreme Court On December 7",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Salman Khan reveals family tradition of sharing meals with household staff",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Javed Akhtar calls Gavaskar ‘national icon’, slams Gambhir",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Ibrahim Ali Khan makes Koffee with Karan debut; reveals he wears hearing aids",
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Nitin Gadkari Joins Kapil Sharma's Show With Wife Kanchan; Comedian Jokes About Hema Malini And Highways: WATCH",
-   "date": "2026-12-06"
-  },
   {
    "title": "Madhuri Dixit's husband Dr Nene says they come from humble beginnings, worked hard",
    "date": "2026-12-07"
@@ -1392,6 +1357,10 @@
   {
    "title": "History comes full circle for Aamir Khan and Ashutosh Gowariker; Lalkaara to go on floors on the EXACT same date as Lagaan, 27 years later",
    "date": "2026-12-08"
+  },
+  {
+   "title": "When a face reader warned Sonakshi Sinha about her Bollywood career",
+   "date": "2026-12-09"
   }
  ],
  "claude_limit": {
