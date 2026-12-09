@@ -555,14 +555,14 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-09",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-08",
+  "reel_break_am": "2026-12-09",
   "reel_break_noon": "2026-12-08",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-08"
  },
- "inbox_since": "jWRx8h9AgVrC",
+ "inbox_since": "XJrVqfyUwuig",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -955,7 +955,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.thehindu.com/entertainment/movies/om-operation-mole-mammootty-dhanush-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723402.ece",
   "https://www.hindustantimes.com/entertainment/bollywood/anil-kapoor-meets-french-president-emmanuel-macron-in-paris-gets-a-tour-of-his-office-101795178665304.html",
   "https://scroll.in/article/1097218/nikhil-gupta-sentenced-for-20-years-in-plot-to-assassinate-sikh-separatist-leader-in-new-york",
   "https://www.dnaindia.com/bollywood/report-ramayana-box-office-collection-day-16-yash-film-beats-kgf-2-to-become-his-biggest-blockbuster-in-india-3224422",
@@ -1034,7 +1033,8 @@
   "https://www.bollywoodhungama.com/news/features/i-have-done-king-primarily-for-suhana-khan-she-is-sensational-in-the-film-shares-abhishek-bachchan/",
   "https://www.bollywoodhungama.com/news/features/amitabh-bachchan-praises-prabhas-as-they-reunite-for-kalki-2-stratospheric-superstar/",
   "https://www.bollywoodhungama.com/news/bollywood/history-comes-full-circle-for-aamir-khan-and-ashutosh-gowariker-lalkaara-to-go-on-floors-on-the-exact-same-date-as-lagaan-27-years-later/",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bahut-badi-galti-when-a-face-reader-warned-sonakshi-sinha-about-her-bollywood-career/articleshow/136577334.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bahut-badi-galti-when-a-face-reader-warned-sonakshi-sinha-about-her-bollywood-career/articleshow/136577334.cms",
+  "https://timesofindia.indiatimes.com/city/mumbai/janhvi-kapoors-bandra-home-breached-by-man-posing-as-story-writer-steals-designer-clothes-worth-rs-50000/articleshow/136578816.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1251,10 +1251,6 @@
   }
  ],
  "songs_recent": [
-  "Humnava Mere",
-  "Jitni Dafa",
-  "Main Ram (From \"Ramayana\")",
-  "Aao Ri Chirraiya (From \"Mysaa\")",
   "His Aura Hits You",
   "Ashke",
   "Daddy Cool - KING Version (From \"KING\")",
@@ -1290,7 +1286,11 @@
   "Madhosh",
   "Shararat",
   "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-  "Judi Jodi (From \"Ramayana\")"
+  "Judi Jodi (From \"Ramayana\")",
+  "Alfaaz",
+  "Toxic",
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1360,6 +1360,10 @@
   },
   {
    "title": "When a face reader warned Sonakshi Sinha about her Bollywood career",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "'Story writer' enters Janhvi Kapoor's home, steals designer clothes worth Rs 50k",
    "date": "2026-12-09"
   }
  ],

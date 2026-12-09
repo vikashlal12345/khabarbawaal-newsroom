@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_break_am-2026-12-09",
+  "image": "posts/20261209-0435-reel_break_am-2026-12-09.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261209-043507-reel_break_am-2026-12-09.mp4",
+  "headline": "'Story writer' enters Janhvi Kapoor's home, steals designer clothes worth Rs 50k",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Janhvi Kapoor house theft, story writer bankar ghusa aaropi giraftaar 🚨\nKathit taur par 29 November ko Pali Hill ke bungalow mein ek shakhs ne khud ko story writer bataya.\nGuards ne andar jaane diya, kapde chori hue jinki kimat lagbhag Rs 50,000 bataai gayi.\nKhar Police ne FIR darj karke 33 saal ke aaropi ko giraftaar kiya hai.\nKya celeb ghar ki security aur sakht honi chahiye? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#janhvikapoor #bollywoodnews #reelsindia #breakingnews #mumbai\n\n(Janhvi Kapoor, Janhvi Kapoor house theft, Pali Hill bungalow, Khar Police, story writer chori, Bandra West, Bollywood news, Janhvi Kapoor news)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/city/mumbai/janhvi-kapoors-bandra-home-breached-by-man-posing-as-story-writer-steals-designer-clothes-worth-rs-50000/articleshow/136578816.cms",
+  "pin_comment": "Apne Janhvi fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Alfaaz",
+    "artist": "Hamza Malik, Zain Zohaib",
+    "lang": "hindi",
+    "mood": "Spotify #1, suspense vibe"
+   },
+   {
+    "title": "Toxic",
+    "artist": "Vishal Mishra, Hanita Bhambri",
+    "lang": "hindi",
+    "mood": "dark mood = chori ka twist"
+   },
+   {
+    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Junaid Wasi",
+    "lang": "new",
+    "mood": "dramatic, serious tone"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "emotional, calm backing"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Reports only allege this; attribute it",
+    "Fact corrected to match the article: Theft is alleged per reports; attribute it"
+   ],
+   "fixed": [
+    "Janhvi Kapoor ke ghar story writer banke ghusa → Janhvi Kapoor ke ghar kathit taur par story writer banke ghusa",
+    "Kapde chori, kimat lagbhag Rs 50,000 → Kathit taur par kapde chori, kimat lagbhag Rs 50,000"
+   ]
+  },
+  "created_at": "2026-12-09T04:35:07+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-09",
   "image": "posts/20261209-0234-reel_news_early-2026-12-09.jpg",
   "kind": "reel",
@@ -288,50 +339,5 @@
    ]
   },
   "created_at": "2026-12-08T06:34:00+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-08",
-  "image": "posts/20261208-0434-reel_break_am-2026-12-08.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261208-043421-reel_break_am-2026-12-08.mp4",
-  "headline": "Sara Ali Khan remembers Sushant Singh Rajput as Kedarnath completes 8 years, says ‘so much of what I am today is because of him’",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Sara Ali Khan Sushant Singh Rajput Kedarnath 8 saal 💔\nSara ne Instagram par Kedarnath ke set ki BTS photos share ki.\nUnhone likha, \"So much of what I am today is because of you.\"\nDirector Abhishek Kapoor aur writer Kanika Dhillon ko bhi shukriya kaha.\nSara ke is note ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #saraalikhan #sushantsinghrajput #kedarnath #bollywood\n\n(Sara Ali Khan, Sushant Singh Rajput, Kedarnath 8 years, Kedarnath anniversary, Sara Ali Khan Instagram post, Abhishek Kapoor, Kanika Dhillon, Sara Ali Khan Sushant tribute)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-remembers-sushant-singh-rajput-as-kedarnath-completes-8-years-says-so-much-of-what-i-am-today-is-because-of-him-101796699967129.html",
-  "pin_comment": "Apne Sara Ali Khan fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Kabhi Shaam Dhale",
-    "artist": "Jaani, Mohammad Faiz",
-    "lang": "hindi",
-    "mood": "yaadon wala emotional tribute vibe"
-   },
-   {
-    "title": "Jaan ‘Nisaar (Arijit)",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "dil chhoone wali yaad"
-   },
-   {
-    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Mayur Puri",
-    "lang": "new",
-    "mood": "purani yaadon ki narmi"
-   },
-   {
-    "title": "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
-    "artist": "Tanishk Bagchi, Saaveri Verma",
-    "lang": "new",
-    "mood": "pyaar aur yaad ka mood"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-08T04:34:21+00:00"
  }
 ]

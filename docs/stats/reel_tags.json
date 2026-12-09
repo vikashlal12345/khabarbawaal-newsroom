@@ -5185,5 +5185,30 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-09",
+  "key": "janhvikapoorhousetheftstorywriterbankarghusaaaropigiraftaar",
+  "kind": "reel_break_am",
+  "secs": 17.0,
+  "at": "2026-12-09T04:35:07+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) 'Story writer' enters Janhvi Kapoor's home, steals desi"
+  ],
+  "n_stories": 1,
+  "strength": 2,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 31,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]
