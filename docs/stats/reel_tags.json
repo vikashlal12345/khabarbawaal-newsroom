@@ -5237,5 +5237,35 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-09",
+  "key": "javedakhtaruaevisadubaieventscancelled",
+  "kind": "reel_break_noon",
+  "secs": 15.0,
+  "at": "2026-12-09T08:34:18+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: Kanika evicted? Top three contenders for ",
+   "(under 1 h ago) Javed Akhtar denied UAE visa despite promising he won't",
+   "(under 1 h ago) Javed Akhtar's Dubai visa denied, 3 UAE events cancelle",
+   "(under 1 h ago) Actor S.J. Suryah’s car hits woman, injures her in Kasi",
+   "(under 1 h ago) Ramayana Box Office: Ranbir Kapoor, Sai Pallavi & Yash ",
+   "(2 h ago) Raj ‘manipulated’ Smita Patil, says Prahlad Kakkar, rec",
+   "(2 h ago) Eetha Box Office Collections: Shraddha Kapoor’s film sp"
+  ],
+  "n_stories": 7,
+  "strength": 6,
+  "pick_no": 2,
+  "age_h": 0.6,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 19,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]
