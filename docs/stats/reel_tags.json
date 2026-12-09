@@ -5297,5 +5297,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-09",
+  "key": "diljitdosanjhgoogleyearinsearch2026india",
+  "kind": "reel_break_night",
+  "secs": 14.5,
+  "at": "2026-12-09T13:34:21+00:00",
+  "type": "breaking",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) Sara Ali Khan and Ibrahim Ali Khan to Appear on Koffee ",
+   "(under 1 h ago) 'Dhurandhar' to Diljit Dosanjh: What India googled in y",
+   "(1 h ago) 'Dhurandhar 2' beats 'Ramayana' to become 2026's most p",
+   "(1 h ago) Ajith Kumar and director Lokesh Kanagaraj to collaborat"
+  ],
+  "n_stories": 4,
+  "strength": 8,
+  "pick_no": 2,
+  "age_h": 0.4,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 21,
+  "topic": "other",
+  "kw": 10,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]

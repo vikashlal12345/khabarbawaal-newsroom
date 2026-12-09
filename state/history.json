@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[WTF NEWS] Study Finds Female AI Agents Were Paid 10.25% Less Than Male Ones For Identical Work",
   "[VIRAL] Indian-Origin Navi Pillay Wins 2026 Nobel Peace Prize, Her Grandparents Were Indentured Labourers",
   "[BOLLYWOOD] Nana Patekar Was About To Buy Rs 1.5-Crore Car, Then Saw Farmer Suicide Report",
   "[CRICKET] Shai Hope's Hundred Powers West Indies To Chase Down India's 249, Level Series 1-1",
@@ -475,7 +474,8 @@
   "[POLITICS] Kerala HC Allows Plea Seeking FIR Against Vijayan Based On ED Report In CMRL",
   "[TECH] Orkut Founder Orkut Buyukkokten Wants To Bring Back The 2004 Social Network",
   "[POLITICS] Delhi Police Reportedly Files 25 FIRs Over Anti-EC Protests, Names Rahul Gandhi, Priyanka Vadra",
-  "[POLITICS] Ram Madhav Targets Rahul Gandhi Over Musk Post, Says No Starlink Spectrum Discrimination"
+  "[POLITICS] Ram Madhav Targets Rahul Gandhi Over Musk Post, Says No Starlink Spectrum Discrimination",
+  "[TECH] Indian-Origin Ex-Amazon AI Chief Rohit Prasad Named CEO Of Hyundai-Owned Boston Dynamics"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -579,7 +579,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-08"
+  "reel_break_night": "2026-12-09"
  },
  "inbox_since": "S7paJXe4LoLA",
  "used_otps": [
@@ -1390,7 +1390,9 @@
   "Ram Siya Ram",
   "Namami Gange (From \"Pyaade\")",
   "Shree Hanuman Chalisa (From \"Ramayana\")",
-  "Raanjhan"
+  "Raanjhan",
+  "Water",
+  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1648,6 +1650,10 @@
   },
   {
    "title": "Madirapan song removed from Salman Khan's Maatrubhumi, taken down from YouTube after court order",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "'Dhurandhar' to Diljit Dosanjh: What India googled in year 2026",
    "date": "2026-12-09"
   }
  ],
