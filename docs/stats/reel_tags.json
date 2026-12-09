@@ -5210,5 +5210,32 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_am-2026-12-09",
+  "key": "manojkumarbhatiapassesawaycintaacondolencemessage",
+  "kind": "reel_news_am",
+  "secs": 18.7,
+  "at": "2026-12-09T06:34:41+00:00",
+  "type": "news",
+  "bar": 6,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Veteran actor Manoj Kumar Bhatia passes away; CINTAA sh"
+  ],
+  "n_stories": 1,
+  "strength": 1,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "other",
+  "kw": 8,
+  "relate": "own_life",
+  "cover": "window",
+  "sharp": 19,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
