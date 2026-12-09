@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[POLITICS] Kerala HC Allows Plea Seeking FIR Against Vijayan Based On ED Report In CMRL",
   "[TECH] Orkut Founder Orkut Buyukkokten Wants To Bring Back The 2004 Social Network",
   "[POLITICS] Delhi Police Reportedly Files 25 FIRs Over Anti-EC Protests, Names Rahul Gandhi, Priyanka Vadra",
   "[POLITICS] Ram Madhav Targets Rahul Gandhi Over Musk Post, Says No Starlink Spectrum Discrimination",
@@ -475,7 +474,8 @@
   "[POLITICS] 10 Of 20 Rebel TMC MPs Skip Kolkata Meeting Over Speaker's Disqualification Notice",
   "[BOLLYWOOD] Drishyam 3 Nears ₹250 Crore In Week One, Beats Drishyam 2 Lifetime Haul",
   "[TECH] Trump Honours Satya Nadella With Medal Hours After US Suspends Microsoft's Green Card Sponsorship",
-  "[VIRAL] Thailand's Queen Suthida Flies Solo In Fighter Jet, Has 1,188 Hours Of Flight Time"
+  "[VIRAL] Thailand's Queen Suthida Flies Solo In Fighter Jet, Has 1,188 Hours Of Flight Time",
+  "[BOLLYWOOD] Film Body Slams Tanushree Dutta Over 'Evil Dead' Remark On Nana Patekar's Death"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -572,7 +572,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-08",
+  "reel_news_early": "2026-12-09",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-08",
   "reel_break_noon": "2026-12-08",
@@ -1382,7 +1382,9 @@
   "Dhurandhar - Title Track",
   "Jaan ‘Nisaar (Arijit)",
   "Dhun",
-  "Luxury"
+  "Luxury",
+  "Madhosh",
+  "Shararat"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1621,6 +1623,10 @@
   {
    "title": "History comes full circle for Aamir Khan and Ashutosh Gowariker; Lalkaara to go on floors on the EXACT same date as Lagaan, 27 years later",
    "date": "2026-12-08"
+  },
+  {
+   "title": "When a face reader warned Sonakshi Sinha about her Bollywood career",
+   "date": "2026-12-09"
   }
  ],
  "claude_limit": {
