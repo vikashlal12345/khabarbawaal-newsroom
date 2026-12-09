@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[TECH] Indian-Origin Ex-Amazon AI Chief Rohit Prasad Named CEO Of Hyundai-Owned Boston Dynamics",
   "[WTF NEWS] Study Finds Female AI Agents Were Paid 10.25% Less Than Male Ones For Identical Work",
   "[VIRAL] Indian-Origin Navi Pillay Wins 2026 Nobel Peace Prize, Her Grandparents Were Indentured Labourers",
   "[BOLLYWOOD] Nana Patekar Was About To Buy Rs 1.5-Crore Car, Then Saw Farmer Suicide Report",
@@ -475,7 +474,8 @@
   "[BOLLYWOOD] Film Body Slams Tanushree Dutta Over 'Evil Dead' Remark On Nana Patekar's Death",
   "[POLITICS] Kerala HC Allows Plea Seeking FIR Against Vijayan Based On ED Report In CMRL",
   "[TECH] Orkut Founder Orkut Buyukkokten Wants To Bring Back The 2004 Social Network",
-  "[POLITICS] Delhi Police Reportedly Files 25 FIRs Over Anti-EC Protests, Names Rahul Gandhi, Priyanka Vadra"
+  "[POLITICS] Delhi Police Reportedly Files 25 FIRs Over Anti-EC Protests, Names Rahul Gandhi, Priyanka Vadra",
+  "[POLITICS] Ram Madhav Targets Rahul Gandhi Over Musk Post, Says No Starlink Spectrum Discrimination"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -563,7 +563,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-08",
+  "reel_news_pm": "2026-12-09",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-09",
@@ -581,7 +581,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-08"
  },
- "inbox_since": "06kQFCapWnIU",
+ "inbox_since": "S7paJXe4LoLA",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -1644,6 +1644,10 @@
   },
   {
    "title": "Javed Akhtar denied UAE visa despite promising he won't discuss religion",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Madirapan song removed from Salman Khan's Maatrubhumi, taken down from YouTube after court order",
    "date": "2026-12-09"
   }
  ],

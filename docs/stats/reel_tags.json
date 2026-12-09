@@ -5267,5 +5267,35 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_news_pm-2026-12-09",
+  "key": "salmankhanmaatrubhumimadirapansongremoved",
+  "kind": "reel_news_pm",
+  "secs": 18.7,
+  "at": "2026-12-09T10:34:36+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: Kanika evicted? Top three contenders for ",
+   "(under 1 h ago) Madirapan song removed from Salman Khan's Maatrubhumi, ",
+   "(1 h ago) Ranveer Singh's Dhurandhar The Revenge beats Ranbir Kap",
+   "(3 h ago) Actor S.J. Suryah’s car hits woman, injures her in Kasi",
+   "(2 h ago) Rajkummar Rao, Keerthy Suresh's education start-up dram"
+  ],
+  "n_stories": 5,
+  "strength": 3,
+  "pick_no": 2,
+  "age_h": 0.9,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "cover": "portrait",
+  "sharp": 42,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
