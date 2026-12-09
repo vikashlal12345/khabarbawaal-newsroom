@@ -406,7 +406,8 @@
   "b2e43ed2b13f",
   "3aab7cc195f5",
   "5aad6c2ee9ba",
-  "7abbdfb5ffb7"
+  "7abbdfb5ffb7",
+  "390d06d90f75"
  ],
  "recent_headlines": [
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
@@ -556,7 +557,7 @@
   "reel_news_early": "2026-12-09",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-09",
-  "reel_break_noon": "2026-12-08",
+  "reel_break_noon": "2026-12-09",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -955,7 +956,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://scroll.in/article/1097218/nikhil-gupta-sentenced-for-20-years-in-plot-to-assassinate-sikh-separatist-leader-in-new-york",
   "https://www.dnaindia.com/bollywood/report-ramayana-box-office-collection-day-16-yash-film-beats-kgf-2-to-become-his-biggest-blockbuster-in-india-3224422",
   "https://www.bollywoodhungama.com/news/bollywood/salman-khan-apologises-to-shraddha-kapoor-over-maatrubhumi-and-eetha-box-office-clash-i-feel-really-really-bad-about-it/",
   "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-gauahar-khan-calls-amrapali-dubey-indian-beauty-says-every-time-i-see-her-on-screen-even-without-makeup-the-screen-is-lit/articleshow/136043962.cms",
@@ -1034,7 +1034,8 @@
   "https://www.bollywoodhungama.com/news/bollywood/history-comes-full-circle-for-aamir-khan-and-ashutosh-gowariker-lalkaara-to-go-on-floors-on-the-exact-same-date-as-lagaan-27-years-later/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bahut-badi-galti-when-a-face-reader-warned-sonakshi-sinha-about-her-bollywood-career/articleshow/136577334.cms",
   "https://timesofindia.indiatimes.com/city/mumbai/janhvi-kapoors-bandra-home-breached-by-man-posing-as-story-writer-steals-designer-clothes-worth-rs-50000/articleshow/136578816.cms",
-  "https://www.bollywoodhungama.com/news/bollywood/veteran-actor-manoj-kumar-bhatia-passes-away-cintaa-shares-condolence-message/"
+  "https://www.bollywoodhungama.com/news/bollywood/veteran-actor-manoj-kumar-bhatia-passes-away-cintaa-shares-condolence-message/",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-denied-uae-visa-despite-the-veteran-screenwriters-declaration-that-he-wont-discuss-religion-or-politics-report/articleshow/136585232.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1251,10 +1252,6 @@
   }
  ],
  "songs_recent": [
-  "Arz Kiya Hai | Coke Studio Bharat",
-  "Zaalima",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-  "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
   "Gehra Hua",
   "Dhurandhar - Title Track",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
@@ -1290,7 +1287,11 @@
   "Narayan Mil Jayega",
   "Ram Siya Ram",
   "Namami Gange (From \"Pyaade\")",
-  "Shree Hanuman Chalisa (From \"Ramayana\")"
+  "Shree Hanuman Chalisa (From \"Ramayana\")",
+  "Teri Meri Kahaani",
+  "Raanjhan",
+  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+  "Aao Ri Chirraiya (From \"Mysaa\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1368,6 +1369,10 @@
   },
   {
    "title": "Veteran actor Manoj Kumar Bhatia passes away; CINTAA shares condolence message",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Javed Akhtar denied UAE visa despite promising he won't discuss religion",
    "date": "2026-12-09"
   }
  ],
