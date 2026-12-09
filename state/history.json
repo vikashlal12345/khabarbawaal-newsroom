@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[TECH] Orkut Founder Orkut Buyukkokten Wants To Bring Back The 2004 Social Network",
   "[POLITICS] Delhi Police Reportedly Files 25 FIRs Over Anti-EC Protests, Names Rahul Gandhi, Priyanka Vadra",
   "[POLITICS] Ram Madhav Targets Rahul Gandhi Over Musk Post, Says No Starlink Spectrum Discrimination",
   "[TECH] Indian-Origin Ex-Amazon AI Chief Rohit Prasad Named CEO Of Hyundai-Owned Boston Dynamics",
@@ -475,7 +474,8 @@
   "[BOLLYWOOD] Drishyam 3 Nears ₹250 Crore In Week One, Beats Drishyam 2 Lifetime Haul",
   "[TECH] Trump Honours Satya Nadella With Medal Hours After US Suspends Microsoft's Green Card Sponsorship",
   "[VIRAL] Thailand's Queen Suthida Flies Solo In Fighter Jet, Has 1,188 Hours Of Flight Time",
-  "[BOLLYWOOD] Film Body Slams Tanushree Dutta Over 'Evil Dead' Remark On Nana Patekar's Death"
+  "[BOLLYWOOD] Film Body Slams Tanushree Dutta Over 'Evil Dead' Remark On Nana Patekar's Death",
+  "[POLITICS] Kerala HC Allows Plea Seeking FIR Against Vijayan Based On ED Report In CMRL"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -574,14 +574,14 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-09",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-08",
+  "reel_break_am": "2026-12-09",
   "reel_break_noon": "2026-12-08",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-08"
  },
- "inbox_since": "jWRx8h9AgVrC",
+ "inbox_since": "XJrVqfyUwuig",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -1384,7 +1384,8 @@
   "Dhun",
   "Luxury",
   "Madhosh",
-  "Shararat"
+  "Shararat",
+  "Toxic"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1626,6 +1627,10 @@
   },
   {
    "title": "When a face reader warned Sonakshi Sinha about her Bollywood career",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "'Story writer' enters Janhvi Kapoor's home, steals designer clothes worth Rs 50k",
    "date": "2026-12-09"
   }
  ],
