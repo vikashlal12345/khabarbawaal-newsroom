@@ -1,5 +1,55 @@
 [
  {
+  "id": "reel_news_am-2026-12-09",
+  "image": "posts/20261209-0634-reel_news_am-2026-12-09.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261209-063441-reel_news_am-2026-12-09.mp4",
+  "headline": "Veteran actor Manoj Kumar Bhatia passes away; CINTAA shares condolence message",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Manoj Kumar Bhatia passes away, CINTAA condolence message 🙏\nVeteran actor Manoj Kumar Bhatia ka nidhan ho gaya hai.\nCINTAA ne unke liye shok sandesh share kiya hai.\nIndustry ne ek veteran kalakaar ko kho diya.\nUnki sabse yaadgaar film ya role kaun sa tha? Ek naam likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#manojkumarbhatia #cintaa #bollywoodnews #rip #reelsindia\n\n(Manoj Kumar Bhatia, Manoj Kumar Bhatia death, Manoj Kumar Bhatia passes away, veteran actor passes away, CINTAA condolence, CINTAA statement, Bollywood actor death news, shraddhanjali)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/bollywood/veteran-actor-manoj-kumar-bhatia-passes-away-cintaa-shares-condolence-message/",
+  "pin_comment": "Ye khabar unke har fan ko bhejo, shraddhanjali do 👇",
+  "songs": [
+   {
+    "title": "Narayan Mil Jayega",
+    "artist": "Payal Dev, Jubin Nautiyal",
+    "lang": "hindi",
+    "mood": "calm, respectful tribute tone"
+   },
+   {
+    "title": "Ram Siya Ram",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "shraddhanjali, peaceful and devotional"
+   },
+   {
+    "title": "Namami Gange (From \"Pyaade\")",
+    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
+    "lang": "new",
+    "mood": "serene, spiritual farewell feel"
+   },
+   {
+    "title": "Shree Hanuman Chalisa (From \"Ramayana\")",
+    "artist": "A.R. Rahman",
+    "lang": "new",
+    "mood": "devotional calm for tribute"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "⚠️ Sensitive story (death / crime / abuse / attack): check that no photo shows a victim, a child or a private person before posting.",
+    "Fact corrected to match the article: Article says he 'reportedly' appeared in 300+ films and shows; it's not confirmed fact."
+   ],
+   "fixed": [
+    "300 se zyada projects kiye → reports ke mutabik 300 se zyada projects kiye"
+   ]
+  },
+  "created_at": "2026-12-09T06:34:41+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-09",
   "image": "posts/20261209-0435-reel_break_am-2026-12-09.jpg",
   "kind": "reel",
@@ -290,54 +340,5 @@
    ]
   },
   "created_at": "2026-12-08T08:34:55+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-08",
-  "image": "posts/20261208-0634-reel_news_am-2026-12-08.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261208-063400-reel_news_am-2026-12-08.mp4",
-  "headline": "“I have done King primarily for Suhana Khan… she is sensational in the film,” shares Abhishek Bachchan",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Abhishek Bachchan King Suhana Khan Shah Rukh Khan 🎬\n\nAbhishek ne bataya ki King unhone mainly Suhana Khan ke liye ki.\nUnke mutabiq Suhana film mein 'sensational' hain.\nFilm Shah Rukh Khan ki hai.\n\nIs khabar par ek emoji likho: dil, taali ya aag? 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#SuhanaKhan #AbhishekBachchan #ShahRukhKhan #KingMovie #reelsindia\n\n(Abhishek Bachchan, Suhana Khan, Shah Rukh Khan, King movie, Abhishek Bachchan King, Suhana Khan King, SRK King)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/i-have-done-king-primarily-for-suhana-khan-she-is-sensational-in-the-film-shares-abhishek-bachchan/",
-  "pin_comment": "Apne SRK fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Tabaahi (From \"Toxic\")",
-    "artist": "Raj Shekhar, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "swag aur big-film hype"
-   },
-   {
-    "title": "Dilruba Dilnasheen",
-    "artist": "Rito Riba, Siddhant Kaushal",
-    "lang": "hindi",
-    "mood": "star kid ki tareef"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "new",
-    "mood": "King film ka hi gaana"
-   },
-   {
-    "title": "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
-    "artist": "Vishal Shelke, Ghulam Mohd. Khavar",
-    "lang": "new",
-    "mood": "light, feel-good vibe"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article quotes him saying he did the film 'primarily' for Suhana, not only for her"
-   ],
-   "fixed": [
-    "Abhishek Bachchan ne King sirf Suhana ke liye ki → Abhishek Bachchan ne King mainly Suhana ke liye ki"
-   ]
-  },
-  "created_at": "2026-12-08T06:34:00+00:00"
  }
 ]
