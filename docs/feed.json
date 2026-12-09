@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_news_pm-2026-12-09",
+  "image": "posts/20261209-1034-reel_news_pm-2026-12-09.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261209-103436-reel_news_pm-2026-12-09.mp4",
+  "headline": "Madirapan song removed from Salman Khan's Maatrubhumi, taken down from YouTube after court order",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Salman Khan Maatrubhumi Madirapan song removed 🎬\nCourt order ke baad Madirapan gaana YouTube se hata diya gaya.\nHigh Court mein agli sunwai 11 December ko hai.\nSupreme Court ne makers ki plea mein dakhal dene se mana kar diya tha, jiske baad makers ne plea wapas le li.\nKya gaana hatana sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#salmankhan #maatrubhumi #bollywoodnews #madirapan #reelsindia\n\n(Salman Khan, Maatrubhumi, Madirapan song, Madirapan removed, Maatrubhumi court order, Salman Khan new movie, Himesh Reshammiya, High Court hearing 11 December)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/madirapan-song-from-salman-khan-maatrubhumi-removed-from-youtube-amid-court-setback-101796808504805.html",
+  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Soulmate",
+    "artist": "Badshah, Arijit Singh",
+    "lang": "hindi",
+    "mood": "dil toota gaane ka dard"
+   },
+   {
+    "title": "Sahiba",
+    "artist": "Jasleen Royal, Stebin Ben",
+    "lang": "hindi",
+    "mood": "emotional Salman fans vibe"
+   },
+   {
+    "title": "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")",
+    "artist": "Sajid Khan",
+    "lang": "new",
+    "mood": "isi film ka doosra gaana"
+   },
+   {
+    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "Himesh ka dard bhara track"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article: SC declined to interfere and told makers to approach High Court; the plea was then withdrawn. It did not refuse to hear it beforehand.",
+    "Fact corrected to match the article: Article says prints are reportedly being gradually replaced, not already all removed."
+   ],
+   "fixed": [
+    "Supreme Court ne makers ki plea sunne se pehle hi mana kar diya tha. → Supreme Court ne makers ki plea mein dakhal dene se mana kar diya tha, jiske baad makers ne plea wapas le li.",
+    "Madirapan gaana ab Maatrubhumi ke theatre prints se bhi hata diya gaya → Madirapan gaana ab Maatrubhumi ke theatre prints se bhi hataya ja raha hai"
+   ]
+  },
+  "created_at": "2026-12-09T10:34:36+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-09",
   "image": "posts/20261209-0834-reel_break_noon-2026-12-09.jpg",
   "kind": "reel",
@@ -342,52 +393,5 @@
    ]
   },
   "created_at": "2026-12-08T10:36:49+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-08",
-  "image": "posts/20261208-0834-reel_break_noon-2026-12-08.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261208-083455-reel_break_noon-2026-12-08.mp4",
-  "headline": "Amitabh Bachchan praises Prabhas as they reunite for Kalki 2: “Stratospheric superstar”",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Amitabh Bachchan Prabhas Kalki 2 sets par wapas 🎬\nAmitabh ne blog par likha ki Kalki 2 ka chhota shoot schedule Prabhas ke saath khatam hua.\nUnhone Prabhas ko \"most humble and loving presence\" kaha.\nBete Abhishek Bachchan bhi sets par unse milne aaye.\nApne Prabhas ya Big B fan dost ko ye Reel bhejo 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #AmitabhBachchan #Prabhas #Kalki2 #Bollywood\n\n(Amitabh Bachchan, Prabhas, Kalki 2, Kalki 2898 AD, Amitabh Bachchan blog, Abhishek Bachchan, Nag Ashwin, Kalki 2 shooting, Bollywood news)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/amitabh-bachchan-praises-prabhas-as-they-reunite-for-kalki-2-stratospheric-superstar/",
-  "pin_comment": "Apne Prabhas ya Big B fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Jo Tum Mere Ho",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "warm bond, respect between stars"
-   },
-   {
-    "title": "Dhun",
-    "artist": "Mithoon, Arijit Singh",
-    "lang": "hindi",
-    "mood": "soft reunion feel"
-   },
-   {
-    "title": "Mangal Rang (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "grand, uplifting big-star moment"
-   },
-   {
-    "title": "Daavadol (From \" Mr. & Mrs. Grey\")",
-    "artist": "Haroon-Gavin, Siddhant Kaushal",
-    "lang": "new",
-    "mood": "light, happy celebration vibe"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": [
-    "Big B Kalki 2 sets par lauute, Prabhas ke saath → Big B Kalki 2 sets par laute, Prabhas ke saath"
-   ]
-  },
-  "created_at": "2026-12-08T08:34:55+00:00"
  }
 ]

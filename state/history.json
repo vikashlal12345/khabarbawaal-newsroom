@@ -407,7 +407,8 @@
   "3aab7cc195f5",
   "5aad6c2ee9ba",
   "7abbdfb5ffb7",
-  "390d06d90f75"
+  "390d06d90f75",
+  "aac4481ff957"
  ],
  "recent_headlines": [
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
@@ -545,7 +546,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-08",
+  "reel_news_pm": "2026-12-09",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-09",
@@ -563,7 +564,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-08"
  },
- "inbox_since": "06kQFCapWnIU",
+ "inbox_since": "S7paJXe4LoLA",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -956,7 +957,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.dnaindia.com/bollywood/report-ramayana-box-office-collection-day-16-yash-film-beats-kgf-2-to-become-his-biggest-blockbuster-in-india-3224422",
   "https://www.bollywoodhungama.com/news/bollywood/salman-khan-apologises-to-shraddha-kapoor-over-maatrubhumi-and-eetha-box-office-clash-i-feel-really-really-bad-about-it/",
   "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-gauahar-khan-calls-amrapali-dubey-indian-beauty-says-every-time-i-see-her-on-screen-even-without-makeup-the-screen-is-lit/articleshow/136043962.cms",
   "https://news.abplive.com/entertainment/dadasaheb-phalke-awards-2026-dhurandhar-saiyaara-lead-ranveer-singh-aneet-padda-take-top-honours-1876921",
@@ -1035,7 +1035,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bahut-badi-galti-when-a-face-reader-warned-sonakshi-sinha-about-her-bollywood-career/articleshow/136577334.cms",
   "https://timesofindia.indiatimes.com/city/mumbai/janhvi-kapoors-bandra-home-breached-by-man-posing-as-story-writer-steals-designer-clothes-worth-rs-50000/articleshow/136578816.cms",
   "https://www.bollywoodhungama.com/news/bollywood/veteran-actor-manoj-kumar-bhatia-passes-away-cintaa-shares-condolence-message/",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-denied-uae-visa-despite-the-veteran-screenwriters-declaration-that-he-wont-discuss-religion-or-politics-report/articleshow/136585232.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-denied-uae-visa-despite-the-veteran-screenwriters-declaration-that-he-wont-discuss-religion-or-politics-report/articleshow/136585232.cms",
+  "https://www.hindustantimes.com/entertainment/bollywood/madirapan-song-from-salman-khan-maatrubhumi-removed-from-youtube-amid-court-setback-101796808504805.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1252,10 +1253,6 @@
   }
  ],
  "songs_recent": [
-  "Gehra Hua",
-  "Dhurandhar - Title Track",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-  "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
   "Kabhi Shaam Dhale",
   "Jaan ‘Nisaar (Arijit)",
   "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
@@ -1291,7 +1288,11 @@
   "Teri Meri Kahaani",
   "Raanjhan",
   "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-  "Aao Ri Chirraiya (From \"Mysaa\")"
+  "Aao Ri Chirraiya (From \"Mysaa\")",
+  "Soulmate",
+  "Sahiba",
+  "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1373,6 +1374,10 @@
   },
   {
    "title": "Javed Akhtar denied UAE visa despite promising he won't discuss religion",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Madirapan song removed from Salman Khan's Maatrubhumi, taken down from YouTube after court order",
    "date": "2026-12-09"
   }
  ],
