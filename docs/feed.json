@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_night-2026-12-10",
+  "image": "posts/20261210-1334-reel_break_night-2026-12-10.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261210-133428-reel_break_night-2026-12-10.mp4",
+  "headline": "Gulshan Devaiah marries ex-wife Kallirroi Tziafeta again 6 years after divorce, shares adorable pics from ‘second chapter of their lives together’",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Gulshan Devaiah Kallirroi Tziafeta ne dobara shaadi ki 💍\nShaadi 25 November 2026 ko ghar par hui, 6 saal baad second chapter.\n2012 mein shaadi, 2020 mein alag hue the.\nKonkona, Kalki, Mrunal ne di badhai.\nIs second chance ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #GulshanDevaiah #Bollywood #BollywoodNews #Kantara\n\n(Gulshan Devaiah, Kallirroi Tziafeta, Gulshan Devaiah wedding, Gulshan Devaiah ex-wife, Kantara actor, second chapter, Bollywood couple remarry, Hunterrr actor)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/gulshan-devaiah-marries-ex-wife-kallirroi-tziafeta-again-6-years-after-divorce-shares-adorable-pics-from-second-chapter-of-their-lives-together-101796900327581.html",
+  "pin_comment": "Apne Gulshan Devaiah fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Dilruba Dilnasheen",
+    "artist": "Rito Riba, Siddhant Kaushal",
+    "lang": "hindi",
+    "mood": "romantic second chance"
+   },
+   {
+    "title": "Arz Kiya Hai | Coke Studio Bharat",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "soft love reunion"
+   },
+   {
+    "title": "Judi Jodi (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "jodi reunited feel"
+   },
+   {
+    "title": "Baliye (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "wedding celebration vibe"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-10T13:34:28+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-10",
   "image": "posts/20261210-1037-reel_news_pm-2026-12-10.jpg",
   "kind": "reel",
@@ -244,50 +289,5 @@
    ]
   },
   "created_at": "2026-12-10T02:40:09+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-09",
-  "image": "posts/20261209-1334-reel_break_night-2026-12-09.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261209-133421-reel_break_night-2026-12-09.mp4",
-  "headline": "'Dhurandhar' to Diljit Dosanjh: What India googled in year 2026",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Diljit Dosanjh Google Year in Search 2026 India 🔍\nConcert searches mein Diljit Dosanjh sabse upar rahe.\nMovies mein Dhurandhar: The Revenge ne top spot liya.\nKaran Aujla aur Arijit Singh unke baad aaye.\nAapka 2026 ka top search kaunsa tha? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Deccan Herald (link pinned in comments 👇)\n\n#reelsindia #diljitdosanjh #dhurandhar #googleyearinsearch #bollywood\n\n(Diljit Dosanjh, Google Year in Search 2026, Dhurandhar The Revenge, Ramayan Part 1, Jailer 2, Off Campus, The Traitors, Karan Aujla, Arijit Singh, What India googled 2026)",
-  "source": "Deccan Herald",
-  "source_url": "https://www.deccanherald.com/entertainment/dhurandhar-to-diljit-dosanjh-what-india-googled-in-year-2026-4247749",
-  "pin_comment": "Apne Diljit fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Water",
-    "artist": "Diljit Dosanjh, Mixsingh",
-    "lang": "hindi",
-    "mood": "Diljit ka naam, hype"
-   },
-   {
-    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-    "artist": "Shashwat Sachdev, Shahzad Ali",
-    "lang": "hindi",
-    "mood": "Dhurandhar search list mein"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "new",
-    "mood": "saal ka yaadgar vibe"
-   },
-   {
-    "title": "Aaya (From \"Ganesh : Dust To Stardust\")",
-    "artist": "Junaid Kumar, Sameer",
-    "lang": "new",
-    "mood": "trending entry ka feel"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-09T13:34:21+00:00"
  }
 ]

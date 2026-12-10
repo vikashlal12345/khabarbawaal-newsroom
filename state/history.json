@@ -412,7 +412,8 @@
   "b2521e51ff53",
   "77331afcec4d",
   "b8e09560cd2f",
-  "47b58483284a"
+  "47b58483284a",
+  "3ed5bc394ff4"
  ],
  "recent_headlines": [
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
@@ -566,9 +567,9 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-09"
+  "reel_break_night": "2026-12-10"
  },
- "inbox_since": "OwT17fIbtBPR",
+ "inbox_since": "oNBWIrjeNdra",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -961,7 +962,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-pays-tribute-to-26-11-pahalgam-attack-and-delhi-blasts-victims-at-global-peace-honours-1877014",
   "https://www.bollywoodhungama.com/news/bollywood/dharma-productions-and-dopamine-studios-announce-new-monster-thriller-kaaliya-starring-kartik-aaryan-set-to-release-on-may-5-2028/",
   "https://www.thehindu.com/news/national/diljit-dosanjh-questions-ban-on-his-songs-calls-decision-double-standards/article71731138.ece",
   "https://www.deccanherald.com/entertainment/ramayana-box-office-film-crosses-rs-1000-crore-at-domestic-box-office-4227486",
@@ -1040,7 +1040,8 @@
   "https://www.thehawk.in/news/showbiz/bollywood/ibrahim-ali-khan-opens-up-on-absence-of-father-saif-ali-khan-in-childhood-post-separation-with-amrita-singh",
   "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-cm-omar-abdullah-backs-qazi-touqeer-urges-fans-to-vote-for-him/ar-AA2jf461",
   "https://news.abplive.com/astro/astro-analysis-why-is-december-24-special-for-shah-rukh-khan-s-king-know-the-numerology-behind-it-1879649",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-wins-the-internet-as-she-stands-up-for-ibrahim-ali-khan-and-reacts-to-alia-bhatt-reading-out-his-message-on-koffee-with-karan-teri-chachi-thodi-hai-was-epic-watch-videos/articleshow/136616965.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-wins-the-internet-as-she-stands-up-for-ibrahim-ali-khan-and-reacts-to-alia-bhatt-reading-out-his-message-on-koffee-with-karan-teri-chachi-thodi-hai-was-epic-watch-videos/articleshow/136616965.cms",
+  "https://www.hindustantimes.com/entertainment/bollywood/gulshan-devaiah-marries-ex-wife-kallirroi-tziafeta-again-6-years-after-divorce-shares-adorable-pics-from-second-chapter-of-their-lives-together-101796900327581.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1257,10 +1258,6 @@
   }
  ],
  "songs_recent": [
-  "Alfaaz",
-  "Toxic",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
   "Narayan Mil Jayega",
   "Ram Siya Ram",
   "Namami Gange (From \"Pyaade\")",
@@ -1296,7 +1293,11 @@
   "Teri Meri Kahaani",
   "Jo Tum Mere Ho",
   "Daddy Cool - KING Version (From \"KING\")",
-  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")"
+  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
+  "Dilruba Dilnasheen",
+  "Arz Kiya Hai | Coke Studio Bharat",
+  "Judi Jodi (From \"Ramayana\")",
+  "Baliye (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1382,6 +1383,10 @@
   },
   {
    "title": "Sara wins over the internet as she backs Ibrahim, reacts to Alia mocking him: VIDEO",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Gulshan Devaiah marries ex-wife Kallirroi Tziafeta again 6 years after divorce, shares adorable pics from ‘second chapter of their lives together’",
    "date": "2026-12-10"
   }
  ],

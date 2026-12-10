@@ -5470,5 +5470,35 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-10",
+  "key": "gulshandevaiahkallirroitziafetanedobarashaadiki",
+  "kind": "reel_break_night",
+  "secs": 17.3,
+  "at": "2026-12-10T13:34:28+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: Arishfa Khan Eliminated from Ticket to Fi",
+   "(1 h ago) Gulshan Devaiah remarries Kallirroi Tziafeta after 6 ye",
+   "(1 h ago) Gulshan Devaiah marries ex-wife Kallirroi Tziafeta agai",
+   "(under 1 h ago) Archana Puran Singh's son Aaryamann to marry fiancée Yo",
+   "(2 h ago) Exclusive| Salman Khan sir was so excited about Madirap",
+   "(under 1 h ago) Gulshan marries Kallirroi for the second time after div",
+   "(1 h ago) Samay makes dubbing debut as Kevin Hart's Mouse in 'Jum"
+  ],
+  "n_stories": 7,
+  "strength": 6,
+  "pick_no": 3,
+  "age_h": 1.4,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 17,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]
