@@ -2372,11 +2372,14 @@ def is_child_story(title: str) -> bool:
     return bool(CHILD_WORDS.search(title) and not FEELINGS.search(title))
 
 
+LIST_STORY = re.compile(r"(?i)\b(year in search|year in review|year[- ]ender|what india (?:googled|searched|watched)|most[- ]searched|googled in 20\d\d|top \d+|best of 20\d\d|\d+ (?:best|biggest) \w+ of 20\d\d|list of)\b")
+
+
 def is_weak_type(s: dict) -> bool:
     """Owner, 13 Nov 2026 (the 8 AM throwback got 256 views, the 10 AM production-designer talk 428, the 4 PM film announcement 365 while SRK / Sai Pallavi stories were in the
     list): film announcements, throwbacks and technical talks are not the stories that get forwarded. Headline only."""
     t = s["title"]
-    return bool(ANNOUNCE.search(t) or THROWBACK.search(t) or TECHNICAL.search(t) or LOW_VIEWS.search(t) or is_child_story(t))
+    return bool(ANNOUNCE.search(t) or THROWBACK.search(t) or TECHNICAL.search(t) or LOW_VIEWS.search(t) or is_child_story(t) or LIST_STORY.search(t))   # 10 Dec 2026: a 'what India googled' list has no single hero (the 9 Dec 7 PM card mixed Dhurandhar, Diljit and an unrelated poster)
 
 
 STRENGTH_SYSTEM = ("You are a Bollywood editor for an Instagram page for Indians aged 18-34. From a short list of stories, score how likely each is to be WATCHED TO THE END and SENT TO A FRIEND "
@@ -2893,6 +2896,90 @@ def make_breaking_reel(kind: str, state: dict, feed: list, today: str, tmp: str)
     raise last_err
 
 
+SYNC_SCHEMA = {"type": "object", "properties": {
+    "consistent": {"type": "boolean", "description": "false ONLY when the hook's main person / film / subject is not mentioned or clearly implied by the headline and bullets (the card talks about something else)"},
+    "caption": {"type": "string"}, "pin_comment": {"type": "string"},
+    "hashtags": {"type": "array", "items": {"type": "string"}}, "keywords": {"type": "array", "items": {"type": "string"}},
+    "why": {"type": "string"}},
+    "required": ["consistent", "caption", "pin_comment", "hashtags", "keywords", "why"], "additionalProperties": False}
+
+
+def sync_card(opt: dict, facts: str) -> None:
+    """🔗 One last look (owner 10 Dec 2026: the 9 Dec 7 PM Reel opened on Dhurandhar / Ranveer, the card said Ramayan and Jailer 2, the caption, hashtags and pinned
+    comment were about Diljit's concerts): the caption, pinned comment, hashtags and search words are written again from what is ON the card, about the SAME
+    subject as the hook. The caption's last line (the relatable ask) is kept. A card whose hook is about something its own lines never mention raises, so another story is tried."""
+    import fun
+    card = {"hook": opt["hook"], "headline": opt["headline"], "bullets": opt["bullets"], "question": opt["question"]}
+    old = {"caption": opt.get("caption", ""), "pin_comment": opt.get("pin_comment", ""), "hashtags": opt.get("hashtags", []), "keywords": opt.get("keywords", [])}
+    try:
+        res = fun.claude_json(
+            "You are the last editor of an Instagram Reel card for Indians aged 18-34. The Reel shows ONLY: the hook (big, on the first photo), then the headline, 3 bullets and the one-word "
+            "question. Make the caption, pinned comment, hashtags and search words match EXACTLY what the Reel shows, about the SAME person / film / subject as the hook. Rules: (1) caption = a first "
+            "line with the searchable names + the event, then 2-3 short Hinglish fact lines taken from the card's bullets or the story text, same subject only; keep the LAST line of the old "
+            "caption word for word (it is the viewer's ask); (2) pin_comment: max 14 words, no hashtags, a share nudge naming the person / film the HOOK is about ('Apne ___ fan dost ko bhejo 👇'); "
+            "(3) hashtags: exactly 5, include #reelsindia, only names / films / events that are on the card; (4) keywords: 6-10 search words, only things on the card or in the story, no '#'; "
+            "(5) never add a name, number or claim that is not in the story text; Roman letters only (no Devanagari). Set consistent=false ONLY when the hook's main subject is "
+            "not mentioned or clearly implied by the headline and bullets.",
+            f"Card: {json.dumps(card, ensure_ascii=False)}\n\nOld caption / pinned comment / hashtags / keywords: {json.dumps(old, ensure_ascii=False)}\n\nStory text:\n{facts[:4000]}",
+            SYNC_SCHEMA, CONFIG.get("membership_model", "sonnet"), purpose="card sync")
+    except Exception as e:
+        if type(e).__name__ == "ClaudeLimit" or fun.is_limit(str(e)):
+            raise
+        print(f"  ! card sync failed ({str(e)[:100]}): the writer's caption stays")
+        return
+    print(f"  card sync: consistent={res['consistent']} ({res['why'][:110]})")
+    if not res["consistent"]:
+        raise RuntimeError("the card's hook is about something its own lines never mention: this story is skipped")
+    lines = [x for x in str(res["caption"]).strip().split("\n") if x.strip()]
+    last = [x for x in str(old["caption"]).rstrip().split("\n") if x.strip()][-1:] or []
+    if len(lines) >= 2 and last:
+        if lines[-1] != last[0]:   # the ask line stays
+            lines = lines[:-1] + last if near_dup(lines[-1], last[0]) or "👇" in lines[-1] else lines + last
+        opt["caption"] = unescape("\n".join(lines))
+    if str(res["pin_comment"]).strip() and len(str(res["pin_comment"]).split()) <= 16:
+        opt["pin_comment"] = unescape(str(res["pin_comment"]).strip())
+    tags = [("#" + t.lstrip("#").replace(" ", "")) for t in res["hashtags"] if t.strip()]
+    if len(tags) == 5 and "#reelsindia" in [t.lower() for t in tags]:
+        opt["hashtags"] = tags
+    kws = [re.sub(r"\s+", " ", plain_letters(str(k)).replace("#", "")).strip(" ,.()") for k in res["keywords"]]
+    kws = [k for k in dict.fromkeys(kws) if 2 < len(k) < 60][:10]
+    if len(kws) >= 3:
+        opt["keywords"] = kws
+        TAGS["kw"] = len(kws)
+
+
+def pick_details_photo(photos: list, cover_i: int, card_text: str, tmp: str) -> int:
+    """🖼️ The details frame's photo (owner 10 Dec 2026: it showed a collage of Diljit Dosanjh and an unrelated 'I AM HOME' cover for a card about movies): the AI looks at the other REAL
+    photos with the card's text and keeps one that clearly shows the person / film the card is about, never a collage of different people, an album / song cover or another story's picture.
+    None fits -> the cover photo is shown again (a sharp photo of the right person beats a wrong one). Check failed -> the old choice."""
+    import fun
+    cands = [k for k in range(len(photos)) if k != cover_i]
+    if not cands:
+        return cover_i
+    folder = os.path.join(tmp, "details_check")
+    os.makedirs(folder, exist_ok=True)
+    for k in cands:
+        small = photos[k].convert("RGB")
+        small.thumbnail((640, 640))
+        small.save(os.path.join(folder, f"photo{k + 1}.jpg"), quality=85)
+    schema = {"type": "object", "properties": {"best": {"type": "integer", "description": "photo number that fits, 0 when none fits"}, "why": {"type": "string"}},
+              "required": ["best", "why"], "additionalProperties": False}
+    try:
+        res = fun.claude_json(
+            "You choose the photo for the details frame of a Bollywood news card. Open every photo with the Read tool. Pick the ONE that clearly shows the person / film the card is about, "
+            "sharp and with a clear face or scene. Reject: a collage or split picture of different people, an album / song / poster cover with other names on it, a picture of another story, "
+            "a text screenshot, a crowd. Answer 0 when none fits.",
+            f"Card text: {card_text}\n\nPhotos: " + ", ".join(f"photo{k + 1}.jpg" for k in cands),
+            schema, CONFIG.get("membership_model", "sonnet"), purpose="details photo", folder=folder)
+    except Exception as e:
+        if type(e).__name__ == "ClaudeLimit" or fun.is_limit(str(e)):
+            raise
+        print(f"  ! details photo check failed ({str(e)[:80]}): the old choice stays")
+        return cands[0]
+    print(f"  details photo: {res['best']} ({res['why'][:110]})")
+    return res["best"] - 1 if (res["best"] - 1) in cands else cover_i
+
+
 def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs) -> None:
     import fun
     import generate as g
@@ -2914,7 +3001,7 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
     if str(story.get("hot", "")).startswith("BIG POLITICS"):
         state["big_politics_day"] = __import__("schedule").ist_now().date().isoformat()
     TAGS.update({"type": "breaking", "cover": cover_kind(photos[cover_i][0], photos[cover_i][1]), "photos": 2, "sharp": round(photo_sharpness(photos[cover_i][0]))})
-    other_i = next((k for k in range(real_n) if k != cover_i), cover_i)   # the details frame: another real photo
+    other_i = next((k for k in range(real_n) if k != cover_i), cover_i)   # the details frame: another real photo (checked against the card text below)
     import carousel
     facts = carousel.story_text(it["link"], it["title"], story.get("summary", ""))
     if len(facts.strip()) < 300 or carousel.unrelated_text(facts, it["title"]):   # 30 Oct 2026: the 2 PM card tried the same unreadable story 3 times; 13 Nov 2026: a page with only a cookie notice
@@ -2943,6 +3030,9 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
             kept.append(x)
     if len(kept) >= 2:
         opt["bullets"] = kept
+    sync_card(opt, facts)   # 10 Dec 2026: caption, pinned comment, hashtags and search words = the card's own subject
+    if real_n > 1:
+        other_i = pick_details_photo([x[0] for x in photos[:real_n]], cover_i, " | ".join([opt["hook"], opt["headline"]] + opt["bullets"]), tmp)
     songs_picked = checked_songs(opt.pop("songs", []), songs)
     out = os.path.join(tmp, "reel.mp4")
 
