@@ -1,21 +1,4 @@
 {
- "2026-11-08": {
-  "reel_devotion-2026-11-08": {
-   "tag": "🎬 REEL · 🙏 SHUBH DIWALI",
-   "at": "2026-11-08T00:33:26+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-08": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-08T02:35:22+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-08": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-08T04:34:47+00:00",
-   "auto": false
-  }
- },
  "2026-11-09": {
   "reel_news_night-2026-11-09": {
    "tag": "🎬 REEL · BOLLYWOOD",
@@ -1061,6 +1044,13 @@
   "reel_break_night-2026-12-09": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-09T13:34:21+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-10": {
+  "reel_news_early-2026-12-10": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-10T02:40:09+00:00",
    "auto": false
   }
  }

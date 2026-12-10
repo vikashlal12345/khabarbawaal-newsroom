@@ -428,7 +428,6 @@
   "329acbfe13f6"
  ],
  "recent_headlines": [
-  "[VIRAL] Indian-Origin Navi Pillay Wins 2026 Nobel Peace Prize, Her Grandparents Were Indentured Labourers",
   "[BOLLYWOOD] Nana Patekar Was About To Buy Rs 1.5-Crore Car, Then Saw Farmer Suicide Report",
   "[CRICKET] Shai Hope's Hundred Powers West Indies To Chase Down India's 249, Level Series 1-1",
   "[CUTE] Cutest Chachu Call Ever: Baby's Sweet Smile Melts Hearts",
@@ -475,7 +474,8 @@
   "[TECH] Orkut Founder Orkut Buyukkokten Wants To Bring Back The 2004 Social Network",
   "[POLITICS] Delhi Police Reportedly Files 25 FIRs Over Anti-EC Protests, Names Rahul Gandhi, Priyanka Vadra",
   "[POLITICS] Ram Madhav Targets Rahul Gandhi Over Musk Post, Says No Starlink Spectrum Discrimination",
-  "[TECH] Indian-Origin Ex-Amazon AI Chief Rohit Prasad Named CEO Of Hyundai-Owned Boston Dynamics"
+  "[TECH] Indian-Origin Ex-Amazon AI Chief Rohit Prasad Named CEO Of Hyundai-Owned Boston Dynamics",
+  "[WTF NEWS] Study Finds Female AI Agents Were Paid 10.25% Less Than Male Ones For Identical Work"
  ],
  "turn": 154,
  "empty_runs": 0,
@@ -572,7 +572,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-09",
+  "reel_news_early": "2026-12-10",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-09",
   "reel_break_noon": "2026-12-09",
@@ -1655,6 +1655,10 @@
   {
    "title": "'Dhurandhar' to Diljit Dosanjh: What India googled in year 2026",
    "date": "2026-12-09"
+  },
+  {
+   "title": "'Eetha' box office collection day 6: Shraddha Kapoor's period drama sees 17.2% drop",
+   "date": "2026-12-10"
   }
  ],
  "claude_limit": {
