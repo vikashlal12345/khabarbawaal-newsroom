@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_news_pm-2026-12-10",
+  "image": "posts/20261210-1037-reel_news_pm-2026-12-10.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261210-103723-reel_news_pm-2026-12-10.mp4",
+  "headline": "Sara wins over the internet as she backs Ibrahim, reacts to Alia mocking him: VIDEO",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Sara Ali Khan Ibrahim Ali Khan Alia Bhatt Koffee With Karan 🔥\nKaran Johar ke episode mein Alia ne Ibrahim ka appreciation message padha.\nSara ne bhai ke liye khul kar awaaz uthayi.\nVideo internet par chha gaya.\nSara ka bhai ke liye ye andaaz kitna sahi laga? Ek number likho, 10 mein se.\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#saraalikhan #aliabhatt #koffeewithkaran #bollywood #reelsindia\n\n(Sara Ali Khan Ibrahim, Alia Bhatt Ibrahim Ali Khan, Koffee With Karan, Sara Ali Khan Karan Johar, Alia Bhatt Sara Ali Khan, Sara Ali Khan brother, Ibrahim Ali Khan video, Koffee With Karan 9)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-wins-the-internet-as-she-stands-up-for-ibrahim-ali-khan-and-reacts-to-alia-bhatt-reading-out-his-message-on-koffee-with-karan-teri-chachi-thodi-hai-was-epic-watch-videos/articleshow/136616965.cms",
+  "pin_comment": "Apne bhai ya behen ko ye Sara wala moment bhejo 👇",
+  "songs": [
+   {
+    "title": "Teri Meri Kahaani",
+    "artist": "Arijit Singh, Palak Muchhal",
+    "lang": "hindi",
+    "mood": "bhai-behen pyaar, emotional vibe"
+   },
+   {
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "saath khade rehne wala pyaar"
+   },
+   {
+    "title": "Daddy Cool - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar, Boney M.",
+    "lang": "new",
+    "mood": "fun family swag"
+   },
+   {
+    "title": "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
+    "artist": "Tanishk Bagchi, Saaveri Verma",
+    "lang": "new",
+    "mood": "soft, pyaar bhara moment"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article never gives the year 2026; it only says Koffee With Karan Season 9."
+   ],
+   "fixed": [
+    "Koffee With Karan 2026 → Koffee With Karan 9"
+   ]
+  },
+  "created_at": "2026-12-10T10:37:23+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-10",
   "image": "posts/20261210-0837-reel_break_noon-2026-12-10.jpg",
   "kind": "reel",
@@ -240,56 +289,5 @@
    "fixed": []
   },
   "created_at": "2026-12-09T13:34:21+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-09",
-  "image": "posts/20261209-1034-reel_news_pm-2026-12-09.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261209-103436-reel_news_pm-2026-12-09.mp4",
-  "headline": "Madirapan song removed from Salman Khan's Maatrubhumi, taken down from YouTube after court order",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Salman Khan Maatrubhumi Madirapan song removed 🎬\nCourt order ke baad Madirapan gaana YouTube se hata diya gaya.\nHigh Court mein agli sunwai 11 December ko hai.\nSupreme Court ne makers ki plea mein dakhal dene se mana kar diya tha, jiske baad makers ne plea wapas le li.\nKya gaana hatana sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#salmankhan #maatrubhumi #bollywoodnews #madirapan #reelsindia\n\n(Salman Khan, Maatrubhumi, Madirapan song, Madirapan removed, Maatrubhumi court order, Salman Khan new movie, Himesh Reshammiya, High Court hearing 11 December)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/madirapan-song-from-salman-khan-maatrubhumi-removed-from-youtube-amid-court-setback-101796808504805.html",
-  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Soulmate",
-    "artist": "Badshah, Arijit Singh",
-    "lang": "hindi",
-    "mood": "dil toota gaane ka dard"
-   },
-   {
-    "title": "Sahiba",
-    "artist": "Jasleen Royal, Stebin Ben",
-    "lang": "hindi",
-    "mood": "emotional Salman fans vibe"
-   },
-   {
-    "title": "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")",
-    "artist": "Sajid Khan",
-    "lang": "new",
-    "mood": "isi film ka doosra gaana"
-   },
-   {
-    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "Himesh ka dard bhara track"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article: SC declined to interfere and told makers to approach High Court; the plea was then withdrawn. It did not refuse to hear it beforehand.",
-    "Fact corrected to match the article: Article says prints are reportedly being gradually replaced, not already all removed."
-   ],
-   "fixed": [
-    "Supreme Court ne makers ki plea sunne se pehle hi mana kar diya tha. → Supreme Court ne makers ki plea mein dakhal dene se mana kar diya tha, jiske baad makers ne plea wapas le li.",
-    "Madirapan gaana ab Maatrubhumi ke theatre prints se bhi hata diya gaya → Madirapan gaana ab Maatrubhumi ke theatre prints se bhi hataya ja raha hai"
-   ]
-  },
-  "created_at": "2026-12-09T10:34:36+00:00"
  }
 ]
