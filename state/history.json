@@ -410,7 +410,8 @@
   "390d06d90f75",
   "aac4481ff957",
   "b2521e51ff53",
-  "77331afcec4d"
+  "77331afcec4d",
+  "b8e09560cd2f"
  ],
  "recent_headlines": [
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
@@ -560,13 +561,13 @@
   "reel_news_early": "2026-12-10",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-10",
-  "reel_break_noon": "2026-12-09",
+  "reel_break_noon": "2026-12-10",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-09"
  },
- "inbox_since": "uqeSVdnA7J4z",
+ "inbox_since": "5gpGGOEVjn2C",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -959,7 +960,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/tiger-shroff-makes-first-appearance-after-firing-incident-performs-deva-shree-ganesha-at-global-peace-honours-2026-watch-viral-video-1876977",
   "https://www.deccanherald.com/india/rajasthan/nine-including-two-children-killed-as-speeding-cruiser-rams-into-truck-in-rajasthan-4227149",
   "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-pays-tribute-to-26-11-pahalgam-attack-and-delhi-blasts-victims-at-global-peace-honours-1877014",
   "https://www.bollywoodhungama.com/news/bollywood/dharma-productions-and-dopamine-studios-announce-new-monster-thriller-kaaliya-starring-kartik-aaryan-set-to-release-on-may-5-2028/",
@@ -1038,7 +1038,8 @@
   "https://www.deccanherald.com/entertainment/dhurandhar-to-diljit-dosanjh-what-india-googled-in-year-2026-4247749",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-6-shraddha-kapoors-period-drama-sees-17-2-drop-worldwide-earnings-approach-rs-65-cr/articleshow/136608119.cms",
   "https://www.thehawk.in/news/showbiz/bollywood/ibrahim-ali-khan-opens-up-on-absence-of-father-saif-ali-khan-in-childhood-post-separation-with-amrita-singh",
-  "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-cm-omar-abdullah-backs-qazi-touqeer-urges-fans-to-vote-for-him/ar-AA2jf461"
+  "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-cm-omar-abdullah-backs-qazi-touqeer-urges-fans-to-vote-for-him/ar-AA2jf461",
+  "https://news.abplive.com/astro/astro-analysis-why-is-december-24-special-for-shah-rukh-khan-s-king-know-the-numerology-behind-it-1879649"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1255,10 +1256,6 @@
   }
  ],
  "songs_recent": [
-  "Dilruba Dilnasheen",
-  "Luxury",
-  "Daddy Cool - KING Version (From \"KING\")",
-  "Tu Mil Jaaye (From \"KING\")",
   "Madhosh",
   "Shararat",
   "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
@@ -1294,7 +1291,11 @@
   "Akhiyaan Gulaab",
   "Tera Hoke Rahoon",
   "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
-  "Mangal Rang (From \"Ramayana\")"
+  "Mangal Rang (From \"Ramayana\")",
+  "Daddy Cool - KING Version (From \"KING\")",
+  "Daavadol (From \" Mr. & Mrs. Grey\")",
+  "Zaalima",
+  "Tabaahi (From \"Toxic\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1372,6 +1373,10 @@
   },
   {
    "title": "Bigg Boss 20: CM Omar Abdullah backs Qazi Touqeer, urges fans to vote for him",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Astro Analysis | Why Is December 24 Special For Shah Rukh Khan's 'King'? Know The Numerology Behind It",
    "date": "2026-12-10"
   }
  ],
