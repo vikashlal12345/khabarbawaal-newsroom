@@ -1,5 +1,58 @@
 [
  {
+  "id": "reel_news_early-2026-12-10",
+  "image": "posts/20261210-0240-reel_news_early-2026-12-10.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261210-024009-reel_news_early-2026-12-10.mp4",
+  "headline": "'Eetha' box office collection day 6: Shraddha Kapoor's period drama sees 17.2% drop",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Eetha box office collection day 6 Shraddha Kapoor 🎬\nShraddha Kapoor ki musical drama Eetha ne 9 December ko Rs 6 crore net kamaye.\nFilm ki overall occupancy 17.98% rahi.\nDomestic gross ab Rs 57.21 crore.\nEetha hit hogi ya flop? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#shraddhakapoor #eetha #boxoffice #bollywood #reelsindia\n\n(Eetha box office, Shraddha Kapoor, Eetha day 6 collection, Eetha box office collection, Shraddha Kapoor new film)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-6-shraddha-kapoors-period-drama-sees-17-2-drop-worldwide-earnings-approach-rs-65-cr/articleshow/136608119.cms",
+  "pin_comment": "Shraddha Kapoor ke fan ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Raanjhan",
+    "artist": "Sachet-Parampara, Parampara Tandon",
+    "lang": "hindi",
+    "mood": "period drama feel"
+   },
+   {
+    "title": "Sahiba",
+    "artist": "Jasleen Royal, Stebin Ben",
+    "lang": "hindi",
+    "mood": "emotional film vibe"
+   },
+   {
+    "title": "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
+    "artist": "Tanishk Bagchi, Saaveri Verma",
+    "lang": "new",
+    "mood": "romantic tone"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "heartfelt drama"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The 17.2% drop is not in the article; it gives an overall occupancy of 17.98%.",
+    "Fact corrected to match the article: The article calls Eetha a musical drama.",
+    "Fact corrected to match the article: The article gives Rs 57.21 crore as the domestic gross; the net is Rs 48 crore."
+   ],
+   "fixed": [
+    "Film mein 17.2% ki girawat aayi. → Film ki overall occupancy 17.98% rahi.",
+    "period drama → musical drama",
+    "Domestic total ab Rs 57.21 crore. → Domestic gross ab Rs 57.21 crore."
+   ]
+  },
+  "created_at": "2026-12-10T02:40:09+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-09",
   "image": "posts/20261209-1334-reel_break_night-2026-12-09.jpg",
   "kind": "reel",
@@ -244,100 +297,5 @@
    ]
   },
   "created_at": "2026-12-09T04:35:07+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-09",
-  "image": "posts/20261209-0234-reel_news_early-2026-12-09.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261209-023456-reel_news_early-2026-12-09.mp4",
-  "headline": "When a face reader warned Sonakshi Sinha about her Bollywood career",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Sonakshi Sinha face reader Kapil Sharma Show 😮\nSonakshi Sinha ne The Kapil Sharma Show par bataya ki ek face reader ne unhe Bollywood se door rehne ko kaha tha.\nReader ke mutabiq unka career creative field mein hona tha.\nIs khabar par ek emoji likho: dil, hasi ya shock? 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#SonakshiSinha #KapilSharmaShow #Bollywood #BollywoodNews #reelsindia\n\n(Sonakshi Sinha, Sonakshi Sinha face reader, Kapil Sharma Show, The Kapil Sharma Show, Sonakshi Sinha Bollywood career, Sonakshi Sinha revealed, Bollywood news)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bahut-badi-galti-when-a-face-reader-warned-sonakshi-sinha-about-her-bollywood-career/articleshow/136577334.cms",
-  "pin_comment": "Ye Sonakshi ke fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Madhosh",
-    "artist": "Tanishk Bagchi, Arslan Nizami",
-    "lang": "hindi",
-    "mood": "stylish filmi reveal vibe"
-   },
-   {
-    "title": "Shararat",
-    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
-    "lang": "hindi",
-    "mood": "masti bhara twist"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "career jeet ka swag"
-   },
-   {
-    "title": "Judi Jodi (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "light, positive feel"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article says the show is 'The Kapil Sharma Show', not 'The Great Indian Kapil Show'."
-   ],
-   "fixed": [
-    "The Great Indian Kapil Show → The Kapil Sharma Show"
-   ]
-  },
-  "created_at": "2026-12-09T02:34:56+00:00"
- },
- {
-  "id": "c7cb3060b06c",
-  "image": "posts/20261208-1404-c7cb3060b06c-face.jpg",
-  "kind": "custom",
-  "media": "reel",
-  "video": "posts/20261208-140440-c7cb3060b06c.mp4",
-  "headline": "Rashmika Mandanna's F1 Abu Dhabi photos go viral",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Rashmika Mandanna F1 Abu Dhabi Grand Prix photos viral 🔥\nRashmika all-black outfit mein Formula 1 Abu Dhabi Grand Prix mein dikhi.\nMcLaren ne unki pictures share ki hain.\nRashmika ka ye all-black look 10 mein se kitna? Number likho 👇\n\nFollow @khabarbawaal: roz ki khabar + memes 🔥\nSource: The Economic Times (link pinned in comments 👇)\n\n#rashmikamandanna #f1 #abudhabigp #bollywood #reelsindia\n\n(Rashmika Mandanna, Rashmika Mandanna F1, Abu Dhabi Grand Prix, Formula 1 Abu Dhabi, McLaren Rashmika, Rashmika all black look, Rashmika viral photos, Rashmika Mandanna latest)",
-  "source": "The Economic Times",
-  "source_url": "https://economictimes.indiatimes.com/entertainment/bollywood/rashmika-mandannas-mclaren-photos-at-formula-1-abu-dhabi-gp-are-giving-cyberpunk-vibes-fans-want-to-see-her-in-a-hollywood-sci-fi-film/articleshow/136551164.cms",
-  "pin_comment": "Apne Rashmika fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Dilruba Dilnasheen",
-    "artist": "Rito Riba & Siddhant Kaushal",
-    "lang": "hindi",
-    "mood": "stylish glam vibe = all-black look"
-   },
-   {
-    "title": "Luxury",
-    "artist": "Cheema Y & Gur Sidhu",
-    "lang": "hindi",
-    "mood": "luxury F1 paddock swag"
-   },
-   {
-    "title": "Daddy Cool - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar",
-    "lang": "new",
-    "mood": "swagger entry, star power"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "new",
-    "mood": "smooth, classy fan-edit feel"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "request": "Rashmika Mandanna viral F1 photos at Abu Dhabi Grand Prix https://economictimes.indiatimes.com/entertainment/bollywood/rashmika-mandannas-mclaren-photos-at-formula-1-abu-dhabi-gp-are-giving-cyberpunk-vibes-fans-want-to-see-her-in-a-hollywood-sci-fi-film/articleshow/136551164.cms",
-  "created_at": "2026-12-08T14:04:41+00:00"
  }
 ]

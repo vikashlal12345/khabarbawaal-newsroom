@@ -409,7 +409,8 @@
   "7abbdfb5ffb7",
   "390d06d90f75",
   "aac4481ff957",
-  "b2521e51ff53"
+  "b2521e51ff53",
+  "77331afcec4d"
  ],
  "recent_headlines": [
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
@@ -556,7 +557,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-09",
+  "reel_news_early": "2026-12-10",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-09",
   "reel_break_noon": "2026-12-09",
@@ -958,7 +959,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-gauahar-khan-calls-amrapali-dubey-indian-beauty-says-every-time-i-see-her-on-screen-even-without-makeup-the-screen-is-lit/articleshow/136043962.cms",
   "https://news.abplive.com/entertainment/dadasaheb-phalke-awards-2026-dhurandhar-saiyaara-lead-ranveer-singh-aneet-padda-take-top-honours-1876921",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/suniel-shetty-hails-son-in-law-kl-rahul-after-historic-century-against-new-zealand-says-never-defined-by-conditions-or-batting-position/articleshow/136053944.cms",
   "https://news.abplive.com/entertainment/celebrities/tiger-shroff-makes-first-appearance-after-firing-incident-performs-deva-shree-ganesha-at-global-peace-honours-2026-watch-viral-video-1876977",
@@ -1037,7 +1037,8 @@
   "https://www.bollywoodhungama.com/news/bollywood/veteran-actor-manoj-kumar-bhatia-passes-away-cintaa-shares-condolence-message/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-denied-uae-visa-despite-the-veteran-screenwriters-declaration-that-he-wont-discuss-religion-or-politics-report/articleshow/136585232.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/madirapan-song-from-salman-khan-maatrubhumi-removed-from-youtube-amid-court-setback-101796808504805.html",
-  "https://www.deccanherald.com/entertainment/dhurandhar-to-diljit-dosanjh-what-india-googled-in-year-2026-4247749"
+  "https://www.deccanherald.com/entertainment/dhurandhar-to-diljit-dosanjh-what-india-googled-in-year-2026-4247749",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-6-shraddha-kapoors-period-drama-sees-17-2-drop-worldwide-earnings-approach-rs-65-cr/articleshow/136608119.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1254,10 +1255,6 @@
   }
  ],
  "songs_recent": [
-  "Tabaahi (From \"Toxic\")",
-  "Dilruba Dilnasheen",
-  "Tu Mil Jaaye (From \"KING\")",
-  "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
   "Jo Tum Mere Ho",
   "Dhun",
   "Mangal Rang (From \"Ramayana\")",
@@ -1293,7 +1290,11 @@
   "Water",
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "Tu Mil Jaaye (From \"KING\")",
-  "Aaya (From \"Ganesh : Dust To Stardust\")"
+  "Aaya (From \"Ganesh : Dust To Stardust\")",
+  "Raanjhan",
+  "Sahiba",
+  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1317,30 +1318,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Madhuri Dixit's husband Dr Nene says they come from humble beginnings, worked hard",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Javed Akhtar calls Aamir Khan most script-savvy Khan, says he has attempted more variations than Salman Khan and Shah Rukh Khan",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Saif Ali Khan flaunts six-pack abs in towel-clad video, Kareena Kapoor Khan reacts",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Sourav Joshi apologises after younger brother's video of pushing grandfather into pool sparks backlash",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Ranveer Singh, Rashmika Mandanna join Matt Damon, Neymar at star-studded Abu Dhabi Grand Prix!",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Imran Khan gets relief from Bombay High Court in ‘Leave India’ notice case, next hearing on January 4",
-   "date": "2026-12-07"
-  },
   {
    "title": "Dinesh Vijan reveals Salman Khan called him when he realized Maatrubhumi is clashing with Eetha: “The way he has conducted himself, I think there are very few people like him”",
    "date": "2026-12-08"
@@ -1384,6 +1361,10 @@
   {
    "title": "'Dhurandhar' to Diljit Dosanjh: What India googled in year 2026",
    "date": "2026-12-09"
+  },
+  {
+   "title": "'Eetha' box office collection day 6: Shraddha Kapoor's period drama sees 17.2% drop",
+   "date": "2026-12-10"
   }
  ],
  "claude_limit": {

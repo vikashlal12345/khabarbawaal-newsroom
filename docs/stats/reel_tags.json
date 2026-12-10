@@ -5324,5 +5324,33 @@
   "relate": "predict",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_news_early-2026-12-10",
+  "key": "eethaboxofficecollectionday6shraddhakapoor",
+  "kind": "reel_news_early",
+  "secs": 20.4,
+  "at": "2026-12-10T02:40:09+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Princess Diana’s Iconic ‘Revenge Dress’ Breaks World Re",
+   "(1 h ago) 'Chaachi Thodi Hai': Sara Ali Khan Takes A Dig At Alia ",
+   "(2 h ago) 'Eetha' box office collection day 6: Shraddha Kapoor's "
+  ],
+  "n_stories": 3,
+  "strength": 9,
+  "pick_no": 3,
+  "age_h": 1.5,
+  "topic": "promo",
+  "kw": 5,
+  "relate": "predict",
+  "cover": "portrait",
+  "sharp": 32,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
