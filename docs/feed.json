@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_break_am-2026-12-10",
+  "image": "posts/20261210-0431-reel_break_am-2026-12-10.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261210-043137-reel_break_am-2026-12-10.mp4",
+  "headline": "Ibrahim Ali Khan opens up on absence of father Saif Ali Khan in childhood post separation with Amrita Singh",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Ibrahim Ali Khan Sara Ali Khan Koffee With Karan bachpan ki baatein 💔\nParents ke 2004 divorce ke waqt Sara 9 saal ki thi, Ibrahim sirf 3 ka.\nAmrita Singh ne kaam ke saath Ibrahim ki hearing problem bhi sambhali.\nSara ne chhoti umar mein caretaker ka role liya.\nAapke ghar mein bada bhai/behen kaun hai? Naam likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: thehawk (link pinned in comments 👇)\n\n#reelsindia #KoffeeWithKaran #SaraAliKhan #IbrahimAliKhan #AmritaSingh\n\n(Ibrahim Ali Khan, Sara Ali Khan, Koffee With Karan, Amrita Singh, Saif Ali Khan, Karan Johar, Sara Ibrahim siblings, Ibrahim hearing problem)",
+  "source": "thehawk",
+  "source_url": "https://www.thehawk.in/news/showbiz/bollywood/ibrahim-ali-khan-opens-up-on-absence-of-father-saif-ali-khan-in-childhood-post-separation-with-amrita-singh",
+  "pin_comment": "Apne bhai-behen ko ye Sara-Ibrahim wali Reel bhejo 👇",
+  "songs": [
+   {
+    "title": "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
+    "artist": "Pritam, Amitabh Bhattacharya",
+    "lang": "new",
+    "mood": "emotional, father-son distance"
+   },
+   {
+    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Mayur Puri",
+    "lang": "new",
+    "mood": "soft, nostalgic childhood feel"
+   },
+   {
+    "title": "Aaj Bhi 2",
+    "artist": "Vishal Mishra",
+    "lang": "hindi",
+    "mood": "sad, missing someone"
+   },
+   {
+    "title": "Rula Ke Gaya Ishq",
+    "artist": "Stebin Ben",
+    "lang": "hindi",
+    "mood": "dard bhara, emotional hook"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article doesn't say she managed alone; it says she handled Ibrahim's hearing impairment while returning to work"
+   ],
+   "fixed": [
+    "Amrita Singh ne akele sambhala, Ibrahim ki hearing problem bhi → Amrita Singh ne kaam ke saath Ibrahim ki hearing problem bhi sambhali"
+   ]
+  },
+  "created_at": "2026-12-10T04:31:37+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-10",
   "image": "posts/20261210-0240-reel_news_early-2026-12-10.jpg",
   "kind": "reel",

@@ -5352,5 +5352,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-10",
+  "key": "ibrahimalikhansaraalikhankoffeewithkaranbachpankibaatein",
+  "kind": "reel_break_am",
+  "secs": 17.1,
+  "at": "2026-12-10T04:31:37+00:00",
+  "type": "breaking",
+  "bar": 3,
+  "pool": [
+   "(under 1 h ago) Ibrahim Ali Khan opens up on absence of father Saif Ali",
+   "(2 h ago) Princess Diana’s Iconic ‘Revenge Dress’ Breaks World Re",
+   "(2 h ago) 'Ramayana' day 35: Ranbir Kapoor's epic earns Rs 2.20 c",
+   "(3 h ago) Sara Ali Khan recalls becoming 3-year-old Ibrahim Ali K"
+  ],
+  "n_stories": 4,
+  "strength": 9,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 47,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "own_life",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]

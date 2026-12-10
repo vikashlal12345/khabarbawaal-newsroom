@@ -559,14 +559,14 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-10",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-09",
+  "reel_break_am": "2026-12-10",
   "reel_break_noon": "2026-12-09",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-09"
  },
- "inbox_since": "WhPvj6JhzlqS",
+ "inbox_since": "yY9raymTIDMP",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -959,7 +959,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/dadasaheb-phalke-awards-2026-dhurandhar-saiyaara-lead-ranveer-singh-aneet-padda-take-top-honours-1876921",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/suniel-shetty-hails-son-in-law-kl-rahul-after-historic-century-against-new-zealand-says-never-defined-by-conditions-or-batting-position/articleshow/136053944.cms",
   "https://news.abplive.com/entertainment/celebrities/tiger-shroff-makes-first-appearance-after-firing-incident-performs-deva-shree-ganesha-at-global-peace-honours-2026-watch-viral-video-1876977",
   "https://www.deccanherald.com/india/rajasthan/nine-including-two-children-killed-as-speeding-cruiser-rams-into-truck-in-rajasthan-4227149",
@@ -1038,7 +1037,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-denied-uae-visa-despite-the-veteran-screenwriters-declaration-that-he-wont-discuss-religion-or-politics-report/articleshow/136585232.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/madirapan-song-from-salman-khan-maatrubhumi-removed-from-youtube-amid-court-setback-101796808504805.html",
   "https://www.deccanherald.com/entertainment/dhurandhar-to-diljit-dosanjh-what-india-googled-in-year-2026-4247749",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-6-shraddha-kapoors-period-drama-sees-17-2-drop-worldwide-earnings-approach-rs-65-cr/articleshow/136608119.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-6-shraddha-kapoors-period-drama-sees-17-2-drop-worldwide-earnings-approach-rs-65-cr/articleshow/136608119.cms",
+  "https://www.thehawk.in/news/showbiz/bollywood/ibrahim-ali-khan-opens-up-on-absence-of-father-saif-ali-khan-in-childhood-post-separation-with-amrita-singh"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1255,10 +1255,6 @@
   }
  ],
  "songs_recent": [
-  "Jo Tum Mere Ho",
-  "Dhun",
-  "Mangal Rang (From \"Ramayana\")",
-  "Daavadol (From \" Mr. & Mrs. Grey\")",
   "Azadi",
   "Ez-Ez",
   "Baliye (From \"Moonwalk\")",
@@ -1294,7 +1290,11 @@
   "Raanjhan",
   "Sahiba",
   "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Aaj Bhi 2",
+  "Rula Ke Gaya Ishq"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1364,6 +1364,10 @@
   },
   {
    "title": "'Eetha' box office collection day 6: Shraddha Kapoor's period drama sees 17.2% drop",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Ibrahim Ali Khan opens up on absence of father Saif Ali Khan in childhood post separation with Amrita Singh",
    "date": "2026-12-10"
   }
  ],
