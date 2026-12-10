@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_am-2026-12-10",
+  "image": "posts/20261210-0636-reel_news_am-2026-12-10.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261210-063635-reel_news_am-2026-12-10.mp4",
+  "headline": "Bigg Boss 20: CM Omar Abdullah backs Qazi Touqeer, urges fans to vote for him",
+  "tag": "🎬 REEL · VIRAL",
+  "caption": "Bigg Boss 20 Qazi Touqeer Omar Abdullah 🔥\nJammu-Kashmir ke CM Omar Abdullah ne Bigg Boss 20 ke contestant Qazi Touqeer ko support kiya.\nUnhone fans se Qazi ko vote karne ki appeal ki.\nShow mein Qazi pehle se hi charcha mein hain.\nQazi Touqeer ko aapka vote? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Asianet Newsable (link pinned in comments 👇)\n\n#biggboss20 #qazitouqeer #biggboss #viralnews #reelsindia\n\n(Bigg Boss 20, Qazi Touqeer, Omar Abdullah Bigg Boss, Qazi Touqeer vote appeal, Bigg Boss 20 voting, Bigg Boss 20 latest news)",
+  "source": "Asianet Newsable",
+  "source_url": "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-cm-omar-abdullah-backs-qazi-touqeer-urges-fans-to-vote-for-him/ar-AA2jf461",
+  "pin_comment": "Apne Bigg Boss fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Akhiyaan Gulaab",
+    "artist": "Mitraz",
+    "lang": "hindi",
+    "mood": "soft, emotional support vibe"
+   },
+   {
+    "title": "Tera Hoke Rahoon",
+    "artist": "Arijit Singh",
+    "lang": "hindi",
+    "mood": "loyalty, fans standing by him"
+   },
+   {
+    "title": "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
+    "artist": "Vishal Shelke, Ghulam Mohd. Khavar",
+    "lang": "new",
+    "mood": "light show-time mood"
+   },
+   {
+    "title": "Mangal Rang (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "uplifting, hopeful tone"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-10T06:36:36+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-10",
   "image": "posts/20261210-0431-reel_break_am-2026-12-10.jpg",
   "kind": "reel",
@@ -245,106 +290,5 @@
    ]
   },
   "created_at": "2026-12-09T08:34:18+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-09",
-  "image": "posts/20261209-0634-reel_news_am-2026-12-09.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261209-063441-reel_news_am-2026-12-09.mp4",
-  "headline": "Veteran actor Manoj Kumar Bhatia passes away; CINTAA shares condolence message",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Manoj Kumar Bhatia passes away, CINTAA condolence message 🙏\nVeteran actor Manoj Kumar Bhatia ka nidhan ho gaya hai.\nCINTAA ne unke liye shok sandesh share kiya hai.\nIndustry ne ek veteran kalakaar ko kho diya.\nUnki sabse yaadgaar film ya role kaun sa tha? Ek naam likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#manojkumarbhatia #cintaa #bollywoodnews #rip #reelsindia\n\n(Manoj Kumar Bhatia, Manoj Kumar Bhatia death, Manoj Kumar Bhatia passes away, veteran actor passes away, CINTAA condolence, CINTAA statement, Bollywood actor death news, shraddhanjali)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/bollywood/veteran-actor-manoj-kumar-bhatia-passes-away-cintaa-shares-condolence-message/",
-  "pin_comment": "Ye khabar unke har fan ko bhejo, shraddhanjali do 👇",
-  "songs": [
-   {
-    "title": "Narayan Mil Jayega",
-    "artist": "Payal Dev, Jubin Nautiyal",
-    "lang": "hindi",
-    "mood": "calm, respectful tribute tone"
-   },
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "shraddhanjali, peaceful and devotional"
-   },
-   {
-    "title": "Namami Gange (From \"Pyaade\")",
-    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
-    "lang": "new",
-    "mood": "serene, spiritual farewell feel"
-   },
-   {
-    "title": "Shree Hanuman Chalisa (From \"Ramayana\")",
-    "artist": "A.R. Rahman",
-    "lang": "new",
-    "mood": "devotional calm for tribute"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "⚠️ Sensitive story (death / crime / abuse / attack): check that no photo shows a victim, a child or a private person before posting.",
-    "Fact corrected to match the article: Article says he 'reportedly' appeared in 300+ films and shows; it's not confirmed fact."
-   ],
-   "fixed": [
-    "300 se zyada projects kiye → reports ke mutabik 300 se zyada projects kiye"
-   ]
-  },
-  "created_at": "2026-12-09T06:34:41+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-09",
-  "image": "posts/20261209-0435-reel_break_am-2026-12-09.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261209-043507-reel_break_am-2026-12-09.mp4",
-  "headline": "'Story writer' enters Janhvi Kapoor's home, steals designer clothes worth Rs 50k",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Janhvi Kapoor house theft, story writer bankar ghusa aaropi giraftaar 🚨\nKathit taur par 29 November ko Pali Hill ke bungalow mein ek shakhs ne khud ko story writer bataya.\nGuards ne andar jaane diya, kapde chori hue jinki kimat lagbhag Rs 50,000 bataai gayi.\nKhar Police ne FIR darj karke 33 saal ke aaropi ko giraftaar kiya hai.\nKya celeb ghar ki security aur sakht honi chahiye? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#janhvikapoor #bollywoodnews #reelsindia #breakingnews #mumbai\n\n(Janhvi Kapoor, Janhvi Kapoor house theft, Pali Hill bungalow, Khar Police, story writer chori, Bandra West, Bollywood news, Janhvi Kapoor news)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/city/mumbai/janhvi-kapoors-bandra-home-breached-by-man-posing-as-story-writer-steals-designer-clothes-worth-rs-50000/articleshow/136578816.cms",
-  "pin_comment": "Apne Janhvi fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Alfaaz",
-    "artist": "Hamza Malik, Zain Zohaib",
-    "lang": "hindi",
-    "mood": "Spotify #1, suspense vibe"
-   },
-   {
-    "title": "Toxic",
-    "artist": "Vishal Mishra, Hanita Bhambri",
-    "lang": "hindi",
-    "mood": "dark mood = chori ka twist"
-   },
-   {
-    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Junaid Wasi",
-    "lang": "new",
-    "mood": "dramatic, serious tone"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "emotional, calm backing"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Reports only allege this; attribute it",
-    "Fact corrected to match the article: Theft is alleged per reports; attribute it"
-   ],
-   "fixed": [
-    "Janhvi Kapoor ke ghar story writer banke ghusa → Janhvi Kapoor ke ghar kathit taur par story writer banke ghusa",
-    "Kapde chori, kimat lagbhag Rs 50,000 → Kathit taur par kapde chori, kimat lagbhag Rs 50,000"
-   ]
-  },
-  "created_at": "2026-12-09T04:35:07+00:00"
  }
 ]

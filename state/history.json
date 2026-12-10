@@ -551,7 +551,7 @@
   "reel_news_pm": "2026-12-09",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-09",
+  "reel_news_am": "2026-12-10",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -566,7 +566,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-09"
  },
- "inbox_since": "yY9raymTIDMP",
+ "inbox_since": "uqeSVdnA7J4z",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -959,7 +959,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/suniel-shetty-hails-son-in-law-kl-rahul-after-historic-century-against-new-zealand-says-never-defined-by-conditions-or-batting-position/articleshow/136053944.cms",
   "https://news.abplive.com/entertainment/celebrities/tiger-shroff-makes-first-appearance-after-firing-incident-performs-deva-shree-ganesha-at-global-peace-honours-2026-watch-viral-video-1876977",
   "https://www.deccanherald.com/india/rajasthan/nine-including-two-children-killed-as-speeding-cruiser-rams-into-truck-in-rajasthan-4227149",
   "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-pays-tribute-to-26-11-pahalgam-attack-and-delhi-blasts-victims-at-global-peace-honours-1877014",
@@ -1038,7 +1037,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/madirapan-song-from-salman-khan-maatrubhumi-removed-from-youtube-amid-court-setback-101796808504805.html",
   "https://www.deccanherald.com/entertainment/dhurandhar-to-diljit-dosanjh-what-india-googled-in-year-2026-4247749",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-6-shraddha-kapoors-period-drama-sees-17-2-drop-worldwide-earnings-approach-rs-65-cr/articleshow/136608119.cms",
-  "https://www.thehawk.in/news/showbiz/bollywood/ibrahim-ali-khan-opens-up-on-absence-of-father-saif-ali-khan-in-childhood-post-separation-with-amrita-singh"
+  "https://www.thehawk.in/news/showbiz/bollywood/ibrahim-ali-khan-opens-up-on-absence-of-father-saif-ali-khan-in-childhood-post-separation-with-amrita-singh",
+  "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-cm-omar-abdullah-backs-qazi-touqeer-urges-fans-to-vote-for-him/ar-AA2jf461"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1255,10 +1255,6 @@
   }
  ],
  "songs_recent": [
-  "Azadi",
-  "Ez-Ez",
-  "Baliye (From \"Moonwalk\")",
-  "Ram Ki Sita (From \"Ramayana\")",
   "Dilruba Dilnasheen",
   "Luxury",
   "Daddy Cool - KING Version (From \"KING\")",
@@ -1294,7 +1290,11 @@
   "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
   "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
   "Aaj Bhi 2",
-  "Rula Ke Gaya Ishq"
+  "Rula Ke Gaya Ishq",
+  "Akhiyaan Gulaab",
+  "Tera Hoke Rahoon",
+  "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
+  "Mangal Rang (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1368,6 +1368,10 @@
   },
   {
    "title": "Ibrahim Ali Khan opens up on absence of father Saif Ali Khan in childhood post separation with Amrita Singh",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Bigg Boss 20: CM Omar Abdullah backs Qazi Touqeer, urges fans to vote for him",
    "date": "2026-12-10"
   }
  ],

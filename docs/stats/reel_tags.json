@@ -5379,5 +5379,40 @@
   "relate": "own_life",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_am-2026-12-10",
+  "key": "biggboss20qazitouqeeromarabdullah",
+  "kind": "reel_news_am",
+  "secs": 20.4,
+  "at": "2026-12-10T06:36:36+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: CM Omar Abdullah backs Qazi Touqeer, urge",
+   "(under 1 h ago) Swara Bhasker’s Father-In-Law Zirar Ahmad Passes Away A",
+   "(1 h ago) Rajinikanth Rejects Reports Of Him Being Considered For",
+   "(1 h ago) 'Bigg Boss 20': Amrapali Dubey Accuses Gullu Of Deliber",
+   "(1 h ago) 'King' completes censor screening; film compared to 'Do",
+   "(1 h ago) OMG 3 producer says Akshay-Paresh chemistry stronger th",
+   "(1 h ago) INSIDE Sara Ali Khan's home: From royal Pataudi influen",
+   "(1 h ago) Mysskin, on a ‘train’ of thought",
+   "(1 h ago) Nivetha Thomas interview: We need films like ‘35’ to st",
+   "(1 h ago) Priyadarshi on ‘Idupu Kayitham’: We chose to make a goo"
+  ],
+  "n_stories": 12,
+  "strength": 6,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "gossip",
+  "kw": 6,
+  "relate": "verdict",
+  "cover": "window",
+  "sharp": 45,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
