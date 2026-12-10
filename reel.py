@@ -239,6 +239,11 @@ def handle_tag(frame: Image.Image, y: int, fill="#FFFFFF", stroke=3) -> None:
 
 
 HOOK_SECS, FOLLOW_SECS, COVER_SECS = 1.8, 1.5, 2.2
+def cover_read_secs(hook: str) -> float:
+    """First frame (owner 10 Dec 2026: 'first frame is very fast'): long enough to read the hook, 1.5 s + 0.35 s a word, 3.5-5 s (was a fixed 3 s)."""
+    return round(min(5.0, max(3.5, 1.5 + 0.35 * len((hook or "").split()))), 2)
+
+
 NEWS_COVER_SECS, NEWS_PHOTO_SECS = 3.0, 5.5   # news Reels (owner 27 Oct 2026: the cover could not be read; photo frames 5.5 s)
 
 
@@ -687,7 +692,7 @@ def news_reel(slides: list[tuple[Image.Image, str, str, bool]], end_text: str, h
         # hook_video = (path, start, secs): the official video plays under the line instead (🎥 10 PM Reel)
         stills = video_stills(*hook_video) if hook_video else None
         still = hook_photo if hook_photo is not None else next((x[0] for x in slides if not x[3]), slides[0][0])
-        cs = cover_secs or NEWS_COVER_SECS
+        cs = cover_secs or cover_read_secs(hook)
         for i in range(int((hook_video[2] if hook_video else cs) * FPS)):
             still = next(stills, still) if stills else still
             frame = hook_frame(still, layer, i / FPS) if hook_video else \
@@ -2765,7 +2770,7 @@ def breaking_reel(first: Image.Image, second: Image.Image, credit: str, tag: str
     mask = Image.new("L", (win_w, win_h), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, win_w - 1, win_h - 1), radius=26, fill=255)
     words = len(" ".join(bullets + [question]).split())
-    d1, d2 = 3.0, min(12.0, max(7.0, read_secs(" ".join(bullets + [question]), 3.0)))   # owner 10 Nov 2026: 3 s + 0.25 s a word, 7-12 s (was 2.5 s, 6-9 s)
+    d1, d2 = cover_read_secs(hook), min(12.0, max(7.0, read_secs(" ".join(bullets + [question]), 3.0)))   # owner 10 Nov 2026: 3 s + 0.25 s a word, 7-12 s (was 2.5 s, 6-9 s)
     enc, frame, c1, c2 = Encoder(out_mp4), None, None, None
 
     def cover_of(img: Image.Image, w: int, h: int, z: float, cy: float = 0.28) -> Image.Image:
@@ -3952,7 +3957,7 @@ def finish_news_reel(item: dict, opt: dict, photos: list[tuple], songs: dict, tm
         return news_reel([(images[s["n"]][0], s["credit"], s["text"], images[s["n"]][1]) for s in d["slides"]],
                          d["post"]["end_text"], d["post"]["highlight"], d["post"]["tag"], out,
                          hook=d["post"].get("hook", ""), hook_video=hook_video, hook_photo=cover, hook_credit=cover_credit,
-                         end=2.5 if short else 3.0, photo_secs=5.0 if short else None, cover_secs=3.0 if short else None)   # owner 12 Nov 2026: cover and photos +0.5 s, end card unchanged
+                         end=2.5 if short else 3.0, photo_secs=5.0 if short else None)   # owner 12 Nov 2026: cover and photos +0.5 s, end card unchanged
 
     def drop(d, numbers):   # proofreader flagged weak photos; keep at least 2
         keep = [s for i, s in enumerate(d["slides"], 1) if i not in numbers]
