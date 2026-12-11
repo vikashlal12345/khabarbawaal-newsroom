@@ -1,16 +1,4 @@
 {
- "2026-11-09": {
-  "reel_news_night-2026-11-09": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-09T14:33:44+00:00",
-   "auto": false
-  },
-  "reel_break_aft-2026-11-09": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-09T13:35:10+00:00",
-   "auto": false
-  }
- },
  "2026-11-10": {
   "reel_news_aft-2026-11-10": {
    "tag": "🎬 REEL · BOLLYWOOD",
@@ -1076,6 +1064,13 @@
   "reel_break_night-2026-12-10": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-10T13:34:28+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-11": {
+  "reel_news_early-2026-12-11": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-11T02:34:43+00:00",
    "auto": false
   }
  }
