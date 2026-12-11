@@ -5585,5 +5585,28 @@
   "hook": "question",
   "photos": 2,
   "short": true
+ },
+ {
+  "id": "reel_break_noon-2026-12-11",
+  "key": "angelinajoliekashivaranasivisit20saalbaadindiamein",
+  "kind": "reel_break_noon",
+  "secs": 16.7,
+  "at": "2026-12-11T08:33:24+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "Angelina Jolie returns to India after 20 years, visits "
+  ],
+  "n_stories": 1,
+  "pick_no": 1,
+  "age_h": null,
+  "cover": "portrait",
+  "photos": 2,
+  "sharp": 15,
+  "topic": "other",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]

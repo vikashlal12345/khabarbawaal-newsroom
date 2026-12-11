@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_noon-2026-12-11",
+  "image": "posts/20261211-0833-reel_break_noon-2026-12-11.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261211-083324-reel_break_noon-2026-12-11.mp4",
+  "headline": "Angelina Jolie returns to India after 20 years, visits Kaal Bhairav Temple in Varanasi",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Angelina Jolie Kashi Varanasi visit, 20 saal baad India mein 🙏\nKaal Bhairav Temple aur Kashi Vishwanath mein darshan kiye.\nBhaironath mein Gulabi Meenakari 40 minute dekhi, Banarasi saree studio bhi gayi.\nGanga cruise par aarti dekhi, ghat par lagbhag do ghante rahi.\nAapka kya kehna hai? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#angelinajolie #kashi #varanasi #kashivishwanath #reelsindia\n\n(Angelina Jolie Varanasi, Angelina Jolie Kashi, Angelina Jolie India, Kaal Bhairav Temple, Kashi Vishwanath, Ganga Aarti, Banarasi saree, Gulabi Meenakari)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/angelina-jolie-returns-to-india-after-20-years-visits-kaal-bhairav-temple-in-varanasi/",
+  "pin_comment": "Apne Angelina Jolie fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Ram Siya Ram",
+    "artist": "Sachet Tandon",
+    "lang": "hindi",
+    "mood": "mandir darshan, shant devotional vibe"
+   },
+   {
+    "title": "Heeriye (feat. Arijit Singh)",
+    "artist": "Jasleen Royal, Arijit Singh",
+    "lang": "hindi",
+    "mood": "warm, soft welcome vibe"
+   },
+   {
+    "title": "Main Ram (From \"Ramayana\")",
+    "artist": "Prateek Walia, Kumar Vishwas",
+    "lang": "new",
+    "mood": "devotional, Varanasi spiritual feel"
+   },
+   {
+    "title": "Shree Hanuman Chalisa (From \"Ramayana\")",
+    "artist": "A.R. Rahman",
+    "lang": "new",
+    "mood": "bhakti ka mahaul, temple visit"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-11T08:33:24+00:00"
+ },
+ {
   "id": "reel_news_am-2026-12-11",
   "image": "posts/20261211-0635-reel_news_am-2026-12-11.jpg",
   "kind": "reel",
@@ -279,50 +324,5 @@
    ]
   },
   "created_at": "2026-12-10T08:37:13+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-10",
-  "image": "posts/20261210-0636-reel_news_am-2026-12-10.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261210-063635-reel_news_am-2026-12-10.mp4",
-  "headline": "Bigg Boss 20: CM Omar Abdullah backs Qazi Touqeer, urges fans to vote for him",
-  "tag": "🎬 REEL · VIRAL",
-  "caption": "Bigg Boss 20 Qazi Touqeer Omar Abdullah 🔥\nJammu-Kashmir ke CM Omar Abdullah ne Bigg Boss 20 ke contestant Qazi Touqeer ko support kiya.\nUnhone fans se Qazi ko vote karne ki appeal ki.\nShow mein Qazi pehle se hi charcha mein hain.\nQazi Touqeer ko aapka vote? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Asianet Newsable (link pinned in comments 👇)\n\n#biggboss20 #qazitouqeer #biggboss #viralnews #reelsindia\n\n(Bigg Boss 20, Qazi Touqeer, Omar Abdullah Bigg Boss, Qazi Touqeer vote appeal, Bigg Boss 20 voting, Bigg Boss 20 latest news)",
-  "source": "Asianet Newsable",
-  "source_url": "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-cm-omar-abdullah-backs-qazi-touqeer-urges-fans-to-vote-for-him/ar-AA2jf461",
-  "pin_comment": "Apne Bigg Boss fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Akhiyaan Gulaab",
-    "artist": "Mitraz",
-    "lang": "hindi",
-    "mood": "soft, emotional support vibe"
-   },
-   {
-    "title": "Tera Hoke Rahoon",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "loyalty, fans standing by him"
-   },
-   {
-    "title": "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
-    "artist": "Vishal Shelke, Ghulam Mohd. Khavar",
-    "lang": "new",
-    "mood": "light show-time mood"
-   },
-   {
-    "title": "Mangal Rang (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "uplifting, hopeful tone"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-10T06:36:36+00:00"
  }
 ]

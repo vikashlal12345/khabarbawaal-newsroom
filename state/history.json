@@ -566,13 +566,13 @@
   "reel_news_early": "2026-12-11",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-11",
-  "reel_break_noon": "2026-12-10",
+  "reel_break_noon": "2026-12-11",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-10"
  },
- "inbox_since": "Kjd8Ja0QgBsp",
+ "inbox_since": "QxgWQw8qDeJF",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -965,7 +965,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/ar-rahman-says-he-turned-down-10-12-films-big-filmmakers-for-ramayana-reveals-spending-3-years-on-film-score-hans-zimmer-101795396688258.html",
   "https://news.abplive.com/entertainment/celebrities/ms-dhoni-rajinikanth-attend-anirudh-ravichander-kavya-maran-s-wedding-reception-in-chennai-see-pics-1877109",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-19-ranbir-kapoor-yash-film-crosses-rs-1704-cr-worldwide-earns-rs-12-70-cr-on-monday/articleshow/136116648.cms",
   "https://note.com/kabuya66/n/n25ceb405562f?hl=en",
@@ -1044,7 +1043,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/gulshan-devaiah-marries-ex-wife-kallirroi-tziafeta-again-6-years-after-divorce-shares-adorable-pics-from-second-chapter-of-their-lives-together-101796900327581.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collection-day-7-salman-khan-film-earns-rs-46-40-cr-worldwide-trails-sikandar-by-rs-115-cr-records-8-6-daily-decline/articleshow/136639280.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/gauri-khans-mumbai-restaurant-toriis-licence-suspended-fda-cites-food-safety-and-hygiene-violations-reports/articleshow/136640391.cms",
-  "https://news.abplive.com/entertainment/celebrities/shruti-haasan-calls-nagaland-beautiful-country-at-hornbill-music-festival-gets-brutally-trolled-1879808"
+  "https://news.abplive.com/entertainment/celebrities/shruti-haasan-calls-nagaland-beautiful-country-at-hornbill-music-festival-gets-brutally-trolled-1879808",
+  "https://www.bollywoodhungama.com/news/features/angelina-jolie-returns-to-india-after-20-years-visits-kaal-bhairav-temple-in-varanasi/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1261,10 +1261,6 @@
   }
  ],
  "songs_recent": [
-  "Water",
-  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-  "Tu Mil Jaaye (From \"KING\")",
-  "Aaya (From \"Ganesh : Dust To Stardust\")",
   "Raanjhan",
   "Sahiba",
   "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
@@ -1300,7 +1296,11 @@
   "Ez-Ez",
   "Alfaaz",
   "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-  "Namami Gange (From \"Pyaade\")"
+  "Namami Gange (From \"Pyaade\")",
+  "Ram Siya Ram",
+  "Heeriye (feat. Arijit Singh)",
+  "Main Ram (From \"Ramayana\")",
+  "Shree Hanuman Chalisa (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1382,6 +1382,10 @@
   },
   {
    "title": "Shruti Haasan Calls Nagaland ‘Beautiful Country’ At Hornbill Music Festival, Gets Brutally Trolled",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Angelina Jolie returns to India after 20 years, visits Kaal Bhairav Temple in Varanasi",
    "date": "2026-12-11"
   }
  ],
