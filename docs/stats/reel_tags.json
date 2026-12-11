@@ -5634,5 +5634,30 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-11",
+  "key": "yashvardhanahujaherokihorrorinefirstlookpostergovindakebetek",
+  "kind": "reel_break_night",
+  "secs": 15.9,
+  "at": "2026-12-11T13:34:16+00:00",
+  "type": "breaking",
+  "bar": 4,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) First look of Yashvardhan Ahuja from Sajid Khan's Hero "
+  ],
+  "n_stories": 1,
+  "viral_photo": 10,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "cover": "full",
+  "photos": 2,
+  "sharp": 25,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]
