@@ -5529,5 +5529,33 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-11",
+  "key": "gaurikhantoriirestaurantfdalicencesuspendedmumbai",
+  "kind": "reel_break_am",
+  "secs": 18.6,
+  "at": "2026-12-11T04:34:19+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Orry reacts to Sara, Ibrahim addressing their feud on K",
+   "(2 h ago) Vicky Kaushal recalls rehearsing all night for Love & W",
+   "(2 h ago) Gauri Khan's restaurant licence suspended: Reports",
+   "(2 h ago) Rani Mukerji moves Bombay High Court seeking protection",
+   "(2 h ago) Salman Rushdi attacker gets 10 more years for aiding He"
+  ],
+  "n_stories": 5,
+  "strength": 6,
+  "pick_no": 3,
+  "age_h": 2.0,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 42,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question"
  }
 ]

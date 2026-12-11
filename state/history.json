@@ -414,7 +414,8 @@
   "b8e09560cd2f",
   "47b58483284a",
   "3ed5bc394ff4",
-  "8c9bba1b01aa"
+  "8c9bba1b01aa",
+  "2cca8efe4dcf"
  ],
  "recent_headlines": [
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
@@ -563,14 +564,14 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-11",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-10",
+  "reel_break_am": "2026-12-11",
   "reel_break_noon": "2026-12-10",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-10"
  },
- "inbox_since": "oNBWIrjeNdra",
+ "inbox_since": "FgTjd7xwoDGB",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -963,7 +964,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.thehindu.com/news/national/diljit-dosanjh-questions-ban-on-his-songs-calls-decision-double-standards/article71731138.ece",
   "https://www.deccanherald.com/entertainment/ramayana-box-office-film-crosses-rs-1000-crore-at-domestic-box-office-4227486",
   "https://www.hindustantimes.com/entertainment/bollywood/ar-rahman-says-he-turned-down-10-12-films-big-filmmakers-for-ramayana-reveals-spending-3-years-on-film-score-hans-zimmer-101795396688258.html",
   "https://news.abplive.com/entertainment/celebrities/ms-dhoni-rajinikanth-attend-anirudh-ravichander-kavya-maran-s-wedding-reception-in-chennai-see-pics-1877109",
@@ -1042,7 +1042,8 @@
   "https://news.abplive.com/astro/astro-analysis-why-is-december-24-special-for-shah-rukh-khan-s-king-know-the-numerology-behind-it-1879649",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-wins-the-internet-as-she-stands-up-for-ibrahim-ali-khan-and-reacts-to-alia-bhatt-reading-out-his-message-on-koffee-with-karan-teri-chachi-thodi-hai-was-epic-watch-videos/articleshow/136616965.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/gulshan-devaiah-marries-ex-wife-kallirroi-tziafeta-again-6-years-after-divorce-shares-adorable-pics-from-second-chapter-of-their-lives-together-101796900327581.html",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collection-day-7-salman-khan-film-earns-rs-46-40-cr-worldwide-trails-sikandar-by-rs-115-cr-records-8-6-daily-decline/articleshow/136639280.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collection-day-7-salman-khan-film-earns-rs-46-40-cr-worldwide-trails-sikandar-by-rs-115-cr-records-8-6-daily-decline/articleshow/136639280.cms",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/gauri-khans-mumbai-restaurant-toriis-licence-suspended-fda-cites-food-safety-and-hygiene-violations-reports/articleshow/136640391.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1259,10 +1260,6 @@
   }
  ],
  "songs_recent": [
-  "Teri Meri Kahaani",
-  "Raanjhan",
-  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-  "Aao Ri Chirraiya (From \"Mysaa\")",
   "Soulmate",
   "Sahiba",
   "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")",
@@ -1298,7 +1295,11 @@
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "O'Meri Laila",
   "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-  "Bulaye Chhathi Maa (From \"Yeh Prem Mol Liya\")"
+  "Bulaye Chhathi Maa (From \"Yeh Prem Mol Liya\")",
+  "Narayan Mil Jayega",
+  "Peek A Boo",
+  "Ram Ki Sita (From \"Ramayana\")",
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1372,6 +1373,10 @@
   },
   {
    "title": "'Maatrubhumi' box office collection day 7: Salman Khan film earns Rs 46.40 cr worldwide",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Gauri Khan's restaurant licence suspended: Reports",
    "date": "2026-12-11"
   }
  ],
