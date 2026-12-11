@@ -5557,5 +5557,33 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_news_am-2026-12-11",
+  "key": "shrutihaasannagalandhornbillmusicfestivaltrolled",
+  "kind": "reel_news_am",
+  "secs": 21.2,
+  "at": "2026-12-11T06:35:36+00:00",
+  "type": "news",
+  "bar": 4,
+  "pool": [
+   "(under 1 h ago) Orry Responds To Sara Ali Khan’s Comments On Koffee Wit",
+   "(under 1 h ago) Shruti Haasan Calls Nagaland ‘Beautiful Country’ At Hor",
+   "(under 1 h ago) Laxman Utekar on Nana Patekar in Eetha rumours",
+   "(3 h ago) Shatrughan Sinha and son-in-law Zaheer Iqbal celebrate "
+  ],
+  "n_stories": 4,
+  "strength": 7,
+  "pick_no": 2,
+  "age_h": 0.8,
+  "topic": "gossip",
+  "kw": 6,
+  "relate": "verdict",
+  "cover": "window",
+  "sharp": 25,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true
  }
 ]
