@@ -570,7 +570,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-10"
+  "reel_break_night": "2026-12-11"
  },
  "inbox_since": "2zwomylCNJ4G",
  "used_otps": [
@@ -965,7 +965,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-19-ranbir-kapoor-yash-film-crosses-rs-1704-cr-worldwide-earns-rs-12-70-cr-on-monday/articleshow/136116648.cms",
   "https://note.com/kabuya66/n/n25ceb405562f?hl=en",
   "https://news.abplive.com/entertainment/celebrities/aamir-khan-begins-cricket-training-for-lalkaara-moves-to-colaba-with-wife-gauri-spratt-1877506",
   "https://news.abplive.com/entertainment/celebrities/arjun-kapoor-sahiba-bali-fuel-dating-rumours-with-gurpurab-selfie-fans-call-it-a-soft-launch-1877497",
@@ -1044,7 +1043,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/gauri-khans-mumbai-restaurant-toriis-licence-suspended-fda-cites-food-safety-and-hygiene-violations-reports/articleshow/136640391.cms",
   "https://news.abplive.com/entertainment/celebrities/shruti-haasan-calls-nagaland-beautiful-country-at-hornbill-music-festival-gets-brutally-trolled-1879808",
   "https://www.bollywoodhungama.com/news/features/angelina-jolie-returns-to-india-after-20-years-visits-kaal-bhairav-temple-in-varanasi/",
-  "https://www.hindustantimes.com/entertainment/bollywood/ramayana-ott-release-date-announced-ranbir-kapoor-yash-film-to-arrive-on-jiohotstar-even-as-it-continues-1900-crore-blockbuster-run-101796975440447.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/ramayana-ott-release-date-announced-ranbir-kapoor-yash-film-to-arrive-on-jiohotstar-even-as-it-continues-1900-crore-blockbuster-run-101796975440447.html",
+  "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1261,9 +1261,6 @@
   }
  ],
  "songs_recent": [
-  "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-  "Aaj Bhi 2",
   "Rula Ke Gaya Ishq",
   "Akhiyaan Gulaab",
   "Tera Hoke Rahoon",
@@ -1300,7 +1297,10 @@
   "His Aura Hits You",
   "Ishq",
   "O Ragho (From \"Ramayana\")",
-  "Tu Mil Jaaye (From \"KING\")"
+  "Tu Mil Jaaye (From \"KING\")",
+  "Shararat",
+  "Madhosh",
+  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1390,6 +1390,10 @@
   },
   {
    "title": "Ramayana OTT release date announced: Ranbir Kapoor, Yash film to arrive on JioHotstar even as it continues ₹1900 crore blockbuster run",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "First look of Yashvardhan Ahuja from Sajid Khan's Hero Ki Horrorine out, film to release on February 5, 2027",
    "date": "2026-12-11"
   }
  ],

@@ -1,5 +1,46 @@
 [
  {
+  "id": "reel_break_night-2026-12-11",
+  "image": "posts/20261211-1334-reel_break_night-2026-12-11.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261211-133416-reel_break_night-2026-12-11.mp4",
+  "headline": "First look of Yashvardhan Ahuja from Sajid Khan's Hero Ki Horrorine out, film to release on February 5, 2027",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Yashvardhan Ahuja Hero Ki Horrorine first look poster, Govinda ke bete ka horror debut 🎬\nFilm ka naam Hero Ki Horrorine hai.\nDirector Sajid Khan, producer Ektaa R. Kapoor aur Amar Butala.\nPoster mein Yashvardhan ke chashme mein ek darawna chehra dikhta hai.\nFilm 5 February 2027 ko theatres mein aayegi.\nYashvardhan ka ye look 10 mein se kitna? Number likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #bollywood #govinda #yashvardhanahuja #herokihorrorine\n\n(Yashvardhan Ahuja, Hero Ki Horrorine, Govinda son debut, Sajid Khan film, Ektaa Kapoor, first look poster, Hero Ki Horrorine release date, Bollywood news)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/",
+  "pin_comment": "Apne Govinda fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Shararat",
+    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
+    "lang": "hindi",
+    "mood": "bold entry, filmy swag"
+   },
+   {
+    "title": "Madhosh",
+    "artist": "Tanishk Bagchi, Arslan Nizami",
+    "lang": "hindi",
+    "mood": "dark romantic horror vibe"
+   },
+   {
+    "title": "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "dramatic reveal moment"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Slide 1: The headline 'Yashvardhan ke chashme mein ye chehra kiska?' sits over his mouth, chin and lower face, and it also covers the poster title. Move the text lower or to a part of the photo that has no face."
+   ],
+   "fixed": []
+  },
+  "created_at": "2026-12-11T13:34:16+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-11",
   "image": "posts/20261211-1034-reel_news_pm-2026-12-11.jpg",
   "kind": "reel",
@@ -276,54 +317,5 @@
    "fixed": []
   },
   "created_at": "2026-12-10T13:34:28+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-10",
-  "image": "posts/20261210-1037-reel_news_pm-2026-12-10.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261210-103723-reel_news_pm-2026-12-10.mp4",
-  "headline": "Sara wins over the internet as she backs Ibrahim, reacts to Alia mocking him: VIDEO",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Sara Ali Khan Ibrahim Ali Khan Alia Bhatt Koffee With Karan 🔥\nKaran Johar ke episode mein Alia ne Ibrahim ka appreciation message padha.\nSara ne bhai ke liye khul kar awaaz uthayi.\nVideo internet par chha gaya.\nSara ka bhai ke liye ye andaaz kitna sahi laga? Ek number likho, 10 mein se.\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#saraalikhan #aliabhatt #koffeewithkaran #bollywood #reelsindia\n\n(Sara Ali Khan Ibrahim, Alia Bhatt Ibrahim Ali Khan, Koffee With Karan, Sara Ali Khan Karan Johar, Alia Bhatt Sara Ali Khan, Sara Ali Khan brother, Ibrahim Ali Khan video, Koffee With Karan 9)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-wins-the-internet-as-she-stands-up-for-ibrahim-ali-khan-and-reacts-to-alia-bhatt-reading-out-his-message-on-koffee-with-karan-teri-chachi-thodi-hai-was-epic-watch-videos/articleshow/136616965.cms",
-  "pin_comment": "Apne bhai ya behen ko ye Sara wala moment bhejo 👇",
-  "songs": [
-   {
-    "title": "Teri Meri Kahaani",
-    "artist": "Arijit Singh, Palak Muchhal",
-    "lang": "hindi",
-    "mood": "bhai-behen pyaar, emotional vibe"
-   },
-   {
-    "title": "Jo Tum Mere Ho",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "saath khade rehne wala pyaar"
-   },
-   {
-    "title": "Daddy Cool - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar, Boney M.",
-    "lang": "new",
-    "mood": "fun family swag"
-   },
-   {
-    "title": "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
-    "artist": "Tanishk Bagchi, Saaveri Verma",
-    "lang": "new",
-    "mood": "soft, pyaar bhara moment"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article never gives the year 2026; it only says Koffee With Karan Season 9."
-   ],
-   "fixed": [
-    "Koffee With Karan 2026 → Koffee With Karan 9"
-   ]
-  },
-  "created_at": "2026-12-10T10:37:23+00:00"
  }
 ]
