@@ -2967,8 +2967,9 @@ def pick_details_photo(photos: list, cover_i: int, card_text: str, tmp: str) -> 
     try:
         res = fun.claude_json(
             "You choose the photo for the details frame of a Bollywood news card. Open every photo with the Read tool. Pick the ONE that clearly shows the person / film the card is about, "
-            "sharp and with a clear face or scene. Reject: a collage or split picture of different people, an album / song / poster cover with other names on it, a picture of another story, "
-            "a text screenshot, a crowd. Answer 0 when none fits.",
+            "with the person clearly visible. A REAL photo of the person AT the story's event or place (even dark, softer, or with other people around her) is GOOD and beats a studio, "
+            "red-carpet or portrait picture. Reject: ANY split, two-panel or side-by-side picture (even of the same person), a collage of different people, an album / song / poster cover with other names on it, a picture of another story or "
+            "other people, a text screenshot, a crowd where she cannot be found. Answer 0 when none fits.",
             f"Card text: {card_text}\n\nPhotos: " + ", ".join(f"photo{k + 1}.jpg" for k in cands),
             schema, CONFIG.get("membership_model", "sonnet"), purpose="details photo", folder=folder)
     except Exception as e:
@@ -2993,7 +2994,14 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
     photos.sort(key=lambda x: (x[0].height / x[0].width < 0.9, -min(x[0].size)))
     photos.sort(key=lambda x: x[3])   # real photos first, X post screenshots last (stable: keeps the size order)
     real_n = sum(1 for x in photos if not x[3])
-    cover_i = pick_cover_photo([x[0] for x in photos[:real_n]], story["title"], tmp)   # 📸 photo contest, real photos only
+    vp = viral_photo(story["title"], opt.get("wiki_title", ""), tmp)   # 📸 the photo every site runs (11 Dec 2026): it is the cover
+    if vp:
+        photos.insert(0, vp)
+        real_n += 1
+        pick_cover_photo([vp[0]], story["title"], tmp)   # face position for the tall crop
+        cover_i = 0
+    else:
+        cover_i = pick_cover_photo([x[0] for x in photos[:real_n]], story["title"], tmp)   # 📸 photo contest, real photos only
     if not photos[cover_i][0].info.get("person", True):   # 6 Dec 2026 (the Nidal Hasan card opened on the Supreme Court building): real people first, never scenery
         raise RuntimeError("the best cover photo shows no person: this story is skipped")
     TAGS["pick_no"] = opt.get("pick")
@@ -3670,10 +3678,81 @@ def star_portrait(wiki_title: str) -> tuple[Image.Image, str] | None:
     return img, (f"Wikimedia: {credit}" if credit else "Wikimedia Commons")
 
 
+EVENT_STORY = re.compile(r"(?i)\b(visit\w*|attend\w*|arriv\w*|spotted|seen at|airport|premiere|wedding|reception|aarti|temple|returns? to|pics|photos|viral (?:photo|pic|video|visual)\w*|gala|party|event|ceremony|darshan|pooja|puja)\b")
+
+
+def viral_photo(title: str, name: str, tmp: str, bar: int = 3) -> tuple | None:
+    """📸 The photo of the moment (owner 11 Dec 2026: the Angelina Jolie Varanasi Reel opened on a studio portrait while the aarti photo going viral in every news article and on
+    Instagram was in our own list, dropped for being small and dark): the lead photos of the newest articles on the story are compared; a photo that appears (same moment, any crop or video frame, judged by the AI)
+    on `bar`+ different sites is THE viral photo, the cover even when softer. The AI must confirm it shows the person (not a collage / graphic). Returns (img, site, '', False) or None."""
+    from concurrent.futures import ThreadPoolExecutor
+    import create_post as cp
+    import generate as g
+    import requests
+    try:
+        arts, seen_sites = [], set()
+        for a in cp.bing_articles(title[:90], limit=14, newest=True):
+            site = a["site"].lower()
+            if site not in seen_sites:
+                seen_sites.add(site)
+                arts.append(a)
+
+        def lead(a):
+            try:
+                url = cp.read_article(a["url"]).get("image", "")
+                if not url:
+                    return None
+                r = requests.get(url, headers={"User-Agent": g.UA}, timeout=15)
+                im = Image.open(__import__("io").BytesIO(r.content))
+                im.load()
+                if im.width < 400 or im.height < 300 or text_like(im):
+                    return None
+                return a["site"], im.convert("RGB")
+            except Exception:
+                return None
+        with ThreadPoolExecutor(6) as ex:
+            got = [x for x in ex.map(lead, arts[:12]) if x]
+        if len(got) < bar:
+            print(f"  viral photo: only {len(got)} lead photo(s) found")
+            return None
+        import fun
+        folder = os.path.join(tmp, "viral_check")
+        os.makedirs(folder, exist_ok=True)
+        for n, (site, im) in enumerate(got, 1):
+            small = im.copy()
+            small.thumbnail((640, 640))
+            small.save(os.path.join(folder, f"photo{n}.jpg"), quality=85)
+        schema = {"type": "object", "properties": {
+            "best": {"type": "integer", "description": "photo number of the best photo of the most repeated moment, 0 when none"},
+            "sites": {"type": "integer", "description": "how many of the photos show that same moment (same scene, any crop or video frame)"},
+            "shows_person": {"type": "boolean"}, "why": {"type": "string"}},
+            "required": ["best", "sites", "shows_person", "why"], "additionalProperties": False}
+        res = fun.claude_json(
+            "These are the lead photos of the newest news articles about ONE story (one per news site). Open every photo with the Read tool. News sites often run the SAME viral moment "
+            "(the same scene, as a different crop, size or video frame). Find the moment that appears in the MOST photos and that clearly shows the person the story is about "
+            "(a real photo of them at the story's event or place; not a film poster, graphic, logo or another person). Give the number of the best photo of that moment "
+            "(the clearest face and fullest view of the person; it must be ONE single picture: never a split, two-panel or collage picture, even if that is the only version of the moment, then choose another photo of the moment) and how many photos show that moment. Answer best=0 when no moment with the person appears in 3 or more photos.",
+            f"Story: {title}\nPerson: {name or 'see the story'}\nPhotos: " + ", ".join(f"photo{n}.jpg ({site})" for n, (site, _) in enumerate(got, 1)),
+            schema, CONFIG.get("membership_model", "sonnet"), purpose="viral photo", folder=folder)
+        k = res["best"] - 1
+        print(f"  viral photo: {res['sites']} of {len(got)} photos show one moment ({res['why'][:100]})")
+        if not (0 <= k < len(got)) or res["sites"] < bar or not res["shows_person"]:
+            return None
+        site, im = got[k]
+        print(f"  viral photo: chosen from {site} ({im.width}x{im.height})")
+        TAGS["viral_photo"] = res["sites"]
+        return im, site, "", False
+    except Exception as e:
+        print(f"  ! viral photo search failed ({str(e)[:90]})")
+        return None
+
+
 def extra_cover_candidates(wiki_title: str, story_title: str, tmp: str, current: list) -> list[tuple]:
     """When none of the story's own photos is really sharp (best sharpness < 38), look for better covers: the star's free Wikipedia portrait
     and up to 2 recent news photos ABOUT the star (`person_photos`: their name in the headline, AI-checked for one sharp whole face).
     Owner, 30 Oct 2026: the Rakul Preet cover was a soft video frame again. Returns [(img, credit, '', False)]; nothing when the photos are fine."""
+    if EVENT_STORY.search(story_title) and current:   # 11 Dec 2026: a story about a visit / event: its own photos of the person AT it beat a studio / Wikipedia portrait
+        return []
     if not wiki_title or any(full_quality(x[0]) for x in current):   # owner 18 Nov 2026: a FULL-screen, very sharp photo cover does best: look for one whenever none exists
         return []
     out = []
@@ -4020,9 +4099,12 @@ def finish_news_reel(item: dict, opt: dict, photos: list[tuple], songs: dict, tm
     if not hook_video and opt.get("hook"):   # ⭐ the standard cover: the best photo + the best hook (owner, 19 Oct 2026)
         real = [x for x in photos if not x[3]]   # an X post screenshot is never the cover (6 Dec 2026: with no real photo it became a zoomed tweet crop over the hook)
         real = real + extra_cover_candidates(opt.get("wiki_title", ""), item["title"], tmp, real)
+        vp = viral_photo(item["title"], opt.get("wiki_title", ""), tmp)   # 📸 the photo every site runs is the cover (11 Dec 2026)
+        if vp:
+            real.insert(0, vp)
         if not real:
             raise RuntimeError("no real photo for the cover (only X post screenshots)")
-        _c = real[pick_cover_photo([x[0] for x in real], item["title"], tmp)]
+        _c = real[pick_cover_photo([x[0] for x in real[:1]] if vp else [x[0] for x in real], item["title"], tmp)]
         if not _c[0].info.get("person", True):   # 6 Dec 2026: never a building / object as the cover
             raise RuntimeError("the best cover photo shows no person: this story is skipped")
         cover, cover_credit = _c[0], _c[1]
