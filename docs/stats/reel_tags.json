@@ -5500,5 +5500,34 @@
   "relate": "rating",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_early-2026-12-11",
+  "key": "maatrubhumiboxofficecollectionday7salmankhan",
+  "kind": "reel_news_early",
+  "secs": 20.4,
+  "at": "2026-12-11T02:34:43+00:00",
+  "type": "news",
+  "bar": 4,
+  "pool": [
+   "(under 1 h ago) Orry says 'game has only just begun' after Sara-Ibrahim",
+   "(under 1 h ago) 'Ramayana' day 36: Ranbir Kapoor film takes worldwide g",
+   "(2 h ago) 'Maatrubhumi' box office collection day 7: Salman Khan ",
+   "(under 1 h ago) Janhvi Kapoor house trespassing case: Accused called ac"
+  ],
+  "n_stories": 4,
+  "strength": 6,
+  "pick_no": 3,
+  "age_h": 2.5,
+  "topic": "promo",
+  "kw": 5,
+  "relate": "predict",
+  "cover": "window",
+  "sharp": 21,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
