@@ -5608,5 +5608,31 @@
   "relate": "verdict",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_pm-2026-12-11",
+  "key": "ramayanaottreleasedateranbirkapooryashjiohotstarkesaathaagay",
+  "kind": "reel_news_pm",
+  "secs": 19.7,
+  "at": "2026-12-11T10:34:18+00:00",
+  "type": "news",
+  "bar": 6,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Ramayana OTT release date announced: Ranbir Kapoor, Yas"
+  ],
+  "n_stories": 1,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "twist",
+  "cover": "window",
+  "sharp": 24,
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
