@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_break_noon-2026-12-12",
+  "image": "posts/20261212-0835-reel_break_noon-2026-12-12.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261212-083544-reel_break_noon-2026-12-12.mp4",
+  "headline": "Jimmy Shergill says Hirani said NO to 'Munna Bhai 3' in front of him: 'There is no confirmation'",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Rajkumar Hirani Munna Bhai 3 confirmation Jimmy Shergill 🎬\nJimmy Shergill ke mutabik Hirani ne kaha Munna Bhai 3 abhi confirm nahi hai.\nMunna Bhai MBBS re-release par fans ne Hirani se nayi film maangi.\nHirani ne maana ki wo abhi sure nahi hain.\nJimmy sequel ke liye ready hain, Munna Bhai Chale America kaafi pehle likhi gayi thi.\nMunna Bhai 3 kabhi banegi? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #MunnaBhai3 #RajkumarHirani #JimmyShergill #MunnaBhaiMBBS\n\n(Rajkumar Hirani, Munna Bhai 3, Jimmy Shergill, Munna Bhai MBBS re-release, Munna Bhai Chale America, Munna Bhai 3 confirm nahi, Munna Bhai sequel)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/jimmy-shergill-says-rajkumar-hirani-said-no-to-munna-bhai-3-in-front-of-him-adds-munna-bhai-chale-america-might-not-be-politically-relevant-now/articleshow/136674047.cms",
+  "pin_comment": "Apne Munna Bhai fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Akhiyaan Gulaab",
+    "artist": "Mitraz",
+    "lang": "hindi",
+    "mood": "nostalgic, soft vibe"
+   },
+   {
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "fans ki chahat, emotional"
+   },
+   {
+    "title": "Daddy Cool - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar",
+    "lang": "new",
+    "mood": "fun nostalgic mood"
+   },
+   {
+    "title": "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
+    "artist": "Pritam, Amitabh Bhattacharya",
+    "lang": "new",
+    "mood": "sequel ka intezaar"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The claim comes from Shergill's account of what Hirani said, so it must be attributed to him."
+   ],
+   "fixed": [
+    "Hirani ne Munna Bhai 3 par saaf bola: confirmation nahi → Jimmy Shergill ke mutabik Hirani ne kaha: Munna Bhai 3 confirm nahi"
+   ]
+  },
+  "created_at": "2026-12-12T08:35:44+00:00"
+ },
+ {
   "id": "reel_news_am-2026-12-12",
   "image": "posts/20261212-0635-reel_news_am-2026-12-12.jpg",
   "kind": "reel",
@@ -236,97 +285,5 @@
    ]
   },
   "created_at": "2026-12-11T10:34:18+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-11",
-  "image": "posts/20261211-0833-reel_break_noon-2026-12-11.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261211-083324-reel_break_noon-2026-12-11.mp4",
-  "headline": "Angelina Jolie returns to India after 20 years, visits Kaal Bhairav Temple in Varanasi",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Angelina Jolie Kashi Varanasi visit, 20 saal baad India mein 🙏\nKaal Bhairav Temple aur Kashi Vishwanath mein darshan kiye.\nBhaironath mein Gulabi Meenakari 40 minute dekhi, Banarasi saree studio bhi gayi.\nGanga cruise par aarti dekhi, ghat par lagbhag do ghante rahi.\nAapka kya kehna hai? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#angelinajolie #kashi #varanasi #kashivishwanath #reelsindia\n\n(Angelina Jolie Varanasi, Angelina Jolie Kashi, Angelina Jolie India, Kaal Bhairav Temple, Kashi Vishwanath, Ganga Aarti, Banarasi saree, Gulabi Meenakari)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/angelina-jolie-returns-to-india-after-20-years-visits-kaal-bhairav-temple-in-varanasi/",
-  "pin_comment": "Apne Angelina Jolie fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "mandir darshan, shant devotional vibe"
-   },
-   {
-    "title": "Heeriye (feat. Arijit Singh)",
-    "artist": "Jasleen Royal, Arijit Singh",
-    "lang": "hindi",
-    "mood": "warm, soft welcome vibe"
-   },
-   {
-    "title": "Main Ram (From \"Ramayana\")",
-    "artist": "Prateek Walia, Kumar Vishwas",
-    "lang": "new",
-    "mood": "devotional, Varanasi spiritual feel"
-   },
-   {
-    "title": "Shree Hanuman Chalisa (From \"Ramayana\")",
-    "artist": "A.R. Rahman",
-    "lang": "new",
-    "mood": "bhakti ka mahaul, temple visit"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-11T08:33:24+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-11",
-  "image": "posts/20261211-0635-reel_news_am-2026-12-11.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261211-063536-reel_news_am-2026-12-11.mp4",
-  "headline": "Shruti Haasan Calls Nagaland ‘Beautiful Country’ At Hornbill Music Festival, Gets Brutally Trolled",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Shruti Haasan Nagaland Hornbill Music Festival trolled 😮\nShruti Haasan ne Hornbill Music Festival mein Naga Heritage Village, Kisama mein band ke saath live perform kiya.\nUnhone Nagaland ko 'beautiful country' kaha, jiske baad woh social media par trolled ho rahi hain.\nAapka kya kehna hai? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#shrutihaasan #hornbillfestival #nagaland #bollywoodnews #reelsindia\n\n(Shruti Haasan Nagaland, Hornbill Music Festival, Shruti Haasan trolled, Shruti Haasan Hornbill Festival 2026, Nagaland beautiful country, Shruti Haasan latest news)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/shruti-haasan-calls-nagaland-beautiful-country-at-hornbill-music-festival-gets-brutally-trolled-1879808",
-  "pin_comment": "Ye Shruti Haasan ke fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Ez-Ez",
-    "artist": "Hanumankind, Raj Ranjodh",
-    "lang": "hindi",
-    "mood": "live concert energy"
-   },
-   {
-    "title": "Alfaaz",
-    "artist": "Hamza Malik, Zain Zohaib",
-    "lang": "hindi",
-    "mood": "alfaaz par bawaal"
-   },
-   {
-    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Junaid Wasi",
-    "lang": "new",
-    "mood": "trolling ka do din ka drama"
-   },
-   {
-    "title": "Namami Gange (From \"Pyaade\")",
-    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
-    "lang": "new",
-    "mood": "desh aur sanskriti ka vibe"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": [
-    "#shruthaasan → #shrutihaasan"
-   ]
-  },
-  "created_at": "2026-12-11T06:35:36+00:00"
  }
 ]

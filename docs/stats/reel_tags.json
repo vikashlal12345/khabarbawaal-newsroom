@@ -5757,5 +5757,38 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-12",
+  "key": "rajkumarhiranimunnabhai3confirmationjimmyshergill",
+  "kind": "reel_break_noon",
+  "secs": 19.0,
+  "at": "2026-12-12T08:35:44+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: Kanika Mann Exits Finale Race as Controve",
+   "(2 h ago) Diljit Dosanjh Meets CM Bhagwat Mann Ahead Of Chandigar",
+   "(2 h ago) Jimmy Shergill says Hirani said NO to 'Munna Bhai 3' in",
+   "(under 1 h ago) Uorfi Javed calls out brand over alleged mistreatment; ",
+   "(under 1 h ago) Don Palathara: ‘Ekadesham is me making up for the regre",
+   "(under 1 h ago) Akshay to play Jim Corbett-like hunter in Priyadarshan'",
+   "(1 h ago) Shashi Tharoor says he may watch 'Ramayana: Part 1' dur",
+   "(1 h ago) ‘An artist must comfort the disturbed’: Manikandan open",
+   "(2 h ago) Nitesh Tiwari dethrones SS Rajamouli as India's highest",
+   "(2 h ago) From Farhadi to Ray, Kolkata International Film Festiva"
+  ],
+  "n_stories": 11,
+  "strength": 6,
+  "pick_no": 3,
+  "age_h": 2.1,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 28,
+  "topic": "gossip",
+  "kw": 7,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]

@@ -10214,6 +10214,69 @@
      "tokens": 59007
     }
    }
+  },
+  "reel_break_noon": {
+   "posts": 0,
+   "requests": 16,
+   "input": 52,
+   "output": 12455,
+   "cache_read": 36135,
+   "cache_write": 381120,
+   "value_usd": 1.6529,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 70596
+    },
+    "story strength": {
+     "requests": 1,
+     "tokens": 52328
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 28247
+    },
+    "people photos": {
+     "requests": 1,
+     "tokens": 7171
+    },
+    "people crops": {
+     "requests": 1,
+     "tokens": 4827
+    },
+    "viral photo": {
+     "requests": 1,
+     "tokens": 8990
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 7095
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 56493
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 55624
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 51843
+    },
+    "card sync": {
+     "requests": 1,
+     "tokens": 53631
+    },
+    "details photo": {
+     "requests": 1,
+     "tokens": 5203
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 27714
+    }
+   }
   }
  }
 }
