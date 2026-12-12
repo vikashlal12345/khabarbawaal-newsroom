@@ -1,5 +1,59 @@
 [
  {
+  "id": "reel_news_am-2026-12-12",
+  "image": "posts/20261212-0635-reel_news_am-2026-12-12.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261212-063511-reel_news_am-2026-12-12.mp4",
+  "headline": "Kya Zamaana Tha concert: Sanjay Dutt, Madhuri Dixit turn singers, sing Khalnayak title song and ‘Paalkhi Mein Hoke Sawaar’; Jackie Shroff reveals, “Mera kanyadaan bhi Subhash Ghai ne kiya!”; Madhuri predicts, “Even Gen Beta and Gamma will listen to Subhash ji’s songs!”",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Madhuri Dixit Sanjay Dutt Khalnayak Subhash Ghai concert 🎶\nSubhash Ghai ke 50 saal ke celebration mein Madhuri Dixit aur Sanjay Dutt dono concert mein the.\nSanjay Dutt ne Khalnayak ka title song gaaya aur 'Ji haan, main hoon Khalnayak!' line bhi boli.\nJackie Shroff ne bola, 'Mera kanyadaan bhi Subhash Ghai ne kiya!' 💛\nIs jodi ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#MadhuriDixit #SanjayDutt #Khalnayak #Bollywood #reelsindia\n\n(Madhuri Dixit, Sanjay Dutt, Khalnayak, Subhash Ghai, Kya Zamaana Tha concert, Jackie Shroff, Subhash Ghai 50 years, Madhuri Dixit Sanjay Dutt reunion)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/kya-zamaana-tha-concert-sanjay-dutt-madhuri-dixit-turn-singers-sing-khalnayak-title-song-and-paalkhi-mein-hoke-sawaar-jackie-shroff-reveals-mera-kanyadaan-bhi-subhash-g/",
+  "pin_comment": "Apne Khalnayak wale dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Pal Pal Dil Ke Paas - Title Track",
+    "artist": "Arijit Singh, Parampara Tandon",
+    "lang": "hindi",
+    "mood": "retro romance = Khalnayak nostalgia"
+   },
+   {
+    "title": "Zaalima",
+    "artist": "Arijit Singh, Harshdeep Kaur",
+    "lang": "hindi",
+    "mood": "classic feel, emotional reunion"
+   },
+   {
+    "title": "Mangal Rang (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "celebration vibe"
+   },
+   {
+    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "dance-song concert mood"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article says only Sanjay Dutt sang the Khalnayak title song; no mention of Madhuri singing or of 'Paalkhi Mein Hoke Sawaar'.",
+    "Fact corrected to match the article: Article does not describe any 'reunion'",
+    "Fact corrected to match the article: Article says both attended the concert; it doesn't say they came together or reunited"
+   ],
+   "fixed": [
+    "Dono ne Khalnayak ke gaane gaaye, jinme 'Paalkhi Mein Hoke Sawaar' bhi tha. → Sanjay Dutt ne Khalnayak ka title song gaya aur 'Ji haan, main hoon Khalnayak!' line bhi boli.",
+    "song gaya → song gaaya",
+    "Khalnayak reunion Subhash Ghai concert → Khalnayak Subhash Ghai concert",
+    "Madhuri aur Sanjay Dutt ek saath aaye. → Madhuri Dixit aur Sanjay Dutt dono concert mein the."
+   ]
+  },
+  "created_at": "2026-12-12T06:35:11+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-12",
   "image": "posts/20261212-0435-reel_break_am-2026-12-12.jpg",
   "kind": "reel",

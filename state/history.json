@@ -417,7 +417,8 @@
   "8c9bba1b01aa",
   "2cca8efe4dcf",
   "0814557434ad",
-  "947230f63b75"
+  "947230f63b75",
+  "e1bdf2a0b148"
  ],
  "recent_headlines": [
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
@@ -558,7 +559,7 @@
   "reel_news_pm": "2026-12-11",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-11",
+  "reel_news_am": "2026-12-12",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -966,7 +967,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/arjun-kapoor-sahiba-bali-fuel-dating-rumours-with-gurpurab-selfie-fans-call-it-a-soft-launch-1877497",
   "https://www.indiatoday.in/entertainment/ott/story/twinkle-khanna-pulls-akshay-kumar-leg-over-6-am-bhajans-unpaid-koffee-with-karan-9-appearance-3047055-2026-11-26",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/raza-murad-slapped-ranveer-singh-24-times-during-a-scene-in-padmaavat-his-cheek-was-swollen/articleshow/136170044.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tanishaa-mukerji-says-yashs-ravana-in-ramayana-left-her-bit-dissatisfied-but-adds-he-really-matched-ranbir-ravan-didnt-need-to-be-just-anger-and-arrogance/articleshow/136170371.cms",
@@ -1045,7 +1045,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/ramayana-ott-release-date-announced-ranbir-kapoor-yash-film-to-arrive-on-jiohotstar-even-as-it-continues-1900-crore-blockbuster-run-101796975440447.html",
   "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vicky-kaushal-and-aneet-padda-eyed-for-karan-johars-next-directorial-venture-report/articleshow/136670088.cms",
-  "https://www.msn.com/en-in/entertainment/celebrities/is-honey-singh-reuniting-with-badshah-on-koffee-with-karan-9-here-s-the-truth/ar-AA2joBIU"
+  "https://www.msn.com/en-in/entertainment/celebrities/is-honey-singh-reuniting-with-badshah-on-koffee-with-karan-9-here-s-the-truth/ar-AA2joBIU",
+  "https://www.bollywoodhungama.com/news/features/kya-zamaana-tha-concert-sanjay-dutt-madhuri-dixit-turn-singers-sing-khalnayak-title-song-and-paalkhi-mein-hoke-sawaar-jackie-shroff-reveals-mera-kanyadaan-bhi-subhash-g/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1262,10 +1263,6 @@
   }
  ],
  "songs_recent": [
-  "Tabaahi (From \"Toxic\")",
-  "Teri Meri Kahaani",
-  "Jo Tum Mere Ho",
-  "Daddy Cool - KING Version (From \"KING\")",
   "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
   "Dilruba Dilnasheen",
   "Arz Kiya Hai | Coke Studio Bharat",
@@ -1301,7 +1298,11 @@
   "Luxury",
   "Ashke",
   "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-  "Aaya (From \"Ganesh : Dust To Stardust\")"
+  "Aaya (From \"Ganesh : Dust To Stardust\")",
+  "Pal Pal Dil Ke Paas - Title Track",
+  "Zaalima",
+  "Mangal Rang (From \"Ramayana\")",
+  "Jhumka Patola (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1379,6 +1380,10 @@
   },
   {
    "title": "Is Honey Singh reuniting with Badshah on Koffee With Karan 9? Here's the truth",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Kya Zamaana Tha concert: Sanjay Dutt, Madhuri Dixit turn singers, sing Khalnayak title song and ‘Paalkhi Mein Hoke Sawaar’; Jackie Shroff reveals, “Mera kanyadaan bhi Subhash Ghai ne kiya!”; Madhuri predicts, “Even Gen Beta and Gamma will listen to Subhash ji’s songs!”",
    "date": "2026-12-12"
   }
  ],
