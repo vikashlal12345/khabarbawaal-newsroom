@@ -5825,5 +5825,30 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-12",
+  "key": "pravinbhattnidhanagneepathmasoomcinematographervikrambhattke",
+  "kind": "reel_break_night",
+  "secs": 16.8,
+  "at": "2026-12-12T13:34:54+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Veteran cinematographer Pravin Bhatt, father of filmmak"
+  ],
+  "n_stories": 1,
+  "strength": 1,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "own_life",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 10
  }
 ]
