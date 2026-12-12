@@ -416,7 +416,8 @@
   "3ed5bc394ff4",
   "8c9bba1b01aa",
   "2cca8efe4dcf",
-  "0814557434ad"
+  "0814557434ad",
+  "947230f63b75"
  ],
  "recent_headlines": [
   "[POLITICS] India Engaged In Talks With Russia, Ukraine On Ceasefire Proposal, Says MEA",
@@ -563,7 +564,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-11",
+  "reel_news_early": "2026-12-12",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-11",
   "reel_break_noon": "2026-12-11",
@@ -965,7 +966,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://note.com/kabuya66/n/n25ceb405562f?hl=en",
   "https://news.abplive.com/entertainment/celebrities/aamir-khan-begins-cricket-training-for-lalkaara-moves-to-colaba-with-wife-gauri-spratt-1877506",
   "https://news.abplive.com/entertainment/celebrities/arjun-kapoor-sahiba-bali-fuel-dating-rumours-with-gurpurab-selfie-fans-call-it-a-soft-launch-1877497",
   "https://www.indiatoday.in/entertainment/ott/story/twinkle-khanna-pulls-akshay-kumar-leg-over-6-am-bhajans-unpaid-koffee-with-karan-9-appearance-3047055-2026-11-26",
@@ -1044,7 +1044,8 @@
   "https://news.abplive.com/entertainment/celebrities/shruti-haasan-calls-nagaland-beautiful-country-at-hornbill-music-festival-gets-brutally-trolled-1879808",
   "https://www.bollywoodhungama.com/news/features/angelina-jolie-returns-to-india-after-20-years-visits-kaal-bhairav-temple-in-varanasi/",
   "https://www.hindustantimes.com/entertainment/bollywood/ramayana-ott-release-date-announced-ranbir-kapoor-yash-film-to-arrive-on-jiohotstar-even-as-it-continues-1900-crore-blockbuster-run-101796975440447.html",
-  "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/"
+  "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vicky-kaushal-and-aneet-padda-eyed-for-karan-johars-next-directorial-venture-report/articleshow/136670088.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1261,10 +1262,6 @@
   }
  ],
  "songs_recent": [
-  "Rula Ke Gaya Ishq",
-  "Akhiyaan Gulaab",
-  "Tera Hoke Rahoon",
-  "Saala Pyaar (From \"Mr. & Mrs. Grey\")",
   "Mangal Rang (From \"Ramayana\")",
   "Daddy Cool - KING Version (From \"KING\")",
   "Daavadol (From \" Mr. & Mrs. Grey\")",
@@ -1300,7 +1297,11 @@
   "Tu Mil Jaaye (From \"KING\")",
   "Shararat",
   "Madhosh",
-  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")"
+  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+  "Saiyaara",
+  "Gehra Hua",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1324,30 +1325,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "When a face reader warned Sonakshi Sinha about her Bollywood career",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "'Story writer' enters Janhvi Kapoor's home, steals designer clothes worth Rs 50k",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Veteran actor Manoj Kumar Bhatia passes away; CINTAA shares condolence message",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Javed Akhtar denied UAE visa despite promising he won't discuss religion",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Madirapan song removed from Salman Khan's Maatrubhumi, taken down from YouTube after court order",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "'Dhurandhar' to Diljit Dosanjh: What India googled in year 2026",
-   "date": "2026-12-09"
-  },
   {
    "title": "'Eetha' box office collection day 6: Shraddha Kapoor's period drama sees 17.2% drop",
    "date": "2026-12-10"
@@ -1395,6 +1372,10 @@
   {
    "title": "First look of Yashvardhan Ahuja from Sajid Khan's Hero Ki Horrorine out, film to release on February 5, 2027",
    "date": "2026-12-11"
+  },
+  {
+   "title": "Vicky Kaushal and Aneet Padda eyed for Karan Johar's next?",
+   "date": "2026-12-12"
   }
  ],
  "claude_limit": {

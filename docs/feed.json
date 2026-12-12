@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_early-2026-12-12",
+  "image": "posts/20261212-0233-reel_news_early-2026-12-12.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261212-023340-reel_news_early-2026-12-12.mp4",
+  "headline": "Vicky Kaushal and Aneet Padda eyed for Karan Johar's next?",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Vicky Kaushal Aneet Padda Karan Johar next film ki khabar 🎬\nReports ke mutabiq Karan Johar apni agli directorial ke liye Vicky Kaushal aur Aneet Padda ko soch rahe hain.\nProject abhi confirm nahi hai, sirf reports hain.\nAgar baat bani toh ye fresh jodi hogi.\nVicky-Aneet ki jodi hit hogi ya flop? Pehle bol do 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#vickykaushal #aneetpadda #karanjohar #bollywood #reelsindia\n\n(Vicky Kaushal, Aneet Padda, Karan Johar next film, Vicky Kaushal Aneet Padda film, Karan Johar directorial, Saiyaara actress Aneet Padda, Bollywood news, new jodi Bollywood)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vicky-kaushal-and-aneet-padda-eyed-for-karan-johars-next-directorial-venture-report/articleshow/136670088.cms",
+  "pin_comment": "Apne Vicky Kaushal fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Saiyaara",
+    "artist": "Tanishk Bagchi, Faheem Abdullah",
+    "lang": "hindi",
+    "mood": "Aneet Padda ki Saiyaara yaad"
+   },
+   {
+    "title": "Gehra Hua",
+    "artist": "Shashwat Sachdev, Arijit Singh",
+    "lang": "hindi",
+    "mood": "romantic jodi vibe"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "naya love-story feel"
+   },
+   {
+    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "filmy emotional mood"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-12T02:33:40+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-11",
   "image": "posts/20261211-1334-reel_break_night-2026-12-11.jpg",
   "kind": "reel",
@@ -272,50 +317,5 @@
    "fixed": []
   },
   "created_at": "2026-12-11T02:34:43+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-10",
-  "image": "posts/20261210-1334-reel_break_night-2026-12-10.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261210-133428-reel_break_night-2026-12-10.mp4",
-  "headline": "Gulshan Devaiah marries ex-wife Kallirroi Tziafeta again 6 years after divorce, shares adorable pics from ‘second chapter of their lives together’",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Gulshan Devaiah Kallirroi Tziafeta ne dobara shaadi ki 💍\nShaadi 25 November 2026 ko ghar par hui, 6 saal baad second chapter.\n2012 mein shaadi, 2020 mein alag hue the.\nKonkona, Kalki, Mrunal ne di badhai.\nIs second chance ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #GulshanDevaiah #Bollywood #BollywoodNews #Kantara\n\n(Gulshan Devaiah, Kallirroi Tziafeta, Gulshan Devaiah wedding, Gulshan Devaiah ex-wife, Kantara actor, second chapter, Bollywood couple remarry, Hunterrr actor)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/gulshan-devaiah-marries-ex-wife-kallirroi-tziafeta-again-6-years-after-divorce-shares-adorable-pics-from-second-chapter-of-their-lives-together-101796900327581.html",
-  "pin_comment": "Apne Gulshan Devaiah fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Dilruba Dilnasheen",
-    "artist": "Rito Riba, Siddhant Kaushal",
-    "lang": "hindi",
-    "mood": "romantic second chance"
-   },
-   {
-    "title": "Arz Kiya Hai | Coke Studio Bharat",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "soft love reunion"
-   },
-   {
-    "title": "Judi Jodi (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "jodi reunited feel"
-   },
-   {
-    "title": "Baliye (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "wedding celebration vibe"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-10T13:34:28+00:00"
  }
 ]
