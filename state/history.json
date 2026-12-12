@@ -574,7 +574,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-11"
+  "reel_break_night": "2026-12-12"
  },
  "inbox_since": "1WqbLJMSNc1K",
  "used_otps": [
@@ -969,7 +969,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tanishaa-mukerji-says-yashs-ravana-in-ramayana-left-her-bit-dissatisfied-but-adds-he-really-matched-ranbir-ravan-didnt-need-to-be-just-anger-and-arrogance/articleshow/136170371.cms",
   "https://newsd.in/emraan-hashmi-removes-genelia-deshmukhs-earring-with-lips-viral-video-gets-mixed-reactions/",
   "https://www.news18.com/movies/bollywood/shah-rukh-khans-legal-team-sends-notice-to-influencer-over-viral-video-featuring-him-and-anant-ambani-ws-l-10441541.html",
   "https://www.idiva.com/entertainment/bollywood/tara-sutaria-veer-pahariya-spark-reconciliation-rumours-after-his-comment-on-her-birthday-video/18099034",
@@ -1048,7 +1047,8 @@
   "https://www.msn.com/en-in/entertainment/celebrities/is-honey-singh-reuniting-with-badshah-on-koffee-with-karan-9-here-s-the-truth/ar-AA2joBIU",
   "https://www.bollywoodhungama.com/news/features/kya-zamaana-tha-concert-sanjay-dutt-madhuri-dixit-turn-singers-sing-khalnayak-title-song-and-paalkhi-mein-hoke-sawaar-jackie-shroff-reveals-mera-kanyadaan-bhi-subhash-g/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/jimmy-shergill-says-rajkumar-hirani-said-no-to-munna-bhai-3-in-front-of-him-adds-munna-bhai-chale-america-might-not-be-politically-relevant-now/articleshow/136674047.cms",
-  "https://www.hindustantimes.com/entertainment/bollywood/padmini-kolhapure-says-she-missed-out-on-silsila-ek-duuje-ke-liye-tohfa-due-to-date-issues-101797067092243.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/padmini-kolhapure-says-she-missed-out-on-silsila-ek-duuje-ke-liye-tohfa-due-to-date-issues-101797067092243.html",
+  "https://www.bollywoodhungama.com/news/bollywood/veteran-cinematographer-pravin-bhatt-father-of-filmmaker-vikram-bhatt-passes-away-at-90/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1265,10 +1265,6 @@
   }
  ],
  "songs_recent": [
-  "Bulaye Chhathi Maa (From \"Yeh Prem Mol Liya\")",
-  "Narayan Mil Jayega",
-  "Peek A Boo",
-  "Ram Ki Sita (From \"Ramayana\")",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
   "Ez-Ez",
   "Alfaaz",
@@ -1304,7 +1300,11 @@
   "Aaj Bhi 2",
   "Teri Meri Kahaani",
   "Judi Jodi (From \"Ramayana\")",
-  "Aao Ri Chirraiya (From \"Mysaa\")"
+  "Aao Ri Chirraiya (From \"Mysaa\")",
+  "Arz Kiya Hai | Coke Studio Bharat",
+  "Khat",
+  "Ram Aarti - Siyavar Ram Ji (From \"Ramayana\")",
+  "Baliye (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1394,6 +1394,10 @@
   },
   {
    "title": "Padmini Kolhapure says she missed out on 'Silsila', 'Ek Duuje Ke Liye', 'Tohfa' due to date issues",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Veteran cinematographer Pravin Bhatt, father of filmmaker Vikram Bhatt, passes away at 90",
    "date": "2026-12-12"
   }
  ],

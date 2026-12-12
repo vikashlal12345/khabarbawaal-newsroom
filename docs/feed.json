@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_break_night-2026-12-12",
+  "image": "posts/20261212-1334-reel_break_night-2026-12-12.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261212-133454-reel_break_night-2026-12-12.mp4",
+  "headline": "Veteran cinematographer Pravin Bhatt, father of filmmaker Vikram Bhatt, passes away at 90",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Pravin Bhatt nidhan, Agneepath Masoom cinematographer, Vikram Bhatt ke pita 🙏\nUmar 90 saal, chhoti bimari ke baad shaanti se gaye.\nAaj shaam 6 baje Versova Crematorium mein antim sanskar.\nPravin Bhatt ki kaunsi film aapko sabse pasand hai? Naam likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #PravinBhatt #VikramBhatt #Agneepath #Masoom\n\n(Pravin Bhatt, Pravin Bhatt nidhan, Pravin Bhatt death, Vikram Bhatt, Agneepath cinematographer, Masoom cinematographer, Versova Crematorium, Bollywood cinematographer passes away)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/bollywood/veteran-cinematographer-pravin-bhatt-father-of-filmmaker-vikram-bhatt-passes-away-at-90/",
+  "pin_comment": "Apne Pravin Bhatt ki filmon ke fan dost ko bhejo 🙏",
+  "songs": [
+   {
+    "title": "Arz Kiya Hai | Coke Studio Bharat",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "calm, soft tribute feel"
+   },
+   {
+    "title": "Khat",
+    "artist": "Navjot Ahuja",
+    "lang": "hindi",
+    "mood": "gentle, emotional goodbye"
+   },
+   {
+    "title": "Ram Aarti - Siyavar Ram Ji (From \"Ramayana\")",
+    "artist": "Pranav Parab, Kumar Vishwas",
+    "lang": "new",
+    "mood": "devotional, peaceful shraddhanjali"
+   },
+   {
+    "title": "Baliye (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "soft, reflective background"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "⚠️ Sensitive story (death / crime / abuse / attack): check that no photo shows a victim, a child or a private person before posting."
+   ],
+   "fixed": []
+  },
+  "created_at": "2026-12-12T13:34:54+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-12",
   "image": "posts/20261212-1036-reel_news_pm-2026-12-12.jpg",
   "kind": "reel",
@@ -242,46 +289,5 @@
    "fixed": []
   },
   "created_at": "2026-12-12T02:33:40+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-11",
-  "image": "posts/20261211-1334-reel_break_night-2026-12-11.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261211-133416-reel_break_night-2026-12-11.mp4",
-  "headline": "First look of Yashvardhan Ahuja from Sajid Khan's Hero Ki Horrorine out, film to release on February 5, 2027",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Yashvardhan Ahuja Hero Ki Horrorine first look poster, Govinda ke bete ka horror debut 🎬\nFilm ka naam Hero Ki Horrorine hai.\nDirector Sajid Khan, producer Ektaa R. Kapoor aur Amar Butala.\nPoster mein Yashvardhan ke chashme mein ek darawna chehra dikhta hai.\nFilm 5 February 2027 ko theatres mein aayegi.\nYashvardhan ka ye look 10 mein se kitna? Number likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #bollywood #govinda #yashvardhanahuja #herokihorrorine\n\n(Yashvardhan Ahuja, Hero Ki Horrorine, Govinda son debut, Sajid Khan film, Ektaa Kapoor, first look poster, Hero Ki Horrorine release date, Bollywood news)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/",
-  "pin_comment": "Apne Govinda fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Shararat",
-    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
-    "lang": "hindi",
-    "mood": "bold entry, filmy swag"
-   },
-   {
-    "title": "Madhosh",
-    "artist": "Tanishk Bagchi, Arslan Nizami",
-    "lang": "hindi",
-    "mood": "dark romantic horror vibe"
-   },
-   {
-    "title": "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "dramatic reveal moment"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Slide 1: The headline 'Yashvardhan ke chashme mein ye chehra kiska?' sits over his mouth, chin and lower face, and it also covers the poster title. Move the text lower or to a part of the photo that has no face."
-   ],
-   "fixed": []
-  },
-  "created_at": "2026-12-11T13:34:16+00:00"
  }
 ]
