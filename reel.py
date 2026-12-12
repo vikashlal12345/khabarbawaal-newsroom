@@ -2994,22 +2994,11 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
     photos.sort(key=lambda x: (x[0].height / x[0].width < 0.9, -min(x[0].size)))
     photos.sort(key=lambda x: x[3])   # real photos first, X post screenshots last (stable: keeps the size order)
     real_n = sum(1 for x in photos if not x[3])
-    vp = viral_photo(story["title"], opt.get("wiki_title", ""), tmp)   # 📸 the photo every site runs (11 Dec 2026): it is the cover
-    if vp:
-        photos.insert(0, vp)
-        real_n += 1
-        pick_cover_photo([vp[0]], story["title"], tmp)   # face position for the tall crop
-        cover_i = 0
-    else:
-        cover_i = pick_cover_photo([x[0] for x in photos[:real_n]], story["title"], tmp)   # 📸 photo contest, real photos only
-    if not photos[cover_i][0].info.get("person", True):   # 6 Dec 2026 (the Nidal Hasan card opened on the Supreme Court building): real people first, never scenery
-        raise RuntimeError("the best cover photo shows no person: this story is skipped")
     TAGS["pick_no"] = opt.get("pick")
     TAGS["age_h"] = story_age(story)
     if str(story.get("hot", "")).startswith("BIG POLITICS"):
         state["big_politics_day"] = __import__("schedule").ist_now().date().isoformat()
-    TAGS.update({"type": "breaking", "cover": cover_kind(photos[cover_i][0], photos[cover_i][1]), "photos": 2, "sharp": round(photo_sharpness(photos[cover_i][0]))})
-    other_i = next((k for k in range(real_n) if k != cover_i), cover_i)   # the details frame: another real photo (checked against the card text below)
+    TAGS.update({"type": "breaking", "photos": 2})
     import carousel
     facts = carousel.story_text(it["link"], it["title"], story.get("summary", ""))
     if len(facts.strip()) < 300 or carousel.unrelated_text(facts, it["title"]):   # 30 Oct 2026: the 2 PM card tried the same unreadable story 3 times; 13 Nov 2026: a page with only a cookie notice
@@ -3027,6 +3016,24 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
     opt["hook"] = pick_hook(story["title"], facts, opt["hook"],   # 🪝 hook contest: only names that are on the card
                             card_text=" ".join([opt["headline"]] + opt["bullets"] + [opt["question"]]))
     TAGS["hook"] = hook_style(opt["hook"])
+    # 12 Dec 2026: the cover is chosen AFTER the hook, and must show the person the hook is about
+    vp = viral_photo(story["title"], opt.get("wiki_title", ""), tmp, hook=opt["hook"])   # 📸 the photo every site runs (11 Dec 2026): it is the cover
+    if vp:
+        photos.insert(0, vp)
+        real_n += 1
+        pick_cover_photo([vp[0]], cover_about(story["title"], opt["hook"]), tmp)   # face position for the tall crop
+        cover_i = 0
+    else:
+        cover_i = pick_cover_photo([x[0] for x in photos[:real_n]], cover_about(story["title"], opt["hook"]), tmp)   # 📸 photo contest, real photos only
+    if not photos[cover_i][0].info.get("person", True):   # 6 Dec 2026 (the Nidal Hasan card opened on the Supreme Court building): real people first, never scenery
+        raise RuntimeError("the best cover photo shows no person: this story is skipped")
+    if photos[cover_i][0].info.get("fits_hook") is False:   # 12 Dec 2026: the cover does not show who the hook is about: the hook is written again for the cover
+        print(f"  hook does not fit the cover ({photos[cover_i][0].info.get('shows', '')}): new hook")
+        opt["hook"] = pick_hook(story["title"], facts, opt["hook"], tmp_note=f" The COVER PHOTO shows: {photos[cover_i][0].info.get('shows', '')}. The hook MUST be about the people / moment visible in that photo (still a fact from the story).",
+                                card_text=" ".join([opt["headline"]] + opt["bullets"] + [opt["question"]]))
+        TAGS["hook"] = hook_style(opt["hook"])
+    TAGS.update({"cover": cover_kind(photos[cover_i][0], photos[cover_i][1]), "sharp": round(photo_sharpness(photos[cover_i][0]))})
+    other_i = next((k for k in range(real_n) if k != cover_i), cover_i)   # the details frame: another real photo (checked against the card text below)
     opt["caption"] = unescape(opt["caption"])
     roman_only(opt, ["caption", "pin_comment", "hook", "headline", "question"])
     bl = {"bullets_text": "\n".join(opt["bullets"])}
@@ -3678,10 +3685,16 @@ def star_portrait(wiki_title: str) -> tuple[Image.Image, str] | None:
     return img, (f"Wikimedia: {credit}" if credit else "Wikimedia Commons")
 
 
-EVENT_STORY = re.compile(r"(?i)\b(visit\w*|attend\w*|arriv\w*|spotted|seen at|airport|premiere|wedding|reception|aarti|temple|returns? to|pics|photos|viral (?:photo|pic|video|visual)\w*|gala|party|event|ceremony|darshan|pooja|puja)\b")
+EVENT_STORY = re.compile(r"(?i)\b(visit\w*|attend\w*|arriv\w*|spotted|seen at|airport|premiere|wedding|reception|aarti|temple|returns? to|pics|photos|viral (?:photo|pic|video|visual)\w*|gala|party|event|ceremony|darshan|pooja|puja|concert|screening|celebrations?|awards?|launch|anniversary|festival)\b")
 
 
-def viral_photo(title: str, name: str, tmp: str, bar: int = 3) -> tuple | None:
+def cover_about(title: str, hook: str) -> str:
+    """12 Dec 2026 (the 12 PM Reel hooked on Jackie Shroff over a Madhuri Dixit portrait): the cover contest is told the hook, the cover must show the person the hook is about."""
+    return (f"{title}\nOPENING HOOK (the big words on this cover): \"{hook}\". The cover photo MUST show the person (or thing) this hook is about, the first one it names, "
+            "whenever any photo shows them; a photo of another person from the story is only a fallback.")
+
+
+def viral_photo(title: str, name: str, tmp: str, bar: int = 3, hook: str = "") -> tuple | None:
     """📸 The photo of the moment (owner 11 Dec 2026: the Angelina Jolie Varanasi Reel opened on a studio portrait while the aarti photo going viral in every news article and on
     Instagram was in our own list, dropped for being small and dark): the lead photos of the newest articles on the story are compared; a photo that appears (same moment, any crop or video frame, judged by the AI)
     on `bar`+ different sites is THE viral photo, the cover even when softer. The AI must confirm it shows the person (not a collage / graphic). Returns (img, site, '', False) or None."""
@@ -3732,7 +3745,7 @@ def viral_photo(title: str, name: str, tmp: str, bar: int = 3) -> tuple | None:
             "(the same scene, as a different crop, size or video frame). Find the moment that appears in the MOST photos and that clearly shows the person the story is about "
             "(a real photo of them at the story's event or place; not a film poster, graphic, logo or another person). Give the number of the best photo of that moment "
             "(the clearest face and fullest view of the person; it must be ONE single picture: never a split, two-panel or collage picture, even if that is the only version of the moment, then choose another photo of the moment) and how many photos show that moment. Answer best=0 when no moment with the person appears in 3 or more photos.",
-            f"Story: {title}\nPerson: {name or 'see the story'}\nPhotos: " + ", ".join(f"photo{n}.jpg ({site})" for n, (site, _) in enumerate(got, 1)),
+            f"Story: {title}\nPerson: {name or 'see the story'}\n" + (f"The cover's opening hook is: \"{hook}\": prefer the moment that shows the person it is about.\n" if hook else "") + "Photos: " + ", ".join(f"photo{n}.jpg ({site})" for n, (site, _) in enumerate(got, 1)),
             schema, CONFIG.get("membership_model", "sonnet"), purpose="viral photo", folder=folder)
         k = res["best"] - 1
         print(f"  viral photo: {res['sites']} of {len(got)} photos show one moment ({res['why'][:100]})")
@@ -3865,7 +3878,9 @@ def pick_cover_photo(photos: list[Image.Image], about: str, tmp: str, _gated: bo
               "face_y": {"type": "number", "description": "0-1: vertical position of the main person's face"},
               "people": {"type": "integer", "description": "how many people are clearly visible in that photo (count people at the edges too)"},
               "shows_person": {"type": "boolean", "description": "true when that photo clearly shows a person's face from the story; false for a building, logo, map, object, landscape or crowd with no clear face"},
-              "why": {"type": "string"}}, "required": ["best", "face_x", "face_y", "people", "shows_person", "why"], "additionalProperties": False}
+              "fits_hook": {"type": "boolean", "description": "when the story text gives an OPENING HOOK: true only if the chosen photo shows the person (or thing) that hook is about; true when there is no hook"},
+              "shows": {"type": "string", "description": "in plain words, who / what the chosen photo shows (e.g. three singers on a stage at a concert)"},
+              "why": {"type": "string"}}, "required": ["best", "face_x", "face_y", "people", "shows_person", "fits_hook", "shows", "why"], "additionalProperties": False}
     try:
         res = fun.claude_json("You pick the COVER photo of a short news Reel for young Indians. Open every photo with the "
                               "Read tool. The best cover stops a scroll: a sharp close-up of the main person with a clear "
@@ -3890,6 +3905,8 @@ def pick_cover_photo(photos: list[Image.Image], about: str, tmp: str, _gated: bo
     k = k if 0 <= k < min(len(photos), 6) else 0
     photos[k].info["focus"] = (min(1.0, max(0.0, float(res["face_x"]))), min(1.0, max(0.0, float(res["face_y"]))))
     photos[k].info["person"] = bool(res.get("shows_person", True))
+    photos[k].info["fits_hook"] = bool(res.get("fits_hook", True))
+    photos[k].info["shows"] = str(res.get("shows", ""))[:160]
     photos[k].info["people"] = int(res.get("people") or 1)   # owner 23 Nov 2026 (Dhoni / Rajinikanth reception Reel): a group photo is shown whole, never cut by a tall crop
     return k
 
@@ -3982,7 +3999,9 @@ def pick_hook(title: str, facts: str, current: str, tmp_note: str = "", card_tex
             "bilkul priceless', '<Name> ne sabka dil jeet liya', '<A> ko <B> se alag nahi kar sakte', 'Bro ne poora show loot liya': only for "
             "warm, funny or proud moments of the story (never for sad, serious or negative news), and still only what really happened in the "
             "story: the feeling word is the opinion, the moment is the fact. " + tmp_note + (" The hook must be about the SAME person and fact as the card below: no name that is "
-                                    "not on the card." if card_text else ""),
+                                    "not on the card." if card_text else "") + " CONTEXT (owner 12 Dec 2026: 'Jackie ka kanyadaan kisne kiya?' had no event in it, 'Yashvardhan ke chashme mein ye chehra kiska?' and 'Ranbir ke Ram ab seedha aapke ghar aayenge' left strangers lost): "
+            "a stranger must understand what this is about from the hook alone. When a hook is a question or a teaser about a person, ALSO name the film, show, event or place it is about "
+            "('Subhash Ghai ke concert mein Jackie ka kanyadaan raaz'); never a riddle with no noun that says what or where; a name only fans know needs its film / show next to it.",
             f"Headline: {title}\n\nStory:\n{facts[:3500]}\n\n" + (f"THE CARD (the hook must match it):\n{card_text}\n\n"
                                                                        if card_text else "") + f"Current hook: {current}{viral_memory()}{HOOK_DETAIL}",
             HOOKS_SCHEMA, CONFIG.get("membership_model", "sonnet"), purpose="hook contest")
@@ -4015,7 +4034,7 @@ def pick_hook(title: str, facts: str, current: str, tmp_note: str = "", card_tex
 
 STORY_LINES_SYSTEM = """You write the on-screen lines of a short Instagram news Reel for young Indians (Hinglish, English letters only, never Devanagari). \
 The Reel opens on a HOOK, then shows {n} photo screens, each with ONE line, then asks the viewer a question. The lines must tell ONE connected story in order, \
-like a friend telling it, in this order (owner 4 Dec 2026): line 1 ANSWERS the hook with WHO and WHAT in plain words: it must name the star / film / person and the conflict, \
+like a friend telling it, in this order (owner 4 Dec 2026): line 1 ANSWERS the hook with WHO and WHAT in plain words: it must name the star / film / person and the conflict, AND the CONTEXT a stranger needs (owner 12 Dec 2026: the Reel's first lines never said it was Subhash Ghai's 50-year concert): which event, film, show or place this happens at, \
 and must NEVER open with a legal, technical or procedural detail (court order, ministry, notice period); line 2 says WHY it happened (the background, the cause, \
 the twist or the reaction){third}. Rules: line 1 must not repeat the hook word for word; every line is a complete fact taken from the article, max 12 words, \
 plain spoken Hinglish; it is NOT a description of the photo ('dono hanste dikhe', 'photo mein...'), does not repeat the hook or another line (each line must tell the viewer something NEW that the hook and the earlier lines did not, so there is a reason to keep watching; the hook only teases), and does not \
@@ -4099,20 +4118,24 @@ def finish_news_reel(item: dict, opt: dict, photos: list[tuple], songs: dict, tm
     if not hook_video and opt.get("hook"):   # ⭐ the standard cover: the best photo + the best hook (owner, 19 Oct 2026)
         real = [x for x in photos if not x[3]]   # an X post screenshot is never the cover (6 Dec 2026: with no real photo it became a zoomed tweet crop over the hook)
         real = real + extra_cover_candidates(opt.get("wiki_title", ""), item["title"], tmp, real)
-        vp = viral_photo(item["title"], opt.get("wiki_title", ""), tmp)   # 📸 the photo every site runs is the cover (11 Dec 2026)
+        article_text = article if article else __import__("carousel").story_text(item["link"], item["title"], item.get("summary", ""))
+        opt["hook"] = pick_hook(item["title"], article_text, opt["hook"],   # 12 Dec 2026: the hook is chosen FIRST, the cover must show the person it is about
+                                card_text=" ".join([item["title"]] + [x[2] for x in photos] + [opt.get("end_text", "")]))
+        vp = viral_photo(item["title"], opt.get("wiki_title", ""), tmp, hook=opt["hook"])   # 📸 the photo every site runs is the cover (11 Dec 2026)
         if vp:
             real.insert(0, vp)
         if not real:
             raise RuntimeError("no real photo for the cover (only X post screenshots)")
-        _c = real[pick_cover_photo([x[0] for x in real[:1]] if vp else [x[0] for x in real], item["title"], tmp)]
+        _c = real[pick_cover_photo([x[0] for x in real[:1]] if vp else [x[0] for x in real], cover_about(item["title"], opt["hook"]), tmp)]
         if not _c[0].info.get("person", True):   # 6 Dec 2026: never a building / object as the cover
             raise RuntimeError("the best cover photo shows no person: this story is skipped")
         cover, cover_credit = _c[0], _c[1]
+        if cover.info.get("fits_hook") is False:   # 12 Dec 2026: the cover does not show who the hook is about: the hook is written again for the cover
+            print(f"  hook does not fit the cover ({cover.info.get('shows', '')}): new hook")
+            opt["hook"] = pick_hook(item["title"], article_text, opt["hook"], tmp_note=f" The COVER PHOTO shows: {cover.info.get('shows', '')}. The hook MUST be about the people / moment visible in that photo (still a fact from the story).",
+                                    card_text=" ".join([item["title"]] + [x[2] for x in photos] + [opt.get("end_text", "")]))
         TAGS["cover"] = cover_kind(cover, cover_credit)
         TAGS["sharp"] = round(photo_sharpness(cover))
-        article_text = article if article else __import__("carousel").story_text(item["link"], item["title"], item.get("summary", ""))
-        opt["hook"] = pick_hook(item["title"], article_text, opt["hook"],
-                                card_text=" ".join([item["title"]] + [x[2] for x in photos] + [opt.get("end_text", "")]))
         TAGS["hook"] = hook_style(opt["hook"])
     short = SERIES_KIND in SHORT_NEWS   # 30 Oct 2026: the 4 PM Reel is the short test (2 photos, ~14 s)
     photos = photos[:2] if short else photos[:3]   # shorter Reels (owner, 14 Oct 2026): 3 photos max
