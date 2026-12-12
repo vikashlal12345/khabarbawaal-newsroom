@@ -5790,5 +5790,40 @@
   "relate": "predict",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_pm-2026-12-12",
+  "key": "padminikolhapuresilsilaekduujekeliyetohfamisskyunhui",
+  "kind": "reel_news_pm",
+  "secs": 20.6,
+  "at": "2026-12-12T10:36:14+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: Kanika Mann Exits Finale Race as Controve",
+   "(1 h ago) Gauri Khan's Torii shut for three days after FDA action",
+   "(2 h ago) Ahaan Panday, father buy two apartments in Mumbai’s Pal",
+   "(3 h ago) Akshay to play Jim Corbett-like hunter in Priyadarshan'",
+   "(4 h ago) Nitesh Tiwari dethrones SS Rajamouli as India's highest",
+   "(under 1 h ago) Uorfi Javed calls out brand over alleged mistreatment; ",
+   "(under 1 h ago) Why was Dar-e-Nijaat episode 38 delayed? Fans await Ama",
+   "(under 1 h ago) Don Palathara: ‘Ekadesham is me making up for the regre",
+   "(under 1 h ago) Swanand Kirkire recalls his early struggle days in Mumb",
+   "(under 1 h ago) IFFK 2026: Ridham Janve uses untrained actors from Hima"
+  ],
+  "n_stories": 14,
+  "strength": 4,
+  "pick_no": 13,
+  "age_h": 1.2,
+  "topic": "other",
+  "kw": 8,
+  "relate": "own_life",
+  "cover": "window",
+  "sharp": 30,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

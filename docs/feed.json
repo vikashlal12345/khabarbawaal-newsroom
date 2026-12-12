@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_news_pm-2026-12-12",
+  "image": "posts/20261212-1036-reel_news_pm-2026-12-12.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261212-103614-reel_news_pm-2026-12-12.mp4",
+  "headline": "Padmini Kolhapure says she missed out on 'Silsila', 'Ek Duuje Ke Liye', 'Tohfa' due to date issues",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Padmini Kolhapure Silsila Ek Duuje Ke Liye Tohfa miss kyun hui 🎬\nPadmini Kolhapure ne bataya ki date issues ki wajah se unhone Silsila, Ek Duuje Ke Liye aur Tohfa jaisi badi films miss kar di.\nYe teeno films unki contemporaries ke career ke bade milestone bani.\nAapki life ka ek chance jo haath se nikal gaya? Ek line likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#padminikolhapure #bollywood #silsila #bollywoodnostalgia #reelsindia\n\n(Padmini Kolhapure, Padmini Kolhapure Silsila, Ek Duuje Ke Liye, Tohfa, Padmini Kolhapure interview, 80s Bollywood, Amitabh Bachchan Silsila, missed films Bollywood)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/padmini-kolhapure-says-she-missed-out-on-silsila-ek-duuje-ke-liye-tohfa-due-to-date-issues-101797067092243.html",
+  "pin_comment": "Ye Amitabh ya 80s ki films ke fan ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Aaj Bhi 2",
+    "artist": "Vishal Mishra",
+    "lang": "hindi",
+    "mood": "regret for missed chances"
+   },
+   {
+    "title": "Teri Meri Kahaani",
+    "artist": "Arijit Singh, Palak Muchhal",
+    "lang": "hindi",
+    "mood": "retro nostalgic love-story vibe"
+   },
+   {
+    "title": "Judi Jodi (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "soft, warm nostalgic tone"
+   },
+   {
+    "title": "Aao Ri Chirraiya (From \"Mysaa\")",
+    "artist": "Jakes Bejoy, Neha Sandeep Shitole",
+    "lang": "new",
+    "mood": "gentle memory-lane feel"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article says the films became significant milestones in contemporaries' careers; 'classic' status is not stated."
+   ],
+   "fixed": [
+    "80s ki ye teeno films aaj bhi classic maani jaati hain. → Ye teeno films unki contemporaries ke career ke bade milestone bani."
+   ]
+  },
+  "created_at": "2026-12-12T10:36:14+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-12",
   "image": "posts/20261212-0835-reel_break_noon-2026-12-12.jpg",
   "kind": "reel",
@@ -234,56 +283,5 @@
    "fixed": []
   },
   "created_at": "2026-12-11T13:34:16+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-11",
-  "image": "posts/20261211-1034-reel_news_pm-2026-12-11.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261211-103418-reel_news_pm-2026-12-11.mp4",
-  "headline": "Ramayana OTT release date announced: Ranbir Kapoor, Yash film to arrive on JioHotstar even as it continues ₹1900 crore blockbuster run",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Ramayana OTT release date Ranbir Kapoor Yash JioHotstar ke saath aa gayi badi khabar 🔥\nRanbir Kapoor aur Yash ki Ramayana ki OTT release date announce ho gayi hai.\nFilm JioHotstar par aayegi.\nYe extended version hoga, jo English, Hindi, Bhojpuri, Tamil, Telugu, Malayalam aur Kannada mein milega.\nRamayana ghar baithe dekhoge ya theatre mein dobara? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#Ramayana #RanbirKapoor #Yash #bollywood #reelsindia\n\n(Ramayana OTT release date, Ramayana JioHotstar, Ranbir Kapoor Ramayana, Yash Ramayana, Ramayana extended version, Ramayana blockbuster, Ramayana OTT kab aayegi, Ramayana box office)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-ott-release-date-announced-ranbir-kapoor-yash-film-to-arrive-on-jiohotstar-even-as-it-continues-1900-crore-blockbuster-run-101796975440447.html",
-  "pin_comment": "Apne Ranbir Kapoor ya Yash fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "epic hero energy = Ramayana blockbuster"
-   },
-   {
-    "title": "Ishq",
-    "artist": "Faheem Abdullah, Rauhan Malik",
-    "lang": "hindi",
-    "mood": "chart-topping vibe for a mega hit"
-   },
-   {
-    "title": "O Ragho (From \"Ramayana\")",
-    "artist": "Shubham Shirule, Kumar Vishwas",
-    "lang": "new",
-    "mood": "devotional song from the film itself"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "new",
-    "mood": "fresh new release, soft celebration"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The ₹1900 crore figure and the claim that the theatrical run is still going are not in the article. The article says the film has finished its theatrical run.",
-    "Fact corrected to match the article: The 1900 crore figure is not in the article."
-   ],
-   "fixed": [
-    "Aur ye tab, jab film ₹1900 crore ki blockbuster run abhi bhi jaari hai. → Ye extended version hoga, jo English, Hindi, Bhojpuri, Tamil, Telugu, Malayalam aur Kannada mein milega.",
-    "Ramayana 1900 crore → Ramayana extended version"
-   ]
-  },
-  "created_at": "2026-12-11T10:34:18+00:00"
  }
 ]
