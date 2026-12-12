@@ -5722,5 +5722,40 @@
   "hook_rule": "detail1",
   "hook_fallback": 1,
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_am-2026-12-12",
+  "key": "madhuridixitsanjayduttkhalnayaksubhashghaiconcert",
+  "kind": "reel_news_am",
+  "secs": 19.7,
+  "at": "2026-12-12T06:35:11+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Shraddha reveals Salman called to APOLOGISE over the 'E",
+   "(under 1 h ago) Kya Zamaana Tha concert: Subhash Ghai reveals Mahima Ch",
+   "(under 1 h ago) Kya Zamaana Tha concert: Sanjay Dutt, Madhuri Dixit tur",
+   "(under 1 h ago) iPhone 17 gets big price drop on Vijay Sales, details i",
+   "(under 1 h ago) Rajinikanth at 76: It’s time to get Rajini-fied",
+   "(under 1 h ago) Caste identity in Makkal Kaavalan, and making sense of ",
+   "(under 1 h ago) Madhuri Dixit sings Palkhi Mein Hoke Sawar Chali Re as ",
+   "(under 1 h ago) Upasana reveals Ram Charan’s ‘cheesy line’ that sustain",
+   "(under 1 h ago) Anupam Kher on winning an international honour for 'Cal",
+   "(1 h ago) Indian cine body responds to Pak actor after she critic"
+  ],
+  "n_stories": 14,
+  "strength": 8,
+  "pick_no": 3,
+  "age_h": -2.3,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "cover": "portrait",
+  "sharp": 41,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
