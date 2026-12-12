@@ -566,7 +566,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-12",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-11",
+  "reel_break_am": "2026-12-12",
   "reel_break_noon": "2026-12-11",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -966,7 +966,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/aamir-khan-begins-cricket-training-for-lalkaara-moves-to-colaba-with-wife-gauri-spratt-1877506",
   "https://news.abplive.com/entertainment/celebrities/arjun-kapoor-sahiba-bali-fuel-dating-rumours-with-gurpurab-selfie-fans-call-it-a-soft-launch-1877497",
   "https://www.indiatoday.in/entertainment/ott/story/twinkle-khanna-pulls-akshay-kumar-leg-over-6-am-bhajans-unpaid-koffee-with-karan-9-appearance-3047055-2026-11-26",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/raza-murad-slapped-ranveer-singh-24-times-during-a-scene-in-padmaavat-his-cheek-was-swollen/articleshow/136170044.cms",
@@ -1045,7 +1044,8 @@
   "https://www.bollywoodhungama.com/news/features/angelina-jolie-returns-to-india-after-20-years-visits-kaal-bhairav-temple-in-varanasi/",
   "https://www.hindustantimes.com/entertainment/bollywood/ramayana-ott-release-date-announced-ranbir-kapoor-yash-film-to-arrive-on-jiohotstar-even-as-it-continues-1900-crore-blockbuster-run-101796975440447.html",
   "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vicky-kaushal-and-aneet-padda-eyed-for-karan-johars-next-directorial-venture-report/articleshow/136670088.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vicky-kaushal-and-aneet-padda-eyed-for-karan-johars-next-directorial-venture-report/articleshow/136670088.cms",
+  "https://www.msn.com/en-in/entertainment/celebrities/is-honey-singh-reuniting-with-badshah-on-koffee-with-karan-9-here-s-the-truth/ar-AA2joBIU"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1262,10 +1262,6 @@
   }
  ],
  "songs_recent": [
-  "Mangal Rang (From \"Ramayana\")",
-  "Daddy Cool - KING Version (From \"KING\")",
-  "Daavadol (From \" Mr. & Mrs. Grey\")",
-  "Zaalima",
   "Tabaahi (From \"Toxic\")",
   "Teri Meri Kahaani",
   "Jo Tum Mere Ho",
@@ -1301,7 +1297,11 @@
   "Saiyaara",
   "Gehra Hua",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "Luxury",
+  "Ashke",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Aaya (From \"Ganesh : Dust To Stardust\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1375,6 +1375,10 @@
   },
   {
    "title": "Vicky Kaushal and Aneet Padda eyed for Karan Johar's next?",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Is Honey Singh reuniting with Badshah on Koffee With Karan 9? Here's the truth",
    "date": "2026-12-12"
   }
  ],
