@@ -2988,9 +2988,6 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
     import status
     used = state.get("reel_news_used", [])
     # the first frame wants a tall, sharp photo of the star; the second frame another one
-    if not any(str(x[1]).startswith("Wikimedia") for x in photos):
-        photos.extend((im, f"{cr}", t, w) for im, cr, t, w in extra_cover_candidates(opt.get("wiki_title", ""), story["title"], tmp,
-                                                                                       [x for x in photos if not x[3]]))
     photos.sort(key=lambda x: (x[0].height / x[0].width < 0.9, -min(x[0].size)))
     photos.sort(key=lambda x: x[3])   # real photos first, X post screenshots last (stable: keeps the size order)
     real_n = sum(1 for x in photos if not x[3])
@@ -3025,6 +3022,13 @@ def _breaking_build(kind, state, feed, today, tmp, opt, story, photos, it, songs
         cover_i = 0
     else:
         cover_i = pick_cover_photo([x[0] for x in photos[:real_n]], cover_about(story["title"], opt["hook"]), tmp)   # 📸 photo contest, real photos only
+    cov = photos[cover_i][0]
+    if opt.get("wiki_title") and (not cov.info.get("person", True) or (not vp and photo_sharpness(cov) < 20)):   # 12 Dec 2026: the story's own photos are too weak: recent news photos of the star, a portrait only if no photo shows the person
+        fb = fallback_covers(opt["wiki_title"], story["title"], tmp, portrait=not cov.info.get("person", True))
+        if fb:
+            photos[real_n:real_n] = fb
+            real_n += len(fb)
+            cover_i = pick_cover_photo([x[0] for x in photos[:real_n]], cover_about(story["title"], opt["hook"]), tmp)
     if not photos[cover_i][0].info.get("person", True):   # 6 Dec 2026 (the Nidal Hasan card opened on the Supreme Court building): real people first, never scenery
         raise RuntimeError("the best cover photo shows no person: this story is skipped")
     if photos[cover_i][0].info.get("fits_hook") is False:   # 12 Dec 2026: the cover does not show who the hook is about: the hook is written again for the cover
@@ -3685,9 +3689,6 @@ def star_portrait(wiki_title: str) -> tuple[Image.Image, str] | None:
     return img, (f"Wikimedia: {credit}" if credit else "Wikimedia Commons")
 
 
-EVENT_STORY = re.compile(r"(?i)\b(visit\w*|attend\w*|arriv\w*|spotted|seen at|airport|premiere|wedding|reception|aarti|temple|returns? to|pics|photos|viral (?:photo|pic|video|visual)\w*|gala|party|event|ceremony|darshan|pooja|puja|concert|screening|celebrations?|awards?|launch|anniversary|festival)\b")
-
-
 def cover_about(title: str, hook: str) -> str:
     """12 Dec 2026 (the 12 PM Reel hooked on Jackie Shroff over a Madhuri Dixit portrait): the cover contest is told the hook, the cover must show the person the hook is about."""
     return (f"{title}\nOPENING HOOK (the big words on this cover): \"{hook}\". The cover photo MUST show the person (or thing) this hook is about, the first one it names, "
@@ -3760,24 +3761,23 @@ def viral_photo(title: str, name: str, tmp: str, bar: int = 3, hook: str = "") -
         return None
 
 
-def extra_cover_candidates(wiki_title: str, story_title: str, tmp: str, current: list) -> list[tuple]:
-    """When none of the story's own photos is really sharp (best sharpness < 38), look for better covers: the star's free Wikipedia portrait
-    and up to 2 recent news photos ABOUT the star (`person_photos`: their name in the headline, AI-checked for one sharp whole face).
-    Owner, 30 Oct 2026: the Rakul Preet cover was a soft video frame again. Returns [(img, credit, '', False)]; nothing when the photos are fine."""
-    if EVENT_STORY.search(story_title) and current:   # 11 Dec 2026: a story about a visit / event: its own photos of the person AT it beat a studio / Wikipedia portrait
-        return []
-    if not wiki_title or any(full_quality(x[0]) for x in current):   # owner 18 Nov 2026: a FULL-screen, very sharp photo cover does best: look for one whenever none exists
+def fallback_covers(wiki_title: str, story_title: str, tmp: str, portrait: bool) -> list[tuple]:
+    """Owner 12 Dec 2026 ('take the recent photo from the news the story is about, never a stock picture, like Angelina Jolie in Varanasi'): the story's OWN news photos
+    are always the cover contest. Only when they are too weak (no person in them, or very soft) this adds: up to 2 recent news photos ABOUT the star (`person_photos`) and,
+    only when the story has no photo of the person at all, the star's free Wikipedia portrait as the very last resort. Returns [(img, credit, '', False)]."""
+    if not wiki_title:
         return []
     out = []
-    pt = star_portrait(wiki_title)
-    if pt:
-        out.append((pt[0], pt[1], "", False))
     try:
         for img, site in person_photos(wiki_title, story_title[:60], tmp, want=2):
             out.append((img, site, "", False))
     except Exception as e:
         print(f"  ! extra cover photos: {str(e)[:80]}")
-    print(f"  cover: the story's photos are soft: {len(out)} extra candidate(s) for {wiki_title}")
+    if portrait:
+        pt = star_portrait(wiki_title)
+        if pt:
+            out.append((pt[0], pt[1], "", False))
+    print(f"  cover: the story's own photos are too weak: {len(out)} fallback photo(s) for {wiki_title}")
     return out
 
 
@@ -4117,7 +4117,6 @@ def finish_news_reel(item: dict, opt: dict, photos: list[tuple], songs: dict, tm
     cover, cover_credit = None, None
     if not hook_video and opt.get("hook"):   # ⭐ the standard cover: the best photo + the best hook (owner, 19 Oct 2026)
         real = [x for x in photos if not x[3]]   # an X post screenshot is never the cover (6 Dec 2026: with no real photo it became a zoomed tweet crop over the hook)
-        real = real + extra_cover_candidates(opt.get("wiki_title", ""), item["title"], tmp, real)
         article_text = article if article else __import__("carousel").story_text(item["link"], item["title"], item.get("summary", ""))
         opt["hook"] = pick_hook(item["title"], article_text, opt["hook"],   # 12 Dec 2026: the hook is chosen FIRST, the cover must show the person it is about
                                 card_text=" ".join([item["title"]] + [x[2] for x in photos] + [opt.get("end_text", "")]))
@@ -4127,6 +4126,11 @@ def finish_news_reel(item: dict, opt: dict, photos: list[tuple], songs: dict, tm
         if not real:
             raise RuntimeError("no real photo for the cover (only X post screenshots)")
         _c = real[pick_cover_photo([x[0] for x in real[:1]] if vp else [x[0] for x in real], cover_about(item["title"], opt["hook"]), tmp)]
+        if opt.get("wiki_title") and (not _c[0].info.get("person", True) or (not vp and photo_sharpness(_c[0]) < 20)):   # 12 Dec 2026: the story's own photos are too weak: recent news photos of the star, a portrait only if no photo shows the person
+            fb = fallback_covers(opt["wiki_title"], item["title"], tmp, portrait=not _c[0].info.get("person", True))
+            if fb:
+                real = real + fb
+                _c = real[pick_cover_photo([x[0] for x in real], cover_about(item["title"], opt["hook"]), tmp)]
         if not _c[0].info.get("person", True):   # 6 Dec 2026: never a building / object as the cover
             raise RuntimeError("the best cover photo shows no person: this story is skipped")
         cover, cover_credit = _c[0], _c[1]
