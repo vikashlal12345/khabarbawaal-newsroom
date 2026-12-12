@@ -1,51 +1,4 @@
 {
- "2026-11-10": {
-  "reel_news_aft-2026-11-10": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-10T12:34:35+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-11-10": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-10T10:32:56+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-11-10": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-10T08:34:35+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-11-10": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-10T06:34:45+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-10": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-10T04:34:10+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-10": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-10T02:33:45+00:00",
-   "auto": false
-  },
-  "reel_devotion-2026-11-10": {
-   "tag": "🎬 REEL · 🙏 JAI HANUMAN",
-   "at": "2026-11-10T00:34:09+00:00",
-   "auto": false
-  },
-  "reel_break_aft-2026-11-10": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-10T13:35:11+00:00",
-   "auto": false
-  },
-  "reel_break_night-2026-11-10": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-10T14:35:31+00:00",
-   "auto": false
-  }
- },
  "2026-11-11": {
   "reel_devotion-2026-11-11": {
    "tag": "🎬 REEL · 🙏 HAPPY BHAI DUJ",
@@ -1096,6 +1049,13 @@
   "reel_break_night-2026-12-11": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-11T13:34:16+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-12": {
+  "reel_news_early-2026-12-12": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-12T02:33:40+00:00",
    "auto": false
   }
  }

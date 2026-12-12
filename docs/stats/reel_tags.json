@@ -5659,5 +5659,34 @@
   "relate": "rating",
   "hook_rule": "detail1",
   "hook": "question"
+ },
+ {
+  "id": "reel_news_early-2026-12-12",
+  "key": "vickykaushalaneetpaddakaranjoharnextfilmkikhabar",
+  "kind": "reel_news_early",
+  "secs": 19.7,
+  "at": "2026-12-12T02:33:40+00:00",
+  "type": "news",
+  "bar": 3,
+  "pool": [
+   "(under 1 h ago) Vicky Kaushal and Aneet Padda eyed for Karan Johar's ne",
+   "(under 1 h ago) Nora Fatehi Gets Fresh Summons From Delhi Court In Rs 2",
+   "(7 h ago) Call Me Bae Season 2: Ananya Panday, Muskkaan Jaferi an"
+  ],
+  "n_stories": 3,
+  "strength": 4,
+  "pick_no": 1,
+  "age_h": 0.9,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "predict",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 20,
+  "hook_rule": "detail1",
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
