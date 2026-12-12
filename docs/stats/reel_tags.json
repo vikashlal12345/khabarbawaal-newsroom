@@ -5688,5 +5688,39 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-12",
+  "key": "honeysinghbadshahkoffeewithkaran9reunionparhoneykasaafjawab",
+  "kind": "reel_break_am",
+  "secs": 18.5,
+  "at": "2026-12-12T04:35:17+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Is Honey Singh reuniting with Badshah on Koffee With Ka",
+   "(2 h ago) 'Dear Zindagi' Actress Yashaswini Dayama Marries Longti",
+   "(3 h ago) Nora Fatehi Gets Fresh Summons From Delhi Court In Rs 2",
+   "(1 h ago) Kanika Mann To Be Evicted From Salman Khan's 'Bigg Boss",
+   "(2 h ago) Namit Malhotra on obsession over 'Ramayana' collections",
+   "(under 1 h ago) iPhone 17 gets big price drop on Vijay Sales, details i",
+   "(under 1 h ago) Smriti Irani joins Sara Ali Khan's 'Chachi' conversatio",
+   "(under 1 h ago) Poonam Panday Takes Legal Action Against Kamaal R Khan ",
+   "(under 1 h ago) Chris Hemsworth reveals he met SS Rajamouli, asked him ",
+   "(under 1 h ago) Why Sharmila Tagore initially refused to have white hai"
+  ],
+  "n_stories": 12,
+  "strength": 7,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "cover": "window",
+  "photos": 2,
+  "sharp": 43,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook_fallback": 1,
+  "hook": "name_first"
  }
 ]
