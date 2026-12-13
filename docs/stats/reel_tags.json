@@ -5850,5 +5850,34 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 10
+ },
+ {
+  "id": "reel_news_early-2026-12-13",
+  "key": "saraalikhanibrahimkoffeewithkaranchachidig",
+  "kind": "reel_news_early",
+  "secs": 20.3,
+  "at": "2026-12-13T02:37:54+00:00",
+  "type": "news",
+  "bar": 4,
+  "pool": [
+   "(5 h ago) Shobhaa De reacts to Sara's chachi dig: 'Shame on Karan",
+   "(under 1 h ago) Manika Batra Marries Actor Prakhar Shukla; Table Tennis",
+   "(2 h ago) 'Koi Ro Diye, Koi Gaaliyan Bakte Hue Aaye': Salman Khan"
+  ],
+  "n_stories": 3,
+  "strength": 6,
+  "pick_no": 1,
+  "age_h": 4.9,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "viral_photo": 4,
+  "cover": "window",
+  "sharp": 38,
+  "hook": "feeling",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

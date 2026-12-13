@@ -1,51 +1,4 @@
 {
- "2026-11-11": {
-  "reel_devotion-2026-11-11": {
-   "tag": "🎬 REEL · 🙏 HAPPY BHAI DUJ",
-   "at": "2026-11-11T00:33:46+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-11": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-11T02:36:06+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-11": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-11T04:35:08+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-11-11": {
-   "tag": "🎬 REEL · VIRAL",
-   "at": "2026-11-11T06:36:07+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-11-11": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-11T08:34:52+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-11-11": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-11T10:33:47+00:00",
-   "auto": false
-  },
-  "reel_news_aft-2026-11-11": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-11T12:34:33+00:00",
-   "auto": false
-  },
-  "reel_break_aft-2026-11-11": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-11T13:34:57+00:00",
-   "auto": false
-  },
-  "reel_break_night-2026-11-11": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-11T14:33:31+00:00",
-   "auto": false
-  }
- },
  "2026-11-12": {
   "reel_devotion-2026-11-12": {
    "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
@@ -1081,6 +1034,13 @@
   "reel_break_night-2026-12-12": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-12T13:34:54+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-13": {
+  "reel_news_early-2026-12-13": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-13T02:37:54+00:00",
    "auto": false
   }
  }
