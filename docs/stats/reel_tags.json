@@ -5913,5 +5913,37 @@
   "viral_photo": 8,
   "cover": "window",
   "sharp": 28
+ },
+ {
+  "id": "reel_news_am-2026-12-13",
+  "key": "biggboss20salmankhanamrapalidubeyfixedshowremark",
+  "kind": "reel_news_am",
+  "secs": 20.4,
+  "at": "2026-12-13T06:35:17+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: Salman Khan Schools Amrapali Dubey Over '",
+   "(under 1 h ago) Guru Randhawa's Jetpack Stunt Ends In A Fall At Delhi C",
+   "(1 h ago) Vijay Gatlewar, Voice Behind 'Taarak Mehta Ka Ooltah Ch",
+   "(under 1 h ago) Sabyasachi Chowdhury’s Sadhak Bamakhyapa gears up for H",
+   "(under 1 h ago) iPhone 17 gets big price drop on Vijay Sales, details i",
+   "(under 1 h ago) Eetha: Akshay responds to hate for playing Shraddha's s",
+   "(under 1 h ago) 'Saiyaara' fame Aneet Padda reviews Shraddha Kapoor's '"
+  ],
+  "n_stories": 7,
+  "strength": 8,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 24,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
