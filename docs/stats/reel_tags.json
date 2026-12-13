@@ -5972,5 +5972,34 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 47
+ },
+ {
+  "id": "reel_news_pm-2026-12-13",
+  "key": "salmankhansalimkhanmaatrubhumikebaadkasach",
+  "kind": "reel_news_pm",
+  "secs": 20.1,
+  "at": "2026-12-13T10:34:58+00:00",
+  "type": "news",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) Diljit Dosanjh Questions NOC Requirement For Punjab Con",
+   "(under 1 h ago) 'At 91, He Motivated A 60-Year-Old': Salman Khan Reveal",
+   "(2 h ago) Eetha box office collection day 9: Shraddha Kapoor film"
+  ],
+  "n_stories": 3,
+  "strength": 9,
+  "pick_no": 2,
+  "age_h": 0.9,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "own_life",
+  "hook_rule": "detail1",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 25,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
