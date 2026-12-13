@@ -1,0 +1,127 @@
+name: Hourly post
+
+# Timer-only (new GitHub repo, 2 Dec 2026): GitHub's own schedule starts one short run per posting slot. No job waits or
+# sleeps in the background any more (the old self-restarting chain was probably why GitHub switched the old repo off).
+# --min-gap 20 on timed runs stops double posts if a slot's timer fires twice.
+on:
+  schedule:
+    # IST = UTC + 5:30
+    - cron: "30 0,2,4,6,8,10,13 * * *"            # IST 6, 8, 10 AM, 12, 2, 4, 7 PM (Reels; owner 19 Nov 2026: slots on the hour)
+    - cron: "30 22 * * *"                          # IST 4 AM: night learning (nothing posted)
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "Post type"
+        type: choice
+        options: [auto, news, fun, top10_viral, top10_day, thought, market_open, market_preopen, market_close,
+                  night_roundup, night_ready, night_calendar, night_picture, night_jokes, night_learn,
+                  reel_devotion, reel_clip_am, reel_clip, reel_politics, reel_meme, reel_news,
+                  reel_news_am, reel_news_pm, reel_top5_am, reel_top5, ready_gita,
+                  reel_news_early, reel_news_noon, reel_news_aft, reel_news_night, reel_poll, reel_bachpan, reel_official,
+                  reel_break_am, reel_break_noon, reel_break_aft, reel_break_night, reel_flash, reel_rotate]
+        default: auto
+      test_alert:
+        description: "Also send a test alert email"
+        type: boolean
+        default: false
+      chain:
+        description: "Timed run from the chain (leave unticked for an instant post)"
+        type: boolean
+        default: false
+      sanatan:
+        description: "Test the Sanatan Vigyan Reel in the 6 AM slot (scheduled runs keep it off)"
+        type: boolean
+        default: false
+      sanatan_topic:
+        description: 'Test only: force one Sanatan topic id (for example sita_agni)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+  actions: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    concurrency:
+      group: hourly-post        # takes turns with "Create post" requests
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+    env:
+      # Membership mode: token from `claude setup-token` (uses your Claude plan, no API bill).
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      # Paid mode, only if you ever add this secret.
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      PUSH_VAPID_KEY: ${{ secrets.PUSH_VAPID_KEY }}   # 🔔 phone alerts (push.py)
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # 🎬 free stock videos/photos
+      TIMED: ${{ github.event_name == 'schedule' || inputs.chain }}
+      SANATAN_TOPIC: ${{ inputs.sanatan_topic }}
+      SANATAN_REEL: '1'   # 🔱 Sanatan Vigyan Reel ON for the 6 AM slot (owner 3 Dec 2026); set '0' to switch off
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Install Claude Code (membership mode)
+        if: env.CLAUDE_CODE_OAUTH_TOKEN != ''
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Is the chain alive? (backup timer runs only step in if not)
+        id: chain
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          busy=$(gh run list -R "$GITHUB_REPOSITORY" -w hourly.yml -L 20 --json databaseId,status \
+            -q "[.[] | select(.databaseId != $GITHUB_RUN_ID and .status != \"completed\")] | length")
+          echo "skip=$([ "$busy" != "0" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          [ "$busy" != "0" ] && echo "Chain is running: backup timer does nothing." || true
+
+      - name: Refresh Instagram numbers (never blocks the post)
+        if: steps.chain.outputs.skip != 'true'
+        continue-on-error: true
+        env:
+          META_IG_TOKEN: ${{ secrets.META_IG_TOKEN }}
+        run: |
+          # GitHub's own timers for the Meta / flash workflows did not fire (29 Oct 2026): the post chain refreshes them at every run too
+          python meta_stats.py || true
+
+      - name: Create post
+        if: steps.chain.outputs.skip != 'true'
+        run: |
+          python push.py --before
+          GAP=0; [ "$TIMED" = "true" ] && GAP=20
+          python generate.py --kind "${{ inputs.kind || 'auto' }}" --min-gap "$GAP"
+
+      - name: Email alerts (as GitHub issues)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python notify.py
+          if [ "${{ inputs.test_alert }}" = "true" ]; then python notify.py --test; fi
+
+      - name: Save post to repo
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          python save.py "New post $(date -u +%Y-%m-%dT%H:%MZ)"
+
+      - uses: ./.github/actions/publish-pages   # try 1 gives up after 2 min, then a NEW run of deploy-app.yml publishes (owner 6 Nov 2026)
+
+      - name: Phone alert (🔔 new posts, now live in the app)
+        run: python push.py --after
