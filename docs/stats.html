@@ -98,6 +98,7 @@
 <header><a href="./" aria-label="Back">‹</a><h1>📊 Stats</h1></header>
 <main>
   <section id="meta"><h2>📊 Instagram, live from Meta</h2><div class="muted">Loading…</div></section>
+  <section id="remix"><h2>🎬 Remix ideas</h2><div class="muted">Loading…</div></section>
   <section id="sugg"><h2>💡 Weekly suggestions</h2><div class="muted">Loading…</div></section>
   <section id="comp"><h2>🔭 Other pages</h2><div class="muted">Loading…</div></section>
   <section id="tags"><h2>🏷️ What works, by tag</h2><div class="muted">Loading…</div></section>
@@ -650,6 +651,32 @@ function hookChart(box, pts) {
 })();
 </script>
 <script>
+// 🎬 Remix ideas (owner 13 Dec 2026): stats/remix_list.json is written at 7:00 IST by remix_list.py (public numbers of the OTT pages, Claude writes the lines).
+// You open the official Reel, tap Instagram's own Remix button (only if it is there) and paste the line. Nothing is downloaded.
+(async () => {
+  const box = document.getElementById('remix');
+  const data = await getJSON('stats/remix_list.json');
+  const esc = t => String(t || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  if (!data || !data.items || !data.items.length) {
+    box.innerHTML = '<h2>🎬 Remix ideas</h2><div class="muted">Every morning at 7 AM: official OTT Reels that are working, each with a line for your Remix. Nothing yet.</div>';
+    return;
+  }
+  box.innerHTML = `<h2>🎬 Remix ideas <span class="muted">${esc((data.created || '').slice(0, 10))}</span></h2>
+    <div class="muted" style="margin:-4px 0 6px">Open the Reel, tap <b>Remix</b> (if the button is missing, skip it), add the line, post. Credit stays with the original.</div>
+    ${data.items.map((it, i) => `<div class="sg"><div class="st">@${esc(it.page)} · ${esc(it.likes)} likes (${esc(it.ratio)}x usual)</div>
+      <div class="why">${esc(it.scene)}</div>
+      <div class="chg">✍️ <b>Line:</b> ${esc(it.line)}</div>
+      <div class="why">${esc(it.why)}</div>
+      <div class="acts"><a class="chip" href="${esc(it.link)}" target="_blank" rel="noopener">▶️ Open Reel</a>
+        <button data-i="${i}" data-k="line">📋 Line</button><button data-i="${i}" data-k="cap">📋 Caption</button></div></div>`).join('')}`;
+  box.querySelectorAll('button[data-i]').forEach(b => b.onclick = async () => {
+    const it = data.items[+b.dataset.i];
+    const text = b.dataset.k === 'line' ? it.line : it.caption + '\n\n' + it.hashtags;
+    try { await navigator.clipboard.writeText(text); b.textContent = '✅ Copied'; } catch { prompt('Copy this:', text); }
+  });
+})();
+</script>
+<script>
 // 💡 Weekly suggestions with Approve / Skip (owner, 29 Oct 2026): stats/suggestions.json is written every Sunday by weekly_suggestions.py. A choice is
 // remembered on this phone at once and sent to the robot's inbox (inbox.py saves it); Claude applies the approved ones when the owner asks in a chat.
 (async () => {
@@ -760,7 +787,7 @@ function hookChart(box, pts) {
 <script>
 // Page version (owner, 26 Oct 2026: his phone kept showing an old copy of this page): shown at the bottom, equals the CACHE number in
 // sw.js; when the live sw.js is newer, the page opens itself again under a new address, once.
-const PAGE_V = 74;
+const PAGE_V = 75;
 document.body.insertAdjacentHTML('beforeend', `<div class="muted" style="text-align:center;margin:18px 0 40px;font-size:12px">Stats page v${PAGE_V}</div>`);
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 fetch('sw.js?t=' + Date.now(), { cache: 'no-store' }).then(r => r.text()).then(t => {
