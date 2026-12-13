@@ -6001,5 +6001,35 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-13",
+  "key": "viratkohlianushkasharma56thodicenturyvizagindiavssrilanka",
+  "kind": "reel_break_night",
+  "secs": 18.6,
+  "at": "2026-12-13T13:34:25+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Ranveer Singh calls Koffee With Karan a show full of ‘b",
+   "(under 1 h ago) Karan Johar On Bollywood's Silence During CJP Protests:",
+   "(under 1 h ago) Alia Bhatt wears over 100-carat polki diamond body chai",
+   "(3 h ago) Eetha Box Office Collections: Shraddha Kapoor starrer c",
+   "(4 h ago) Eetha actor Akshay Kharodia reacts to ‘receiving hate’ ",
+   "(under 1 h ago) Anushka Sharma says 'class is permanent' as Virat Kohli"
+  ],
+  "n_stories": 6,
+  "strength": 9,
+  "pick_no": 6,
+  "age_h": 0.5,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 9,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "viral_photo": 4,
+  "cover": "window",
+  "sharp": 31
  }
 ]
