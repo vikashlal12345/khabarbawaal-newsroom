@@ -5879,5 +5879,39 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-13",
+  "key": "manikabatraprakharshuklaweddingshaadi12december2026",
+  "kind": "reel_break_am",
+  "secs": 16.1,
+  "at": "2026-12-13T04:34:09+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(2 h ago) IFFK screening of Mammootty’s Padayaatra delayed after ",
+   "(2 h ago) Padayaatra movie review: Mammootty is unimpressive in A",
+   "(2 h ago) Laxman Utekar says he was satisfied with Rashmika Manda",
+   "(3 h ago) Manika Batra Marries Actor Prakhar Shukla; Table Tennis",
+   "(under 1 h ago) iPhone 17 gets big price drop on Vijay Sales, details i",
+   "(2 h ago) Shraddha Kapoor's transformation to Vithabai Narayangao",
+   "(2 h ago) Kangana Ranaut Mocks CM Vijay Over Viral Video Showing ",
+   "(3 h ago) Prauntan Bahl, returning to theatres after 7 years, fee",
+   "(3 h ago) Sara Ali Khan's intense slider workout grabs attention",
+   "(4 h ago) 'Gunmaaster G9' vs 'Yeh Prem Mol Liya' day 16: Both fil"
+  ],
+  "n_stories": 10,
+  "strength": 6,
+  "pick_no": 4,
+  "age_h": 2.8,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "viral_photo": 8,
+  "cover": "window",
+  "sharp": 28
  }
 ]

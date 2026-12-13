@@ -1,10 +1,10 @@
 {
- "at": "2026-12-13T02:38:14+00:00",
+ "at": "2026-12-13T04:34:28+00:00",
  "known": {
-  "https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026": "2026-12-13T02:38:14+00:00",
-  "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026": "2026-12-13T02:38:14+00:00",
-  "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-rs-50000-discount-details-here-288184-09-12-2026": "2026-12-13T02:38:14+00:00",
-  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-26-fe-price-drops-below-rs-55000-details-here-288182-09-12-2026": "2026-12-13T00:31:52+00:00",
+  "https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026": "2026-12-13T04:34:28+00:00",
+  "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026": "2026-12-13T04:34:28+00:00",
+  "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-rs-50000-discount-details-here-288184-09-12-2026": "2026-12-13T04:34:28+00:00",
+  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-26-fe-price-drops-below-rs-55000-details-here-288182-09-12-2026": "2026-12-13T04:34:28+00:00",
   "https://sportstar.thehindu.com/cricket/australia-vs-new-zealand-live-score-1st-test-day-4-aus-v-nz-updates-highlights/article71806776.ece": "2026-12-12T04:35:24+00:00",
   "https://www.indiatoday.in/education-today/news/story/haridwar-student-anshul-kumar-remote-controlled-switch-grandfather-3059534-2026-12-12": "2026-12-12T04:35:24+00:00",
   "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss": "2026-12-12T04:35:24+00:00",
@@ -75,22 +75,33 @@
   "https://sportstar.thehindu.com/cricket/australia-vs-new-zealand-live-score-1st-test-day-5-aus-v-nz-updates-highlights/article71809908.ece": "2026-12-13T02:38:14+00:00",
   "https://www.hindustantimes.com/world-news/us-news/age-is-not-a-shield-for-crime-thousands-across-us-march-for-slain-chinese-chef-jacky-liang-videos-101797127340132.html": "2026-12-13T02:38:14+00:00",
   "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss": "2026-12-13T02:38:14+00:00",
-  "https://timesofindia.indiatimes.com/world/us/wanted-to-kill-as-many-black-people-as-possible-us-prosecutor-seeks-death-penalty-for-racist-new-york-shooter/articleshow/136692751.cms": "2026-12-13T02:38:14+00:00"
+  "https://timesofindia.indiatimes.com/world/us/wanted-to-kill-as-many-black-people-as-possible-us-prosecutor-seeks-death-penalty-for-racist-new-york-shooter/articleshow/136692751.cms": "2026-12-13T02:38:14+00:00",
+  "https://www.cricinfo.com/ci/content/story/1566784.html?ex_cid=OTC-RSS": "2026-12-13T04:34:28+00:00",
+  "https://timesofindia.indiatimes.com/india/india-will-remain-indebted-pm-modi-shah-pay-tribute-to-parliament-attack-heroes-on-25th-anniversary/articleshow/136693733.cms": "2026-12-13T04:34:28+00:00",
+  "https://www.hindustantimes.com/trending/i-will-not-leave-my-son-my-fortune-uk-millionaire-entrepreneur-explains-why-he-won-t-pass-on-his-wealth-101797135067076.html": "2026-12-13T04:34:28+00:00",
+  "https://www.thehindu.com/news/national/andhra-pradesh/five-killed-as-car-on-wrong-side-of-highway-collides-with-rtc-bus-near-anakapalli-in-ap/article71809954.ece": "2026-12-13T04:34:28+00:00",
+  "https://www.thehindu.com/news/national/kerala/musthafa-mundupara-sunni-yuvajana-sangham-state-secretary-passes-away/article71806962.ece": "2026-12-13T04:34:28+00:00",
+  "https://indianexpress.com/article/entertainment/bollywood/angelina-jolie-time100-next-india-gala-nita-ambani-alia-bhatt-aryan-khan-11003465/": "2026-12-13T04:34:28+00:00"
  },
  "x": [],
  "google": [
-  "ufc",
-  "cambodia vs indonesia",
-  "damian pinas",
-  "weather forecast",
-  "ipl auction"
+  "jazz vs nuggets",
+  "ufc 337",
+  "match"
  ],
  "stories": [
   {
-   "title": "Gambhir storm behind them, India begin World Cup audition vs Sri Lanka in Vizag",
-   "source": "India Today",
-   "link": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-1st-odi-preview-vizag-pitch-report-predicted-playing-xi-3060136-2026-12-13",
-   "category": "viral",
+   "title": "O'Rourke's five keeps New Zealand's victory hopes alive",
+   "source": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1566784.html?ex_cid=OTC-RSS",
+   "category": "cricket",
+   "hours": 0
+  },
+  {
+   "title": "'India will remain indebted': PM Modi, Shah pay tribute to Parliament attack heroes on 25th anniversary",
+   "source": "Times of India",
+   "link": "https://timesofindia.indiatimes.com/india/india-will-remain-indebted-pm-modi-shah-pay-tribute-to-parliament-attack-heroes-on-25th-anniversary/articleshow/136693733.cms",
+   "category": "news",
    "hours": 0
   },
   {
@@ -115,45 +126,38 @@
    "hours": 0
   },
   {
-   "title": "PSG vs Paris FC player ratings — PSG wins derby to extend Ligue 1 lead",
-   "source": "Sportstar",
-   "link": "https://sportstar.thehindu.com/football/psg-vs-paris-fc-player-ratings-paris-saint-germain-wins-derby-extends-lead-in-ligue-1-standings/article71809916.ece",
-   "category": "cricket",
-   "hours": 0
-  },
-  {
-   "title": "US closes historic Canada border crossing until 2028 amid tourism concerns",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/world-news/us-news/us-closes-historic-canada-border-crossing-until-2028-amid-tourism-concerns-101797127542782.html",
-   "category": "world",
-   "hours": 0
-  },
-  {
-   "title": "AUS vs NZ, 1st Test, Day 5 live score — Australia looks to build on second-innings lead v New Zealand",
-   "source": "Sportstar",
-   "link": "https://sportstar.thehindu.com/cricket/australia-vs-new-zealand-live-score-1st-test-day-5-aus-v-nz-updates-highlights/article71809908.ece",
-   "category": "cricket",
-   "hours": 0
-  },
-  {
-   "title": "‘Age is not a shield for crime’: Thousands across US march for slain Chinese chef Jacky Liang | Videos",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/world-news/us-news/age-is-not-a-shield-for-crime-thousands-across-us-march-for-slain-chinese-chef-jacky-liang-videos-101797127340132.html",
-   "category": "world",
-   "hours": 0
-  },
-  {
-   "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss",
-   "category": "world",
-   "hours": 0
-  },
-  {
-   "title": "‘Wanted to kill as many Black people’: US seeks death penalty for racist NY shooter",
-   "source": "Times of India",
-   "link": "https://timesofindia.indiatimes.com/world/us/wanted-to-kill-as-many-black-people-as-possible-us-prosecutor-seeks-death-penalty-for-racist-new-york-shooter/articleshow/136692751.cms",
+   "title": "Samsung Galaxy 26 FE price drops below Rs 55,000, details here",
+   "source": "India Today",
+   "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-26-fe-price-drops-below-rs-55000-details-here-288182-09-12-2026",
    "category": "viral",
+   "hours": 0
+  },
+  {
+   "title": "‘I will not leave my son my fortune’: UK millionaire entrepreneur explains why he won’t pass on his wealth",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/trending/i-will-not-leave-my-son-my-fortune-uk-millionaire-entrepreneur-explains-why-he-won-t-pass-on-his-wealth-101797135067076.html",
+   "category": "viral",
+   "hours": 0
+  },
+  {
+   "title": "Five killed as car on wrong side of highway collides with RTC bus near Anakapalli in A.P.",
+   "source": "The Hindu",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/five-killed-as-car-on-wrong-side-of-highway-collides-with-rtc-bus-near-anakapalli-in-ap/article71809954.ece",
+   "category": "news",
+   "hours": 0
+  },
+  {
+   "title": "Musthafa Mundupara, Sunni Yuvajana Sangham State secretary, passes away",
+   "source": "The Hindu",
+   "link": "https://www.thehindu.com/news/national/kerala/musthafa-mundupara-sunni-yuvajana-sangham-state-secretary-passes-away/article71806962.ece",
+   "category": "news",
+   "hours": 0
+  },
+  {
+   "title": "Angelina Jolie attends Time100 Next India Gala with Nayanthara, Alia Bhatt, Aryan Khan. Watch",
+   "source": "Indian Express",
+   "link": "https://indianexpress.com/article/entertainment/bollywood/angelina-jolie-time100-next-india-gala-nita-ambani-alia-bhatt-aryan-khan-11003465/",
+   "category": "entertainment",
    "hours": 0
   }
  ]
