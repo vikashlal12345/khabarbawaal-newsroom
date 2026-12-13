@@ -2291,7 +2291,31 @@ def covered_before(title: str, hours: int = 12) -> bool:
         text = (p.get("headline", "") + " " + (p.get("caption", "") or "")[:200]).lower()
         if sum(w in text for w in words) >= 3:
             return True
-    return told_in_days(title, 3)
+    return told_in_days(title, 3) or stale_reaction(title)
+
+
+REACTION = re.compile(r"(?i)\b(reacts?|reacted|reaction|slams?|slammed|responds?|responded|hits back|breaks silence|lashes out|takes a dig|reply|replies|replied|opens up on|comments on)\b")
+
+
+def stale_reaction(title: str, days: int = 4) -> bool:
+    """Owner, 13 Dec 2026 (Shobhaa De reacting to a Sara Ali Khan / Koffee With Karan story told 2 days earlier ran at 8 AM): a 'X reacts to / slams / responds to ...' headline that shares 2+
+    distinctive words with a Reel of the last `days` days is the same story again; skipped."""
+    from datetime import date, timedelta
+    if not REACTION.search(title):
+        return False
+    try:
+        st = json.loads((Path(__file__).parent / "state" / "history.json").read_text())
+    except Exception:
+        return False
+    words = {w for w in re.findall(r"[a-z]{4,}", title.lower())} - GENERIC - {"reacts", "reacted", "reaction", "slams", "slammed", "responds", "responded", "reply", "replies", "replied", "lashes", "comments", "opens", "breaks", "silence", "back"}
+    since = (date.today() - timedelta(days=days)).isoformat()
+    for r in st.get("reel_news_recent", []):
+        if r.get("date", "") < since:
+            continue
+        old = {w for w in re.findall(r"[a-z]{4,}", (r.get("title") or "").lower())} - GENERIC
+        if len(words & old) >= 2:
+            return True
+    return False
 
 
 def told_in_days(title: str, days: int = 3) -> bool:
@@ -2545,6 +2569,24 @@ def rank_by_sites(stories: list, hours: int = 6) -> None:
         print(f"  ! site ranking skipped: {str(e)[:80]}")
 
 
+def mega_famous(h: dict) -> bool:
+    """A mega story stays mega only when it names a famous person (emergency.STARS) or the AI strength check gives it 7+ (a death of a famous person scores by fame, not by the page's own death rule)."""
+    import emergency
+    if emergency.STARS.search(h["title"]):
+        return True
+    import fun
+    try:
+        res = fun.claude_json(STRENGTH_SYSTEM, f"Stories:\n1. {h['title']}\n\nTopics the page already told in the last 5 days:\n(none)\n\nScore it. A person most young Indians have never heard of scores 1-3, even if many sites run the story.", STRENGTH_SCHEMA, CONFIG.get("membership_model", "sonnet"), purpose="mega strength")["scores"]
+        sc = next((r["score"] for r in res if r["n"] == 1), 0)
+        print(f"  mega strength {sc}: {h['title'][:60]}")
+        return sc >= 7
+    except Exception as e:
+        if type(e).__name__ == "ClaudeLimit":
+            raise
+        print(f"  ! mega strength check failed ({str(e)[:60]}): kept")
+        return True
+
+
 def add_hot(stories: list, raw: list, state: dict, used: list) -> list:
     """🔥 The stories that are hot at THIS moment (flash.hot_now: many sites right now, or a new development on our own hit) go first in the picker's
     list, marked HOT, after the same filters as every story (already used, avoided, told in the last 12 h)."""
@@ -2567,6 +2609,10 @@ def add_hot(stories: list, raw: list, state: dict, used: list) -> list:
             mega = []
     except Exception as e:
         print(f"  ! series-first check skipped: {str(e)[:60]}")
+    if mega and not mega_famous(mega[0]):   # owner 13 Dec 2026: an unknown person's obituary (10 sites) became the 7 PM Reel; a mega story needs a famous name or a strong AI score
+        print(f"  🌋 mega story dropped (no famous name, weak score): {mega[0]['title'][:70]}")
+        hot = [h for h in hot if h is not mega[0]]
+        mega = []
     if mega:   # 🌋 a story the whole country talks about (owner 17 Nov 2026): it IS the Reel, whatever the slot's usual filters
         print(f"  🌋 MEGA story: {mega[0]['title'][:80]}")
         TAGS["mega"] = 1
@@ -2601,8 +2647,8 @@ def make_news_reel(kind: str, state: dict, feed: list, today: str, tmp: str) -> 
             only = [x for x in stories if x.get("category") == "entertainment" or emergency.STARS.search(x["title"])]
             if len(only) >= 2:
                 stories = only
-        stories = fresh_only(stories, 14 if kind == "reel_news_early" else FRESH_HOURS)   # 8 AM (5 of 6 Reels stalled, 16 Nov 2026): the overnight pool is thin, so the day's strongest unused story of the last 14 h competes
-        rank_by_sites(stories, 14 if kind == "reel_news_early" else 6)
+        stories = fresh_only(stories, 20 if kind == "reel_news_early" else FRESH_HOURS)   # 8 AM (5 of 6 Reels stalled, 16 Nov 2026): the overnight pool is thin, so the day's strongest unused story of the last 14 h competes
+        rank_by_sites(stories, 20 if kind == "reel_news_early" else 6)
         if not REMAKE.get("link"):
             stories = add_hot(stories, raw, state, used)
         intro = ""
