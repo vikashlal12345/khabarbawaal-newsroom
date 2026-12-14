@@ -281,6 +281,54 @@ def shown_credit(credit: str) -> str:
 
 
 
+BAR_COLORS = (("#FFD400", "#111111"), ("#FF2E88", "#FFFFFF"))   # yellow with black text, pink with white text, in turn
+
+
+def bar_images(text: str, sizes=range(92, 44, -4), maxw: int = 880, max_lines: int = 3, max_h: int | None = None, start: int = 0,
+               colors=None) -> list[Image.Image]:
+    """🎀 The page's writing style (owner 14 Dec 2026, chose design B: 'every frame should have that type of writing'): every line of text on its own
+    bar, capital letters, yellow / pink bars in turn. The biggest size that fits `maxw` px, `max_lines` lines and `max_h` px of height."""
+    words = printable(text).upper().split()
+    colors = colors or BAR_COLORS
+    imgs: list[Image.Image] = []
+    for size in sizes:
+        f = font("Anton-Regular.ttf", size)
+        lines, cur = [], ""
+        for w in words:
+            t = (cur + " " + w).strip()
+            if not cur or f.getlength(t) + 60 <= maxw:
+                cur = t
+            else:
+                lines.append(cur)
+                cur = w
+        if cur:
+            lines.append(cur)
+        imgs = [pill(ln, f, colors[(start + i) % len(colors)][0], colors[(start + i) % len(colors)][1], pad=(30, 9)) for i, ln in enumerate(lines)]
+        if len(lines) <= max_lines and all(im.width <= maxw + 20 for im in imgs) and (max_h is None or bars_height(imgs) <= max_h):
+            return imgs
+    return imgs
+
+
+def bars_height(imgs: list, gap: int = -6) -> int:
+    return sum(im.height for im in imgs) + gap * max(0, len(imgs) - 1)
+
+
+def paste_bars(frame: Image.Image, imgs: list, y: int, gap: int = -6, stagger: int = 14) -> int:
+    """Stacks the bars centred, each a little left / right of centre; returns the y below the last bar."""
+    for i, im in enumerate(imgs):
+        frame.alpha_composite(im, ((RW - im.width) // 2 + (-stagger if i % 2 == 0 else stagger), y))
+        y += im.height + gap
+    return y - gap
+
+
+def top_band(frame: Image.Image, tag: str, y: int = 170) -> None:
+    """The BOLLYWOOD tag top-left and the @handle pill top-right, in the dark band above the photo (never over the text)."""
+    if tag:
+        frame.alpha_composite(pill(printable(tag).upper(), font("Anton-Regular.ttf", 56), RED, "#FFFFFF", pad=(30, 8)), (50, y))
+    h = pill(CONFIG["handle"], font("Poppins-Bold.ttf", 40), YELLOW, "#111111", pad=(26, 10))
+    frame.alpha_composite(h, (RW - h.width - 60, y + 10))
+
+
 def cover_hook_frame(photo: Image.Image, hook: str, tag: str, credit: str, t: float, highlight: set[str] | None = None,
                      dur: float = 2.5) -> Image.Image:
     """⭐ The standard opening of every photo Reel (owner, 19 Oct 2026: his own posts, big photo + big hook, got 14.4K
@@ -307,17 +355,12 @@ def cover_hook_frame(photo: Image.Image, hook: str, tag: str, credit: str, t: fl
     for y in range(900):
         sd.line((0, y, RW, y), fill=(0, 0, 0, int(235 * (y / 900) ** 1.5)))
     frame.alpha_composite(shade, (0, RH - 900))
-    lines, fnt, lh = fit_lines(printable(hook), RIGHT - LEFT + 60, 560, sizes=range(118, 64, -4), name="Anton-Regular.ttf")
-    imgs = line_images(lines, fnt, lh, "#FFFFFF", COVER_PINK, highlight if highlight is not None else auto_highlight(hook),
-                       stroke=9)
-    y = SAFE_BOTTOM - 30 - len(imgs) * lh
-    for j, img in enumerate(imgs):
-        frame.alpha_composite(img, ((RW - img.width) // 2, y + j * lh))
-    if tag:
-        frame.alpha_composite(pill(printable(tag).upper(), font("Anton-Regular.ttf", 56), RED, "#FFFFFF", pad=(30, 8)), (50, 150))
+    imgs = bar_images(printable(hook), sizes=range(100, 56, -4), max_lines=4, max_h=520)
+    y = SAFE_BOTTOM - 60 - bars_height(imgs)
+    paste_bars(frame, imgs, y)
+    top_band(frame, tag, 150)
     if shown_credit(credit):
-        ImageDraw.Draw(frame).text((50, SAFE_BOTTOM - 22), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")   # above the @handle line (12 Nov 2026: a long credit ran into the handle, the proofreader flagged it on 3 of 8 Reels)
-    handle_tag(frame, SAFE_BOTTOM + 40)
+        ImageDraw.Draw(frame).text((50, SAFE_BOTTOM - 40), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")
     return frame
 
 
@@ -340,21 +383,16 @@ def cover_window_frame(photo: Image.Image, focus: tuple, hook: str, tag: str, cr
         fy = focus[1] if focus and focus[1] is not None else 0.3
         top = max(0, min(h_t - 1000, int(fy * h_t - 420)))
         img, h_t = img.crop((0, top, w_t, top + 1000)), 1000
-    x, y0 = (RW - w_t) // 2, 250
+    x, y0 = (RW - w_t) // 2, 300
     mask = Image.new("L", (w_t, h_t), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, w_t - 1, h_t - 1), radius=0 if w_t == RW else 28, fill=255)
     frame.paste(img.convert("RGB"), (x, y0), mask)
-    lines, fnt, lh = fit_lines(printable(hook), RIGHT - LEFT + 60, max(300, SAFE_BOTTOM - 30 - (y0 + h_t + 50)),
-                               sizes=range(118, 64, -4), name="Anton-Regular.ttf")
-    imgs = line_images(lines, fnt, lh, "#FFFFFF", COVER_PINK, highlight if highlight is not None else auto_highlight(hook), stroke=9)
-    y = y0 + h_t + 50
-    for j, im in enumerate(imgs):
-        frame.alpha_composite(im, ((RW - im.width) // 2, y + j * lh))
-    if tag:
-        frame.alpha_composite(pill(printable(tag).upper(), font("Anton-Regular.ttf", 56), RED, "#FFFFFF", pad=(30, 8)), (50, 150))
+    top_band(frame, tag, 170)
+    imgs = bar_images(printable(hook), sizes=range(100, 56, -4), max_lines=4, max_h=max(260, int(h_t * 0.6)))
+    bottom = min(y0 + h_t + 40, SAFE_BOTTOM - 50)   # the bars cover the photo's lower edge, never its faces or the Instagram bar
+    paste_bars(frame, imgs, bottom - bars_height(imgs))
     if shown_credit(credit):
-        ImageDraw.Draw(frame).text((50, SAFE_BOTTOM - 22), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")   # above the @handle line (12 Nov 2026: a long credit ran into the handle, the proofreader flagged it on 3 of 8 Reels)
-    handle_tag(frame, SAFE_BOTTOM + 40)
+        ImageDraw.Draw(frame).text((50, min(SAFE_BOTTOM - 30, bottom + 34)), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")
     return frame
 
 
@@ -664,8 +702,7 @@ def news_reel(slides: list[tuple[Image.Image, str, str, bool]], end_text: str, h
         k = max(RW / photo.width, RH / photo.height)
         bg = photo.resize((int(photo.width * k) + 1, int(photo.height * k) + 1)).crop((0, 0, RW, RH))
         bg = Image.blend(bg.filter(ImageFilter.GaussianBlur(40)), Image.new("RGB", (RW, RH), "#000000"), 0.55)
-        lines, fnt, lh = fit_lines(text, RIGHT - LEFT, 420, sizes=range(72, 40, -4))
-        nums = {norm(w) for line in lines for w in line if any(c.isdigit() for c in w)}
+        bars = bar_images(text, sizes=range(76, 44, -4), maxw=900, max_lines=4, max_h=560)
         per = max(photo_secs, min(7.5, 3.0 + 0.3 * len(text.split()))) if photo_secs else NEWS_PHOTO_SECS   # short news (owner 10 Nov 2026: 2.5 s + 0.3 s a word, 4.5-7 s; 12 Nov 2026 +0.5 s: 3 s + 0.3 s a word, 5-7.5 s)
         if whole:   # fit inside the photo window, on a dark card
             card = Image.new("RGB", (RW, photo_h), "#111111")
@@ -673,18 +710,18 @@ def news_reel(slides: list[tuple[Image.Image, str, str, bool]], end_text: str, h
             fit.thumbnail((RW - 40, photo_h - 40), Image.LANCZOS)
             card.paste(fit, ((RW - fit.width) // 2, (photo_h - fit.height) // 2))
             photo = card
-        prepared.append((bg, photo, credit, line_images(lines, fnt, lh, "#FFFFFF", YELLOW, highlights | nums, stroke=5),
-                         lh, per, whole))
+        prepared.append((bg, photo, credit, bars, 0, per, whole))
     starts = [sum(p[5] for p in prepared[:n]) for n in range(len(prepared) + 1)]
-    tag_img = pill(printable(tag).upper(), font("Anton-Regular.ttf", 64), RED, "#FFFFFF", pad=(30, 8))
-    e_lines, e_fnt, e_lh = fit_lines(end_text, RIGHT - LEFT, 700, sizes=range(96, 48, -4))
-    e_imgs = line_images(e_lines, e_fnt, e_lh, "#111111", RED, highlights)
+    e_imgs = bar_images(end_text, sizes=range(96, 52, -4), maxw=900, max_lines=4, max_h=640)
     follow_text, fsize = f"Follow {CONFIG['handle']}: {series_line(SERIES_KIND)[0].lower()}", 40
     follow = pill(follow_text, font("Poppins-Bold.ttf", fsize), "#111111", YELLOW, pad=(30, 16))
     while follow.width > RW - 80 and fsize > 26:   # always fits on screen (16 Oct 2026: cut off -> proofreader blocked)
         fsize -= 2
         follow = pill(follow_text, font("Poppins-Bold.ttf", fsize), "#111111", YELLOW, pad=(30, 16))
-    logo = logo_img()
+    end_bg = Image.new("RGBA", (RW, RH), "#0B0B10")
+    _d = ImageDraw.Draw(end_bg)
+    for _y in range(RH):
+        _d.line((0, _y, RW, _y), fill=(11 + _y // 90, 11, 16 + _y // 70))
     total = int((starts[-1] + end) * FPS)
     enc, checks, frame, hook_check = Encoder(out_mp4), [], None, []
     if hook:   # 🪝 the hook screen first (owner, 14 Oct 2026): first photo + a big line from the first frame
@@ -717,21 +754,16 @@ def news_reel(slides: list[tuple[Image.Image, str, str, bool]], end_text: str, h
                 ImageDraw.Draw(frame).text((RW - 160, photo_y + photo_h - 16), f"Photo: {credit}",
                                            font=font("Poppins-SemiBold.ttf", 24), fill="#FFFFFF", anchor="rd",
                                            stroke_width=2, stroke_fill="#000000")
-            if logo:
-                frame.alpha_composite(logo, (60, 150))
-            frame.alpha_composite(tag_img, (RW - tag_img.width - 60, 140))
-            for j, img in enumerate(imgs):
-                frame.alpha_composite(img, (LEFT, photo_y + photo_h + 60 + j * lh))
+            top_band(frame, tag, 170)
+            paste_bars(frame, imgs, photo_y + photo_h + 40)
             if len(checks) == n and lt >= per - 0.3:
                 checks.append(frame.convert("RGB"))
         else:
             lt = t - starts[-1]
-            frame = Image.new("RGBA", (RW, RH), YELLOW)
-            y0 = (RH - len(e_imgs) * e_lh - 200) // 2
-            for j, img in enumerate(e_imgs):
-                frame.alpha_composite(img, (LEFT, y0 + j * e_lh))
-            frame.alpha_composite(follow, ((RW - follow.width) // 2, int(y0 + len(e_imgs) * e_lh + 80)))
-            handle_tag(frame, SAFE_BOTTOM, fill="#111111", stroke=0)
+            frame = end_bg.copy()
+            y0 = (SAFE_BOTTOM - 250 - bars_height(e_imgs)) // 2 + 150
+            yb = paste_bars(frame, e_imgs, y0)
+            frame.alpha_composite(follow, ((RW - follow.width) // 2, int(yb + 60)))
         enc.add(frame)
     enc.close()
     return checks + [frame.convert("RGB")] + hook_check   # hook last: slide numbers stay the photo numbers
@@ -2793,25 +2825,18 @@ def breaking_reel(first: Image.Image, second: Image.Image, credit: str, tag: str
         sd.line((0, RH - 900 + y, RW, RH - 900 + y), fill=(0, 0, 0, int(235 * (y / 900) ** 1.5)))
     cred = font("Poppins-SemiBold.ttf", 24)
     logo = logo_img()
-    # frame 2 content
-    head_size, head_f = 66, font("Anton-Regular.ttf", 66)
-    while head_f.getlength(printable(headline).upper()) > RW - 2 * LEFT - 50 and head_size > 40:
-        head_size -= 4
-        head_f = font("Anton-Regular.ttf", head_size)
-    head_img = pill(printable(headline).upper(), head_f, RED, "#FFFFFF", pad=(26, 10))
-    blocks = []
+    # frame 2 content: every line on a bar (owner 14 Dec 2026, design B)
+    head_imgs = bar_images(printable(headline), sizes=range(72, 44, -4), maxw=900, max_lines=2)
     bullets = list(bullets[:3])   # owner 4 Dec 2026: 3 short bullets at most (4 + a long question was 45+ words in 6-9 s)
+    G = ("#7CFF9B", "#111111")
     blocks = []
-    for b in bullets:
-        ls, bf, blh = fit_lines(printable(b), RIGHT - LEFT - 70, 150, sizes=range(46, 34, -2))
-        blocks.append((line_images(ls, bf, blh, "#FFFFFF", YELLOW, set(), stroke=0), blh))
-    q_lines, q_fnt, q_lh = fit_lines(printable(question), RIGHT - LEFT, 160, sizes=range(54, 38, -2))
-    q_imgs = line_images(q_lines, q_fnt, q_lh, "#7CFF9B", "#7CFF9B", set(), stroke=0)
+    for k, b in enumerate(bullets):
+        blocks.append(bar_images(printable(b), sizes=range(46, 34, -2), maxw=900, max_lines=2, start=k + len(head_imgs)))
+    q_imgs = bar_images(printable(question), sizes=range(52, 38, -2), maxw=900, max_lines=2, colors=(G,))
     win_w = 1000
 
     def _room() -> int:   # height left for the photo window so that the question ends above the Instagram bottom bar
-        return (SAFE_BOTTOM - 250 - 40 - head_img.height - 40 - sum(len(im) * lh + 22 for im, lh in blocks) - 14
-                - len(q_imgs) * q_lh)
+        return (SAFE_BOTTOM - 300 - 30 - bars_height(head_imgs) - 20 - sum(bars_height(im) + 8 for im in blocks) - 14 - bars_height(q_imgs))
     while _room() < 300 and len(blocks) > 2:   # too much text: drop the last bullet
         blocks.pop()
         bullets.pop()
@@ -2839,32 +2864,23 @@ def breaking_reel(first: Image.Image, second: Image.Image, credit: str, tag: str
     for i in range(int(d2 * FPS)):
         z = 1.0 + 0.05 * (i / FPS) / d2
         frame = Image.new("RGBA", (RW, RH), "#0E0E12")
-        if logo:
-            frame.alpha_composite(logo, (60, 110))
-        frame.alpha_composite(tag_img, (RW - tag_img.width - 60, 120))
+        top_band(frame, tag, 150)
         if second_whole:   # an X post screenshot: shown whole, never cropped or zoomed (owner, 20 Oct 2026)
             card_win = Image.new("RGB", (win_w, win_h), "#1A1A22")
             fit = second.copy()
             fit.thumbnail((win_w - 30, win_h - 30), Image.LANCZOS)
             card_win.paste(fit, ((win_w - fit.width) // 2, (win_h - fit.height) // 2))
-            frame.paste(card_win, ((RW - win_w) // 2, 250), mask)
+            frame.paste(card_win, ((RW - win_w) // 2, 300), mask)
         else:
-            frame.paste(cover_of(second, win_w, win_h, z), ((RW - win_w) // 2, 250), mask)
-        y = 250 + win_h + 40
-        frame.alpha_composite(head_img, ((RW - head_img.width) // 2, y))
-        y += head_img.height + 40
-        d = ImageDraw.Draw(frame)
-        for imgs, lh in blocks:
-            d.ellipse((LEFT, y + lh // 2 - 11, LEFT + 22, y + lh // 2 + 11), fill=YELLOW)
-            for n, img in enumerate(imgs):
-                frame.alpha_composite(img, (LEFT + 50, y + n * lh))
-            y += len(imgs) * lh + 22
-        y += 14
-        for n, img in enumerate(q_imgs):
-            frame.alpha_composite(img, (LEFT, y + n * q_lh))
+            frame.paste(cover_of(second, win_w, win_h, z), ((RW - win_w) // 2, 300), mask)
+        y = 300 + win_h + 30
+        y = paste_bars(frame, head_imgs, y) + 20
+        for imgs in blocks:
+            y = paste_bars(frame, imgs, y, stagger=0) + 8
+        y += 6
+        paste_bars(frame, q_imgs, y, stagger=0)
         if shown_credit(credit):
-            d.text((50, SAFE_BOTTOM + 20), printable(credit)[:60], font=cred, fill="#888888")
-        handle_tag(frame, SAFE_BOTTOM + 70)
+            ImageDraw.Draw(frame).text((50, SAFE_BOTTOM + 20), printable(credit)[:60], font=cred, fill="#888888")
         if i == int(d2 * FPS) - 2:
             c2 = frame.convert("RGB")
         enc.add(frame)
