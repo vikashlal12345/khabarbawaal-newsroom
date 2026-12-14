@@ -6089,5 +6089,35 @@
   "viral_photo": 4,
   "cover": "window",
   "sharp": 31
+ },
+ {
+  "id": "reel_news_am-2026-12-14",
+  "key": "akshaykumarnitarasaifalikhankareenakapoorgoa",
+  "kind": "reel_news_am",
+  "secs": 19.0,
+  "at": "2026-12-14T06:35:15+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) ‘I’m a lesbian with no ribs’: Disha Patani addresses ru",
+   "(under 1 h ago) ‘Lesbian With No Ribs’: Disha Patani Recalls Bizarre Ru",
+   "(under 1 h ago) Vijay Hazare Trophy LIVE SCORE — Champion Vidarbha take",
+   "(1 h ago) Akshay introduces Nitara to Bebo-Saif - WATCH",
+   "(2 h ago) CRPF jawan dies by suicide outside Vice-President's res"
+  ],
+  "n_stories": 5,
+  "strength": 8,
+  "pick_no": 4,
+  "age_h": 1.4,
+  "topic": "couple_family",
+  "kw": 7,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 59,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
