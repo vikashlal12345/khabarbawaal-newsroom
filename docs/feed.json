@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_news_pm-2026-12-14",
+  "image": "posts/20261214-1036-reel_news_pm-2026-12-14.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261214-103646-reel_news_pm-2026-12-14.mp4",
+  "headline": "Kaun Banega Crorepati 18: Amitabh Bachchan recalls travelling without a ticket during his student days in Nainital",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Amitabh Bachchan KBC 18 student days Nainital kissa 😂\nKaun Banega Crorepati 18 mein Big B ne apne student days ka mazedaar kissa sunaya.\nNainital ke dino mein unhone bina ticket safar kiya tha.\nAmitabh Bachchan ne ye yaad KBC 18 mein share ki.\nAapki student life ka sabse mazedaar kissa? Ek line likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#amitabhbachchan #kbc18 #bollywood #bigb #reelsindia\n\n(Amitabh Bachchan, Kaun Banega Crorepati 18, KBC 18, Amitabh Bachchan Nainital, Amitabh Bachchan student days, Big B KBC kissa, Amitabh Bachchan without ticket)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-18-amitabh-bachchan-recalls-travelling-without-a-ticket-during-his-student-days-in-nainital/",
+  "pin_comment": "Apne Amitabh Bachchan fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Heeriye (feat. Arijit Singh)",
+    "artist": "Jasleen Royal, Arijit Singh",
+    "lang": "hindi",
+    "mood": "yaadon wala safar vibe"
+   },
+   {
+    "title": "Aaj Bhi 2",
+    "artist": "Vishal Mishra",
+    "lang": "hindi",
+    "mood": "purane dinon ki nostalgia"
+   },
+   {
+    "title": "Aao Ri Chirraiya (From \"Mysaa\")",
+    "artist": "Jakes Bejoy, Neha Sandeep Shitole",
+    "lang": "new",
+    "mood": "masti bhare bachpan jaisa"
+   },
+   {
+    "title": "Aaya (From \"Ganesh : Dust To Stardust\")",
+    "artist": "Junaid Kumar, Sameer",
+    "lang": "new",
+    "mood": "upbeat, hasi ka mood"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article does not say everyone laughed; unsupported claim."
+   ],
+   "fixed": [
+    "Amitabh Bachchan ki ye yaad sunke sab hans pade. → Amitabh Bachchan ne ye yaad KBC 18 mein share ki."
+   ]
+  },
+  "created_at": "2026-12-14T10:36:46+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-14",
   "image": "posts/20261214-0833-reel_break_noon-2026-12-14.jpg",
   "kind": "reel",
@@ -236,54 +285,5 @@
    "fixed": []
   },
   "created_at": "2026-12-13T13:34:25+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-13",
-  "image": "posts/20261213-1034-reel_news_pm-2026-12-13.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261213-103458-reel_news_pm-2026-12-13.mp4",
-  "headline": "'At 91, He Motivated A 60-Year-Old': Salman Khan Reveals How Father Salim Khan Inspired Him After 'Maatrubhumi's' Failure",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Salman Khan Salim Khan Maatrubhumi ke baad ka sach 💔\nSalman Khan ne Bigg Boss 20 mein bataya ki ventilator par rehne ke baad unke pita Salim Khan ki recovery ne unhe kaise inspire kiya.\nSalman ke mutabik 91 saal ki umar mein bhi Salim saab ne 60 saal ke bete ko hausla diya.\nPita ka ye jazba sabko chhoo gaya.\nMushkil waqt mein aapko sabse zyada hausla kisne diya? Ek naam likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#salmankhan #salimkhan #bollywood #maatrubhumi #reelsindia\n\n(Salman Khan, Salim Khan, Maatrubhumi, Salman Khan father, Maatrubhumi failure, Salman Khan interview, Salim Khan inspiration, Bollywood news)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/at-91-he-motivated-a-60-year-old-salman-khan-reveals-how-father-salim-khan-inspired-him-after-maatrubhumi-s-failure-1880076",
-  "pin_comment": "Ye Salman ke har fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Shayad",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "emotional father-son bond"
-   },
-   {
-    "title": "Tere Hawaale",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "soft, heartfelt family feeling"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "new",
-    "mood": "warm, emotional new track"
-   },
-   {
-    "title": "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "nostalgic, reflective vibe"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article says Salman spoke of his father's recovery from the ventilator stay; it does not say the father inspired him after the film's failure."
-   ],
-   "fixed": [
-    "Salman Khan ne bataya ki Maatrubhumi ki failure ke baad unke pita Salim Khan ne unhe kaise inspire kiya. → Salman Khan ne Bigg Boss 20 mein bataya ki ventilator par rehne ke baad unke pita Salim Khan ki recovery ne unhe kaise inspire kiya."
-   ]
-  },
-  "created_at": "2026-12-13T10:34:58+00:00"
  }
 ]
