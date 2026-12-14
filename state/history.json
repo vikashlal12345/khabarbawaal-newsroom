@@ -429,7 +429,8 @@
   "5e0dac4722ff",
   "07078a930cd5",
   "0d1618970e4d",
-  "f6598b93daa1"
+  "f6598b93daa1",
+  "54da1b9dfd2f"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -583,7 +584,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-13"
+  "reel_break_night": "2026-12-14"
  },
  "inbox_since": "UvrP92c1Y0I5",
  "used_otps": [
@@ -978,7 +979,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/i-have-done-king-primarily-for-suhana-khan-she-is-sensational-in-the-film-shares-abhishek-bachchan/",
   "https://www.bollywoodhungama.com/news/features/amitabh-bachchan-praises-prabhas-as-they-reunite-for-kalki-2-stratospheric-superstar/",
   "https://www.bollywoodhungama.com/news/bollywood/history-comes-full-circle-for-aamir-khan-and-ashutosh-gowariker-lalkaara-to-go-on-floors-on-the-exact-same-date-as-lagaan-27-years-later/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bahut-badi-galti-when-a-face-reader-warned-sonakshi-sinha-about-her-bollywood-career/articleshow/136577334.cms",
@@ -1057,7 +1057,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/eetha-actor-shraddha-kapoor-nearly-confirms-relationship-with-rahul-mody-mere-dil-ke-kareeb-hi-hai/articleshow/136714798.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-takes-kareena-kapoor-and-saif-ali-khan-for-a-spin-introduces-actors-to-daughter-nitara-at-event-in-goa-watch/articleshow/136715716.cms",
   "https://www.zoomtventertainment.com/bollywood/disha-patani-addresses-rumours-koffee-with-karan-season-9-article-156670590",
-  "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-18-amitabh-bachchan-recalls-travelling-without-a-ticket-during-his-student-days-in-nainital/"
+  "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-18-amitabh-bachchan-recalls-travelling-without-a-ticket-during-his-student-days-in-nainital/",
+  "https://www.pinkvilla.com/entertainment/box-office/ramayana-box-office-ranbir-kapoor-starrer-collects-rs-1048-crore-in-39-days-inches-closer-to-becoming-highest-grosser-bollywood-film-1406927"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1274,10 +1275,6 @@
   }
  ],
  "songs_recent": [
-  "Ashke",
-  "Gehra Hua",
-  "Dhurandhar - Title Track",
-  "Jaan ‘Nisaar (Arijit)",
   "Dhun",
   "Luxury",
   "Madhosh",
@@ -1313,7 +1310,11 @@
   "Heeriye (feat. Arijit Singh)",
   "Aaj Bhi 2",
   "Aao Ri Chirraiya (From \"Mysaa\")",
-  "Aaya (From \"Ganesh : Dust To Stardust\")"
+  "Aaya (From \"Ganesh : Dust To Stardust\")",
+  "Ram Siya Ram",
+  "Akhiyaan Gulaab",
+  "Ram Ki Sita (From \"Ramayana\")",
+  "Mangal Rang (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1403,6 +1404,10 @@
   },
   {
    "title": "Kaun Banega Crorepati 18: Amitabh Bachchan recalls travelling without a ticket during his student days in Nainital",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Ramayana Box Office: Ranbir Kapoor starrer collects Rs 1048 crore in 39 days, inches closer to becoming highest grosser Bollywood film",
    "date": "2026-12-14"
   }
  ],

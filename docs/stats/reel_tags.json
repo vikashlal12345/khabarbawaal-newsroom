@@ -6181,5 +6181,34 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-14",
+  "key": "ramayanaboxofficeranbirkapoorsaipallaviyashfilmka39dinkacoll",
+  "kind": "reel_break_night",
+  "secs": 14.9,
+  "at": "2026-12-14T13:00:30+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(1 h ago) Imran Khan's comeback film 'Adhure Hum Adhure Tum' set ",
+   "(2 h ago) Imran Khan is caught in love triangle with Bhumi Pednek",
+   "(4 h ago) Ramayana Box Office: Ranbir Kapoor starrer collects Rs ",
+   "(2 h ago) AICWA hits back Sanam Saeed's ‘afraid’ and ‘insecure’ r",
+   "(2 h ago) 'He's A Legend': 'Eetha' Director Laxman Utekar Praises"
+  ],
+  "n_stories": 5,
+  "strength": 4,
+  "pick_no": 3,
+  "age_h": 3.9,
+  "photos": 2,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "viral_photo": 6,
+  "cover": "full",
+  "sharp": 16
  }
 ]
