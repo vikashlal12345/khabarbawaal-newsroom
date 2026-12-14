@@ -426,7 +426,8 @@
   "9b5737240a93",
   "b7601431490e",
   "329acbfe13f6",
-  "5e0dac4722ff"
+  "5e0dac4722ff",
+  "07078a930cd5"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -575,14 +576,14 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-14",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-13",
+  "reel_break_am": "2026-12-14",
   "reel_break_noon": "2026-12-13",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-13"
  },
- "inbox_since": "0fyw1jN61n9m",
+ "inbox_since": "1pplOPrcny53",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -975,7 +976,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/ranveer-singh-rashmika-mandanna-join-matt-damon-neymar-at-star-studded-abu-dhabi-grand-prix/",
   "https://www.bollywoodhungama.com/news/bollywood/imran-khan-gets-relief-from-bombay-high-court-in-leave-india-notice-case-next-hearing-on-january-4/",
   "https://www.bollywoodhungama.com/news/features/dinesh-vijan-reveals-salman-khan-called-him-when-he-realized-maatrubhumi-is-clashing-with-eetha-the-way-he-has-conducted-himself-i-think-there-are-very-few-people-like-him/",
   "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-remembers-sushant-singh-rajput-as-kedarnath-completes-8-years-says-so-much-of-what-i-am-today-is-because-of-him-101796699967129.html",
@@ -1054,7 +1054,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumars-son-aarav-bhatia-channels-royal-elegance-in-black-velvet-ananya-panday-says-she-is-obsessed-while-fans-feel-he-resembles-rajesh-khanna/articleshow/136176388.cms",
   "https://www.news9live.com/entertainment/celebrity/aaradhya-bachchan-princess-look-shweta-abhishek-jaya-bachchan-rare-family-photo-3027928",
   "https://www.news18.com/movies/bollywood/aamir-khan-shifts-to-luxury-apartment-in-colaba-with-gauri-spratt-as-he-prepares-for-lalkaara-report-ws-kl-10440144.html",
-  "https://indianexpress.com/article/entertainment/malayalam/shijin-wins-bigg-boss-malayalam-season-8-azif-is-runner-up-11004336/"
+  "https://indianexpress.com/article/entertainment/malayalam/shijin-wins-bigg-boss-malayalam-season-8-azif-is-runner-up-11004336/",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/eetha-actor-shraddha-kapoor-nearly-confirms-relationship-with-rahul-mody-mere-dil-ke-kareeb-hi-hai/articleshow/136714798.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1271,10 +1272,6 @@
   }
  ],
  "songs_recent": [
-  "Daavadol (From \" Mr. & Mrs. Grey\")",
-  "Ez-Ez",
-  "Bulaye Chhathi Maa (From \"Yeh Prem Mol Liya\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
   "Boom Shaka",
   "Nafrat",
   "Aaya (From \"Ganesh : Dust To Stardust\")",
@@ -1310,7 +1307,11 @@
   "His Aura Hits You",
   "Tu hai kahan",
   "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")"
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Jo Tum Mere Ho",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Daddy Cool - KING Version (From \"KING\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1384,6 +1385,10 @@
   },
   {
    "title": "Shijin wins Bigg Boss Malayalam Season 8; Azif is runner-up",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Shraddha nearly confirms relationship with Rahul Mody",
    "date": "2026-12-14"
   }
  ],

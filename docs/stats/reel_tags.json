@@ -6058,5 +6058,36 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-14",
+  "key": "shraddhakapoorrahulmodyrelationshiphinteethaactresskajewelle",
+  "kind": "reel_break_am",
+  "secs": 18.4,
+  "at": "2026-12-14T04:39:55+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Loves his gym mirror and protein shaker: Did Disha Pata",
+   "(under 1 h ago) Vaibhav Sooryavanshi becomes youngest captain in men's ",
+   "(1 h ago) Shraddha nearly confirms relationship with Rahul Mody",
+   "(2 h ago) Vijay Hazare Trophy, LIVE Updates: Sooryavanshi, Pant, ",
+   "(2 h ago) Lee Majors, Known For 'The Six Million Dollar Man' And ",
+   "(3 h ago) Eetha BO Update: Shraddha's film earns Rs 13.5 crore on",
+   "(2 h ago) Shraddha Kapoor calls boyfriend Rahul Mody the ‘secret "
+  ],
+  "n_stories": 7,
+  "strength": 8,
+  "pick_no": 3,
+  "age_h": 1.0,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "viral_photo": 4,
+  "cover": "window",
+  "sharp": 31
  }
 ]

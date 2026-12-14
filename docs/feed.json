@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_break_am-2026-12-14",
+  "image": "posts/20261214-0439-reel_break_am-2026-12-14.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261214-043955-reel_break_am-2026-12-14.mp4",
+  "headline": "Shraddha nearly confirms relationship with Rahul Mody",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Shraddha Kapoor Rahul Mody relationship hint, Eetha actress ka jewellery event 💖\nJewellery brand event mein Shraddha ne fans ke saamne Rahul Mody ko 'secret ingredient' kaha.\nBola: \"Haan haan, mere dil ke kareeb hi hai.\" Rahul screenwriter hain aur Eetha screening mein aaye the.\nShraddha-Rahul ki jodi ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #ShraddhaKapoor #RahulMody #Eetha #Bollywood\n\n(Shraddha Kapoor, Rahul Mody, Shraddha Kapoor Rahul Mody, Eetha, Shraddha Kapoor relationship, mere dil ke kareeb, jewellery brand event, Eetha screening)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/eetha-actor-shraddha-kapoor-nearly-confirms-relationship-with-rahul-mody-mere-dil-ke-kareeb-hi-hai/articleshow/136714798.cms",
+  "pin_comment": "Apne Shraddha fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Ed Sheeran",
+    "lang": "hindi",
+    "mood": "romantic hint = love song"
+   },
+   {
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "soft love confession vibe"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "pyaar ka izhaar"
+   },
+   {
+    "title": "Daddy Cool - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar, Boney M.",
+    "lang": "new",
+    "mood": "happy, light celebration mood"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Quote should match what she said: 'mere dil ke kareeb hi hai'"
+   ],
+   "fixed": [
+    "Bola: haan haan, mere dil ke kareeb hai → Bola: haan haan, mere dil ke kareeb hi hai"
+   ]
+  },
+  "created_at": "2026-12-14T04:39:55+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-14",
   "image": "posts/20261214-0234-reel_news_early-2026-12-14.jpg",
   "kind": "reel",
@@ -239,99 +288,5 @@
    ]
   },
   "created_at": "2026-12-13T06:35:17+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-13",
-  "image": "posts/20261213-0434-reel_break_am-2026-12-13.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261213-043409-reel_break_am-2026-12-13.mp4",
-  "headline": "Manika Batra Marries Actor Prakhar Shukla; Table Tennis Star Shares Wedding Photos",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Manika Batra Prakhar Shukla wedding 💍 shaadi 12 December 2026\nManika ne laal lehenga pehna, Prakhar ne safed sherwani.\nJoint post ke caption mein sirf '12.12.2026' aur laal dil likha.\nPrakhar actor aur Brown Bread Films ke co-founder hain.\nIs jodi ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ABP Live (link pinned in comments 👇)\n\n#reelsindia #manikabatra #prakharshukla #manikabatrawedding #shaadi\n\n(Manika Batra wedding, Manika Batra Prakhar Shukla, Manika Batra shaadi, Prakhar Shukla actor, 12.12.2026, Brown Bread Films, Manika Batra lehenga, table tennis star wedding)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/manika-batra-marries-actor-prakhar-shukla-table-tennis-star-shares-wedding-photos-1880039",
-  "pin_comment": "Apne Manika Batra fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Tera Hoke Rahoon",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "romantic shaadi ka vibe"
-   },
-   {
-    "title": "Dilruba Dilnasheen",
-    "artist": "Rito Riba, Siddhant Kaushal",
-    "lang": "hindi",
-    "mood": "naye pyaar ki shuruaat"
-   },
-   {
-    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Junaid Wasi",
-    "lang": "new",
-    "mood": "jodi ka jashn"
-   },
-   {
-    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "celebration mood"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-13T04:34:09+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-13",
-  "image": "posts/20261213-0237-reel_news_early-2026-12-13.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261213-023754-reel_news_early-2026-12-13.mp4",
-  "headline": "Shobhaa De reacts to Sara's chachi dig: 'Shame on Karan Johar, Alia Bhatt'",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Sara Ali Khan Ibrahim Koffee With Karan chachi dig 💬\nKoffee With Karan mein Ibrahim ka Alia Bhatt ke liye message chala.\nSara ne bhai ka bachav kiya aur 'chachi' wala dig maara.\nShobhaa De ne online Karan Johar aur Alia Bhatt ki aalochna ki.\nSara ka dig mazaak tha ya hadd paar? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#saraalikhan #koffeewithkaran #ibrahimalikhan #bollywood #reelsindia\n\n(Sara Ali Khan, Ibrahim Ali Khan, Koffee With Karan, Shobhaa De, Karan Johar, Alia Bhatt, Sara Ali Khan chachi, Koffee With Karan 9)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shobhaa-de-reacts-to-sara-ali-khans-chachi-dig-while-defending-brother-ibrahim-ali-khan-shame-on-karan-johar-alia-bhatt/articleshow/136689483.cms",
-  "pin_comment": "Ye Sara Ali Khan ke har fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Peek A Boo",
-    "artist": "Vishal Mishra",
-    "lang": "hindi",
-    "mood": "cheeky = chachi dig"
-   },
-   {
-    "title": "Kabhi Shaam Dhale",
-    "artist": "Jaani, Mohammad Faiz",
-    "lang": "hindi",
-    "mood": "bhai-behen emotional undertone"
-   },
-   {
-    "title": "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")",
-    "artist": "Sajid Khan",
-    "lang": "new",
-    "mood": "playful, gossip-mood beat"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "bold attitude"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The quote 'Shame on Karan Johar, Alia Bhatt' is not in the article. The article only says Shobhaa De criticised Karan Johar and Alia online."
-   ],
-   "fixed": [
-    "Shobhaa De ne kaha: 'Shame on Karan Johar, Alia Bhatt'. → Shobhaa De ne online Karan Johar aur Alia Bhatt ki aalochna ki."
-   ]
-  },
-  "created_at": "2026-12-13T02:37:54+00:00"
  }
 ]
