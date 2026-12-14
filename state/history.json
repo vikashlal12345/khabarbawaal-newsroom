@@ -578,7 +578,7 @@
   "reel_news_early": "2026-12-14",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-14",
-  "reel_break_noon": "2026-12-13",
+  "reel_break_noon": "2026-12-14",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -977,7 +977,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/dinesh-vijan-reveals-salman-khan-called-him-when-he-realized-maatrubhumi-is-clashing-with-eetha-the-way-he-has-conducted-himself-i-think-there-are-very-few-people-like-him/",
   "https://www.hindustantimes.com/entertainment/bollywood/sara-ali-khan-remembers-sushant-singh-rajput-as-kedarnath-completes-8-years-says-so-much-of-what-i-am-today-is-because-of-him-101796699967129.html",
   "https://www.bollywoodhungama.com/news/features/i-have-done-king-primarily-for-suhana-khan-she-is-sensational-in-the-film-shares-abhishek-bachchan/",
   "https://www.bollywoodhungama.com/news/features/amitabh-bachchan-praises-prabhas-as-they-reunite-for-kalki-2-stratospheric-superstar/",
@@ -1056,7 +1055,8 @@
   "https://www.news18.com/movies/bollywood/aamir-khan-shifts-to-luxury-apartment-in-colaba-with-gauri-spratt-as-he-prepares-for-lalkaara-report-ws-kl-10440144.html",
   "https://indianexpress.com/article/entertainment/malayalam/shijin-wins-bigg-boss-malayalam-season-8-azif-is-runner-up-11004336/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/eetha-actor-shraddha-kapoor-nearly-confirms-relationship-with-rahul-mody-mere-dil-ke-kareeb-hi-hai/articleshow/136714798.cms",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-takes-kareena-kapoor-and-saif-ali-khan-for-a-spin-introduces-actors-to-daughter-nitara-at-event-in-goa-watch/articleshow/136715716.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-takes-kareena-kapoor-and-saif-ali-khan-for-a-spin-introduces-actors-to-daughter-nitara-at-event-in-goa-watch/articleshow/136715716.cms",
+  "https://www.zoomtventertainment.com/bollywood/disha-patani-addresses-rumours-koffee-with-karan-season-9-article-156670590"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1273,10 +1273,6 @@
   }
  ],
  "songs_recent": [
-  "Dil Yeh Tumhi Ko (From \"Mr. & Mrs. Grey\")",
-  "Alfaaz",
-  "Pal Pal",
-  "Soulmate",
   "Ishq De Fanniyar - Female",
   "Humnava Mere",
   "Jitni Dafa",
@@ -1312,7 +1308,11 @@
   "Zaalima",
   "Dilruba Dilnasheen",
   "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Peek A Boo",
+  "Sahiba",
+  "Baliye (From \"Moonwalk\")",
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1394,6 +1394,10 @@
   },
   {
    "title": "Akshay introduces Nitara to Bebo-Saif - WATCH",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Disha Patani Addresses Bizarre Internet Rumours on Koffee With Karan Season 9",
    "date": "2026-12-14"
   }
  ],
