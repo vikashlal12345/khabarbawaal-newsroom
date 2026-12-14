@@ -303,6 +303,21 @@ def bar_images(text: str, sizes=range(92, 44, -4), maxw: int = 880, max_lines: i
                 cur = w
         if cur:
             lines.append(cur)
+        if len(lines) >= 2 and len(lines[-1].split()) == 1:   # a one-word last bar looks odd: wrap again a little narrower so the lines are about equal
+            for narrower in range(maxw - 40, int(maxw * 0.55), -40):
+                alt, cur = [], ""
+                for w in words:
+                    t = (cur + " " + w).strip()
+                    if not cur or f.getlength(t) + 60 <= narrower:
+                        cur = t
+                    else:
+                        alt.append(cur)
+                        cur = w
+                if cur:
+                    alt.append(cur)
+                if len(alt) == len(lines) and len(alt[-1].split()) >= 2:
+                    lines = alt
+                    break
         imgs = [pill(ln, f, colors[(start + i) % len(colors)][0], colors[(start + i) % len(colors)][1], pad=(30, 9)) for i, ln in enumerate(lines)]
         if len(lines) <= max_lines and all(im.width <= maxw + 20 for im in imgs) and (max_h is None or bars_height(imgs) <= max_h):
             return imgs
@@ -383,16 +398,21 @@ def cover_window_frame(photo: Image.Image, focus: tuple, hook: str, tag: str, cr
         fy = focus[1] if focus and focus[1] is not None else 0.3
         top = max(0, min(h_t - 1000, int(fy * h_t - 420)))
         img, h_t = img.crop((0, top, w_t, top + 1000)), 1000
-    x, y0 = (RW - w_t) // 2, 300
+    imgs = bar_images(printable(hook), sizes=range(100, 56, -4), max_lines=3, max_h=360)
+    bh, gap, top_limit, bottom_limit = bars_height(imgs), 24, 300, SAFE_BOTTOM - 50
+    total = h_t + gap + bh
+    y0 = top_limit + max(0, (bottom_limit - top_limit - total) // 2)   # photo + bars sit centred between the top band and the safe line (owner 14 Dec 2026: no empty block below, no overlap)
+    x = (RW - w_t) // 2
     mask = Image.new("L", (w_t, h_t), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, w_t - 1, h_t - 1), radius=0 if w_t == RW else 28, fill=255)
     frame.paste(img.convert("RGB"), (x, y0), mask)
-    top_band(frame, tag, 170)
-    imgs = bar_images(printable(hook), sizes=range(100, 56, -4), max_lines=4, max_h=max(260, int(h_t * 0.6)))
-    bottom = min(y0 + h_t + 40, SAFE_BOTTOM - 50)   # the bars cover the photo's lower edge, never its faces or the Instagram bar
-    paste_bars(frame, imgs, bottom - bars_height(imgs))
+    top_band(frame, tag, max(150, y0 - 130))
+    bars_y = y0 + h_t + gap
+    if bars_y + bh > bottom_limit:   # a tall photo leaves no room: the bars overlap its lower edge, only as much as needed
+        bars_y = bottom_limit - bh
+    bottom = paste_bars(frame, imgs, bars_y)
     if shown_credit(credit):
-        ImageDraw.Draw(frame).text((50, min(SAFE_BOTTOM - 30, bottom + 34)), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")
+        ImageDraw.Draw(frame).text((50, min(SAFE_BOTTOM - 30, bottom + 20)), printable(credit)[:60], font=font("Poppins-SemiBold.ttf", 24), fill="#CCCCCC")
     return frame
 
 
@@ -2827,7 +2847,7 @@ def breaking_reel(first: Image.Image, second: Image.Image, credit: str, tag: str
     logo = logo_img()
     # frame 2 content: every line on a bar (owner 14 Dec 2026, design B)
     head_imgs = bar_images(printable(headline), sizes=range(72, 44, -4), maxw=900, max_lines=2)
-    bullets = list(bullets[:3])   # owner 4 Dec 2026: 3 short bullets at most (4 + a long question was 45+ words in 6-9 s)
+    bullets = list(bullets[:2])   # owner 14 Dec 2026: 2 bullets (fewer bars, a bigger photo); was 3 (owner 4 Dec 2026)
     G = ("#7CFF9B", "#111111")
     blocks = []
     for k, b in enumerate(bullets):
