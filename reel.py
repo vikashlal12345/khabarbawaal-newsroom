@@ -2854,8 +2854,7 @@ def breaking_reel(first: Image.Image, second: Image.Image, credit: str, tag: str
         return big.crop((x0, y0, x0 + w, y0 + h))
     for i in range(int(d1 * FPS)):
         if cover_window:   # ⚙️ auto mode: no AI to centre on a face, so the whole (wide) photo sits in a window
-            frame = hook_frame(first, hook_layer(hook, highlights), i / FPS)
-            frame.alpha_composite(pill(printable(tag).upper(), font("Anton-Regular.ttf", 56), RED, "#FFFFFF", pad=(30, 8)), (50, 150))
+            frame = cover_window_frame(first, (0.5, None), hook, tag, "", highlights or None)   # the same bar-style window cover (14 Dec 2026: was the old blurred-copy hook_frame)
         else:
             frame = cover_hook_frame(first, hook, tag, credit, i / FPS, highlights or None, d1)
         if i == int(1.2 * FPS):
