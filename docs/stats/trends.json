@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T00:32:15+00:00",
+ "at": "2026-12-14T02:34:49+00:00",
  "known": {
   "https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026": "2026-12-13T13:34:36+00:00",
   "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026": "2026-12-13T13:34:36+00:00",
@@ -59,89 +59,94 @@
   "https://economictimes.indiatimes.com/markets/ipos/fpos/lalbaba-engineering-ipo-can-expansion-plans-offset-client-concentration-risk/articleshow/136712555.cms": "2026-12-14T00:32:15+00:00",
   "https://timesofindia.indiatimes.com/india/indigo-flight-operations-disrupted-after-global-microsoft-outage-airline-offers-refunds-free-rescheduling/articleshow/136712545.cms": "2026-12-14T00:32:15+00:00",
   "https://www.hindustantimes.com/world-news/us-news/trump-says-us-is-very-close-to-a-trade-deal-with-india-ahead-of-talks-with-modi-at-g20-101797206346006.html": "2026-12-14T00:32:15+00:00",
-  "https://www.deccanherald.com/india/karnataka/ranked-ninth-in-investment-index-karnataka-questions-niti-aayog-methodology-4253091": "2026-12-14T00:32:15+00:00"
+  "https://www.deccanherald.com/india/karnataka/ranked-ninth-in-investment-index-karnataka-questions-niti-aayog-methodology-4253091": "2026-12-14T00:32:15+00:00",
+  "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-fever-grips-india-rs-200-crore-advance-43-lakh-tickets-sold-3060610-2026-12-14": "2026-12-14T02:34:49+00:00",
+  "https://sportstar.thehindu.com/cricket/south-africa-vs-bangladesh-3rd-t20i-centurion-washed-out-proteas-win-series-1-0-sa-v-ban/article71812633.ece": "2026-12-14T02:34:49+00:00",
+  "https://www.aajtak.in/india/news/story/indigo-cancels-flights-microsoft-azure-outage-india-passengers-rescheduled-technical-issues-ntc-amkr-dskc-2721148-2026-12-14": "2026-12-14T02:34:49+00:00",
+  "https://www.aajtak.in/world/story/pm-modi-miami-visit-g20-summit-live-updates-bilateral-talks-with-donald-trump-sundar-pichai-ntc-apdy-dskc-2721147-2026-12-14": "2026-12-14T02:34:49+00:00",
+  "https://sportstar.thehindu.com/cricket/ipl/ipl-news/ipl-2027-auction-bcci-restores-marco-jansen-fee-punjab-kings-purse-withdrawal-pbks-updates/article71812652.ece": "2026-12-14T02:34:49+00:00",
+  "https://www.livemint.com/news/india/indigo-says-operations-progressively-stabilising-after-cancelling-269-flights-across-major-cities-check-full-list-11797214757534.html": "2026-12-14T02:34:49+00:00",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/47-balls-to-spare-sri-lanka-pull-off-one-of-odi-crickets-biggest-chases/articleshow/136713646.cms": "2026-12-14T02:34:49+00:00",
+  "https://www.cricinfo.com/ci/content/story/1566009.html?ex_cid=OTC-RSS": "2026-12-14T02:34:49+00:00",
+  "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss": "2026-12-14T02:34:49+00:00"
  },
  "x": [],
  "google": [
-  "today temperature",
-  "new delhi traffic",
-  "indigo",
-  "bengaluru weather",
-  "mumbai airport",
-  "delhi temperature",
-  "carlos espí",
-  "bengaluru news",
-  "jude bellingham"
+  "yair lapid",
+  "cm kamal",
+  "today holiday",
+  "today",
+  "cmo"
  ],
  "stories": [
   {
-   "title": "कर्नाटक में जुए के अड्डे पर पुलिस की रेड, बचने के लिए झील में कूदे तीन दोस्त, 1 की मौत",
+   "title": "Avengers Doomsday fever grips India: Rs 200 crore advance, 43 lakh tickets sold",
    "source": "India Today",
-   "link": "https://www.aajtak.in/karnataka/story/karnataka-gambling-den-raid-three-youths-jump-lake-one-drowns-ntc-aktw-rptc-2721141-2026-12-14",
+   "link": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-fever-grips-india-rs-200-crore-advance-43-lakh-tickets-sold-3060610-2026-12-14",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "ट्रंप अगले हफ्ते करेंगे इजरायल के नए PM आइजेनकोट की मेजबानी! ईरान तनाव के बीच मुलाकात की तैयारी",
+   "title": "Avengers Doomsday fever grips India: Rs 200 crore advance, 43 lakh tickets sold",
    "source": "India Today",
-   "link": "https://www.aajtak.in/world/story/trump-meet-israel-pm-gadi-eisenkot-mar-a-lago-iran-tensions-ntc-aktw-dskc-2721139-2026-12-14",
+   "link": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-fever-grips-india-rs-200-crore-advance-43-lakh-tickets-sold-3060610-2026-12-14",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "इजरायल में सत्ता बदली, गाजा पर बयान बदले, लेकिन फिलिस्तीन को लेकर फैसला वही",
+   "title": "SA vs BAN, 3rd T20I: Rain washes out Centurion clash as Proteas clinch series v Bangladesh",
+   "source": "Sportstar",
+   "link": "https://sportstar.thehindu.com/cricket/south-africa-vs-bangladesh-3rd-t20i-centurion-washed-out-proteas-win-series-1-0-sa-v-ban/article71812633.ece",
+   "category": "cricket",
+   "hours": 0
+  },
+  {
+   "title": "LIVE: माइक्रोसॉफ्ट ग्लिच के कारण इंडिगो की 269 फ्लाइट्स कैंसिल, हैदराबाद-बेंगलुरु समेत कई शहरों में उड़ानें बाधित",
    "source": "India Today",
-   "link": "https://www.aajtak.in/world/story/israel-lapid-palestinian-state-settler-violence-spain-ireland-ties-eisenkot-government-ntc-aktw-dskc-2721138-2026-12-14",
+   "link": "https://www.aajtak.in/india/news/story/indigo-cancels-flights-microsoft-azure-outage-india-passengers-rescheduled-technical-issues-ntc-amkr-dskc-2721148-2026-12-14",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "'पहले डोनाल्ड से पूछना होगा', मेलानिया ट्रंप को रूस बुलाने पर पुतिन का मजेदार जवाब",
+   "title": "LIVE- डिफेंस, ट्रेड, डिप्लोमेसी और दोस्ती... ट्रंप के साथ मियामी में दिखेगी पीएम मोदी की केमिस्ट्री, देखें पूरा शेड्यूल",
    "source": "India Today",
-   "link": "https://www.aajtak.in/world/story/putin-jokes-melania-trump-working-in-russia-donald-approval-ntc-aktw-dskc-2721135-2026-12-14",
+   "link": "https://www.aajtak.in/world/story/pm-modi-miami-visit-g20-summit-live-updates-bilateral-talks-with-donald-trump-sundar-pichai-ntc-apdy-dskc-2721147-2026-12-14",
    "category": "viral",
    "hours": 0
   },
   {
-   "title": "King Trailer: Siddharth Anand confirms December 14 launch",
-   "source": "Times of India",
-   "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-trailer-siddharth-anand-fuels-excitement-around-shah-rukh-khans-actioner-with-countdown-to-trailer-launch/articleshow/136712235.cms",
-   "category": "entertainment",
+   "title": "IPL 2027 Auction: BCCI restores Marco Jansen’s Rs. 7 Cr. fee to Punjab Kings’ purse",
+   "source": "Sportstar",
+   "link": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/ipl-2027-auction-bcci-restores-marco-jansen-fee-punjab-kings-purse-withdrawal-pbks-updates/article71812652.ece",
+   "category": "cricket",
    "hours": 0
   },
   {
-   "title": "Lalbaba Engineering IPO: Can expansion plans offset client concentration risk?",
-   "source": "The Economic Times",
-   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/lalbaba-engineering-ipo-can-expansion-plans-offset-client-concentration-risk/articleshow/136712555.cms",
-   "category": "tech",
-   "hours": 0
-  },
-  {
-   "title": "IndiGo flight ops disrupted after global Microsoft outage; refunds, rescheduling offered",
-   "source": "Times of India",
-   "link": "https://timesofindia.indiatimes.com/india/indigo-flight-operations-disrupted-after-global-microsoft-outage-airline-offers-refunds-free-rescheduling/articleshow/136712545.cms",
-   "category": "viral",
-   "hours": 0
-  },
-  {
-   "title": "PM Modi four-nation tour LIVE: PM Modi holds bilateral meeting with U.K. Prime Minister Andy Burnham",
-   "source": "The Hindu",
-   "link": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+   "title": "IndiGo says operations ‘progressively stabilising’ after cancelling 269 flights across major cities | Check full list",
+   "source": "Mint",
+   "link": "https://www.livemint.com/news/india/indigo-says-operations-progressively-stabilising-after-cancelling-269-flights-across-major-cities-check-full-list-11797214757534.html",
    "category": "news",
    "hours": 0
   },
   {
-   "title": "Trump says US is ‘very close’ to a trade deal with India ahead of talks with Modi at G20",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/world-news/us-news/trump-says-us-is-very-close-to-a-trade-deal-with-india-ahead-of-talks-with-modi-at-g20-101797206346006.html",
+   "title": "406, 352, 341: Why chasing is becoming easier in ODIs in India",
+   "source": "Times of India",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/47-balls-to-spare-sri-lanka-pull-off-one-of-odi-crickets-biggest-chases/articleshow/136713646.cms",
+   "category": "viral",
+   "hours": 0
+  },
+  {
+   "title": "Dale Steyn on playing under Glenn Maxwell: 'I said to him, don't you ever talk to me like that again'",
+   "source": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1566009.html?ex_cid=OTC-RSS",
+   "category": "cricket",
+   "hours": 0
+  },
+  {
+   "title": "16 dead in earthquake in north-west China - state media",
+   "source": "BBC",
+   "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
    "category": "world",
-   "hours": 0
-  },
-  {
-   "title": "Ranked ninth in investment index, Karnataka questions Niti Aayog methodology",
-   "source": "Deccan Herald",
-   "link": "https://www.deccanherald.com/india/karnataka/ranked-ninth-in-investment-index-karnataka-questions-niti-aayog-methodology-4253091",
-   "category": "news",
    "hours": 0
   }
  ]

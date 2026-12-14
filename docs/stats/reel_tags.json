@@ -6031,5 +6031,32 @@
   "viral_photo": 4,
   "cover": "window",
   "sharp": 31
+ },
+ {
+  "id": "reel_news_early-2026-12-14",
+  "key": "biggbossmalayalamseason8winnershijin",
+  "kind": "reel_news_early",
+  "secs": 20.4,
+  "at": "2026-12-14T02:34:35+00:00",
+  "type": "news",
+  "bar": 3,
+  "pool": [
+   "(under 1 h ago) Eetha BO Update: Shraddha's film earns Rs 13.5 crore on",
+   "(7 h ago) Shijin wins Bigg Boss Malayalam Season 8; Azif is runne"
+  ],
+  "n_stories": 2,
+  "strength": 2,
+  "pick_no": 2,
+  "age_h": 7.5,
+  "topic": "other",
+  "kw": 6,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 43,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

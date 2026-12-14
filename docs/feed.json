@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_news_early-2026-12-14",
+  "image": "posts/20261214-0234-reel_news_early-2026-12-14.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261214-023435-reel_news_early-2026-12-14.mp4",
+  "headline": "Shijin wins Bigg Boss Malayalam Season 8; Azif is runner-up",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Bigg Boss Malayalam Season 8 winner Shijin 🏆\nShijin ne Bigg Boss Malayalam Season 8 jeet liya hai.\nAzif is season ke runner-up rahe.\nShijin sahi winner tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Indian Express (link pinned in comments 👇)\n\n#BiggBoss #BiggBossMalayalam #Shijin #TVNews #reelsindia\n\n(Bigg Boss Malayalam Season 8 winner, Shijin Bigg Boss Malayalam, Azif runner up, Bigg Boss Malayalam 8 finale, Bigg Boss winner Shijin, Bigg Boss Malayalam result)",
+  "source": "Indian Express",
+  "source_url": "https://indianexpress.com/article/entertainment/malayalam/shijin-wins-bigg-boss-malayalam-season-8-azif-is-runner-up-11004336/",
+  "pin_comment": "Apne Bigg Boss fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "His Aura Hits You",
+    "artist": "Ravi Basrur, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "winner entry = aura hype"
+   },
+   {
+    "title": "Tu hai kahan",
+    "artist": "AUR",
+    "lang": "hindi",
+    "mood": "runner-up feels = emotional"
+   },
+   {
+    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "jeet ka jashn"
+   },
+   {
+    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "finale night intensity"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article gives no year, so the 2026 claim is unsupported."
+   ],
+   "fixed": [
+    "Bigg Boss winner 2026 → Bigg Boss winner Shijin"
+   ]
+  },
+  "created_at": "2026-12-14T02:34:35+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-13",
   "image": "posts/20261213-1334-reel_break_night-2026-12-13.jpg",
   "kind": "reel",
