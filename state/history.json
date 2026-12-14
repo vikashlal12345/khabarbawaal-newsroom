@@ -430,7 +430,8 @@
   "07078a930cd5",
   "0d1618970e4d",
   "f6598b93daa1",
-  "54da1b9dfd2f"
+  "54da1b9dfd2f",
+  "81482888fa9f"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -629,7 +630,8 @@
   "896607:59834978",
   "431486:59836644",
   "286508:59836683",
-  "011995:59875922"
+  "011995:59875922",
+  "312870:59908444"
  ],
  "recent_ready": [
   "5 October: Bond, Beatles aur Steve Jobs",
@@ -943,7 +945,8 @@
   "1795049369",
   "1795099333",
   "1795100510",
-  "1796277676"
+  "1796277676",
+  "1797253330"
  ],
  "gita_images_used": [
   "Sri Krishna preaching Gita Upadesh to Arjun - Unknown, Kashmir School - Google Cultural Institute.jpg",
@@ -979,7 +982,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/amitabh-bachchan-praises-prabhas-as-they-reunite-for-kalki-2-stratospheric-superstar/",
   "https://www.bollywoodhungama.com/news/bollywood/history-comes-full-circle-for-aamir-khan-and-ashutosh-gowariker-lalkaara-to-go-on-floors-on-the-exact-same-date-as-lagaan-27-years-later/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bahut-badi-galti-when-a-face-reader-warned-sonakshi-sinha-about-her-bollywood-career/articleshow/136577334.cms",
   "https://timesofindia.indiatimes.com/city/mumbai/janhvi-kapoors-bandra-home-breached-by-man-posing-as-story-writer-steals-designer-clothes-worth-rs-50000/articleshow/136578816.cms",
@@ -1058,7 +1060,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-takes-kareena-kapoor-and-saif-ali-khan-for-a-spin-introduces-actors-to-daughter-nitara-at-event-in-goa-watch/articleshow/136715716.cms",
   "https://www.zoomtventertainment.com/bollywood/disha-patani-addresses-rumours-koffee-with-karan-season-9-article-156670590",
   "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-18-amitabh-bachchan-recalls-travelling-without-a-ticket-during-his-student-days-in-nainital/",
-  "https://www.pinkvilla.com/entertainment/box-office/ramayana-box-office-ranbir-kapoor-starrer-collects-rs-1048-crore-in-39-days-inches-closer-to-becoming-highest-grosser-bollywood-film-1406927"
+  "https://www.pinkvilla.com/entertainment/box-office/ramayana-box-office-ranbir-kapoor-starrer-collects-rs-1048-crore-in-39-days-inches-closer-to-becoming-highest-grosser-bollywood-film-1406927",
+  "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-sooryavanshi-hits-ton-on-captaincy-debut-sudharsan-slams-double-century-pant-disappoints-101797251290376.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1275,10 +1278,6 @@
   }
  ],
  "songs_recent": [
-  "Dhun",
-  "Luxury",
-  "Madhosh",
-  "Shararat",
   "Toxic",
   "Narayan Mil Jayega",
   "Ram Siya Ram",
@@ -1314,7 +1313,11 @@
   "Ram Siya Ram",
   "Akhiyaan Gulaab",
   "Ram Ki Sita (From \"Ramayana\")",
-  "Mangal Rang (From \"Ramayana\")"
+  "Mangal Rang (From \"Ramayana\")",
+  "Ez-Ez",
+  "Azadi",
+  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+  "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1408,6 +1411,10 @@
   },
   {
    "title": "Ramayana Box Office: Ranbir Kapoor starrer collects Rs 1048 crore in 39 days, inches closer to becoming highest grosser Bollywood film",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Vijay Hazare Trophy: Sooryavanshi hits ton on captaincy debut, Sudharsan slams double century; Pant disappoints",
    "date": "2026-12-14"
   }
  ],
