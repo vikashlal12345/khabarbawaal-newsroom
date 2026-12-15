@@ -436,7 +436,8 @@
   "81643ebcc953",
   "9aacc08c1bf8",
   "0e0d589e5fab",
-  "036aef0a3557"
+  "036aef0a3557",
+  "5329220d1de7"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -590,9 +591,9 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-14"
+  "reel_break_night": "2026-12-15"
  },
- "inbox_since": "ojIgzgpOVmW2",
+ "inbox_since": "Fid4PXnergfz",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -987,7 +988,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/madirapan-song-from-salman-khan-maatrubhumi-removed-from-youtube-amid-court-setback-101796808504805.html",
   "https://www.deccanherald.com/entertainment/dhurandhar-to-diljit-dosanjh-what-india-googled-in-year-2026-4247749",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-6-shraddha-kapoors-period-drama-sees-17-2-drop-worldwide-earnings-approach-rs-65-cr/articleshow/136608119.cms",
   "https://www.thehawk.in/news/showbiz/bollywood/ibrahim-ali-khan-opens-up-on-absence-of-father-saif-ali-khan-in-childhood-post-separation-with-amrita-singh",
@@ -1066,7 +1066,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mahesh-babu-says-ss-rajamoulis-varanasi-will-be-five-or-six-times-bigger-than-rrr-promises-indiana-jones-style-adventure/articleshow/136743298.cms",
   "https://news.abplive.com/entertainment/celebrities/kangana-ranaut-loses-her-cool-after-x-user-calls-her-public-servant-says-servant-my-foot-1880233",
   "https://www.hindustantimes.com/entertainment/bollywood/shikhar-pahariya-calls-janhvi-kapoor-a-relentless-fighter-in-an-emotional-post-as-she-launches-her-beauty-brand-jahn-101797319468096.html",
-  "https://scroll.in/reel/1097757/watch-shah-rukh-khan-plays-a-protective-dad-in-king"
+  "https://scroll.in/reel/1097757/watch-shah-rukh-khan-plays-a-protective-dad-in-king",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-was-told-mahesh-bhatt-married-5-times-the-actress-recalls-her-father-talking-to-her-about-his-affair-with-soni-razdan-alcohol-addiction-there-is-still-so-much-stigma-attached-to-it/articleshow/136758210.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1283,10 +1284,6 @@
   }
  ],
  "songs_recent": [
-  "Zaalima",
-  "Dilruba Dilnasheen",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
   "Peek A Boo",
   "Sahiba",
   "Baliye (From \"Moonwalk\")",
@@ -1322,7 +1319,11 @@
   "Jaan ‘Nisaar (Arijit)",
   "Raanjhan",
   "Tu Mil Jaaye (From \"KING\")",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")"
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Jo Tum Mere Ho",
+  "Pehle Bhi Main",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Baliye (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1416,6 +1417,10 @@
   },
   {
    "title": "Watch: Shah Rukh Khan plays a protective dad in ‘King’",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Alia was told Mahesh Bhatt married 5 times, recalls her father talking to her about affair, alcohol",
    "date": "2026-12-15"
   }
  ],

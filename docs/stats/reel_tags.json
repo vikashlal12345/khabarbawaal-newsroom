@@ -6356,5 +6356,31 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-15",
+  "key": "aliabhattmaheshbhatt5shaadiyonkibaatharpersbazaarindiainterv",
+  "kind": "reel_break_night",
+  "secs": 16.7,
+  "at": "2026-12-15T13:33:47+00:00",
+  "type": "breaking",
+  "bar": 3,
+  "pool": [
+   "(under 1 h ago) ‘Qazi Tu Jitega Bhai’: Arijit Singh Roots For Longtime ",
+   "(1 h ago) Alia was told Mahesh Bhatt married 5 times, recalls her",
+   "(2 h ago) Alia Bhatt compares her mind to 'a car that doesn't kno"
+  ],
+  "n_stories": 3,
+  "strength": 9,
+  "pick_no": 2,
+  "age_h": 1.3,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "portrait",
+  "sharp": 24
  }
 ]
