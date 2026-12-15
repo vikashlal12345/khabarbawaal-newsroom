@@ -6327,5 +6327,34 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 28
+ },
+ {
+  "id": "reel_news_pm-2026-12-15",
+  "key": "shahrukhkhankingclipprotectivedadsiddharthanand",
+  "kind": "reel_news_pm",
+  "secs": 20.0,
+  "at": "2026-12-15T10:35:44+00:00",
+  "type": "news",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) Karan Johar on ending 'Koffee', single parenting and AI",
+   "(2 h ago) Watch: Shah Rukh Khan plays a protective dad in ‘King’",
+   "(1 h ago) Diljit Dosanjh’s UAE concert postponed to November 2027",
+   "(2 h ago) 'Can't Stop Laughing': Priyanka Chaturvedi Mocks Sanam "
+  ],
+  "n_stories": 4,
+  "strength": 8,
+  "pick_no": 2,
+  "age_h": 2.4,
+  "topic": "promo",
+  "kw": 6,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 18,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

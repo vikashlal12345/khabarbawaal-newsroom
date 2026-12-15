@@ -1,5 +1,62 @@
 [
  {
+  "id": "reel_news_pm-2026-12-15",
+  "image": "posts/20261215-1035-reel_news_pm-2026-12-15.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261215-103544-reel_news_pm-2026-12-15.mp4",
+  "headline": "Watch: Shah Rukh Khan plays a protective dad in ‘King’",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Shah Rukh Khan King clip protective dad Siddharth Anand 🎬\nShah Rukh Khan ki film King ka trailer aaya hai.\nTrailer mein wo Suhana Khan ke mentor ke role mein dikhte hain.\nSiddharth Anand ki multi-starrer 24 December ko cinemas mein.\nIs clip ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Scroll (link pinned in comments 👇)\n\n#shahrukhkhan #kingmovie #srk #bollywood #reelsindia\n\n(Shah Rukh Khan, King movie, King release date 24 December, Shah Rukh Khan King clip, Siddharth Anand King, SRK protective dad)",
+  "source": "Scroll",
+  "source_url": "https://scroll.in/reel/1097757/watch-shah-rukh-khan-plays-a-protective-dad-in-king",
+  "pin_comment": "Ye har Shah Rukh Khan fan ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Jaan ‘Nisaar (Arijit)",
+    "artist": "Arijit Singh",
+    "lang": "hindi",
+    "mood": "protective, emotional intensity"
+   },
+   {
+    "title": "Raanjhan",
+    "artist": "Sachet-Parampara, Parampara Tandon",
+    "lang": "hindi",
+    "mood": "pita-beti ka pyaar"
+   },
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Ed Sheeran",
+    "lang": "new",
+    "mood": "KING ka apna gaana"
+   },
+   {
+    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "dramatic build-up"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article describes a mentor-protege story, not a protective dad",
+    "Fact corrected to match the article: Article says mentor-protege story; 'protective dad' is unsupported",
+    "Fact corrected to match the article: It is the full trailer released on 15 December, not a clip"
+   ],
+   "fixed": [
+    "Shah Rukh Khan King mein protective papa bane → Shah Rukh Khan King mein Suhana ke mentor bane",
+    "Film mein wo ek protective dad ke role mein dikhte hain. → Trailer mein wo Suhana Khan ke mentor ke role mein dikhte hain.",
+    "Shah Rukh Khan ka naya clip aaya hai King se. → Shah Rukh Khan ki King ka trailer aaya hai.",
+    "Sidharth Anand ki multi-starrer 24 December ko cinemas mein. → Siddharth Anand ki multi-starrer 24 December ko cinemas mein.",
+    "protective dad Sidharth Anand → protective dad Siddharth Anand",
+    "ki King ka trailer → ki film King ka trailer",
+    "Sidharth Anand King → Siddharth Anand King"
+   ]
+  },
+  "created_at": "2026-12-15T10:35:44+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-15",
   "image": "posts/20261215-0833-reel_break_noon-2026-12-15.jpg",
   "kind": "reel",
@@ -276,50 +333,5 @@
    ]
   },
   "created_at": "2026-12-14T10:36:46+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-14",
-  "image": "posts/20261214-0833-reel_break_noon-2026-12-14.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261214-083356-reel_break_noon-2026-12-14.mp4",
-  "headline": "Disha Patani Addresses Bizarre Internet Rumours on Koffee With Karan Season 9",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Disha Patani Koffee With Karan Season 9 promo: Karan Johar ka Khatron Ke Khiladi wala comment 🔥\nKaran ne Disha ki style ko Khatron Ke Khiladi jaisa bataya.\nRapid-fire mein Nora Fatehi ne Disha se sabse bizarre rumour ka sawaal pucha.\nAditya Roy Kapur ki dating app par bhi Karan ne chutki li.\nDisha ka jawab SAVAGE tha ya NAHI? Comment karo 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Zoom TV (link pinned in comments 👇)\n\n#reelsindia #DishaPatani #KoffeeWithKaran #KaranJohar #NoraFatehi\n\n(Disha Patani, Koffee With Karan Season 9, Karan Johar, Nora Fatehi, Aditya Roy Kapur, Tara Sutaria, Khatron Ke Khiladi, Koffee With Karan promo)",
-  "source": "Zoom TV",
-  "source_url": "https://www.zoomtventertainment.com/bollywood/disha-patani-addresses-rumours-koffee-with-karan-season-9-article-156670590",
-  "pin_comment": "Apne Disha Patani fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Peek A Boo",
-    "artist": "Vishal Mishra",
-    "lang": "hindi",
-    "mood": "playful hook = rumours par chutki"
-   },
-   {
-    "title": "Sahiba",
-    "artist": "Aditya Rikhari",
-    "lang": "hindi",
-    "mood": "soft vibe = star ka dil ki baat"
-   },
-   {
-    "title": "Baliye (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "fresh upbeat = naya episode"
-   },
-   {
-    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Junaid Wasi",
-    "lang": "new",
-    "mood": "dramatic = safai ka moment"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-14T08:33:56+00:00"
  }
 ]
