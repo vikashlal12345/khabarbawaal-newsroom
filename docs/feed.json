@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_am-2026-12-15",
+  "image": "posts/20261215-0433-reel_break_am-2026-12-15.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261215-043359-reel_break_am-2026-12-15.mp4",
+  "headline": "Mahesh Babu says 'Varanasi' will be bigger than 'RRR'",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Mahesh Babu Varanasi RRR se badi, SS Rajamouli film 🎬\nEmpire interview mein Mahesh ne kaha film RRR se \"five or six times bigger\" hai.\nRudhra Indiana Jones jaisa mischievous adventurer hai.\nMahesh double role mein hain: Rudhra aur Lord Rama.\nVaranasi RRR se badi hit hogi? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #maheshbabu #varanasi #rajamouli #rrr\n\n(Mahesh Babu Varanasi, SS Rajamouli Varanasi, Varanasi vs RRR, Mahesh Babu Rudhra, Mahesh Babu Empire interview, Mahesh Babu double role, Rudhra Lord Rama, Varanasi release date 2027)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mahesh-babu-says-ss-rajamoulis-varanasi-will-be-five-or-six-times-bigger-than-rrr-promises-indiana-jones-style-adventure/articleshow/136743298.cms",
+  "pin_comment": "Apne Mahesh Babu fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Tabaahi (From \"Toxic\")",
+    "artist": "Raj Shekhar, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "mega film hype = tabaahi"
+   },
+   {
+    "title": "Alfaaz",
+    "artist": "Hamza Malik, Zain Zohaib",
+    "lang": "hindi",
+    "mood": "#1 chart, big-buzz vibe"
+   },
+   {
+    "title": "Namami Gange (From \"Pyaade\")",
+    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
+    "lang": "new",
+    "mood": "Varanasi = Ganga connect"
+   },
+   {
+    "title": "Main Ram (From \"Ramayana\")",
+    "artist": "Prateek Walia, Kumar Vishwas",
+    "lang": "new",
+    "mood": "epic grand scale feel"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-15T04:33:59+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-15",
   "image": "posts/20261215-0234-reel_news_early-2026-12-15.jpg",
   "kind": "reel",
@@ -285,54 +330,5 @@
    ]
   },
   "created_at": "2026-12-14T04:39:55+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-14",
-  "image": "posts/20261214-0234-reel_news_early-2026-12-14.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261214-023435-reel_news_early-2026-12-14.mp4",
-  "headline": "Shijin wins Bigg Boss Malayalam Season 8; Azif is runner-up",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Bigg Boss Malayalam Season 8 winner Shijin 🏆\nShijin ne Bigg Boss Malayalam Season 8 jeet liya hai.\nAzif is season ke runner-up rahe.\nShijin sahi winner tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Indian Express (link pinned in comments 👇)\n\n#BiggBoss #BiggBossMalayalam #Shijin #TVNews #reelsindia\n\n(Bigg Boss Malayalam Season 8 winner, Shijin Bigg Boss Malayalam, Azif runner up, Bigg Boss Malayalam 8 finale, Bigg Boss winner Shijin, Bigg Boss Malayalam result)",
-  "source": "Indian Express",
-  "source_url": "https://indianexpress.com/article/entertainment/malayalam/shijin-wins-bigg-boss-malayalam-season-8-azif-is-runner-up-11004336/",
-  "pin_comment": "Apne Bigg Boss fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "winner entry = aura hype"
-   },
-   {
-    "title": "Tu hai kahan",
-    "artist": "AUR",
-    "lang": "hindi",
-    "mood": "runner-up feels = emotional"
-   },
-   {
-    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "jeet ka jashn"
-   },
-   {
-    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "finale night intensity"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The article gives no year, so the 2026 claim is unsupported."
-   ],
-   "fixed": [
-    "Bigg Boss winner 2026 → Bigg Boss winner Shijin"
-   ]
-  },
-  "created_at": "2026-12-14T02:34:35+00:00"
  }
 ]

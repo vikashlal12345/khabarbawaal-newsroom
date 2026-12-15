@@ -6242,5 +6242,33 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-15",
+  "key": "maheshbabuvaranasirrrsebadissrajamoulifilm",
+  "kind": "reel_break_am",
+  "secs": 15.9,
+  "at": "2026-12-15T04:33:59+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(2 h ago) Aneet Padda’s Shakti Shalini locks Eid 2027 release; Ma",
+   "(4 h ago) Mahesh Babu says 'Varanasi' will be bigger than 'RRR'",
+   "(under 1 h ago) iPhone 17 gets big price drop on Vijay Sales, details i",
+   "(1 h ago) 'Gunmaaster G9' box office collection day 18 vs 'Yeh Pr"
+  ],
+  "n_stories": 4,
+  "strength": 5,
+  "pick_no": 2,
+  "age_h": 3.7,
+  "photos": 2,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "viral_photo": 4,
+  "cover": "window",
+  "sharp": 28
  }
 ]
