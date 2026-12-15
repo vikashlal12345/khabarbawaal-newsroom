@@ -6300,5 +6300,32 @@
   "hook": "question",
   "photos": 2,
   "short": true
+ },
+ {
+  "id": "reel_break_noon-2026-12-15",
+  "key": "shikharpahariyajanhvikapoorbeautybrandjahnlaunchnote",
+  "kind": "reel_break_noon",
+  "secs": 14.4,
+  "at": "2026-12-15T08:33:52+00:00",
+  "type": "breaking",
+  "bar": 4,
+  "pool": [
+   "(under 1 h ago) Arijit Singh has backed longtime friend Qazi Touqeer to",
+   "(under 1 h ago) Shikhar Pahariya calls Janhvi Kapoor a 'relentless figh",
+   "(2 h ago) Keralam actor, social media influencer Amaljith found d",
+   "(3 h ago) Pakistani actress Sanam Saeed reacts strongly to Jo Bac"
+  ],
+  "n_stories": 4,
+  "strength": 7,
+  "pick_no": 2,
+  "age_h": 0.6,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 28
  }
 ]

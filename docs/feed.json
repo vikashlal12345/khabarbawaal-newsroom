@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_noon-2026-12-15",
+  "image": "posts/20261215-0833-reel_break_noon-2026-12-15.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261215-083352-reel_break_noon-2026-12-15.mp4",
+  "headline": "Shikhar Pahariya calls Janhvi Kapoor a 'relentless fighter' in an emotional post as she launches her beauty brand",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Shikhar Pahariya Janhvi Kapoor beauty brand Jahn launch note 💖\nJanhvi ne apna beauty brand Jahn launch kiya.\nShikhar ne use 'relentless fighter' aur 'truest CEO' kaha.\nUnhone likha ki Janhvi ne duniya ghoom kar har product kharida, aur end mein bole: tum meri Jahn ho.\nShikhar ka note sweet tha? HAAN ya NA likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #janhvikapoor #shikharpahariya #jahn #beautybrand\n\n(Janhvi Kapoor, Shikhar Pahariya, Janhvi Kapoor beauty brand, Jahn beauty brand, Shikhar Janhvi note, relentless fighter, Janhvi Kapoor boyfriend, Lag Jaa Gale)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/shikhar-pahariya-calls-janhvi-kapoor-a-relentless-fighter-in-an-emotional-post-as-she-launches-her-beauty-brand-jahn-101797319468096.html",
+  "pin_comment": "Apne Janhvi fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Gehra Hua",
+    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
+    "lang": "hindi",
+    "mood": "romantic, proud partner vibe"
+   },
+   {
+    "title": "Arz Kiya Hai | Coke Studio Bharat",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "soft love note"
+   },
+   {
+    "title": "Judi Jodi (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "jodi hook = couple moment"
+   },
+   {
+    "title": "Aaya (From \"Ganesh : Dust To Stardust\")",
+    "artist": "Junaid Kumar, Sameer",
+    "lang": "new",
+    "mood": "celebration of a launch"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-15T08:33:52+00:00"
+ },
+ {
   "id": "reel_news_am-2026-12-15",
   "image": "posts/20261215-0634-reel_news_am-2026-12-15.jpg",
   "kind": "reel",
@@ -276,55 +321,5 @@
    "fixed": []
   },
   "created_at": "2026-12-14T08:33:56+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-14",
-  "image": "posts/20261214-0635-reel_news_am-2026-12-14.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261214-063515-reel_news_am-2026-12-14.mp4",
-  "headline": "Akshay introduces Nitara to Bebo-Saif - WATCH",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Akshay Kumar Nitara Saif Ali Khan Kareena Kapoor Goa 💛\nAkshay ne Goa mein weekend Nitara, Saif aur Kareena ke saath bitaya.\nSab Indian Street Premier League ka match saath dekhne pahunche.\nIs family moment ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #akshaykumar #kareenakapoor #saifalikhan #bollywood\n\n(Akshay Kumar Nitara, Saif Ali Khan Kareena Kapoor, Akshay Kumar Goa weekend, Indian Street Premier League, Nitara Kumar, Bebo Saif Akshay, Akshay Kumar family)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-takes-kareena-kapoor-and-saif-ali-khan-for-a-spin-introduces-actors-to-daughter-nitara-at-event-in-goa-watch/articleshow/136715716.cms",
-  "pin_comment": "Ye Akshay aur Bebo ke har fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Zaalima",
-    "artist": "Arijit Singh, Harshdeep Kaur",
-    "lang": "hindi",
-    "mood": "warm, family bond feel"
-   },
-   {
-    "title": "Dilruba Dilnasheen",
-    "artist": "Rito Riba, Siddhant Kaushal",
-    "lang": "hindi",
-    "mood": "sweet, light weekend mood"
-   },
-   {
-    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Mayur Puri",
-    "lang": "new",
-    "mood": "soft, warm family moment"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "fun, upbeat Goa vibe"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The article never says Nitara is his daughter, so the word 'beti' is unsupported.",
-    "Slide 4: The '@khabarbawaal' watermark sits on top of the second headline line ('Saif-Bebo se milaya'). It overlaps the text and makes it hard to read. The watermark needs to move, for example to the bottom."
-   ],
-   "fixed": [
-    "Akshay Kumar ne Goa mein beti Nitara ko Saif-Kareena se milwaya → Akshay Kumar ne Goa mein Nitara ko Saif-Kareena se milwaya"
-   ]
-  },
-  "created_at": "2026-12-14T06:35:15+00:00"
  }
 ]
