@@ -6270,5 +6270,35 @@
   "viral_photo": 4,
   "cover": "window",
   "sharp": 28
+ },
+ {
+  "id": "reel_news_am-2026-12-15",
+  "key": "kanganaranautservantmyfootxuserpublicservant",
+  "kind": "reel_news_am",
+  "secs": 22.2,
+  "at": "2026-12-15T06:34:49+00:00",
+  "type": "news",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: Another woman out; top 5 finalists finall",
+   "(1 h ago) Nawazuddin Siddiqui says he found Rajkumar Hirani ‘unde",
+   "(1 h ago) Pakistani actress Sanam Saeed reacts strongly to Jo Bac",
+   "(under 1 h ago) Nayanthara Visits Kamakhya Temple: 'मॉन्स्टर' की रिलीज ",
+   "(under 1 h ago) ‘Servant My Foot’: Kangana Ranaut Gets Irked After X Us",
+   "(4 h ago) Aneet Padda’s Shakti Shalini locks Eid 2027 release; Ma"
+  ],
+  "n_stories": 6,
+  "strength": 7,
+  "pick_no": 5,
+  "age_h": 0.7,
+  "topic": "gossip",
+  "kw": 6,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 27,
+  "hook": "question",
+  "photos": 2,
+  "short": true
  }
 ]

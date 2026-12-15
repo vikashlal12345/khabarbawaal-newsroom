@@ -433,7 +433,8 @@
   "54da1b9dfd2f",
   "81482888fa9f",
   "890dd2b2722a",
-  "81643ebcc953"
+  "81643ebcc953",
+  "9aacc08c1bf8"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -574,7 +575,7 @@
   "reel_news_pm": "2026-12-14",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-14",
+  "reel_news_am": "2026-12-15",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -589,7 +590,7 @@
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-14"
  },
- "inbox_since": "7mZlwRYi5ory",
+ "inbox_since": "vRFRqeY99lFR",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -984,7 +985,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/city/mumbai/janhvi-kapoors-bandra-home-breached-by-man-posing-as-story-writer-steals-designer-clothes-worth-rs-50000/articleshow/136578816.cms",
   "https://www.bollywoodhungama.com/news/bollywood/veteran-actor-manoj-kumar-bhatia-passes-away-cintaa-shares-condolence-message/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-denied-uae-visa-despite-the-veteran-screenwriters-declaration-that-he-wont-discuss-religion-or-politics-report/articleshow/136585232.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/madirapan-song-from-salman-khan-maatrubhumi-removed-from-youtube-amid-court-setback-101796808504805.html",
@@ -1063,7 +1063,8 @@
   "https://www.pinkvilla.com/entertainment/box-office/ramayana-box-office-ranbir-kapoor-starrer-collects-rs-1048-crore-in-39-days-inches-closer-to-becoming-highest-grosser-bollywood-film-1406927",
   "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-sooryavanshi-hits-ton-on-captaincy-debut-sudharsan-slams-double-century-pant-disappoints-101797251290376.html",
   "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-hits-back-at-absent-father-jibe-after-ibrahim-ali-khan-koffee-with-karan-confession-sara-ali-khan-comes-out-in-his-support-101797297052577.html",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mahesh-babu-says-ss-rajamoulis-varanasi-will-be-five-or-six-times-bigger-than-rrr-promises-indiana-jones-style-adventure/articleshow/136743298.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mahesh-babu-says-ss-rajamoulis-varanasi-will-be-five-or-six-times-bigger-than-rrr-promises-indiana-jones-style-adventure/articleshow/136743298.cms",
+  "https://news.abplive.com/entertainment/celebrities/kangana-ranaut-loses-her-cool-after-x-user-calls-her-public-servant-says-servant-my-foot-1880233"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1280,10 +1281,6 @@
   }
  ],
  "songs_recent": [
-  "O'Meri Laila",
-  "Ishq",
-  "O Ragho (From \"Ramayana\")",
-  "Saiyaara",
   "His Aura Hits You",
   "Tu hai kahan",
   "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
@@ -1319,7 +1316,11 @@
   "Tabaahi (From \"Toxic\")",
   "Alfaaz",
   "Namami Gange (From \"Pyaade\")",
-  "Main Ram (From \"Ramayana\")"
+  "Main Ram (From \"Ramayana\")",
+  "Shararat",
+  "Toxic",
+  "Aaya (From \"Ganesh : Dust To Stardust\")",
+  "Daddy Cool - KING Version (From \"KING\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1401,6 +1402,10 @@
   },
   {
    "title": "Mahesh Babu says 'Varanasi' will be bigger than 'RRR'",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "‘Servant My Foot’: Kangana Ranaut Gets Irked After X User Calls Her A ‘Public Servant’",
    "date": "2026-12-15"
   }
  ],

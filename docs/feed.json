@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_am-2026-12-15",
+  "image": "posts/20261215-0634-reel_news_am-2026-12-15.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261215-063449-reel_news_am-2026-12-15.mp4",
+  "headline": "‘Servant My Foot’: Kangana Ranaut Gets Irked After X User Calls Her A ‘Public Servant’",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Kangana Ranaut Servant My Foot X user public servant 🔥\nEk X user ne Kangana Ranaut ko 'public servant' kaha.\nKangana ne seedha jawab diya: 'Servant My Foot'.\nKangana ka jawab sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#kanganaranaut #kangana #bollywoodnews #viral #reelsindia\n\n(Kangana Ranaut Servant My Foot, Kangana Ranaut public servant, Kangana Ranaut X post, Kangana Ranaut reply, Kangana Ranaut latest news, Bollywood news today)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/celebrities/kangana-ranaut-loses-her-cool-after-x-user-calls-her-public-servant-says-servant-my-foot-1880233",
+  "pin_comment": "Apne Kangana fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Shararat",
+    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
+    "lang": "hindi",
+    "mood": "sassy attitude = bold reply"
+   },
+   {
+    "title": "Toxic",
+    "artist": "Vishal Mishra, Hanita Bhambri",
+    "lang": "hindi",
+    "mood": "savage comeback vibe"
+   },
+   {
+    "title": "Aaya (From \"Ganesh : Dust To Stardust\")",
+    "artist": "Junaid Kumar, Sameer",
+    "lang": "new",
+    "mood": "entry with swag"
+   },
+   {
+    "title": "Daddy Cool - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar, Boney M.",
+    "lang": "new",
+    "mood": "swagger, attitude beat"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-15T06:34:49+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-15",
   "image": "posts/20261215-0433-reel_break_am-2026-12-15.jpg",
   "kind": "reel",
@@ -281,54 +326,5 @@
    ]
   },
   "created_at": "2026-12-14T06:35:15+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-14",
-  "image": "posts/20261214-0439-reel_break_am-2026-12-14.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261214-043955-reel_break_am-2026-12-14.mp4",
-  "headline": "Shraddha nearly confirms relationship with Rahul Mody",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Shraddha Kapoor Rahul Mody relationship hint, Eetha actress ka jewellery event 💖\nJewellery brand event mein Shraddha ne fans ke saamne Rahul Mody ko 'secret ingredient' kaha.\nBola: \"Haan haan, mere dil ke kareeb hi hai.\" Rahul screenwriter hain aur Eetha screening mein aaye the.\nShraddha-Rahul ki jodi ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #ShraddhaKapoor #RahulMody #Eetha #Bollywood\n\n(Shraddha Kapoor, Rahul Mody, Shraddha Kapoor Rahul Mody, Eetha, Shraddha Kapoor relationship, mere dil ke kareeb, jewellery brand event, Eetha screening)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/eetha-actor-shraddha-kapoor-nearly-confirms-relationship-with-rahul-mody-mere-dil-ke-kareeb-hi-hai/articleshow/136714798.cms",
-  "pin_comment": "Apne Shraddha fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "hindi",
-    "mood": "romantic hint = love song"
-   },
-   {
-    "title": "Jo Tum Mere Ho",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "soft love confession vibe"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "pyaar ka izhaar"
-   },
-   {
-    "title": "Daddy Cool - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar, Boney M.",
-    "lang": "new",
-    "mood": "happy, light celebration mood"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Quote should match what she said: 'mere dil ke kareeb hi hai'"
-   ],
-   "fixed": [
-    "Bola: haan haan, mere dil ke kareeb hai → Bola: haan haan, mere dil ke kareeb hi hai"
-   ]
-  },
-  "created_at": "2026-12-14T04:39:55+00:00"
  }
 ]
