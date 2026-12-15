@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_news_early-2026-12-15",
+  "image": "posts/20261215-0234-reel_news_early-2026-12-15.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261215-023423-reel_news_early-2026-12-15.mp4",
+  "headline": "Saif Ali Khan hits back at absent father jibe after Ibrahim Ali Khan's Koffee With Karan confession, Sara Ali Khan defends him with childhood pics",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Saif Ali Khan absent father Sara Ali Khan Ibrahim Koffee With Karan 💔\nIbrahim ke Koffee With Karan confession ke baad Saif par 'absent father' ka jibe laga.\nSaif ne Ibrahim ki post par pyaar bhara comment kiya, aur Sara ne bachpan ki tasveerein share ki.\nKya Saif ko absent father kehna sahi tha? HAAN ya NA 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#saifalikhan #saraalikhan #koffeewithkaran #bollywood #reelsindia\n\n(Saif Ali Khan, Sara Ali Khan, Ibrahim Ali Khan, Koffee With Karan, absent father, Saif Ali Khan reaction, Sara Ali Khan childhood photos, Koffee With Karan season 9)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-hits-back-at-absent-father-jibe-after-ibrahim-ali-khan-koffee-with-karan-confession-sara-ali-khan-comes-out-in-his-support-101797297052577.html",
+  "pin_comment": "Ye Saif aur Sara ke har fan ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Teri Meri Kahaani",
+    "artist": "Arijit Singh, Palak Muchhal",
+    "lang": "hindi",
+    "mood": "father-child bond, emotional"
+   },
+   {
+    "title": "Tera Hoke Rahoon",
+    "artist": "Arijit Singh",
+    "lang": "hindi",
+    "mood": "soft, family love"
+   },
+   {
+    "title": "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
+    "artist": "Pritam, Amitabh Bhattacharya",
+    "lang": "new",
+    "mood": "emotional, heartfelt"
+   },
+   {
+    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "hurt feelings, sad tone"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article says Saif commented on Ibrahim's Instagram post, not that he replied to the criticism; Sara posted childhood pictures with Saif."
+   ],
+   "fixed": [
+    "Saif ne jawab diya, aur Sara ne bachpan ki tasveerein dikhakar papa ka bachav kiya. → Saif ne Ibrahim ki post par pyaar bhara comment kiya, aur Sara ne bachpan ki tasveerein share ki."
+   ]
+  },
+  "created_at": "2026-12-15T02:34:23+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-14",
   "image": "posts/20261214-1319-reel_break_night-2026-12-14.jpg",
   "kind": "reel",
@@ -285,50 +334,5 @@
    ]
   },
   "created_at": "2026-12-14T02:34:35+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-13",
-  "image": "posts/20261213-1334-reel_break_night-2026-12-13.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261213-133425-reel_break_night-2026-12-13.mp4",
-  "headline": "Anushka Sharma says 'class is permanent' as Virat Kohli scores his 56th ODI century",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Virat Kohli Anushka Sharma 56th ODI century Vizag India vs Sri Lanka 🏏\nVirat ka 56wan ODI shatak: Vizag mein Sri Lanka ke khilaf pehle ODI mein.\nSirf 83 balls mein, 11 chauke aur 3 chhakke.\nSachin ko peeche chhoda, 61st List-A century. Anushka ne likha: \"Class is permanent\".\nAnushka ke is message ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#viratkohli #anushkasharma #indvsl #cricket #reelsindia\n\n(Virat Kohli, Anushka Sharma, Virat Kohli century, 56th ODI century, India vs Sri Lanka, Vizag ODI, Class is permanent, Sachin Tendulkar, List-A century)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/anushka-sharma-says-class-is-permanent-as-virat-kohli-scores-his-56th-odi-century-101797165952309.html",
-  "pin_comment": "Apne Virat-Anushka fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Jo Tum Mere Ho",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "romantic, pyaar bhara reaction"
-   },
-   {
-    "title": "Sahiba",
-    "artist": "Aditya Rikhari",
-    "lang": "hindi",
-    "mood": "jodi ka pyaar"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "pati ke liye pyaar"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "new",
-    "mood": "couple moment"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-13T13:34:25+00:00"
  }
 ]

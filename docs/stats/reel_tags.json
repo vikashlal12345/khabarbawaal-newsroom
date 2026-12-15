@@ -6210,5 +6210,37 @@
   "hook": "question",
   "cover": "window",
   "sharp": 28
+ },
+ {
+  "id": "reel_news_early-2026-12-15",
+  "key": "saifalikhanabsentfathersaraalikhanibrahimkoffeewithkaran",
+  "kind": "reel_news_early",
+  "secs": 20.7,
+  "at": "2026-12-15T02:34:23+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(2 h ago) Mahesh Babu says 'Varanasi' will be bigger than 'RRR'",
+   "(7 h ago) Janhvi Kapoor launches beauty brand Jahn. in partnershi",
+   "(7 h ago) Aanand L Rai explains why Shah Rukh Khan, Salman Khan a",
+   "(under 1 h ago) Saif Ali Khan hits back at absent father jibe after Ibr",
+   "(2 h ago) 'Maatrubhumi' box office collection day 11 vs 'Ramayana",
+   "(8 h ago) IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s fil",
+   "(8 h ago) ‘In Waves’ movie review: A moving portrait of youth and"
+  ],
+  "n_stories": 7,
+  "strength": 8,
+  "pick_no": 4,
+  "age_h": 0.3,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 38,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
