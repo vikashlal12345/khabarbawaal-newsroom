@@ -594,7 +594,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-15"
+  "reel_break_night": "2026-12-16"
  },
  "inbox_since": "Cueg2njznWQt",
  "used_otps": [
@@ -991,7 +991,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-wins-the-internet-as-she-stands-up-for-ibrahim-ali-khan-and-reacts-to-alia-bhatt-reading-out-his-message-on-koffee-with-karan-teri-chachi-thodi-hai-was-epic-watch-videos/articleshow/136616965.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/gulshan-devaiah-marries-ex-wife-kallirroi-tziafeta-again-6-years-after-divorce-shares-adorable-pics-from-second-chapter-of-their-lives-together-101796900327581.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collection-day-7-salman-khan-film-earns-rs-46-40-cr-worldwide-trails-sikandar-by-rs-115-cr-records-8-6-daily-decline/articleshow/136639280.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/gauri-khans-mumbai-restaurant-toriis-licence-suspended-fda-cites-food-safety-and-hygiene-violations-reports/articleshow/136640391.cms",
@@ -1070,7 +1069,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html",
   "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/",
   "https://www.msn.com/en-in/entertainment/other/oscars-2027-india-s-gondhal-angh-and-ramayana-out-of-race/ar-AA2jDO1k",
-  "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/"
+  "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/",
+  "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1287,10 +1287,6 @@
   }
  ],
  "songs_recent": [
-  "Teri Meri Kahaani",
-  "Tera Hoke Rahoon",
-  "Tujh Mein Basi Meri Jaan (From \"Prahaar: The Untold Story Of Ujjwal Nikam\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
   "Tabaahi (From \"Toxic\")",
   "Alfaaz",
   "Namami Gange (From \"Pyaade\")",
@@ -1326,7 +1322,11 @@
   "Hawayein",
   "Madhosh",
   "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
-  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")"
+  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
+  "Akhiyaan Gulaab",
+  "Tu hai kahan",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1420,6 +1420,10 @@
   },
   {
    "title": "Taapsee Pannu reveals she was surprised to feature on TIME100 Next India 2026 list: “I never believed that such a thing would happen”",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Karan Johar opens up on his romance life as he 'misses being in love', says ‘There’s a loneliness...’",
    "date": "2026-12-16"
   }
  ],

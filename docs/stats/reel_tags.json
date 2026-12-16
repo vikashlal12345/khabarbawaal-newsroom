@@ -6528,5 +6528,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-16",
+  "key": "karanjoharneromancelifeparkiyakhulasabeinginlovemisskartehai",
+  "kind": "reel_break_night",
+  "secs": 15.3,
+  "at": "2026-12-16T13:35:29+00:00",
+  "type": "breaking",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) Karan Johar opens up on his romance life as he 'misses ",
+   "(2 h ago) Vikas Khanna salutes Ibrahim Ali Khan for speaking abou",
+   "(under 1 h ago) Police complaint filed against Sanjay Dutt’s Solaire ov",
+   "(1 h ago) Huma Qureshi's rumoured partner Rachit shuts down relat"
+  ],
+  "n_stories": 4,
+  "strength": 8,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 22
  }
 ]
