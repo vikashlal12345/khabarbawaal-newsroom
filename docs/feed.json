@@ -1,5 +1,55 @@
 [
  {
+  "id": "reel_news_am-2026-12-16",
+  "image": "posts/20261216-0635-reel_news_am-2026-12-16.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261216-063521-reel_news_am-2026-12-16.mp4",
+  "headline": "Nykaa acquires 55% stake in Deepika Padukone’s skincare brand 82°E for up to Rs 40.4 crores",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Deepika Padukone 82°E Nykaa stake deal 💼\nNykaa ki parent company FSN E-Commerce ne Deepika ke skincare brand 82°E mein 55% hissa liya.\nDeal up to Rs 40.4 crore ki hai.\n82°E ko Deepika ne khud shuru kiya tha.\nDeepika ke is business move ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#deepikapadukone #nykaa #bollywoodnews #82e #reelsindia\n\n(Deepika Padukone, Nykaa 82°E, Deepika Padukone skincare brand, Nykaa acquires 82°E stake, FSN E-Commerce Ventures, Deepika Padukone business, 82°E Nykaa deal 40.4 crore, Deepika Padukone news today)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/",
+  "pin_comment": "Apne Deepika fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Zaalima",
+    "artist": "Arijit Singh, Harshdeep Kaur",
+    "lang": "hindi",
+    "mood": "classy, big-win vibe"
+   },
+   {
+    "title": "His Aura Hits You",
+    "artist": "Ravi Basrur, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "aura = boss moment"
+   },
+   {
+    "title": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
+    "artist": "Vishal Mishra",
+    "lang": "new",
+    "mood": "smooth, fresh release"
+   },
+   {
+    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+    "artist": "Shashwat Sachdev",
+    "lang": "new",
+    "mood": "high-energy swagger"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article says consideration of up to Rs 40.4 crore."
+   ],
+   "fixed": [
+    "Deepika bolin: yeh → Deepika boli: yeh",
+    "Nykaa ki Rs 40 crore deal → Nykaa ki Rs 40.4 crore tak ki deal"
+   ]
+  },
+  "created_at": "2026-12-16T06:35:21+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-16",
   "image": "posts/20261216-0440-reel_break_am-2026-12-16.jpg",
   "kind": "reel",
@@ -212,50 +262,5 @@
    "fixed": []
   },
   "created_at": "2026-12-15T08:33:52+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-15",
-  "image": "posts/20261215-0634-reel_news_am-2026-12-15.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261215-063449-reel_news_am-2026-12-15.mp4",
-  "headline": "‘Servant My Foot’: Kangana Ranaut Gets Irked After X User Calls Her A ‘Public Servant’",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Kangana Ranaut Servant My Foot X user public servant 🔥\nEk X user ne Kangana Ranaut ko 'public servant' kaha.\nKangana ne seedha jawab diya: 'Servant My Foot'.\nKangana ka jawab sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#kanganaranaut #kangana #bollywoodnews #viral #reelsindia\n\n(Kangana Ranaut Servant My Foot, Kangana Ranaut public servant, Kangana Ranaut X post, Kangana Ranaut reply, Kangana Ranaut latest news, Bollywood news today)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/kangana-ranaut-loses-her-cool-after-x-user-calls-her-public-servant-says-servant-my-foot-1880233",
-  "pin_comment": "Apne Kangana fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Shararat",
-    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
-    "lang": "hindi",
-    "mood": "sassy attitude = bold reply"
-   },
-   {
-    "title": "Toxic",
-    "artist": "Vishal Mishra, Hanita Bhambri",
-    "lang": "hindi",
-    "mood": "savage comeback vibe"
-   },
-   {
-    "title": "Aaya (From \"Ganesh : Dust To Stardust\")",
-    "artist": "Junaid Kumar, Sameer",
-    "lang": "new",
-    "mood": "entry with swag"
-   },
-   {
-    "title": "Daddy Cool - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar, Boney M.",
-    "lang": "new",
-    "mood": "swagger, attitude beat"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-15T06:34:49+00:00"
  }
 ]

@@ -6441,5 +6441,33 @@
   "relate": "rating",
   "hook_rule": "detail1",
   "hook": "name_first"
+ },
+ {
+  "id": "reel_news_am-2026-12-16",
+  "key": "deepikapadukone82enykaastakedeal",
+  "kind": "reel_news_am",
+  "secs": 20.1,
+  "at": "2026-12-16T06:35:21+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(1 h ago) ‘PxJM’: Telugu superstar Prabhas teams up with Jithu Ma",
+   "(4 h ago) Chhoti Si Baat, Wagle Ki Duniya actor Nandita Thakur di",
+   "(under 1 h ago) Nykaa acquires 55% stake in Deepika Padukone’s skincare"
+  ],
+  "n_stories": 3,
+  "strength": 2,
+  "pick_no": 3,
+  "age_h": -1.2,
+  "topic": "other",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "cover": "portrait",
+  "sharp": 17,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
