@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_noon-2026-12-16",
+  "image": "posts/20261216-0834-reel_break_noon-2026-12-16.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261216-083421-reel_break_noon-2026-12-16.mp4",
+  "headline": "Oscars 2027: India's Gondhal, Angh and Ramayana out of race",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Oscars 2027 India shortlist: Gondhal, Angh, Priyanka Chopra We Were Here 🎬\nGondhal aur Angh bhi Oscars 2027 shortlist se bahar ho gayi.\nPriyanka Chopra ki backed film We Were Here shortlist mein hai.\nFinal nominations 21 January 2027 ko aayenge.\nRamayana ko Oscar milna chahiye tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Mid-Day (link pinned in comments 👇)\n\n#reelsindia #Oscars2027 #PriyankaChopra #Gondhal #Ramayana\n\n(Oscars 2027 India, Oscars 2027 shortlist, Priyanka Chopra We Were Here, Gondhal Oscars, Angh Oscars, Ramayana Oscars, Academy Awards 2027, 99th Academy Awards)",
+  "source": "Mid-Day",
+  "source_url": "https://www.msn.com/en-in/entertainment/other/oscars-2027-india-s-gondhal-angh-and-ramayana-out-of-race/ar-AA2jDO1k",
+  "pin_comment": "Apne Oscars aur Priyanka Chopra fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Baarish",
+    "artist": "Ash King, Shashaa Tirupati",
+    "lang": "hindi",
+    "mood": "udaasi = Oscars ka sapna toota"
+   },
+   {
+    "title": "Sahiba",
+    "artist": "Aditya Rikhari",
+    "lang": "hindi",
+    "mood": "adhoora sapna, soft sad vibe"
+   },
+   {
+    "title": "O Ragho (From \"Ramayana\")",
+    "artist": "Shubham Shirule, Kumar Vishwas",
+    "lang": "new",
+    "mood": "Ramayana ka apna gaana"
+   },
+   {
+    "title": "Ram Aarti - Siyavar Ram Ji (From \"Ramayana\")",
+    "artist": "Pranav Parab, Kumar Vishwas",
+    "lang": "new",
+    "mood": "Ramayana fans ka bhaav"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-16T08:34:22+00:00"
+ },
+ {
   "id": "reel_news_am-2026-12-16",
   "image": "posts/20261216-0635-reel_news_am-2026-12-16.jpg",
   "kind": "reel",
@@ -217,50 +262,5 @@
    ]
   },
   "created_at": "2026-12-15T10:35:44+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-15",
-  "image": "posts/20261215-0833-reel_break_noon-2026-12-15.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261215-083352-reel_break_noon-2026-12-15.mp4",
-  "headline": "Shikhar Pahariya calls Janhvi Kapoor a 'relentless fighter' in an emotional post as she launches her beauty brand",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Shikhar Pahariya Janhvi Kapoor beauty brand Jahn launch note 💖\nJanhvi ne apna beauty brand Jahn launch kiya.\nShikhar ne use 'relentless fighter' aur 'truest CEO' kaha.\nUnhone likha ki Janhvi ne duniya ghoom kar har product kharida, aur end mein bole: tum meri Jahn ho.\nShikhar ka note sweet tha? HAAN ya NA likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #janhvikapoor #shikharpahariya #jahn #beautybrand\n\n(Janhvi Kapoor, Shikhar Pahariya, Janhvi Kapoor beauty brand, Jahn beauty brand, Shikhar Janhvi note, relentless fighter, Janhvi Kapoor boyfriend, Lag Jaa Gale)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/shikhar-pahariya-calls-janhvi-kapoor-a-relentless-fighter-in-an-emotional-post-as-she-launches-her-beauty-brand-jahn-101797319468096.html",
-  "pin_comment": "Apne Janhvi fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Gehra Hua",
-    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
-    "lang": "hindi",
-    "mood": "romantic, proud partner vibe"
-   },
-   {
-    "title": "Arz Kiya Hai | Coke Studio Bharat",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "soft love note"
-   },
-   {
-    "title": "Judi Jodi (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "jodi hook = couple moment"
-   },
-   {
-    "title": "Aaya (From \"Ganesh : Dust To Stardust\")",
-    "artist": "Junaid Kumar, Sameer",
-    "lang": "new",
-    "mood": "celebration of a launch"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-15T08:33:52+00:00"
  }
 ]

@@ -6469,5 +6469,38 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-16",
+  "key": "oscars2027indiashortlistgondhalanghpriyankachoprawewerehere",
+  "kind": "reel_break_noon",
+  "secs": 15.9,
+  "at": "2026-12-16T08:34:22+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Oscars 2027: India's Gondhal, Angh and Ramayana out of ",
+   "(under 1 h ago) Chhoti Si Baat and Kasautii Zindagii Kay actor Nandita ",
+   "(under 1 h ago) Anurag reveals the same OTT platform rejected Vedika as",
+   "(under 1 h ago) Pennsylvania AMBER Alert issued for King Johnson, 2, wh",
+   "(2 h ago) Ajay Devgn’s ‘Ranger’ gets postponed to 2027",
+   "(under 1 h ago) Kiara Advani’s best fashion looks of 2026: From bold Re",
+   "(under 1 h ago) ‘Dune: Part Three’ movie review: Denis Villeneuve short",
+   "(under 1 h ago) 'Who the hell are they?': Nagarjuna BLASTS trolls for m",
+   "(under 1 h ago) Govinda's Dadri Mela performance in Ballia Ends in chao",
+   "(under 1 h ago) Darshan’s Son Rides Bike With ‘WILL RUN’ Plate Instead "
+  ],
+  "n_stories": 10,
+  "strength": 9,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "other",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "window",
+  "sharp": 28
  }
 ]

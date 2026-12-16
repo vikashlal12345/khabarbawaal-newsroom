@@ -590,13 +590,13 @@
   "reel_news_early": "2026-12-16",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-16",
-  "reel_break_noon": "2026-12-15",
+  "reel_break_noon": "2026-12-16",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-15"
  },
- "inbox_since": "T039wdTR6IqB",
+ "inbox_since": "u6f6u0odOYRe",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -991,7 +991,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-cm-omar-abdullah-backs-qazi-touqeer-urges-fans-to-vote-for-him/ar-AA2jf461",
   "https://news.abplive.com/astro/astro-analysis-why-is-december-24-special-for-shah-rukh-khan-s-king-know-the-numerology-behind-it-1879649",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-wins-the-internet-as-she-stands-up-for-ibrahim-ali-khan-and-reacts-to-alia-bhatt-reading-out-his-message-on-koffee-with-karan-teri-chachi-thodi-hai-was-epic-watch-videos/articleshow/136616965.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/gulshan-devaiah-marries-ex-wife-kallirroi-tziafeta-again-6-years-after-divorce-shares-adorable-pics-from-second-chapter-of-their-lives-together-101796900327581.html",
@@ -1070,7 +1069,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-was-told-mahesh-bhatt-married-5-times-the-actress-recalls-her-father-talking-to-her-about-his-affair-with-soni-razdan-alcohol-addiction-there-is-still-so-much-stigma-attached-to-it/articleshow/136758210.cms",
   "https://www.livemint.com/news/world/from-putins-return-to-trump-xi-bonhomie-to-india-us-trade-deal-key-takeaways-from-g20-summit-in-miami-11797387334233.html",
   "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html",
-  "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/"
+  "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/",
+  "https://www.msn.com/en-in/entertainment/other/oscars-2027-india-s-gondhal-angh-and-ramayana-out-of-race/ar-AA2jDO1k"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1287,10 +1287,6 @@
   }
  ],
  "songs_recent": [
-  "Ram Siya Ram",
-  "Akhiyaan Gulaab",
-  "Ram Ki Sita (From \"Ramayana\")",
-  "Mangal Rang (From \"Ramayana\")",
   "Ez-Ez",
   "Azadi",
   "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
@@ -1326,7 +1322,11 @@
   "Zaalima",
   "His Aura Hits You",
   "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
-  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)"
+  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+  "Baarish",
+  "Sahiba",
+  "O Ragho (From \"Ramayana\")",
+  "Ram Aarti - Siyavar Ram Ji (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1412,6 +1412,10 @@
   },
   {
    "title": "Nykaa acquires 55% stake in Deepika Padukone’s skincare brand 82°E for up to Rs 40.4 crores",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Oscars 2027: India's Gondhal, Angh and Ramayana out of race",
    "date": "2026-12-16"
   }
  ],
