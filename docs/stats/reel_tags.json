@@ -6416,5 +6416,30 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-16",
+  "key": "priyankachopraisoverjoyedaspranavbhasinswewereheremakesittoo",
+  "kind": "reel_break_am",
+  "secs": 18.6,
+  "at": "2026-12-16T04:40:23+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Nykaa acquires 55% stake in Deepika Padukone’s skincare",
+   "(2 h ago) Chhoti Si Baat, Wagle Ki Duniya actor Nandita Thakur di",
+   "(2 h ago) Virat and Anushka spotted on date night - WATCH",
+   "(2 h ago) Ekta Kapoor's Juhu home: A look inside Krishna bungalow"
+  ],
+  "n_stories": 4,
+  "strength": 7,
+  "pick_no": 1,
+  "age_h": -3.1,
+  "photos": 2,
+  "topic": "other",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "name_first"
  }
 ]

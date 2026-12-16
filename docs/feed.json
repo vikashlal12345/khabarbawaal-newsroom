@@ -1,5 +1,27 @@
 [
  {
+  "id": "reel_break_am-2026-12-16",
+  "image": "posts/20261216-0440-reel_break_am-2026-12-16.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261216-044023-reel_break_am-2026-12-16.mp4",
+  "headline": "Priyanka Chopra is overjoyed as Pranav Bhasin's We Were Here makes it to Oscars 2027 shortlist, cheers for the team",
+  "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
+  "caption": "Priyanka Chopra is overjoyed as Pranav Bhasin's We Were Here makes it to Oscars 2027 shortlist, cheers for the team\nRiya Sharma is a content producer at Hindustan Times who lives and breathes entertainment.\nShe loves digging out the juiciest stories, spotting viral pegs and turning it into easy-to-read content.\nPasand aaya? Comment karo YES ya NO 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #bollywood #trending #india #entertainment",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html",
+  "pin_comment": "Kisi dost ko bhejo jo ye jaanna chahta hai 👇",
+  "songs": [],
+  "proof": {
+   "state": "check",
+   "fixed": [],
+   "issues": [
+    "⚙️ AUTO MODE: the planned AI Reel could not be made this time (no usable story with enough photos / a readable article), so this simple card was made WITHOUT AI. Claude's limit is NOT the reason. The words are copied from the article and nothing was fact-checked or reworded: please read it before posting."
+   ]
+  },
+  "created_at": "2026-12-16T04:40:23+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-16",
   "image": "posts/20261216-0236-reel_news_early-2026-12-16.jpg",
   "kind": "reel",
@@ -235,50 +257,5 @@
    "fixed": []
   },
   "created_at": "2026-12-15T06:34:49+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-15",
-  "image": "posts/20261215-0433-reel_break_am-2026-12-15.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261215-043359-reel_break_am-2026-12-15.mp4",
-  "headline": "Mahesh Babu says 'Varanasi' will be bigger than 'RRR'",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Mahesh Babu Varanasi RRR se badi, SS Rajamouli film 🎬\nEmpire interview mein Mahesh ne kaha film RRR se \"five or six times bigger\" hai.\nRudhra Indiana Jones jaisa mischievous adventurer hai.\nMahesh double role mein hain: Rudhra aur Lord Rama.\nVaranasi RRR se badi hit hogi? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #maheshbabu #varanasi #rajamouli #rrr\n\n(Mahesh Babu Varanasi, SS Rajamouli Varanasi, Varanasi vs RRR, Mahesh Babu Rudhra, Mahesh Babu Empire interview, Mahesh Babu double role, Rudhra Lord Rama, Varanasi release date 2027)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mahesh-babu-says-ss-rajamoulis-varanasi-will-be-five-or-six-times-bigger-than-rrr-promises-indiana-jones-style-adventure/articleshow/136743298.cms",
-  "pin_comment": "Apne Mahesh Babu fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Tabaahi (From \"Toxic\")",
-    "artist": "Raj Shekhar, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "mega film hype = tabaahi"
-   },
-   {
-    "title": "Alfaaz",
-    "artist": "Hamza Malik, Zain Zohaib",
-    "lang": "hindi",
-    "mood": "#1 chart, big-buzz vibe"
-   },
-   {
-    "title": "Namami Gange (From \"Pyaade\")",
-    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
-    "lang": "new",
-    "mood": "Varanasi = Ganga connect"
-   },
-   {
-    "title": "Main Ram (From \"Ramayana\")",
-    "artist": "Prateek Walia, Kumar Vishwas",
-    "lang": "new",
-    "mood": "epic grand scale feel"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-15T04:33:59+00:00"
  }
 ]

@@ -438,7 +438,8 @@
   "0e0d589e5fab",
   "036aef0a3557",
   "5329220d1de7",
-  "7045d88cc10f"
+  "7045d88cc10f",
+  "7b8a5efd22bb"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -587,14 +588,14 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-16",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-15",
+  "reel_break_am": "2026-12-16",
   "reel_break_noon": "2026-12-15",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-15"
  },
- "inbox_since": "e5Kp0JLXpqRL",
+ "inbox_since": "D9oStjME81op",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -989,7 +990,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-6-shraddha-kapoors-period-drama-sees-17-2-drop-worldwide-earnings-approach-rs-65-cr/articleshow/136608119.cms",
   "https://www.thehawk.in/news/showbiz/bollywood/ibrahim-ali-khan-opens-up-on-absence-of-father-saif-ali-khan-in-childhood-post-separation-with-amrita-singh",
   "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-cm-omar-abdullah-backs-qazi-touqeer-urges-fans-to-vote-for-him/ar-AA2jf461",
   "https://news.abplive.com/astro/astro-analysis-why-is-december-24-special-for-shah-rukh-khan-s-king-know-the-numerology-behind-it-1879649",
@@ -1068,7 +1068,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/shikhar-pahariya-calls-janhvi-kapoor-a-relentless-fighter-in-an-emotional-post-as-she-launches-her-beauty-brand-jahn-101797319468096.html",
   "https://scroll.in/reel/1097757/watch-shah-rukh-khan-plays-a-protective-dad-in-king",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-was-told-mahesh-bhatt-married-5-times-the-actress-recalls-her-father-talking-to-her-about-his-affair-with-soni-razdan-alcohol-addiction-there-is-still-so-much-stigma-attached-to-it/articleshow/136758210.cms",
-  "https://www.livemint.com/news/world/from-putins-return-to-trump-xi-bonhomie-to-india-us-trade-deal-key-takeaways-from-g20-summit-in-miami-11797387334233.html"
+  "https://www.livemint.com/news/world/from-putins-return-to-trump-xi-bonhomie-to-india-us-trade-deal-key-takeaways-from-g20-summit-in-miami-11797387334233.html",
+  "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1402,6 +1403,10 @@
   },
   {
    "title": "From Putin's return to Trump-Xi bonhomie to India-US trade deal: Key takeaways from G20 Summit in Miami",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Priyanka Chopra is overjoyed as Pranav Bhasin's We Were Here makes it to Oscars 2027 shortlist, cheers for the team",
    "date": "2026-12-16"
   }
  ],
