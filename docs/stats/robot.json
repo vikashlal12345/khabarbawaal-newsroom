@@ -1,127 +1,4 @@
 {
- "2026-11-10": {
-  "reel_news_aft": {
-   "posts": 0,
-   "requests": 8,
-   "input": 24,
-   "output": 6465,
-   "cache_read": 17672,
-   "cache_write": 179864,
-   "value_usd": 0.7859,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 51430
-    },
-    "photo check": {
-     "requests": 1,
-     "tokens": 9107
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 34533
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5982
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 38671
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 35343
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 28959
-    }
-   }
-  },
-  "reel_break_aft": {
-   "posts": 0,
-   "requests": 9,
-   "input": 28,
-   "output": 7251,
-   "cache_read": 35851,
-   "cache_write": 165684,
-   "value_usd": 0.739,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 52171
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 24986
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5330
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 39316
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 38652
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 35326
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 13033
-    }
-   }
-  },
-  "reel_break_night": {
-   "posts": 0,
-   "requests": 10,
-   "input": 32,
-   "output": 8557,
-   "cache_read": 38903,
-   "cache_write": 167858,
-   "value_usd": 0.7608,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 51849
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 22908
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 8293
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 5913
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 39231
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 39262
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 35285
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 12609
-    }
-   }
-  }
- },
  "2026-11-11": {
   "other": {
    "posts": 0,
@@ -10540,6 +10417,18 @@
      "tokens": 14887
     }
    }
+  }
+ },
+ "2026-12-17": {
+  "other": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
   }
  }
 }
