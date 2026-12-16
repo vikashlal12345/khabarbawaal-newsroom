@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_news_pm-2026-12-16",
+  "image": "posts/20261216-1034-reel_news_pm-2026-12-16.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261216-103426-reel_news_pm-2026-12-16.mp4",
+  "headline": "Taapsee Pannu reveals she was surprised to feature on TIME100 Next India 2026 list: “I never believed that such a thing would happen”",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Taapsee Pannu TIME100 Next India 2026 list reaction 🌟\nTaapsee Pannu ne bataya ki TIME100 Next India 2026 list mein apna naam dekh kar woh surprise ho gayi.\nUnka kehna hai: \"I never believed that such a thing would happen\".\nYe khabar Bollywood Hungama ne report ki hai.\nTaapsee is list ki haqdaar hain? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#taapseepannu #time100 #bollywood #bollywoodnews #reelsindia\n\n(Taapsee Pannu, TIME100 Next India 2026, Taapsee Pannu TIME100, TIME100 Next list, Taapsee Pannu reaction, Taapsee Pannu latest news, Bollywood news today)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/",
+  "pin_comment": "Apne Taapsee fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Hawayein",
+    "artist": "Pritam, Arijit Singh",
+    "lang": "hindi",
+    "mood": "proud, soft win moment"
+   },
+   {
+    "title": "Madhosh",
+    "artist": "Tanishk Bagchi, Arslan Nizami",
+    "lang": "hindi",
+    "mood": "dreamy, surprised vibe"
+   },
+   {
+    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "celebration, happy mood"
+   },
+   {
+    "title": "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
+    "artist": "Neha Karode, Anvitaa Dutt",
+    "lang": "new",
+    "mood": "emotional, humble reaction"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article does not say that 12+ sites are carrying the story. This number is unsupported."
+   ],
+   "fixed": [
+    "Ye khabar 12 se zyada sites par chal rahi hai. → Ye khabar Bollywood Hungama ne report ki hai."
+   ]
+  },
+  "created_at": "2026-12-16T10:34:26+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-16",
   "image": "posts/20261216-0834-reel_break_noon-2026-12-16.jpg",
   "kind": "reel",

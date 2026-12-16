@@ -6502,5 +6502,31 @@
   "hook": "question",
   "cover": "window",
   "sharp": 28
+ },
+ {
+  "id": "reel_news_pm-2026-12-16",
+  "key": "taapseepannutime100nextindia2026listreaction",
+  "kind": "reel_news_pm",
+  "secs": 19.3,
+  "at": "2026-12-16T10:34:26+00:00",
+  "type": "news",
+  "bar": 3,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Taapsee Pannu reveals she was surprised to feature on T"
+  ],
+  "n_stories": 1,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "other",
+  "kw": 7,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "full",
+  "sharp": 29,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
