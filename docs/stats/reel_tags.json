@@ -6382,5 +6382,39 @@
   "hook": "question",
   "cover": "portrait",
   "sharp": 24
+ },
+ {
+  "id": "reel_news_early-2026-12-16",
+  "key": "g20summitmiamiindiaustradedealkeytakeaways",
+  "kind": "reel_news_early",
+  "secs": 20.0,
+  "at": "2026-12-16T02:36:56+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Nvidia CEO Jensen Huang acknowledged more affairs with ",
+   "(1 h ago) Injured Australia captain Pat Cummins ruled out of seco",
+   "(5 h ago) Russia and Ukraine begin largest prisoner exchange of t",
+   "(under 1 h ago) From Putin's return to Trump-Xi bonhomie to India-US tr",
+   "(under 1 h ago) Trump frustrated over Ukraine peace pact deadlock, says",
+   "(8 h ago) Liam Livingstone set to give up IPL contract for lucrat",
+   "(under 1 h ago) Svatantra Microfin raises Rs 631 crore from anchor inve",
+   "(2 h ago) Cummins ruled out of Adelaide Test, Smith to captain",
+   "(2 h ago) Bangladesh PM’s adviser slams Jamaat claim of India’s r"
+  ],
+  "n_stories": 9,
+  "strength": 2,
+  "pick_no": 4,
+  "age_h": 0.2,
+  "topic": "other",
+  "kw": 6,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 45,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

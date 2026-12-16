@@ -1,21 +1,4 @@
 {
- "2026-11-14": {
-  "reel_devotion-2026-11-14": {
-   "tag": "🎬 REEL · 🪔 JAI SHANI DEV",
-   "at": "2026-11-14T00:33:55+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-14": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-14T02:33:13+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-14": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-14T04:33:56+00:00",
-   "auto": false
-  }
- },
  "2026-11-16": {
   "reel_break_night-2026-11-16": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
@@ -1036,6 +1019,13 @@
   "reel_break_night-2026-12-15": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-15T13:33:48+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-16": {
+  "reel_news_early-2026-12-16": {
+   "tag": "🎬 REEL · INDIA",
+   "at": "2026-12-16T02:36:56+00:00",
    "auto": false
   }
  }

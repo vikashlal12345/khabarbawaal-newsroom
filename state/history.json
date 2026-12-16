@@ -437,7 +437,8 @@
   "9aacc08c1bf8",
   "0e0d589e5fab",
   "036aef0a3557",
-  "5329220d1de7"
+  "5329220d1de7",
+  "7045d88cc10f"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -584,7 +585,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-15",
+  "reel_news_early": "2026-12-16",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-15",
   "reel_break_noon": "2026-12-15",
@@ -988,7 +989,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.deccanherald.com/entertainment/dhurandhar-to-diljit-dosanjh-what-india-googled-in-year-2026-4247749",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-6-shraddha-kapoors-period-drama-sees-17-2-drop-worldwide-earnings-approach-rs-65-cr/articleshow/136608119.cms",
   "https://www.thehawk.in/news/showbiz/bollywood/ibrahim-ali-khan-opens-up-on-absence-of-father-saif-ali-khan-in-childhood-post-separation-with-amrita-singh",
   "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-cm-omar-abdullah-backs-qazi-touqeer-urges-fans-to-vote-for-him/ar-AA2jf461",
@@ -1067,7 +1067,8 @@
   "https://news.abplive.com/entertainment/celebrities/kangana-ranaut-loses-her-cool-after-x-user-calls-her-public-servant-says-servant-my-foot-1880233",
   "https://www.hindustantimes.com/entertainment/bollywood/shikhar-pahariya-calls-janhvi-kapoor-a-relentless-fighter-in-an-emotional-post-as-she-launches-her-beauty-brand-jahn-101797319468096.html",
   "https://scroll.in/reel/1097757/watch-shah-rukh-khan-plays-a-protective-dad-in-king",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-was-told-mahesh-bhatt-married-5-times-the-actress-recalls-her-father-talking-to-her-about-his-affair-with-soni-razdan-alcohol-addiction-there-is-still-so-much-stigma-attached-to-it/articleshow/136758210.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-was-told-mahesh-bhatt-married-5-times-the-actress-recalls-her-father-talking-to-her-about-his-affair-with-soni-razdan-alcohol-addiction-there-is-still-so-much-stigma-attached-to-it/articleshow/136758210.cms",
+  "https://www.livemint.com/news/world/from-putins-return-to-trump-xi-bonhomie-to-india-us-trade-deal-key-takeaways-from-g20-summit-in-miami-11797387334233.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1284,10 +1285,6 @@
   }
  ],
  "songs_recent": [
-  "Peek A Boo",
-  "Sahiba",
-  "Baliye (From \"Moonwalk\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
   "Heeriye (feat. Arijit Singh)",
   "Aaj Bhi 2",
   "Aao Ri Chirraiya (From \"Mysaa\")",
@@ -1323,7 +1320,11 @@
   "Jo Tum Mere Ho",
   "Pehle Bhi Main",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Baliye (From \"Moonwalk\")"
+  "Baliye (From \"Moonwalk\")",
+  "Ashke",
+  "Dilruba Dilnasheen",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1347,30 +1348,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Shobhaa De reacts to Sara's chachi dig: 'Shame on Karan Johar, Alia Bhatt'",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Manika Batra Marries Actor Prakhar Shukla; Table Tennis Star Shares Wedding Photos",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Bigg Boss 20: Salman Khan Schools Amrapali Dubey Over 'Fixed Show' Contract Remarks, Calls Her Insecure | WATCH",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Guru Randhawa's Jetpack Stunt Ends In A Fall At Delhi Concert, Video Goes Viral: WATCH",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "'At 91, He Motivated A 60-Year-Old': Salman Khan Reveals How Father Salim Khan Inspired Him After 'Maatrubhumi's' Failure",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Anushka Sharma says 'class is permanent' as Virat Kohli scores his 56th ODI century",
-   "date": "2026-12-13"
-  },
   {
    "title": "Shijin wins Bigg Boss Malayalam Season 8; Azif is runner-up",
    "date": "2026-12-14"
@@ -1422,6 +1399,10 @@
   {
    "title": "Alia was told Mahesh Bhatt married 5 times, recalls her father talking to her about affair, alcohol",
    "date": "2026-12-15"
+  },
+  {
+   "title": "From Putin's return to Trump-Xi bonhomie to India-US trade deal: Key takeaways from G20 Summit in Miami",
+   "date": "2026-12-16"
   }
  ],
  "claude_limit": {
