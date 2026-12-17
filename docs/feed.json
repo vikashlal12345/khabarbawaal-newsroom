@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_break_noon-2026-12-17",
+  "image": "posts/20261217-0834-reel_break_noon-2026-12-17.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261217-083426-reel_break_noon-2026-12-17.mp4",
+  "headline": "Aamir Khan visibly irritated as fan approaches him for selfie at airport, he says ‘you are disturbing me’",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Aamir Khan airport selfie video viral 👇\nAamir ek fan se bole, \"You are disturbing me; you have to wait\".\nVideo mein wo security team ke saath chal rahe the.\nInternet do hisson mein bant gaya: kuch Aamir ke saath, kuch fan ke saath.\nAamir ka fan ko rokna sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#aamirkhan #bollywood #viralvideo #bollywoodnews #reelsindia\n\n(Aamir Khan, Aamir Khan airport video, Aamir Khan selfie, Aamir Khan fan viral video, Lalkaara, 3 Idiots sequel, Sitaare Zameen Par, celebrity privacy)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/aamir-khan-visibly-irritated-as-fan-approaches-him-for-selfie-at-airport-he-says-you-are-disturbing-me-101797484977810.html",
+  "pin_comment": "Apne Aamir Khan fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Luxury",
+    "artist": "Cheema Y & Gur Sidhu",
+    "lang": "hindi",
+    "mood": "star attitude vibe"
+   },
+   {
+    "title": "Kabhi Shaam Dhale",
+    "artist": "Jaani, Mohammad Faiz",
+    "lang": "hindi",
+    "mood": "calm, thoughtful mood"
+   },
+   {
+    "title": "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")",
+    "artist": "Sajid Khan",
+    "lang": "new",
+    "mood": "fun filmy beat"
+   },
+   {
+    "title": "Namami Gange (From \"Pyaade\")",
+    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
+    "lang": "new",
+    "mood": "soft, serious tone"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article quote is 'You are disturbing me; you have to wait'; 'disturb mat karo' is not what he said."
+   ],
+   "fixed": [
+    "Fan selfie ke liye aayi, bole 'disturb mat karo' → Fan selfie ke liye aayi, Aamir bole 'you have to wait'"
+   ]
+  },
+  "created_at": "2026-12-17T08:34:26+00:00"
+ },
+ {
   "id": "reel_news_am-2026-12-17",
   "image": "posts/20261217-0635-reel_news_am-2026-12-17.jpg",
   "kind": "reel",
@@ -253,50 +302,5 @@
    ]
   },
   "created_at": "2026-12-16T10:34:26+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-16",
-  "image": "posts/20261216-0834-reel_break_noon-2026-12-16.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261216-083421-reel_break_noon-2026-12-16.mp4",
-  "headline": "Oscars 2027: India's Gondhal, Angh and Ramayana out of race",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Oscars 2027 India shortlist: Gondhal, Angh, Priyanka Chopra We Were Here 🎬\nGondhal aur Angh bhi Oscars 2027 shortlist se bahar ho gayi.\nPriyanka Chopra ki backed film We Were Here shortlist mein hai.\nFinal nominations 21 January 2027 ko aayenge.\nRamayana ko Oscar milna chahiye tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Mid-Day (link pinned in comments 👇)\n\n#reelsindia #Oscars2027 #PriyankaChopra #Gondhal #Ramayana\n\n(Oscars 2027 India, Oscars 2027 shortlist, Priyanka Chopra We Were Here, Gondhal Oscars, Angh Oscars, Ramayana Oscars, Academy Awards 2027, 99th Academy Awards)",
-  "source": "Mid-Day",
-  "source_url": "https://www.msn.com/en-in/entertainment/other/oscars-2027-india-s-gondhal-angh-and-ramayana-out-of-race/ar-AA2jDO1k",
-  "pin_comment": "Apne Oscars aur Priyanka Chopra fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Baarish",
-    "artist": "Ash King, Shashaa Tirupati",
-    "lang": "hindi",
-    "mood": "udaasi = Oscars ka sapna toota"
-   },
-   {
-    "title": "Sahiba",
-    "artist": "Aditya Rikhari",
-    "lang": "hindi",
-    "mood": "adhoora sapna, soft sad vibe"
-   },
-   {
-    "title": "O Ragho (From \"Ramayana\")",
-    "artist": "Shubham Shirule, Kumar Vishwas",
-    "lang": "new",
-    "mood": "Ramayana ka apna gaana"
-   },
-   {
-    "title": "Ram Aarti - Siyavar Ram Ji (From \"Ramayana\")",
-    "artist": "Pranav Parab, Kumar Vishwas",
-    "lang": "new",
-    "mood": "Ramayana fans ka bhaav"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-16T08:34:22+00:00"
  }
 ]

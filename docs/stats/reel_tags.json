@@ -6652,5 +6652,37 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-17",
+  "key": "aamirkhanairportselfievideoviral",
+  "kind": "reel_break_noon",
+  "secs": 17.2,
+  "at": "2026-12-17T08:34:26+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Kanika Mann Reacts To Whether Her ‘Bigg Boss 20’ Exit W",
+   "(2 h ago) Aamir Khan visibly irritated as fan approaches him for ",
+   "(under 1 h ago) ‘Familiar face, unfamiliar madness’: Prabhas teams up w",
+   "(under 1 h ago) Ramayana extended cut adds 7 minutes of unseen footage:",
+   "(1 h ago) Rouse Avenue Court Seeks ATR From Delhi Police On Plea ",
+   "(2 h ago) Eetha Box Office Collections: Shraddha Kapoor starrer m",
+   "(3 h ago) IFFK 2026 | ‘About An Intimate Matter’ is an acutely ob",
+   "(4 h ago) Vishal Bhardwaj interview: You can’t make a film like ‘"
+  ],
+  "n_stories": 8,
+  "strength": 7,
+  "pick_no": 2,
+  "age_h": 2.5,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "viral_photo": 5,
+  "cover": "window",
+  "sharp": 15
  }
 ]

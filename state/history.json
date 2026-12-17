@@ -441,7 +441,8 @@
   "7045d88cc10f",
   "7b8a5efd22bb",
   "3f6b6e934128",
-  "f370b420a02a"
+  "f370b420a02a",
+  "47875185b04f"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -591,7 +592,7 @@
   "reel_news_early": "2026-12-17",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-17",
-  "reel_break_noon": "2026-12-16",
+  "reel_break_noon": "2026-12-17",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -992,7 +993,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/shruti-haasan-calls-nagaland-beautiful-country-at-hornbill-music-festival-gets-brutally-trolled-1879808",
   "https://www.bollywoodhungama.com/news/features/angelina-jolie-returns-to-india-after-20-years-visits-kaal-bhairav-temple-in-varanasi/",
   "https://www.hindustantimes.com/entertainment/bollywood/ramayana-ott-release-date-announced-ranbir-kapoor-yash-film-to-arrive-on-jiohotstar-even-as-it-continues-1900-crore-blockbuster-run-101796975440447.html",
   "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/",
@@ -1071,7 +1071,8 @@
   "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-kiara-advani-insisted-sidharth-malhotra-talk-to-her-parents-the-couple-got-engaged-during-their-first-joint-family-vacation/articleshow/136806626.cms",
   "https://www.mid-day.com/entertainment/bollywood-news/article/koffee-with-karan-9-tara-sutaria-takes-a-dig-at-janhvi-kapoor-after-her-concert-jibe-23664397",
-  "https://www.indiatoday.in/entertainment/ott/story/call-me-bae-2-review-ananya-panday-leads-a-stylish-silly-return-with-heart-3063005-2026-12-17"
+  "https://www.indiatoday.in/entertainment/ott/story/call-me-bae-2-review-ananya-panday-leads-a-stylish-silly-return-with-heart-3063005-2026-12-17",
+  "https://www.hindustantimes.com/entertainment/bollywood/aamir-khan-visibly-irritated-as-fan-approaches-him-for-selfie-at-airport-he-says-you-are-disturbing-me-101797484977810.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1288,10 +1289,6 @@
   }
  ],
  "songs_recent": [
-  "Jaan ‘Nisaar (Arijit)",
-  "Raanjhan",
-  "Tu Mil Jaaye (From \"KING\")",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
   "Jo Tum Mere Ho",
   "Pehle Bhi Main",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
@@ -1327,7 +1324,11 @@
   "Peek A Boo",
   "Toxic",
   "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
-  "Daddy Cool - KING Version (From \"KING\")"
+  "Daddy Cool - KING Version (From \"KING\")",
+  "Luxury",
+  "Kabhi Shaam Dhale",
+  "Teri Sexy Beauty (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Namami Gange (From \"Pyaade\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1409,6 +1410,10 @@
   },
   {
    "title": "Call Me Bae 2 review: Ananya Panday leads a stylish, silly return with heart",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Aamir Khan visibly irritated as fan approaches him for selfie at airport, he says ‘you are disturbing me’",
    "date": "2026-12-17"
   }
  ],
