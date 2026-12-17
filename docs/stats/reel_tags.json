@@ -6617,5 +6617,40 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 27
+ },
+ {
+  "id": "reel_news_am-2026-12-17",
+  "key": "callmebae2reviewananyapanday",
+  "kind": "reel_news_am",
+  "secs": 20.7,
+  "at": "2026-12-17T06:35:38+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Call Me Bae 2 review: Ananya Panday leads a stylish, si",
+   "(2 h ago) Disha Patani Reveals What Happened With Talwiinder, Cal",
+   "(3 h ago) OTT Releases This Week (Dec 14 - Dec 19): Ramayana, Cal",
+   "(under 1 h ago) Call Me Bae 2 review: Ananya Pandey shines brighter as ",
+   "(under 1 h ago) IFFK 2026 | ‘About An Intimate Matter’ is an acutely ob",
+   "(1 h ago) ‘We’re Not Backing Down’: Scout OP’s Team Takes On Jour",
+   "(2 h ago) Vishal Bhardwaj interview: You can’t make a film like ‘",
+   "(2 h ago) Nawazuddin on being judged by his looks, says Rajpal fa",
+   "(2 h ago) 'Ramayana' OTT debut: 5 scenes in extended cut LEAKED o",
+   "(3 h ago) Simi Garewal reveals reason behind writing memoir"
+  ],
+  "n_stories": 10,
+  "strength": 8,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "promo",
+  "kw": 7,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 37,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

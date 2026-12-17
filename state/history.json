@@ -582,7 +582,7 @@
   "reel_news_pm": "2026-12-16",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-16",
+  "reel_news_am": "2026-12-17",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -992,7 +992,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/gauri-khans-mumbai-restaurant-toriis-licence-suspended-fda-cites-food-safety-and-hygiene-violations-reports/articleshow/136640391.cms",
   "https://news.abplive.com/entertainment/celebrities/shruti-haasan-calls-nagaland-beautiful-country-at-hornbill-music-festival-gets-brutally-trolled-1879808",
   "https://www.bollywoodhungama.com/news/features/angelina-jolie-returns-to-india-after-20-years-visits-kaal-bhairav-temple-in-varanasi/",
   "https://www.hindustantimes.com/entertainment/bollywood/ramayana-ott-release-date-announced-ranbir-kapoor-yash-film-to-arrive-on-jiohotstar-even-as-it-continues-1900-crore-blockbuster-run-101796975440447.html",
@@ -1071,7 +1070,8 @@
   "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/",
   "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-kiara-advani-insisted-sidharth-malhotra-talk-to-her-parents-the-couple-got-engaged-during-their-first-joint-family-vacation/articleshow/136806626.cms",
-  "https://www.mid-day.com/entertainment/bollywood-news/article/koffee-with-karan-9-tara-sutaria-takes-a-dig-at-janhvi-kapoor-after-her-concert-jibe-23664397"
+  "https://www.mid-day.com/entertainment/bollywood-news/article/koffee-with-karan-9-tara-sutaria-takes-a-dig-at-janhvi-kapoor-after-her-concert-jibe-23664397",
+  "https://www.indiatoday.in/entertainment/ott/story/call-me-bae-2-review-ananya-panday-leads-a-stylish-silly-return-with-heart-3063005-2026-12-17"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1288,10 +1288,6 @@
   }
  ],
  "songs_recent": [
-  "Gehra Hua",
-  "Arz Kiya Hai | Coke Studio Bharat",
-  "Judi Jodi (From \"Ramayana\")",
-  "Aaya (From \"Ganesh : Dust To Stardust\")",
   "Jaan ‘Nisaar (Arijit)",
   "Raanjhan",
   "Tu Mil Jaaye (From \"KING\")",
@@ -1327,7 +1323,11 @@
   "Shararat",
   "Alfaaz",
   "Ram Ki Sita (From \"Ramayana\")",
-  "Mangal Rang (From \"Ramayana\")"
+  "Mangal Rang (From \"Ramayana\")",
+  "Peek A Boo",
+  "Toxic",
+  "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
+  "Daddy Cool - KING Version (From \"KING\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1405,6 +1405,10 @@
   },
   {
    "title": "Koffee With Karan 9: Tara Sutaria takes a dig at Janhvi Kapoor after her concert jibe",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Call Me Bae 2 review: Ananya Panday leads a stylish, silly return with heart",
    "date": "2026-12-17"
   }
  ],

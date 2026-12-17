@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_news_am-2026-12-17",
+  "image": "posts/20261217-0635-reel_news_am-2026-12-17.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261217-063538-reel_news_am-2026-12-17.mp4",
+  "headline": "Call Me Bae 2 review: Ananya Panday leads a stylish, silly return with heart",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Call Me Bae 2 review Ananya Panday 🔥\nSeason 2 mein Bae Aggy aur Neel ke beech phansi hai.\nReview ke mutabiq Shruti Haasan Malvika ke role mein effective addition hain.\nCall Me Bae 2 ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: India Today (link pinned in comments 👇)\n\n#callmebae2 #ananyapanday #shrutihaasan #bollywood #reelsindia\n\n(Call Me Bae 2, Call Me Bae season 2 review, Ananya Panday, Shruti Haasan, Call Me Bae 2 OTT, Ananya Panday web series, Call Me Bae 2 new series)",
+  "source": "India Today",
+  "source_url": "https://www.indiatoday.in/entertainment/ott/story/call-me-bae-2-review-ananya-panday-leads-a-stylish-silly-return-with-heart-3063005-2026-12-17",
+  "pin_comment": "Apne Ananya Panday fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Peek A Boo",
+    "artist": "Vishal Mishra",
+    "lang": "hindi",
+    "mood": "stylish, playful series vibe"
+   },
+   {
+    "title": "Toxic",
+    "artist": "Vishal Mishra, Hanita Bhambri",
+    "lang": "hindi",
+    "mood": "love triangle confusion"
+   },
+   {
+    "title": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
+    "artist": "Vishal Mishra",
+    "lang": "new",
+    "mood": "fresh romantic OTT mood"
+   },
+   {
+    "title": "Daddy Cool - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar, Boney M.",
+    "lang": "new",
+    "mood": "fun, stylish energy"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article calls her an effective addition and one of the strongest moments, not that she steals the show.",
+    "Fact corrected to match the article: Article never mentions Prime Video."
+   ],
+   "fixed": [
+    "Shruti Haasan ka Malvika role show chura leta hai, review ke mutabiq. → Review ke mutabiq Shruti Haasan Malvika ke role mein effective addition hain.",
+    "Prime Video new series → Call Me Bae 2 new series"
+   ]
+  },
+  "created_at": "2026-12-17T06:35:38+00:00"
+ },
+ {
   "id": "reel_kids_aloo-2026-12-17",
   "image": "posts/20261217-reel_kids_aloo.jpg",
   "kind": "reel",
@@ -247,77 +298,5 @@
    "fixed": []
   },
   "created_at": "2026-12-16T08:34:22+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-16",
-  "image": "posts/20261216-0635-reel_news_am-2026-12-16.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261216-063521-reel_news_am-2026-12-16.mp4",
-  "headline": "Nykaa acquires 55% stake in Deepika Padukone’s skincare brand 82°E for up to Rs 40.4 crores",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Deepika Padukone 82°E Nykaa stake deal 💼\nNykaa ki parent company FSN E-Commerce ne Deepika ke skincare brand 82°E mein 55% hissa liya.\nDeal up to Rs 40.4 crore ki hai.\n82°E ko Deepika ne khud shuru kiya tha.\nDeepika ke is business move ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#deepikapadukone #nykaa #bollywoodnews #82e #reelsindia\n\n(Deepika Padukone, Nykaa 82°E, Deepika Padukone skincare brand, Nykaa acquires 82°E stake, FSN E-Commerce Ventures, Deepika Padukone business, 82°E Nykaa deal 40.4 crore, Deepika Padukone news today)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/",
-  "pin_comment": "Apne Deepika fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Zaalima",
-    "artist": "Arijit Singh, Harshdeep Kaur",
-    "lang": "hindi",
-    "mood": "classy, big-win vibe"
-   },
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "aura = boss moment"
-   },
-   {
-    "title": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
-    "artist": "Vishal Mishra",
-    "lang": "new",
-    "mood": "smooth, fresh release"
-   },
-   {
-    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-    "artist": "Shashwat Sachdev",
-    "lang": "new",
-    "mood": "high-energy swagger"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article says consideration of up to Rs 40.4 crore."
-   ],
-   "fixed": [
-    "Deepika bolin: yeh → Deepika boli: yeh",
-    "Nykaa ki Rs 40 crore deal → Nykaa ki Rs 40.4 crore tak ki deal"
-   ]
-  },
-  "created_at": "2026-12-16T06:35:21+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-16",
-  "image": "posts/20261216-0440-reel_break_am-2026-12-16.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261216-044023-reel_break_am-2026-12-16.mp4",
-  "headline": "Priyanka Chopra is overjoyed as Pranav Bhasin's We Were Here makes it to Oscars 2027 shortlist, cheers for the team",
-  "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
-  "caption": "Priyanka Chopra is overjoyed as Pranav Bhasin's We Were Here makes it to Oscars 2027 shortlist, cheers for the team\nRiya Sharma is a content producer at Hindustan Times who lives and breathes entertainment.\nShe loves digging out the juiciest stories, spotting viral pegs and turning it into easy-to-read content.\nPasand aaya? Comment karo YES ya NO 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #bollywood #trending #india #entertainment",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html",
-  "pin_comment": "Kisi dost ko bhejo jo ye jaanna chahta hai 👇",
-  "songs": [],
-  "proof": {
-   "state": "check",
-   "fixed": [],
-   "issues": [
-    "⚙️ AUTO MODE: the planned AI Reel could not be made this time (no usable story with enough photos / a readable article), so this simple card was made WITHOUT AI. Claude's limit is NOT the reason. The words are copied from the article and nothing was fact-checked or reworded: please read it before posting."
-   ]
-  },
-  "created_at": "2026-12-16T04:40:23+00:00"
  }
 ]
