@@ -6714,5 +6714,31 @@
   "hook": "name_first",
   "photos": 2,
   "short": true
+ },
+ {
+  "id": "reel_break_night-2026-12-17",
+  "key": "alluarjunavengersdoomsdayindiakipehliscreeningallucinemashyd",
+  "kind": "reel_break_night",
+  "secs": 16.7,
+  "at": "2026-12-17T13:33:42+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Allu Arjun assembles Hyderabad for India’s First Screen"
+  ],
+  "n_stories": 1,
+  "strength": 2,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "viral_photo": 4,
+  "cover": "window",
+  "sharp": 20
  }
 ]
