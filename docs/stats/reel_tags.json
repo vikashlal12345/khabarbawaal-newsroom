@@ -6684,5 +6684,35 @@
   "viral_photo": 5,
   "cover": "window",
   "sharp": 15
+ },
+ {
+  "id": "reel_news_pm-2026-12-17",
+  "key": "anupamkhersalmankhanfriendshipamanwithalargeheart",
+  "kind": "reel_news_pm",
+  "secs": 22.5,
+  "at": "2026-12-17T10:34:39+00:00",
+  "type": "news",
+  "bar": 3,
+  "pool": [
+   "(under 1 h ago) Ramayana OTT Release: How To Watch The Film on JioHotst",
+   "(under 1 h ago) Anil Kapoor reveals why he agreed to do Alpha for Yash ",
+   "(2 h ago) Kanika Mann Reacts To Whether Her ‘Bigg Boss 20’ Exit W",
+   "(under 1 h ago) Anupam Kher Recalls Working With Salman Khan, Calls Act",
+   "(1 h ago) Chor Nikal Ke Bhaga 2 Review - Yami Gautam And Sunny Ka"
+  ],
+  "n_stories": 5,
+  "strength": 7,
+  "pick_no": 4,
+  "age_h": 0.8,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "own_life",
+  "hook_rule": "detail1",
+  "viral_photo": 6,
+  "cover": "window",
+  "sharp": 31,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true
  }
 ]

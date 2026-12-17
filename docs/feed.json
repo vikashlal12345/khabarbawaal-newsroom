@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_pm-2026-12-17",
+  "image": "posts/20261217-1034-reel_news_pm-2026-12-17.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261217-103439-reel_news_pm-2026-12-17.mp4",
+  "headline": "Anupam Kher Recalls Working With Salman Khan, Calls Actor 'A Man With A Large Heart'",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Anupam Kher Salman Khan friendship, 'a man with a large heart' 💛\n\nAnupam Kher ne Salman Khan ke saath kaam karne ko yaad kiya.\nUnhone Salman ko 'a man with a large heart' kaha.\nKuch dosti wahin se shuru hoti hai jahan ruki thi, chahe kitna bhi time guzar jaye.\n\nAapka sabse purana dost kaun hai? Ek naam likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#SalmanKhan #AnupamKher #Bollywood #BollywoodNews #reelsindia\n\n(Anupam Kher, Salman Khan, Anupam Kher Salman Khan, man with a large heart, Bollywood friendship, Salman Khan news, Anupam Kher interview, Bollywood news today)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/celebrities/anupam-kher-recalls-working-with-salman-khan-calls-actor-a-man-with-a-large-heart-1880583",
+  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Heeriye (feat. Arijit Singh)",
+    "artist": "Jasleen Royal, Arijit Singh",
+    "lang": "hindi",
+    "mood": "dosti aur yaadon wali warmth"
+   },
+   {
+    "title": "Arz Kiya Hai | Coke Studio Bharat",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "soft, dil se nikli baat"
+   },
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Ed Sheeran",
+    "lang": "new",
+    "mood": "milne ki khushi, reunion vibe"
+   },
+   {
+    "title": "Judi Jodi (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "jodi aur saath ka ehsaas"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-17T10:34:39+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-17",
   "image": "posts/20261217-0834-reel_break_noon-2026-12-17.jpg",
   "kind": "reel",
@@ -253,54 +298,5 @@
    "fixed": []
   },
   "created_at": "2026-12-16T13:35:29+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-16",
-  "image": "posts/20261216-1034-reel_news_pm-2026-12-16.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261216-103426-reel_news_pm-2026-12-16.mp4",
-  "headline": "Taapsee Pannu reveals she was surprised to feature on TIME100 Next India 2026 list: “I never believed that such a thing would happen”",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Taapsee Pannu TIME100 Next India 2026 list reaction 🌟\nTaapsee Pannu ne bataya ki TIME100 Next India 2026 list mein apna naam dekh kar woh surprise ho gayi.\nUnka kehna hai: \"I never believed that such a thing would happen\".\nYe khabar Bollywood Hungama ne report ki hai.\nTaapsee is list ki haqdaar hain? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#taapseepannu #time100 #bollywood #bollywoodnews #reelsindia\n\n(Taapsee Pannu, TIME100 Next India 2026, Taapsee Pannu TIME100, TIME100 Next list, Taapsee Pannu reaction, Taapsee Pannu latest news, Bollywood news today)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/",
-  "pin_comment": "Apne Taapsee fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Hawayein",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "proud, soft win moment"
-   },
-   {
-    "title": "Madhosh",
-    "artist": "Tanishk Bagchi, Arslan Nizami",
-    "lang": "hindi",
-    "mood": "dreamy, surprised vibe"
-   },
-   {
-    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "celebration, happy mood"
-   },
-   {
-    "title": "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-    "artist": "Neha Karode, Anvitaa Dutt",
-    "lang": "new",
-    "mood": "emotional, humble reaction"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The article does not say that 12+ sites are carrying the story. This number is unsupported."
-   ],
-   "fixed": [
-    "Ye khabar 12 se zyada sites par chal rahi hai. → Ye khabar Bollywood Hungama ne report ki hai."
-   ]
-  },
-  "created_at": "2026-12-16T10:34:26+00:00"
  }
 ]
