@@ -710,8 +710,7 @@ document.getElementById('create-go').addEventListener('click', async () => {
         }
       }
     }
-    const r = await fetch('https://ntfy.sh/' + inboxTopic, { method: 'POST', body: JSON.stringify(req) });
-    if (!r.ok) throw new Error(r.status);
+    await ntfyPost(req);
     actAdd({ job: 'create', ref: String(req.ts), title: `✍️ ${req.format === 'reel' ? '🎬 Reel' : '📰 Post'}: ${text.slice(0, 60)}`,
              state: 'run', n: 1, of: 6, text: '📨 Sent: waiting for the robot to pick it up (usually within a minute)', at: req.ts });
     showTab('activity');   // watch it here
@@ -755,8 +754,7 @@ document.getElementById('remake-go').addEventListener('click', async () => {
   try {
     if (!inboxTopic) inboxTopic = (await (await fetch('app.json?t=' + Date.now())).json()).inbox;
     const req = { type: 'create', text: text.slice(0, 1500), otp: code, ts: Math.floor(Date.now() / 1000), format: 'reel', remake: remakePost.id };
-    const r = await fetch('https://ntfy.sh/' + inboxTopic, { method: 'POST', body: JSON.stringify(req) });
-    if (!r.ok) throw new Error(r.status);
+    await ntfyPost(req);
     localSet('remaking-' + remakePost.id, String(Date.now()));
     actAdd({ job: 'create', ref: String(req.ts), title: `🔄 Remake: ${text.slice(0, 60)}`, state: 'run', n: 1, of: 6,
              text: '📨 Sent: waiting for the robot to pick it up (usually within a minute)', at: req.ts });
@@ -778,7 +776,7 @@ async function deletePost(post) {
   render();
   try {
     if (!inboxTopic) inboxTopic = (await (await fetch('app.json?t=' + Date.now())).json()).inbox;
-    await fetch('https://ntfy.sh/' + inboxTopic, { method: 'POST', body: JSON.stringify({ type: 'delete', post: post.id }) });
+    await ntfyPost({ type: 'delete', post: post.id });
     toast('🗑️ Deleted');
   } catch { toast('Hidden here; will retry when online'); }
 }
@@ -789,8 +787,7 @@ async function toggleBoost(post) {
   if (on && !confirm('Mark this post as boosted (paid promotion)?')) return;
   try {
     if (!inboxTopic) inboxTopic = (await (await fetch('app.json?t=' + Date.now())).json()).inbox;
-    const r = await fetch('https://ntfy.sh/' + inboxTopic, { method: 'POST', body: JSON.stringify({ type: 'boost', post: post.id, on }) });
-    if (!r.ok) throw new Error(r.status);
+    await ntfyPost({ type: 'boost', post: post.id, on });
     localSet('boost-' + post.id, on ? '1' : '0');
     toast(on ? '🚀 Marked as boosted' : 'Boost mark removed');
     render();
@@ -799,20 +796,53 @@ async function toggleBoost(post) {
 
 // ✅ Mark as posted (on = true) / ↩️ Undo (on = false), owner 22 Oct 2026: moves at once on this phone; the robot
 // keeps it (stats/ig_links.json) on its next run.
-async function markPosted(post, on) {
+// 17 Dec 2026 (owner: Mark as posted / Undo said 'no internet' on his computer): ntfy.sh lets one internet address make only ~60 requests per 5 minutes
+// (then answers 429 'too many requests' for a few seconds). Several open copies of the app + the Stats page used it all up, so the tap was refused.
+// Now: the post moves AT ONCE on this computer, the tap is sent with retries (waits when ntfy says 'busy'), and an unsent tap is kept and sent later.
+async function ntfyPost(body, tries = 4) {
+  let last = 0;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await fetch('https://ntfy.sh/' + inboxTopic, { method: 'POST', body: typeof body === 'string' ? body : JSON.stringify(body) });
+      if (r.ok) return r;
+      last = r.status;
+      if (r.status !== 429 && r.status < 500) break;
+    } catch (e) { last = 0; }
+    await new Promise(res => setTimeout(res, (3 + 3 * i) * 1000));
+  }
+  const err = new Error('ntfy ' + last); err.status = last; throw err;
+}
+function pendingGet() { try { return JSON.parse(localGet('pending-marks') || '{}'); } catch { return {}; } }
+function queuePending(id, on) { const p = pendingGet(); p[id] = { on, t: Math.floor(Date.now() / 1000) }; localSet('pending-marks', JSON.stringify(p)); }
+let flushingMarks = false;
+async function flushPending() {
+  if (flushingMarks || document.hidden) return;
+  const p = pendingGet(), ids = Object.keys(p);
+  if (!ids.length) return;
+  flushingMarks = true;
   try {
     if (!inboxTopic) inboxTopic = (await (await fetch('app.json?t=' + Date.now())).json()).inbox;
-    const r = await fetch('https://ntfy.sh/' + inboxTopic, { method: 'POST',
-      body: JSON.stringify({ type: on ? 'posted' : 'unposted', post: post.id }) });
-    if (!r.ok) throw new Error(r.status);
-    if (on) { localSet('linked-' + post.id, 'posted'); localDel('unposted-' + post.id); }
-    else { localDel('linked-' + post.id); localSet('unposted-' + post.id, '1'); }
-    localSet('markt-' + post.id, String(Math.floor(Date.now() / 1000)));   // so the newest tap wins over another phone's
-    delete remoteMarks[post.id];
-    toast(on ? '✅ Moved to Posted' : '↩️ Moved back to Posts');
-    render();
+    for (const id of ids) {
+      try { await ntfyPost({ type: p[id].on ? 'posted' : 'unposted', post: id }, 2); delete p[id]; localSet('pending-marks', JSON.stringify(p)); }
+      catch (e) { break; }
+    }
+  } catch {}
+  flushingMarks = false;
+}
+async function markPosted(post, on) {
+  if (on) { localSet('linked-' + post.id, 'posted'); localDel('unposted-' + post.id); }
+  else { localDel('linked-' + post.id); localSet('unposted-' + post.id, '1'); }
+  localSet('markt-' + post.id, String(Math.floor(Date.now() / 1000)));   // so the newest tap wins over another device's
+  delete remoteMarks[post.id];
+  render(); updateTabs();
+  toast(on ? '✅ Moved to Posted' : '↩️ Moved back to Posts');
+  try {
+    if (!inboxTopic) inboxTopic = (await (await fetch('app.json?t=' + Date.now())).json()).inbox;
+    await ntfyPost({ type: on ? 'posted' : 'unposted', post: post.id });
+    const p = pendingGet(); if (p[post.id]) { delete p[post.id]; localSet('pending-marks', JSON.stringify(p)); }
   } catch (e) {
-    toast('Could not save (no internet?). Try again.');
+    queuePending(post.id, on);
+    toast('Saved on this computer. The sync service is busy (' + (e.status ? 'code ' + e.status : 'no connection') + '): will send it again soon.');
   }
 }
 function localDel(k) { try { localStorage.removeItem(k); } catch {} }
@@ -912,8 +942,13 @@ function actAdd(ev) {
   actSave(a);
   return isFinal(ev.state) && !(old && isFinal(old.state));
 }
+let lastStatusPoll = 0;
 async function pollStatus() {
   if (document.hidden) return;
+  // 17 Dec 2026: ntfy.sh allows only ~60 requests per 5 minutes per internet address: check every 10 s only while something is being made or the Activity tab is open, else once a minute
+  const busy = tab === 'activity' || Object.values(actGet()).some(a => !isFinal(a.state) && a.at && Date.now() / 1000 - a.at < 1200);
+  if (!busy && Date.now() - lastStatusPoll < 55000) return;
+  lastStatusPoll = Date.now();
   try {
     if (!statusTopic) {
       const cfg = await (await fetch('app.json?t=' + Date.now())).json();
@@ -972,9 +1007,10 @@ document.getElementById('activity').addEventListener('click', e => {   // tap a 
   if (row) openPost(row.dataset.post);
 });
 setInterval(pollStatus, 10000);
-setInterval(pollMarks, 30000);
+setInterval(pollMarks, 120000);
+setInterval(flushPending, 60000);
 
-document.addEventListener('visibilitychange', () => { if (!document.hidden) { load(); pollStatus(); } });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { load(); pollStatus(); flushPending(); } });
 // 🔔 Phone alerts: the robot (push.py) notifies this phone when a post is ready. iPhone allows it only
 // in the app opened from the Home Screen icon, after a tap here; the phone's push address goes to the inbox.
 let swReg = null;
