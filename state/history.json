@@ -440,7 +440,8 @@
   "5329220d1de7",
   "7045d88cc10f",
   "7b8a5efd22bb",
-  "3f6b6e934128"
+  "3f6b6e934128",
+  "f370b420a02a"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -587,7 +588,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-16",
+  "reel_news_early": "2026-12-17",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-16",
   "reel_break_noon": "2026-12-16",
@@ -991,7 +992,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/gulshan-devaiah-marries-ex-wife-kallirroi-tziafeta-again-6-years-after-divorce-shares-adorable-pics-from-second-chapter-of-their-lives-together-101796900327581.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collection-day-7-salman-khan-film-earns-rs-46-40-cr-worldwide-trails-sikandar-by-rs-115-cr-records-8-6-daily-decline/articleshow/136639280.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/gauri-khans-mumbai-restaurant-toriis-licence-suspended-fda-cites-food-safety-and-hygiene-violations-reports/articleshow/136640391.cms",
   "https://news.abplive.com/entertainment/celebrities/shruti-haasan-calls-nagaland-beautiful-country-at-hornbill-music-festival-gets-brutally-trolled-1879808",
@@ -1070,7 +1070,8 @@
   "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/",
   "https://www.msn.com/en-in/entertainment/other/oscars-2027-india-s-gondhal-angh-and-ramayana-out-of-race/ar-AA2jDO1k",
   "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/",
-  "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962"
+  "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-kiara-advani-insisted-sidharth-malhotra-talk-to-her-parents-the-couple-got-engaged-during-their-first-joint-family-vacation/articleshow/136806626.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1287,10 +1288,6 @@
   }
  ],
  "songs_recent": [
-  "Tabaahi (From \"Toxic\")",
-  "Alfaaz",
-  "Namami Gange (From \"Pyaade\")",
-  "Main Ram (From \"Ramayana\")",
   "Shararat",
   "Toxic",
   "Aaya (From \"Ganesh : Dust To Stardust\")",
@@ -1326,7 +1323,11 @@
   "Akhiyaan Gulaab",
   "Tu hai kahan",
   "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")"
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+  "Tera Hoke Rahoon",
+  "Teri Meri Kahaani",
+  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1350,34 +1351,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Shijin wins Bigg Boss Malayalam Season 8; Azif is runner-up",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Shraddha nearly confirms relationship with Rahul Mody",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Akshay introduces Nitara to Bebo-Saif - WATCH",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Disha Patani Addresses Bizarre Internet Rumours on Koffee With Karan Season 9",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Kaun Banega Crorepati 18: Amitabh Bachchan recalls travelling without a ticket during his student days in Nainital",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Ramayana Box Office: Ranbir Kapoor starrer collects Rs 1048 crore in 39 days, inches closer to becoming highest grosser Bollywood film",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Vijay Hazare Trophy: Sooryavanshi hits ton on captaincy debut, Sudharsan slams double century; Pant disappoints",
-   "date": "2026-12-14"
-  },
   {
    "title": "Saif Ali Khan hits back at absent father jibe after Ibrahim Ali Khan's Koffee With Karan confession, Sara Ali Khan defends him with childhood pics",
    "date": "2026-12-15"
@@ -1425,6 +1398,10 @@
   {
    "title": "Karan Johar opens up on his romance life as he 'misses being in love', says ‘There’s a loneliness...’",
    "date": "2026-12-16"
+  },
+  {
+   "title": "When Kiara Advani insisted Sidharth Malhotra talk to her parents",
+   "date": "2026-12-17"
   }
  ],
  "claude_limit": {

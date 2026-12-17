@@ -6555,5 +6555,36 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 22
+ },
+ {
+  "id": "reel_news_early-2026-12-17",
+  "key": "kiaraadvanisidharthmalhotraproposalsepehleparentskipermissio",
+  "kind": "reel_news_early",
+  "secs": 20.4,
+  "at": "2026-12-17T02:33:52+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Disha Patani reveals why Talwiinder romance did not wor",
+   "(under 1 h ago) From CSK net bowler to IPL with Punjab Kings: How Dhoni",
+   "(under 1 h ago) When Kiara Advani insisted Sidharth Malhotra talk to he",
+   "(2 h ago) 'Eetha' box office collections day 13 vs 'Gunmaaster G9",
+   "(2 h ago) Ananya Panday gushes over Suhana Khan's big-screen debu",
+   "(2 h ago) Medha Rana says Bollywood parties don't help actors get"
+  ],
+  "n_stories": 6,
+  "strength": 9,
+  "pick_no": 3,
+  "age_h": 0.8,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 28,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
