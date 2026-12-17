@@ -6586,5 +6586,36 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-17",
+  "key": "tarasutariajanhvikapoorkoffeewithkaran9rapidfirecheekyswipe",
+  "kind": "reel_break_am",
+  "secs": 15.4,
+  "at": "2026-12-17T04:34:31+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Koffee With Karan 9: Tara Sutaria takes a dig at Janhvi",
+   "(4 h ago) Medha Rana says Bollywood parties don't help actors get",
+   "(1 h ago) OTT Releases This Week (Dec 14 - Dec 19): Ramayana, Cal",
+   "(2 h ago) Anupam Kher Tells Salman Khan 'I'm Speaking, Mai Aapse ",
+   "(4 h ago) Ananya Panday gushes over Suhana Khan's big-screen debu",
+   "(under 1 h ago) Nawazuddin on being judged by his looks, says Rajpal fa",
+   "(under 1 h ago) 'Ramayana' OTT debut: 5 scenes in extended cut LEAKED o",
+   "(under 1 h ago) Simi Garewal reveals reason behind writing memoir"
+  ],
+  "n_stories": 8,
+  "strength": 8,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 27
  }
 ]

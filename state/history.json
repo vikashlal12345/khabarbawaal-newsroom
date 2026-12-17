@@ -590,14 +590,14 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-17",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-16",
+  "reel_break_am": "2026-12-17",
   "reel_break_noon": "2026-12-16",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
   "reel_break_night": "2026-12-16"
  },
- "inbox_since": "82wQMslblfuZ",
+ "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
   "787116:59703335",
   "814441:59708591",
@@ -992,7 +992,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collection-day-7-salman-khan-film-earns-rs-46-40-cr-worldwide-trails-sikandar-by-rs-115-cr-records-8-6-daily-decline/articleshow/136639280.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/gauri-khans-mumbai-restaurant-toriis-licence-suspended-fda-cites-food-safety-and-hygiene-violations-reports/articleshow/136640391.cms",
   "https://news.abplive.com/entertainment/celebrities/shruti-haasan-calls-nagaland-beautiful-country-at-hornbill-music-festival-gets-brutally-trolled-1879808",
   "https://www.bollywoodhungama.com/news/features/angelina-jolie-returns-to-india-after-20-years-visits-kaal-bhairav-temple-in-varanasi/",
@@ -1071,7 +1070,8 @@
   "https://www.msn.com/en-in/entertainment/other/oscars-2027-india-s-gondhal-angh-and-ramayana-out-of-race/ar-AA2jDO1k",
   "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/",
   "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-kiara-advani-insisted-sidharth-malhotra-talk-to-her-parents-the-couple-got-engaged-during-their-first-joint-family-vacation/articleshow/136806626.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-kiara-advani-insisted-sidharth-malhotra-talk-to-her-parents-the-couple-got-engaged-during-their-first-joint-family-vacation/articleshow/136806626.cms",
+  "https://www.mid-day.com/entertainment/bollywood-news/article/koffee-with-karan-9-tara-sutaria-takes-a-dig-at-janhvi-kapoor-after-her-concert-jibe-23664397"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1288,10 +1288,6 @@
   }
  ],
  "songs_recent": [
-  "Shararat",
-  "Toxic",
-  "Aaya (From \"Ganesh : Dust To Stardust\")",
-  "Daddy Cool - KING Version (From \"KING\")",
   "Gehra Hua",
   "Arz Kiya Hai | Coke Studio Bharat",
   "Judi Jodi (From \"Ramayana\")",
@@ -1327,7 +1323,11 @@
   "Tera Hoke Rahoon",
   "Teri Meri Kahaani",
   "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "Shararat",
+  "Alfaaz",
+  "Ram Ki Sita (From \"Ramayana\")",
+  "Mangal Rang (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1401,6 +1401,10 @@
   },
   {
    "title": "When Kiara Advani insisted Sidharth Malhotra talk to her parents",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Koffee With Karan 9: Tara Sutaria takes a dig at Janhvi Kapoor after her concert jibe",
    "date": "2026-12-17"
   }
  ],
