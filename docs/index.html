@@ -269,11 +269,27 @@ async function copyComment(post) {
   }
 }
 
-// YouTube Shorts text (owner 3 Dec 2026): title = the Reel's hook, description = the caption without the Instagram-only parts (Follow line, keyword block, hashtags) + 3 hashtags.
+// YouTube Shorts text (owner 3 Dec 2026): title = the Reel's headline. 17 Dec 2026 (Studio analysis: titles were cut mid-sentence at 95 characters):
+// about 70 characters, cut at a natural break (comma, colon, 'as', 'after'...), never ending on a dangling word or an open quote.
 function ytTitle(post) {
   let t = String(post.headline || '').replace(/^\s*Sanatan Vigyan:\s*/i, '').replace(/\s+/g, ' ').trim();
   if (t && t === t.toUpperCase()) t = t.toLowerCase().replace(/(^|[\s:])([a-z])/g, (m, a, b) => a + b.toUpperCase());
-  if (t.length > 95) t = t.slice(0, 95).replace(/\s+\S*$/, '').trim();
+  t = t.replace(/[‘’]/g, "'").replace(/[“”]/g, '"');
+  const MAX = 70;
+  if (t.length > MAX) {
+    // prefer a natural break (comma, dash, colon, or a joining word) in the second half of the allowed length
+    const cut = t.slice(0, MAX + 1);
+    let best = -1;
+    const re = /,\s|\s[-–—]\s|:\s|\s(?:as|after|while|amid|but|says|said|and|ahead of|before)\s/g;
+    let m;
+    while ((m = re.exec(cut)) !== null) { if (m.index >= 28 && m.index <= MAX) best = m.index; }
+    t = best > 0 ? cut.slice(0, best) : cut.replace(/\s+\S*$/, '');
+  }
+  // never end on a dangling word, quote or punctuation
+  const STOP = /\s+(?:a|an|the|of|to|in|on|at|for|and|or|as|after|with|from|by|that|is|his|her|its|their|over|about|into|says|said|without|during|when|who|which|than|because|while|amid|ahead)$/i;
+  for (let i = 0; i < 4; i++) t = t.replace(/[\s,:;\-–—'"]+$/, '').replace(STOP, '');
+  if ((t.match(/"/g) || []).length % 2) t = t.replace(/"/g, '');
+  if ((t.match(/'/g) || []).length % 2 && /(^|\s)'/.test(t)) t = t.replace(/(^|\s)'/g, '$1');
   return t || 'KhabarBawaal';
 }
 function ytDesc(post) {
