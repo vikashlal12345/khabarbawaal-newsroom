@@ -447,7 +447,8 @@
   "9559ecdeb103",
   "c57aed509736",
   "1bc6c82a6a11",
-  "515e992ca4ad"
+  "515e992ca4ad",
+  "4762aba18ab5"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -585,7 +586,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-17",
+  "reel_news_pm": "2026-12-18",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-18",
@@ -998,7 +999,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/jimmy-shergill-says-rajkumar-hirani-said-no-to-munna-bhai-3-in-front-of-him-adds-munna-bhai-chale-america-might-not-be-politically-relevant-now/articleshow/136674047.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/padmini-kolhapure-says-she-missed-out-on-silsila-ek-duuje-ke-liye-tohfa-due-to-date-issues-101797067092243.html",
   "https://www.bollywoodhungama.com/news/bollywood/veteran-cinematographer-pravin-bhatt-father-of-filmmaker-vikram-bhatt-passes-away-at-90/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shobhaa-de-reacts-to-sara-ali-khans-chachi-dig-while-defending-brother-ibrahim-ali-khan-shame-on-karan-johar-alia-bhatt/articleshow/136689483.cms",
@@ -1077,7 +1077,8 @@
   "https://news.abplive.com/entertainment/centre-issues-advisory-to-netflix-over-sukesh-chandrashekhar-documentary-flags-juvenile-justice-act-compliance-1880620",
   "https://www.bollywoodhungama.com/news/features/neetu-kapoor-reveals-she-takes-alia-bhatt-side-over-son-ranbir-kapoor-during-arguments/",
   "https://news.abplive.com/entertainment/celebrities/anupam-kher-calls-rajinikanth-a-phenomenon-reveals-why-he-changed-into-track-pants-to-meet-him-1880664",
-  "https://indianexpress.com/article/entertainment/web-series/aryan-khan-cheeky-dig-shah-rukh-khan-filmfare-win-his-expression-when-someone-else-wins-11011080/"
+  "https://indianexpress.com/article/entertainment/web-series/aryan-khan-cheeky-dig-shah-rukh-khan-filmfare-win-his-expression-when-someone-else-wins-11011080/",
+  "https://www.hindustantimes.com/entertainment/bollywood/making-films-in-golmaal-franchise-a-responsibility-says-rohit-shetty-101797588604609.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1294,9 +1295,6 @@
   }
  ],
  "songs_recent": [
-  "Tera Hoke Rahoon",
-  "Teri Meri Kahaani",
-  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
   "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
   "Shararat",
   "Alfaaz",
@@ -1333,7 +1331,10 @@
   "Daddy Cool - KING Version (From \"KING\")",
   "Tu Mil Jaaye (From \"KING\")",
   "Dilruba Dilnasheen",
-  "Ashke"
+  "Ashke",
+  "Ez-Ez",
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+  "Jhumka Patola (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1419,6 +1420,10 @@
   },
   {
    "title": "Aryan Khan’s cheeky dig at Shah Rukh Khan after award win: ‘His expression when someone else wins’",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Making films in 'Golmaal' franchise a responsibility, says Rohit Shetty",
    "date": "2026-12-18"
   }
  ],
