@@ -6826,5 +6826,38 @@
   "hook": "question",
   "photos": 2,
   "short": true
+ },
+ {
+  "id": "reel_break_noon-2026-12-18",
+  "key": "aryankhanshahrukhkhanfilmfareottawards2026speech",
+  "kind": "reel_break_noon",
+  "secs": 16.5,
+  "at": "2026-12-18T08:34:50+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(1 h ago) Aryan Khan’s cheeky dig at Shah Rukh Khan after award w",
+   "(2 h ago) Anurag Kashyap-presented horror short Chaar Diwaari to ",
+   "(under 1 h ago) PSL team owner Salman faces rape charges in US",
+   "(2 h ago) ‘Chor Nikal Ke Bhaga 2’ movie review: Too many twists t",
+   "(1 h ago) Seema Pahwa says feminism reduced to ‘smoking, drinking",
+   "(2 h ago) Tehseen Poonawalla slams Indians watching Pakistani sho",
+   "(2 h ago) Ashutosh Gowariker finalizes match atmosphere near pare",
+   "(2 h ago) Salman Khan Signs Cricket Bats, Season Balls For Fans A",
+   "(2 h ago) From ‘Ikkis’ to ‘Satluj’: Best Hindi films of 2026",
+   "(2 h ago) Singer Shalmali Kholgade rejects censorship rules on In"
+  ],
+  "n_stories": 11,
+  "strength": 9,
+  "pick_no": 1,
+  "age_h": 1.5,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "window",
+  "sharp": 22
  }
 ]

@@ -446,7 +446,8 @@
   "490e4ab26e46",
   "9559ecdeb103",
   "c57aed509736",
-  "1bc6c82a6a11"
+  "1bc6c82a6a11",
+  "515e992ca4ad"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -596,7 +597,7 @@
   "reel_news_early": "2026-12-18",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-18",
-  "reel_break_noon": "2026-12-17",
+  "reel_break_noon": "2026-12-18",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -997,7 +998,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/kya-zamaana-tha-concert-sanjay-dutt-madhuri-dixit-turn-singers-sing-khalnayak-title-song-and-paalkhi-mein-hoke-sawaar-jackie-shroff-reveals-mera-kanyadaan-bhi-subhash-g/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/jimmy-shergill-says-rajkumar-hirani-said-no-to-munna-bhai-3-in-front-of-him-adds-munna-bhai-chale-america-might-not-be-politically-relevant-now/articleshow/136674047.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/padmini-kolhapure-says-she-missed-out-on-silsila-ek-duuje-ke-liye-tohfa-due-to-date-issues-101797067092243.html",
   "https://www.bollywoodhungama.com/news/bollywood/veteran-cinematographer-pravin-bhatt-father-of-filmmaker-vikram-bhatt-passes-away-at-90/",
@@ -1076,7 +1076,8 @@
   "https://www.hindustantimes.com/htcity/cinema/allu-arjun-assembles-hyderabad-for-india-s-first-screening-of-avengers-doomsday-101797508540921.html",
   "https://news.abplive.com/entertainment/centre-issues-advisory-to-netflix-over-sukesh-chandrashekhar-documentary-flags-juvenile-justice-act-compliance-1880620",
   "https://www.bollywoodhungama.com/news/features/neetu-kapoor-reveals-she-takes-alia-bhatt-side-over-son-ranbir-kapoor-during-arguments/",
-  "https://news.abplive.com/entertainment/celebrities/anupam-kher-calls-rajinikanth-a-phenomenon-reveals-why-he-changed-into-track-pants-to-meet-him-1880664"
+  "https://news.abplive.com/entertainment/celebrities/anupam-kher-calls-rajinikanth-a-phenomenon-reveals-why-he-changed-into-track-pants-to-meet-him-1880664",
+  "https://indianexpress.com/article/entertainment/web-series/aryan-khan-cheeky-dig-shah-rukh-khan-filmfare-win-his-expression-when-someone-else-wins-11011080/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1293,10 +1294,6 @@
   }
  ],
  "songs_recent": [
-  "Akhiyaan Gulaab",
-  "Tu hai kahan",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
   "Tera Hoke Rahoon",
   "Teri Meri Kahaani",
   "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
@@ -1332,7 +1329,11 @@
   "His Aura Hits You",
   "Zaalima",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
-  "Baliye (From \"Moonwalk\")"
+  "Baliye (From \"Moonwalk\")",
+  "Daddy Cool - KING Version (From \"KING\")",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Dilruba Dilnasheen",
+  "Ashke"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1414,6 +1415,10 @@
   },
   {
    "title": "Anupam Kher Calls Rajinikanth A 'Phenomenon', Reveals Why He Changed Into Track Pants To Meet Him",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Aryan Khan’s cheeky dig at Shah Rukh Khan after award win: ‘His expression when someone else wins’",
    "date": "2026-12-18"
   }
  ],
