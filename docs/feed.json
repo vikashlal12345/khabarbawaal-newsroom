@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_am-2026-12-18",
+  "image": "posts/20261218-0434-reel_break_am-2026-12-18.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261218-043450-reel_break_am-2026-12-18.mp4",
+  "headline": "Neetu Kapoor reveals she takes Alia Bhatt’s side over son Ranbir Kapoor during arguments",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Neetu Kapoor Alia Bhatt Ranbir Kapoor Kareena Kapoor Khan What Women Want promo 🎬\nKareena ke show What Women Want ke promo mein Neetu se poocha gaya, jhagde mein Ranbir aur Alia mein se kiski side?\nNeetu ne bina hichkichaye Alia ko chuna.\nGossip call wale sawal par Neetu ne Kareena ka naam liya.\nNeetu ka Alia ki side lena sahi tha? HAAN ya NA 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #neetukapoor #aliabhatt #ranbirkapoor #kareenakapoor\n\n(Neetu Kapoor, Alia Bhatt, Ranbir Kapoor, Kareena Kapoor Khan, What Women Want, Neetu Kapoor Alia Bhatt, Kapoor bahu, What Women Want promo)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/neetu-kapoor-reveals-she-takes-alia-bhatt-side-over-son-ranbir-kapoor-during-arguments/",
+  "pin_comment": "Apne Neetu Kapoor aur Alia fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "pyaar bhara family bond"
+   },
+   {
+    "title": "Pal Pal Dil Ke Paas - Title Track",
+    "artist": "Arijit Singh, Parampara Tandon",
+    "lang": "hindi",
+    "mood": "saas-bahu pyaar, soft vibe"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "rishton ki warmth"
+   },
+   {
+    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "soft family moment"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-18T04:34:50+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-18",
   "image": "posts/20261218-0235-reel_news_early-2026-12-18.jpg",
   "kind": "reel",
@@ -253,50 +298,5 @@
    "fixed": []
   },
   "created_at": "2026-12-17T04:42:05+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-17",
-  "image": "posts/20261217-0434-reel_break_am-2026-12-17.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261217-043431-reel_break_am-2026-12-17.mp4",
-  "headline": "Koffee With Karan 9: Tara Sutaria takes a dig at Janhvi Kapoor after her concert jibe",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Tara Sutaria Janhvi Kapoor Koffee With Karan 9 rapid-fire cheeky swipe 🔥\nRapid-fire mein celebrities ke liye advice maangi gayi.\nNora Fatehi ne Tara se sawaal puchha.\nJanhvi ke naam par Tara ke bas 4 words: \"Bhai, apna dekh le\".\nTara ka Janhvi ko jawab sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Mid-Day (link pinned in comments 👇)\n\n#reelsindia #KoffeeWithKaran #TaraSutaria #JanhviKapoor #Bollywood\n\n(Tara Sutaria, Janhvi Kapoor, Koffee With Karan 9, Koffee With Karan Season 9, Nora Fatehi, Tara Sutaria Janhvi Kapoor, Bollywood catfight, rapid-fire round)",
-  "source": "Mid-Day",
-  "source_url": "https://www.mid-day.com/entertainment/bollywood-news/article/koffee-with-karan-9-tara-sutaria-takes-a-dig-at-janhvi-kapoor-after-her-concert-jibe-23664397",
-  "pin_comment": "Apne Janhvi ya Tara fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Shararat",
-    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
-    "lang": "hindi",
-    "mood": "sharp dig = shararat"
-   },
-   {
-    "title": "Alfaaz",
-    "artist": "Hamza Malik, Zain Zohaib",
-    "lang": "hindi",
-    "mood": "words ka vaar"
-   },
-   {
-    "title": "Ram Ki Sita (From \"Ramayana\")",
-    "artist": "Vivek Mishra, Kumar Vishwas",
-    "lang": "new",
-    "mood": "naya gaana, soft contrast"
-   },
-   {
-    "title": "Mangal Rang (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "fresh release, bright vibe"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-17T04:34:31+00:00"
  }
 ]

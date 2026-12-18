@@ -6769,5 +6769,35 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-18",
+  "key": "neetukapooraliabhattranbirkapoorkareenakapoorkhanwhatwomenwa",
+  "kind": "reel_break_am",
+  "secs": 17.2,
+  "at": "2026-12-18T04:34:50+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) ‘Rs 370 Biryani Row’: Supreme Court Orders Transfer Of ",
+   "(under 1 h ago) Neetu Kapoor reveals she takes Alia Bhatt’s side over s",
+   "(under 1 h ago) DJ Snake teases possible collaboration with AR Rahman",
+   "(under 1 h ago) Lawrence Bishnoi Gang’s Ritik Boxer Hired Men To Open F",
+   "(1 h ago) 'Eetha' actor Akshay Kharodia opens up on playing Shrad",
+   "(2 h ago) Mahesh Bhupathi recalls dating Lara Dutta while divorce",
+   "(2 h ago) Salman Khan almost launched Deepika Padukone"
+  ],
+  "n_stories": 7,
+  "strength": 9,
+  "pick_no": 2,
+  "age_h": -3.0,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 44
  }
 ]

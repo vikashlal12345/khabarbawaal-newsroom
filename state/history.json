@@ -444,7 +444,8 @@
   "f370b420a02a",
   "47875185b04f",
   "490e4ab26e46",
-  "9559ecdeb103"
+  "9559ecdeb103",
+  "c57aed509736"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -593,7 +594,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-18",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-17",
+  "reel_break_am": "2026-12-18",
   "reel_break_noon": "2026-12-17",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -995,7 +996,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vicky-kaushal-and-aneet-padda-eyed-for-karan-johars-next-directorial-venture-report/articleshow/136670088.cms",
   "https://www.msn.com/en-in/entertainment/celebrities/is-honey-singh-reuniting-with-badshah-on-koffee-with-karan-9-here-s-the-truth/ar-AA2joBIU",
   "https://www.bollywoodhungama.com/news/features/kya-zamaana-tha-concert-sanjay-dutt-madhuri-dixit-turn-singers-sing-khalnayak-title-song-and-paalkhi-mein-hoke-sawaar-jackie-shroff-reveals-mera-kanyadaan-bhi-subhash-g/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/jimmy-shergill-says-rajkumar-hirani-said-no-to-munna-bhai-3-in-front-of-him-adds-munna-bhai-chale-america-might-not-be-politically-relevant-now/articleshow/136674047.cms",
@@ -1074,7 +1074,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/aamir-khan-visibly-irritated-as-fan-approaches-him-for-selfie-at-airport-he-says-you-are-disturbing-me-101797484977810.html",
   "https://news.abplive.com/entertainment/celebrities/anupam-kher-recalls-working-with-salman-khan-calls-actor-a-man-with-a-large-heart-1880583",
   "https://www.hindustantimes.com/htcity/cinema/allu-arjun-assembles-hyderabad-for-india-s-first-screening-of-avengers-doomsday-101797508540921.html",
-  "https://news.abplive.com/entertainment/centre-issues-advisory-to-netflix-over-sukesh-chandrashekhar-documentary-flags-juvenile-justice-act-compliance-1880620"
+  "https://news.abplive.com/entertainment/centre-issues-advisory-to-netflix-over-sukesh-chandrashekhar-documentary-flags-juvenile-justice-act-compliance-1880620",
+  "https://www.bollywoodhungama.com/news/features/neetu-kapoor-reveals-she-takes-alia-bhatt-side-over-son-ranbir-kapoor-during-arguments/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1291,10 +1292,6 @@
   }
  ],
  "songs_recent": [
-  "Baarish",
-  "Sahiba",
-  "O Ragho (From \"Ramayana\")",
-  "Ram Aarti - Siyavar Ram Ji (From \"Ramayana\")",
   "Hawayein",
   "Madhosh",
   "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
@@ -1330,7 +1327,11 @@
   "Antidote",
   "Ez-Ez",
   "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-  "Main Ram (From \"Ramayana\")"
+  "Main Ram (From \"Ramayana\")",
+  "Jo Tum Mere Ho",
+  "Pal Pal Dil Ke Paas - Title Track",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1404,6 +1405,10 @@
   },
   {
    "title": "Centre Issues Advisory To Netflix Over Sukesh Chandrashekhar Documentary, Flags Juvenile Justice Act Compliance",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Neetu Kapoor reveals she takes Alia Bhatt’s side over son Ranbir Kapoor during arguments",
    "date": "2026-12-18"
   }
  ],
