@@ -6888,5 +6888,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-18",
+  "key": "tarasutariakoffeewithkaran9accentcopyaurjanhvikapoorrapidfir",
+  "kind": "reel_break_night",
+  "secs": 16.5,
+  "at": "2026-12-18T13:35:30+00:00",
+  "type": "breaking",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) Koffee with Karan 9: Sara and Tara's viral one-liners r",
+   "(1 h ago) Nagarjuna breaks silence on buying house for Tabu, says",
+   "(2 h ago) Udta Teer OTT Release: Ayushmann Khurrana, Sara Ali Kha",
+   "(3 h ago) Udta Teer OTT release: Ayushmann Khurrana and Sara Ali "
+  ],
+  "n_stories": 4,
+  "strength": 9,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "window",
+  "sharp": 45
  }
 ]

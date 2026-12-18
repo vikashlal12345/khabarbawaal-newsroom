@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_break_night-2026-12-18",
+  "image": "posts/20261218-1335-reel_break_night-2026-12-18.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261218-133530-reel_break_night-2026-12-18.mp4",
+  "headline": "Koffee with Karan 9: Sara and Tara's viral one-liners rock internet",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Tara Sutaria Koffee With Karan 9 accent copy aur Janhvi Kapoor rapid-fire 🔥\nNora Fatehi ne rapid-fire mein Tara se advice maangi.\nTara ne Bollywood ke do accents copy kiye, fans ne Kareena aur Ananya guess kiye.\nJanhvi ka purana jibe: \"Never take her to a concert.\" Kisi ne feud confirm nahi kiya.\nTara ka jawab sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Newspoint (link pinned in comments 👇)\n\n#reelsindia #KoffeeWithKaran #TaraSutaria #JanhviKapoor #NoraFatehi\n\n(Tara Sutaria, Janhvi Kapoor, Koffee With Karan 9, Nora Fatehi, Ananya Panday, Tara accent, Kareena Kapoor, Bollywood rapid fire)",
+  "source": "Newspoint",
+  "source_url": "https://www.msn.com/en-in/entertainment/celebrities/koffee-with-karan-9-sara-and-tara-s-viral-one-liners-rock-internet/ar-AA2jRw6T",
+  "pin_comment": "Apne Tara Sutaria fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Madhosh",
+    "artist": "Tanishk Bagchi, Arslan Nizami",
+    "lang": "hindi",
+    "mood": "masti bhara, dono ki jodi"
+   },
+   {
+    "title": "Soulmate",
+    "artist": "Badshah, Arijit Singh",
+    "lang": "hindi",
+    "mood": "dosti wali vibe"
+   },
+   {
+    "title": "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
+    "artist": "Neha Karode, Anvitaa Dutt",
+    "lang": "new",
+    "mood": "naya gaana, soft vibe"
+   },
+   {
+    "title": "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "filmy touch"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Sara Ali Khan is not part of the story; the article does not mention her.",
+    "Fact corrected to match the article: Sara Ali Khan is not mentioned in the article; Ananya Panday is the person in the story."
+   ],
+   "fixed": [
+    "Sara Ali Khan Tara Sutaria Koffee With Karan 9 → Tara Sutaria Koffee With Karan 9",
+    "Sara Ali Khan → Ananya Panday"
+   ]
+  },
+  "created_at": "2026-12-18T13:35:30+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-18",
   "image": "posts/20261218-1033-reel_news_pm-2026-12-18.jpg",
   "kind": "reel",
@@ -217,95 +268,5 @@
    "fixed": []
   },
   "created_at": "2026-12-18T02:35:25+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-17",
-  "image": "posts/20261217-1333-reel_break_night-2026-12-17.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261217-133342-reel_break_night-2026-12-17.mp4",
-  "headline": "Allu Arjun assembles Hyderabad for India’s First Screening of Avengers: Doomsday",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Allu Arjun Avengers: Doomsday India ki pehli screening Allu Cinemas Hyderabad 🎬\nAllu Arjun ne apne Allu Cinemas mein Marvel ka mela laga diya.\nFamily aur Telugu industry ke bade naam screening mein aaye.\nRusso Brothers ka khaas message bhi chala.\nAllu Arjun ki is screening ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #AlluArjun #AvengersDoomsday #Marvel #AlluCinemas\n\n(Allu Arjun, Avengers Doomsday, Allu Arjun Avengers screening, Allu Cinemas Hyderabad, Russo Brothers, Marvel India, Bunny, Avengers Doomsday India screening)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/htcity/cinema/allu-arjun-assembles-hyderabad-for-india-s-first-screening-of-avengers-doomsday-101797508540921.html",
-  "pin_comment": "Apne Allu Arjun fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-    "artist": "Shashwat Sachdev",
-    "lang": "new",
-    "mood": "Avengers hype = same film"
-   },
-   {
-    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "swag entry, party vibe"
-   },
-   {
-    "title": "Straight Up",
-    "artist": "Karan Aujla & MXRCI",
-    "lang": "hindi",
-    "mood": "star swag, hype"
-   },
-   {
-    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-    "artist": "Shashwat Sachdev, Shahzad Ali",
-    "lang": "hindi",
-    "mood": "mass entry energy"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-17T13:33:42+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-17",
-  "image": "posts/20261217-1034-reel_news_pm-2026-12-17.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261217-103439-reel_news_pm-2026-12-17.mp4",
-  "headline": "Anupam Kher Recalls Working With Salman Khan, Calls Actor 'A Man With A Large Heart'",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Anupam Kher Salman Khan friendship, 'a man with a large heart' 💛\n\nAnupam Kher ne Salman Khan ke saath kaam karne ko yaad kiya.\nUnhone Salman ko 'a man with a large heart' kaha.\nKuch dosti wahin se shuru hoti hai jahan ruki thi, chahe kitna bhi time guzar jaye.\n\nAapka sabse purana dost kaun hai? Ek naam likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#SalmanKhan #AnupamKher #Bollywood #BollywoodNews #reelsindia\n\n(Anupam Kher, Salman Khan, Anupam Kher Salman Khan, man with a large heart, Bollywood friendship, Salman Khan news, Anupam Kher interview, Bollywood news today)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/anupam-kher-recalls-working-with-salman-khan-calls-actor-a-man-with-a-large-heart-1880583",
-  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Heeriye (feat. Arijit Singh)",
-    "artist": "Jasleen Royal, Arijit Singh",
-    "lang": "hindi",
-    "mood": "dosti aur yaadon wali warmth"
-   },
-   {
-    "title": "Arz Kiya Hai | Coke Studio Bharat",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "soft, dil se nikli baat"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "new",
-    "mood": "milne ki khushi, reunion vibe"
-   },
-   {
-    "title": "Judi Jodi (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "jodi aur saath ka ehsaas"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-17T10:34:39+00:00"
  }
 ]

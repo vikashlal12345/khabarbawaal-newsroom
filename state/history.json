@@ -602,7 +602,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-17"
+  "reel_break_night": "2026-12-18"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -999,7 +999,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/padmini-kolhapure-says-she-missed-out-on-silsila-ek-duuje-ke-liye-tohfa-due-to-date-issues-101797067092243.html",
   "https://www.bollywoodhungama.com/news/bollywood/veteran-cinematographer-pravin-bhatt-father-of-filmmaker-vikram-bhatt-passes-away-at-90/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shobhaa-de-reacts-to-sara-ali-khans-chachi-dig-while-defending-brother-ibrahim-ali-khan-shame-on-karan-johar-alia-bhatt/articleshow/136689483.cms",
   "https://news.abplive.com/entertainment/celebrities/manika-batra-marries-actor-prakhar-shukla-table-tennis-star-shares-wedding-photos-1880039",
@@ -1078,7 +1077,8 @@
   "https://www.bollywoodhungama.com/news/features/neetu-kapoor-reveals-she-takes-alia-bhatt-side-over-son-ranbir-kapoor-during-arguments/",
   "https://news.abplive.com/entertainment/celebrities/anupam-kher-calls-rajinikanth-a-phenomenon-reveals-why-he-changed-into-track-pants-to-meet-him-1880664",
   "https://indianexpress.com/article/entertainment/web-series/aryan-khan-cheeky-dig-shah-rukh-khan-filmfare-win-his-expression-when-someone-else-wins-11011080/",
-  "https://www.hindustantimes.com/entertainment/bollywood/making-films-in-golmaal-franchise-a-responsibility-says-rohit-shetty-101797588604609.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/making-films-in-golmaal-franchise-a-responsibility-says-rohit-shetty-101797588604609.html",
+  "https://www.msn.com/en-in/entertainment/celebrities/koffee-with-karan-9-sara-and-tara-s-viral-one-liners-rock-internet/ar-AA2jRw6T"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1295,10 +1295,6 @@
   }
  ],
  "songs_recent": [
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-  "Shararat",
-  "Alfaaz",
-  "Ram Ki Sita (From \"Ramayana\")",
   "Mangal Rang (From \"Ramayana\")",
   "Peek A Boo",
   "Toxic",
@@ -1334,7 +1330,11 @@
   "Ashke",
   "Ez-Ez",
   "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-  "Jhumka Patola (From \"Yeh Prem Mol Liya\")"
+  "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
+  "Madhosh",
+  "Soulmate",
+  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
+  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1424,6 +1424,10 @@
   },
   {
    "title": "Making films in 'Golmaal' franchise a responsibility, says Rohit Shetty",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Koffee with Karan 9: Sara and Tara's viral one-liners rock internet",
    "date": "2026-12-18"
   }
  ],
