@@ -443,7 +443,8 @@
   "3f6b6e934128",
   "f370b420a02a",
   "47875185b04f",
-  "490e4ab26e46"
+  "490e4ab26e46",
+  "9559ecdeb103"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -590,7 +591,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-17",
+  "reel_news_early": "2026-12-18",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-17",
   "reel_break_noon": "2026-12-17",
@@ -994,7 +995,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vicky-kaushal-and-aneet-padda-eyed-for-karan-johars-next-directorial-venture-report/articleshow/136670088.cms",
   "https://www.msn.com/en-in/entertainment/celebrities/is-honey-singh-reuniting-with-badshah-on-koffee-with-karan-9-here-s-the-truth/ar-AA2joBIU",
   "https://www.bollywoodhungama.com/news/features/kya-zamaana-tha-concert-sanjay-dutt-madhuri-dixit-turn-singers-sing-khalnayak-title-song-and-paalkhi-mein-hoke-sawaar-jackie-shroff-reveals-mera-kanyadaan-bhi-subhash-g/",
@@ -1073,7 +1073,8 @@
   "https://www.indiatoday.in/entertainment/ott/story/call-me-bae-2-review-ananya-panday-leads-a-stylish-silly-return-with-heart-3063005-2026-12-17",
   "https://www.hindustantimes.com/entertainment/bollywood/aamir-khan-visibly-irritated-as-fan-approaches-him-for-selfie-at-airport-he-says-you-are-disturbing-me-101797484977810.html",
   "https://news.abplive.com/entertainment/celebrities/anupam-kher-recalls-working-with-salman-khan-calls-actor-a-man-with-a-large-heart-1880583",
-  "https://www.hindustantimes.com/htcity/cinema/allu-arjun-assembles-hyderabad-for-india-s-first-screening-of-avengers-doomsday-101797508540921.html"
+  "https://www.hindustantimes.com/htcity/cinema/allu-arjun-assembles-hyderabad-for-india-s-first-screening-of-avengers-doomsday-101797508540921.html",
+  "https://news.abplive.com/entertainment/centre-issues-advisory-to-netflix-over-sukesh-chandrashekhar-documentary-flags-juvenile-justice-act-compliance-1880620"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1290,10 +1291,6 @@
   }
  ],
  "songs_recent": [
-  "Zaalima",
-  "His Aura Hits You",
-  "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
-  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
   "Baarish",
   "Sahiba",
   "O Ragho (From \"Ramayana\")",
@@ -1329,7 +1326,11 @@
   "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
   "Straight Up",
-  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")"
+  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+  "Antidote",
+  "Ez-Ez",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Main Ram (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1353,30 +1354,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Saif Ali Khan hits back at absent father jibe after Ibrahim Ali Khan's Koffee With Karan confession, Sara Ali Khan defends him with childhood pics",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Mahesh Babu says 'Varanasi' will be bigger than 'RRR'",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "‘Servant My Foot’: Kangana Ranaut Gets Irked After X User Calls Her A ‘Public Servant’",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Shikhar Pahariya calls Janhvi Kapoor a 'relentless fighter' in an emotional post as she launches her beauty brand",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Watch: Shah Rukh Khan plays a protective dad in ‘King’",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Alia was told Mahesh Bhatt married 5 times, recalls her father talking to her about affair, alcohol",
-   "date": "2026-12-15"
-  },
   {
    "title": "From Putin's return to Trump-Xi bonhomie to India-US trade deal: Key takeaways from G20 Summit in Miami",
    "date": "2026-12-16"
@@ -1424,6 +1401,10 @@
   {
    "title": "Allu Arjun assembles Hyderabad for India’s First Screening of Avengers: Doomsday",
    "date": "2026-12-17"
+  },
+  {
+   "title": "Centre Issues Advisory To Netflix Over Sukesh Chandrashekhar Documentary, Flags Juvenile Justice Act Compliance",
+   "date": "2026-12-18"
   }
  ],
  "claude_limit": {

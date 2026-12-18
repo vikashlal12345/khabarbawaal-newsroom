@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_early-2026-12-18",
+  "image": "posts/20261218-0235-reel_news_early-2026-12-18.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261218-023525-reel_news_early-2026-12-18.mp4",
+  "headline": "Centre Issues Advisory To Netflix Over Sukesh Chandrashekhar Documentary, Flags Juvenile Justice Act Compliance",
+  "tag": "🎬 REEL · INDIA",
+  "caption": "Netflix Sukesh Chandrashekhar documentary Centre advisory Juvenile Justice Act 📢\nInformation and Broadcasting Ministry ne Netflix ko advisory jaari ki.\nAdvisory Sukesh Chandrashekhar documentary ki release se pehle aayi.\nMantralay ne Juvenile Justice Act compliance par dhyaan dilaya.\nDocumentary release honi chahiye? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#netflix #sukeshchandrashekhar #documentary #breakingnews #reelsindia\n\n(Sukesh Chandrashekhar, Netflix documentary, Sukesh Chandrashekhar documentary, Centre advisory Netflix, Juvenile Justice Act, Information and Broadcasting Ministry, Netflix India)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/centre-issues-advisory-to-netflix-over-sukesh-chandrashekhar-documentary-flags-juvenile-justice-act-compliance-1880620",
+  "pin_comment": "Ye Netflix dekhne wale dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Antidote",
+    "artist": "Karan Aujla",
+    "lang": "hindi",
+    "mood": "edgy, dramatic news feel"
+   },
+   {
+    "title": "Ez-Ez",
+    "artist": "Hanumankind, Raj Ranjodh",
+    "lang": "hindi",
+    "mood": "intense, hard-hitting beat"
+   },
+   {
+    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+    "artist": "Bappi Lahiri, Vikram Montrose",
+    "lang": "new",
+    "mood": "filmy drama vibe"
+   },
+   {
+    "title": "Main Ram (From \"Ramayana\")",
+    "artist": "Prateek Walia, Kumar Vishwas",
+    "lang": "new",
+    "mood": "serious, steady tone"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-18T02:35:25+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-17",
   "image": "posts/20261217-1333-reel_break_night-2026-12-17.jpg",
   "kind": "reel",
@@ -253,95 +298,5 @@
    "fixed": []
   },
   "created_at": "2026-12-17T04:34:31+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-17",
-  "image": "posts/20261217-0233-reel_news_early-2026-12-17.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261217-023352-reel_news_early-2026-12-17.mp4",
-  "headline": "When Kiara Advani insisted Sidharth Malhotra talk to her parents",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Kiara Advani Sidharth Malhotra proposal se pehle parents ki permission 💍\n\nKiara ne bataya ki proposal se pehle unhone Sidharth se kaha ki wo unke parents se baat karein.\nProposal dono ki pehli family vacation ke dauran hua.\n\nKiara-Sidharth ki is jodi ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#kiaraadvani #sidharthmalhotra #bollywood #bollywoodnews #reelsindia\n\n(Kiara Advani, Sidharth Malhotra, Kiara Sidharth proposal, Kiara Advani parents, Sidharth Malhotra proposal story, Kiara Sidharth family vacation, Bollywood couple, Kiara Advani interview)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-kiara-advani-insisted-sidharth-malhotra-talk-to-her-parents-the-couple-got-engaged-during-their-first-joint-family-vacation/articleshow/136806626.cms",
-  "pin_comment": "Apne us dost ko bhejo jo Sidharth-Kiara ki jodi ka fan hai 👇",
-  "songs": [
-   {
-    "title": "Tera Hoke Rahoon",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "romantic, couple moment"
-   },
-   {
-    "title": "Teri Meri Kahaani",
-    "artist": "Arijit Singh, Palak Muchhal",
-    "lang": "hindi",
-    "mood": "love story vibe"
-   },
-   {
-    "title": "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "soft romantic feel"
-   },
-   {
-    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "emotional love track"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-17T02:33:52+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-16",
-  "image": "posts/20261216-1335-reel_break_night-2026-12-16.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261216-133529-reel_break_night-2026-12-16.mp4",
-  "headline": "Karan Johar opens up on his romance life as he 'misses being in love', says ‘There’s a loneliness...’",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Karan Johar ne romance life par kiya khulasa: 'being in love' miss karte hain 💔\nKaran Johar ne apni romance life par khulkar baat ki.\nKaha ki woh 'being in love' ko miss karte hain.\nBole: 'There's a loneliness...'\nKaran ko pyaar mil jana chahiye? Sirf HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Pinkvilla (link pinned in comments 👇)\n\n#karanjohar #bollywood #bollywoodnews #reelsindia #viral\n\n(Karan Johar, Karan Johar love life, Karan Johar loneliness, Karan Johar romance life, Karan Johar misses being in love, Karan Johar interview, Bollywood news, Karan Johar latest)",
-  "source": "Pinkvilla",
-  "source_url": "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962",
-  "pin_comment": "Apne Karan Johar fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Akhiyaan Gulaab",
-    "artist": "Mitraz",
-    "lang": "hindi",
-    "mood": "akelapan aur pyaar ki kami"
-   },
-   {
-    "title": "Tu hai kahan",
-    "artist": "AUR",
-    "lang": "hindi",
-    "mood": "kisi ko dhoondhta dil"
-   },
-   {
-    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Mayur Puri",
-    "lang": "new",
-    "mood": "romantic, pyaar ki yaad"
-   },
-   {
-    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Junaid Wasi",
-    "lang": "new",
-    "mood": "dard bhara emotional vibe"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-16T13:35:29+00:00"
  }
 ]

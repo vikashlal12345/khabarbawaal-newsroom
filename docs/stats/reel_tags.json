@@ -6740,5 +6740,34 @@
   "viral_photo": 4,
   "cover": "window",
   "sharp": 20
+ },
+ {
+  "id": "reel_news_early-2026-12-18",
+  "key": "netflixsukeshchandrashekhardocumentarycentreadvisoryjuvenile",
+  "kind": "reel_news_early",
+  "secs": 19.7,
+  "at": "2026-12-18T02:35:25+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(5 h ago) Supreme Court stays Karnataka high court relief to Vija",
+   "(3 h ago) Aishwarya, Abhishek and Aaradhya share sweet family mom",
+   "(2 h ago) Centre Issues Advisory To Netflix Over Sukesh Chandrash",
+   "(1 h ago) Aryan Khan Wins First Award For 'The Ba***ds Of Bollywo"
+  ],
+  "n_stories": 4,
+  "strength": 8,
+  "pick_no": 3,
+  "age_h": 1.6,
+  "topic": "other",
+  "kw": 7,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 27,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

@@ -1,56 +1,4 @@
 {
- "2026-11-17": {
-  "reel_devotion-2026-11-17": {
-   "tag": "🎬 REEL · 🙏 JAI HANUMAN",
-   "at": "2026-11-17T00:35:18+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-17": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-17T02:34:05+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-17": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-17T04:35:19+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-11-17": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-17T06:35:46+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-11-17": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-17T08:34:28+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-11-17": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-17T10:33:55+00:00",
-   "auto": false
-  },
-  "reel_news_aft-2026-11-17": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-17T12:35:03+00:00",
-   "auto": false
-  },
-  "reel_break_aft-2026-11-17": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-17T13:34:04+00:00",
-   "auto": false
-  },
-  "reel_break_night-2026-11-17": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-17T14:34:53+00:00",
-   "auto": false
-  },
-  "c5db247a7496": {
-   "tag": "🎬 REEL · MEME",
-   "at": "2026-11-17T17:56:53+00:00",
-   "auto": false
-  }
- },
  "2026-11-18": {
   "reel_devotion-2026-11-18": {
    "tag": "🎬 REEL · 🪔 JAI GANESH",
@@ -1041,6 +989,13 @@
   "reel_break_night-2026-12-17": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-17T13:33:42+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-18": {
+  "reel_news_early-2026-12-18": {
+   "tag": "🎬 REEL · INDIA",
+   "at": "2026-12-18T02:35:25+00:00",
    "auto": false
   }
  }
