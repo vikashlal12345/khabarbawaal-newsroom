@@ -6799,5 +6799,32 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 44
+ },
+ {
+  "id": "reel_news_am-2026-12-18",
+  "key": "anupamkherrajinikanthkolkatainternationalfilmfestival",
+  "kind": "reel_news_am",
+  "secs": 20.4,
+  "at": "2026-12-18T06:34:15+00:00",
+  "type": "news",
+  "bar": 3,
+  "pool": [
+   "(1 h ago) Guru Randhawa On Target? Six rounds fired at Punjabi si",
+   "(under 1 h ago) CBFC clears Shah Rukh Khan's ‘King’ with U/A 16+ rating",
+   "(under 1 h ago) Anupam Kher Calls Rajinikanth A 'Phenomenon', Reveals W"
+  ],
+  "n_stories": 3,
+  "strength": 6,
+  "pick_no": 3,
+  "age_h": 0.5,
+  "topic": "gossip",
+  "kw": 6,
+  "relate": "emoji",
+  "hook_rule": "detail1",
+  "cover": "full",
+  "sharp": 32,
+  "hook": "question",
+  "photos": 2,
+  "short": true
  }
 ]
