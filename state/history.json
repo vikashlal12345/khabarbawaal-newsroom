@@ -450,7 +450,8 @@
   "515e992ca4ad",
   "4762aba18ab5",
   "0aefb94c91fa",
-  "eba56008e824"
+  "eba56008e824",
+  "14ae8261e0a6"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -591,7 +592,7 @@
   "reel_news_pm": "2026-12-18",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-18",
+  "reel_news_am": "2026-12-19",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -1001,7 +1002,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/manika-batra-marries-actor-prakhar-shukla-table-tennis-star-shares-wedding-photos-1880039",
   "https://news.abplive.com/entertainment/celebrities/bigg-boss-20-salman-khan-schools-amrapali-dubey-over-fixed-show-contract-remarks-calls-her-insecure-watch-1880063",
   "https://news.abplive.com/entertainment/celebrities/guru-randhawa-s-jetpack-stunt-ends-in-a-fall-at-delhi-concert-video-goes-viral-watch-1880060",
   "https://news.abplive.com/entertainment/celebrities/at-91-he-motivated-a-60-year-old-salman-khan-reveals-how-father-salim-khan-inspired-him-after-maatrubhumi-s-failure-1880076",
@@ -1080,7 +1080,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/making-films-in-golmaal-franchise-a-responsibility-says-rohit-shetty-101797588604609.html",
   "https://www.msn.com/en-in/entertainment/celebrities/koffee-with-karan-9-sara-and-tara-s-viral-one-liners-rock-internet/ar-AA2jRw6T",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-vs-gunmaaster-g9-box-office-collections-day-15-vs-day-22-shraddha-kapoor-film-nets-rs-109-10-cr-in-india-emraan-hashmi-starrer-ends-week-3-at-rs-78-l/articleshow/136866369.cms",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maine-kabhi-claim-bhi-nahi-kia-ki-main-unka-bahut-bada-dost-hun-when-salim-khan-discussed-his-fallout-with-amitabh-bachchan/articleshow/136867106.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maine-kabhi-claim-bhi-nahi-kia-ki-main-unka-bahut-bada-dost-hun-when-salim-khan-discussed-his-fallout-with-amitabh-bachchan/articleshow/136867106.cms",
+  "https://news.abplive.com/entertainment/celebrities/poonam-pandey-sends-18-page-legal-notice-to-kamaal-r-khan-over-alleged-reputational-injury-seeks-rs-10-cr-1880787"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1297,10 +1298,6 @@
   }
  ],
  "songs_recent": [
-  "Namami Gange (From \"Pyaade\")",
-  "Heeriye (feat. Arijit Singh)",
-  "Arz Kiya Hai | Coke Studio Bharat",
-  "Tu Mil Jaaye (From \"KING\")",
   "Judi Jodi (From \"Ramayana\")",
   "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
@@ -1336,6 +1333,10 @@
   "Teri Meri Kahaani",
   "Humnava Mere",
   "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Toxic",
+  "Tabaahi (From \"Toxic\")",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
   "Gabbar Singh (From \"Hero Ki Horrorine\")"
  ],
  "poll_recent": [
@@ -1414,6 +1415,10 @@
   },
   {
    "title": "When Salim Khan discussed his fallout with Amitabh Bachchan",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Poonam Pandey Sends 18-Page Legal Notice To KRK Over Alleged Reputational Injury, Seeks Rs 10 Cr",
    "date": "2026-12-19"
   }
  ],

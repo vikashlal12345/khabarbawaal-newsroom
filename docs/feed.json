@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_am-2026-12-19",
+  "image": "posts/20261219-0634-reel_news_am-2026-12-19.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261219-063416-reel_news_am-2026-12-19.mp4",
+  "headline": "Poonam Pandey Sends 18-Page Legal Notice To KRK Over Alleged Reputational Injury, Seeks Rs 10 Cr",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Poonam Pandey KRK legal notice Rs 10 crore ⚖️\nPoonam ne KRK ko 18 page ka legal notice bheja hai.\nKathit taur par badnaami aur character assassination ke aarop par 10 crore ki maang.\nPoonam ka KRK ko notice bhejna sahi? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#poonampandey #krk #bollywood #bollywoodnews #reelsindia\n\n(Poonam Pandey, Poonam Pandey KRK, KRK legal notice, Kamaal R Khan, Poonam Pandey 10 crore notice, Bollywood controversy)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/celebrities/poonam-pandey-sends-18-page-legal-notice-to-kamaal-r-khan-over-alleged-reputational-injury-seeks-rs-10-cr-1880787",
+  "pin_comment": "Ye Poonam Pandey ke fan ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Toxic",
+    "artist": "Vishal Mishra, Hanita Bhambri",
+    "lang": "hindi",
+    "mood": "toxic fight = legal drama"
+   },
+   {
+    "title": "Tabaahi (From \"Toxic\")",
+    "artist": "Raj Shekhar, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "high-drama notice"
+   },
+   {
+    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "hurt reputation tone"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "strong attitude punch"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-19T06:34:16+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-19",
   "image": "posts/20261219-0434-reel_break_am-2026-12-19.jpg",
   "kind": "reel",
@@ -223,95 +268,5 @@
    "fixed": []
   },
   "created_at": "2026-12-18T08:34:50+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-18",
-  "image": "posts/20261218-0634-reel_news_am-2026-12-18.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261218-063415-reel_news_am-2026-12-18.mp4",
-  "headline": "Anupam Kher Calls Rajinikanth A 'Phenomenon', Reveals Why He Changed Into Track Pants To Meet Him",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Anupam Kher Rajinikanth Kolkata International Film Festival 🙏\nKolkata ke 32nd International Film Festival mein Anupam Kher aur Rajinikanth ka reunion hua.\nAnupam ne Rajinikanth ko 'phenomenon' kaha.\nUnse milne ke liye track pants mein change karne ki wajah bhi batayi.\nRajini sir ke liye ek emoji likho: dil, taali ya aag 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#AnupamKher #Rajinikanth #KIFF #Bollywood #reelsindia\n\n(Anupam Kher Rajinikanth, Kolkata International Film Festival 2026, Anupam Kher track pants, Rajinikanth phenomenon, KIFF 2026, Anupam Kher latest)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/anupam-kher-calls-rajinikanth-a-phenomenon-reveals-why-he-changed-into-track-pants-to-meet-him-1880664",
-  "pin_comment": "Ye Rajinikanth ke har fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "Rajini ka aura = hype"
-   },
-   {
-    "title": "Zaalima",
-    "artist": "Arijit Singh, Harshdeep Kaur",
-    "lang": "hindi",
-    "mood": "warm reunion feel"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "soft friendship vibe"
-   },
-   {
-    "title": "Baliye (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "celebration mood"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-18T06:34:15+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-18",
-  "image": "posts/20261218-0434-reel_break_am-2026-12-18.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261218-043450-reel_break_am-2026-12-18.mp4",
-  "headline": "Neetu Kapoor reveals she takes Alia Bhatt’s side over son Ranbir Kapoor during arguments",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Neetu Kapoor Alia Bhatt Ranbir Kapoor Kareena Kapoor Khan What Women Want promo 🎬\nKareena ke show What Women Want ke promo mein Neetu se poocha gaya, jhagde mein Ranbir aur Alia mein se kiski side?\nNeetu ne bina hichkichaye Alia ko chuna.\nGossip call wale sawal par Neetu ne Kareena ka naam liya.\nNeetu ka Alia ki side lena sahi tha? HAAN ya NA 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #neetukapoor #aliabhatt #ranbirkapoor #kareenakapoor\n\n(Neetu Kapoor, Alia Bhatt, Ranbir Kapoor, Kareena Kapoor Khan, What Women Want, Neetu Kapoor Alia Bhatt, Kapoor bahu, What Women Want promo)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/neetu-kapoor-reveals-she-takes-alia-bhatt-side-over-son-ranbir-kapoor-during-arguments/",
-  "pin_comment": "Apne Neetu Kapoor aur Alia fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Jo Tum Mere Ho",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "pyaar bhara family bond"
-   },
-   {
-    "title": "Pal Pal Dil Ke Paas - Title Track",
-    "artist": "Arijit Singh, Parampara Tandon",
-    "lang": "hindi",
-    "mood": "saas-bahu pyaar, soft vibe"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "rishton ki warmth"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "soft family moment"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-18T04:34:50+00:00"
  }
 ]

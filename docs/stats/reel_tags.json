@@ -6974,5 +6974,36 @@
   "hook": "question",
   "cover": "portrait",
   "sharp": 24
+ },
+ {
+  "id": "reel_news_am-2026-12-19",
+  "key": "poonampandeykrklegalnoticers10crore",
+  "kind": "reel_news_am",
+  "secs": 20.7,
+  "at": "2026-12-19T06:34:16+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20: Bandgi Kalra says ScoutOP’s feelings for ",
+   "(3 h ago) Saif Ali Khan's 'Brothers behaving' post sparks online ",
+   "(2 h ago) Poonam Pandey Sends 18-Page Legal Notice To KRK Over Al",
+   "(under 1 h ago) Ammy Virk Boards Delhi Metro To Beat Traffic, Surprises",
+   "(3 h ago) Soha shares concern over use of AI in cybercrime, photo",
+   "(under 1 h ago) Vijay Hazare Trophy 2026-27 Round 3 LIVE updates: Pant "
+  ],
+  "n_stories": 6,
+  "strength": 9,
+  "pick_no": 3,
+  "age_h": 2.5,
+  "topic": "gossip",
+  "kw": 6,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 45,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
