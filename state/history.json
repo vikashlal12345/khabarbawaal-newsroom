@@ -606,7 +606,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-18"
+  "reel_break_night": "2026-12-19"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1003,7 +1003,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/at-91-he-motivated-a-60-year-old-salman-khan-reveals-how-father-salim-khan-inspired-him-after-maatrubhumi-s-failure-1880076",
   "https://www.hindustantimes.com/entertainment/bollywood/anushka-sharma-says-class-is-permanent-as-virat-kohli-scores-his-56th-odi-century-101797165952309.html",
   "https://www.hindustantimes.com/entertainment/bollywood/sidharth-malhotra-and-kiara-advani-request-privacy-after-daughter-saraayah-face-appears-in-airport-video-101795003264041.html",
   "https://www.bollywoodhungama.com/news/bollywood/yeh-prem-mol-liya-trailer-out-sooraj-barjatya-brings-a-tale-of-a-modern-marriage-with-ayushmann-khurrana-and-sharvari/",
@@ -1082,7 +1081,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maine-kabhi-claim-bhi-nahi-kia-ki-main-unka-bahut-bada-dost-hun-when-salim-khan-discussed-his-fallout-with-amitabh-bachchan/articleshow/136867106.cms",
   "https://news.abplive.com/entertainment/celebrities/poonam-pandey-sends-18-page-legal-notice-to-kamaal-r-khan-over-alleged-reputational-injury-seeks-rs-10-cr-1880787",
   "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-finale-when-and-where-to-watch-finalists-prize-money/ar-AA2jUBuP",
-  "https://www.pinkvilla.com/entertainment/south/nagarjuna-regrets-missing-naga-chaitanyas-childhood-after-separation-from-lakshmi-says-it-hurt-to-see-son-and-samantha-part-ways-1407016"
+  "https://www.pinkvilla.com/entertainment/south/nagarjuna-regrets-missing-naga-chaitanyas-childhood-after-separation-from-lakshmi-says-it-hurt-to-see-son-and-samantha-part-ways-1407016",
+  "https://www.bollywoodhungama.com/news/features/nitesh-tiwari-shares-ramayana-part-2-update-a-lot-of-action-is-remaining/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1299,10 +1299,6 @@
   }
  ],
  "songs_recent": [
-  "Main Ram (From \"Ramayana\")",
-  "Jo Tum Mere Ho",
-  "Pal Pal Dil Ke Paas - Title Track",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
   "His Aura Hits You",
   "Zaalima",
@@ -1338,7 +1334,11 @@
   "Humnava Mere",
   "Teri Meri Kahaani",
   "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")"
+  "Jabse Tu Hain Mili (From \"Moonwalk\")",
+  "Ram Siya Ram",
+  "Dhun",
+  "Ram Ki Sita (From \"Ramayana\")",
+  "Mangal Rang (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1428,6 +1428,10 @@
   },
   {
    "title": "Nagarjuna regrets missing Naga Chaitanya's childhood after separation from Lakshmi, says it hurt to see son and Samantha part ways",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Nitesh Tiwari shares Ramayana Part 2 update: “A lot of action is remaining”",
    "date": "2026-12-19"
   }
  ],

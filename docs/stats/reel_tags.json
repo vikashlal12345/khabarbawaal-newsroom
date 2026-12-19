@@ -7063,5 +7063,29 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-19",
+  "key": "ramayanapart2updateniteshtiwarionpart2vspart1",
+  "kind": "reel_break_night",
+  "secs": 15.8,
+  "at": "2026-12-19T13:33:56+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Nitesh Tiwari shares Ramayana Part 2 update: “A lot of "
+  ],
+  "n_stories": 1,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "window",
+  "sharp": 19
  }
 ]
