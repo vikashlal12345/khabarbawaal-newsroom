@@ -448,7 +448,8 @@
   "c57aed509736",
   "1bc6c82a6a11",
   "515e992ca4ad",
-  "4762aba18ab5"
+  "4762aba18ab5",
+  "0aefb94c91fa"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -595,7 +596,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-18",
+  "reel_news_early": "2026-12-19",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-18",
   "reel_break_noon": "2026-12-18",
@@ -999,7 +1000,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/bollywood/veteran-cinematographer-pravin-bhatt-father-of-filmmaker-vikram-bhatt-passes-away-at-90/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shobhaa-de-reacts-to-sara-ali-khans-chachi-dig-while-defending-brother-ibrahim-ali-khan-shame-on-karan-johar-alia-bhatt/articleshow/136689483.cms",
   "https://news.abplive.com/entertainment/celebrities/manika-batra-marries-actor-prakhar-shukla-table-tennis-star-shares-wedding-photos-1880039",
   "https://news.abplive.com/entertainment/celebrities/bigg-boss-20-salman-khan-schools-amrapali-dubey-over-fixed-show-contract-remarks-calls-her-insecure-watch-1880063",
@@ -1078,7 +1078,8 @@
   "https://news.abplive.com/entertainment/celebrities/anupam-kher-calls-rajinikanth-a-phenomenon-reveals-why-he-changed-into-track-pants-to-meet-him-1880664",
   "https://indianexpress.com/article/entertainment/web-series/aryan-khan-cheeky-dig-shah-rukh-khan-filmfare-win-his-expression-when-someone-else-wins-11011080/",
   "https://www.hindustantimes.com/entertainment/bollywood/making-films-in-golmaal-franchise-a-responsibility-says-rohit-shetty-101797588604609.html",
-  "https://www.msn.com/en-in/entertainment/celebrities/koffee-with-karan-9-sara-and-tara-s-viral-one-liners-rock-internet/ar-AA2jRw6T"
+  "https://www.msn.com/en-in/entertainment/celebrities/koffee-with-karan-9-sara-and-tara-s-viral-one-liners-rock-internet/ar-AA2jRw6T",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-vs-gunmaaster-g9-box-office-collections-day-15-vs-day-22-shraddha-kapoor-film-nets-rs-109-10-cr-in-india-emraan-hashmi-starrer-ends-week-3-at-rs-78-l/articleshow/136866369.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1295,10 +1296,6 @@
   }
  ],
  "songs_recent": [
-  "Mangal Rang (From \"Ramayana\")",
-  "Peek A Boo",
-  "Toxic",
-  "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
   "Daddy Cool - KING Version (From \"KING\")",
   "Luxury",
   "Kabhi Shaam Dhale",
@@ -1334,7 +1331,11 @@
   "Madhosh",
   "Soulmate",
   "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")"
+  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+  "Alfaaz",
+  "Gehra Hua",
+  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1358,30 +1359,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "From Putin's return to Trump-Xi bonhomie to India-US trade deal: Key takeaways from G20 Summit in Miami",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Priyanka Chopra is overjoyed as Pranav Bhasin's We Were Here makes it to Oscars 2027 shortlist, cheers for the team",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Nykaa acquires 55% stake in Deepika Padukone’s skincare brand 82°E for up to Rs 40.4 crores",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Oscars 2027: India's Gondhal, Angh and Ramayana out of race",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Taapsee Pannu reveals she was surprised to feature on TIME100 Next India 2026 list: “I never believed that such a thing would happen”",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Karan Johar opens up on his romance life as he 'misses being in love', says ‘There’s a loneliness...’",
-   "date": "2026-12-16"
-  },
   {
    "title": "When Kiara Advani insisted Sidharth Malhotra talk to her parents",
    "date": "2026-12-17"
@@ -1429,6 +1406,10 @@
   {
    "title": "Koffee with Karan 9: Sara and Tara's viral one-liners rock internet",
    "date": "2026-12-18"
+  },
+  {
+   "title": "'Eetha' vs 'Gunmaaster G9' box office collections day 15 vs day 22",
+   "date": "2026-12-19"
   }
  ],
  "claude_limit": {

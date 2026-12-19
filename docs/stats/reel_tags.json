@@ -6915,5 +6915,33 @@
   "hook": "question",
   "cover": "window",
   "sharp": 45
+ },
+ {
+  "id": "reel_news_early-2026-12-19",
+  "key": "eethaboxofficecollectionday15shraddhakapoor",
+  "kind": "reel_news_early",
+  "secs": 20.3,
+  "at": "2026-12-19T02:33:30+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Qazi Touqeer's Brother Qazi Touseef Suffers Electric Sh",
+   "(1 h ago) Amitabh Bachchan Gets Fresh Death Threat; Maha CM Deven",
+   "(2 h ago) 'Eetha' vs 'Gunmaaster G9' box office collections day 1"
+  ],
+  "n_stories": 3,
+  "strength": 2,
+  "pick_no": 3,
+  "age_h": 1.9,
+  "topic": "promo",
+  "kw": 6,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 42,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

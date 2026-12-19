@@ -1,66 +1,4 @@
 {
- "2026-11-18": {
-  "reel_devotion-2026-11-18": {
-   "tag": "🎬 REEL · 🪔 JAI GANESH",
-   "at": "2026-11-18T01:24:16+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-18": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-18T03:04:42+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-18": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-18T05:04:25+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-11-18": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-18T07:48:14+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-11-18": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-18T09:07:16+00:00",
-   "auto": false
-  },
-  "c14e263c6dac": {
-   "tag": "🎬 REEL · 🎨 AI CARTOON",
-   "at": "2026-11-18T08:24:42+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-11-18": {
-   "tag": "🎬 REEL · CRICKET",
-   "at": "2026-11-18T11:04:28+00:00",
-   "auto": false
-  },
-  "cbeb3941c9c7": {
-   "tag": "🎬 REEL · TECH",
-   "at": "2026-11-18T09:24:05+00:00",
-   "auto": false
-  },
-  "c9d2bc7693cd": {
-   "tag": "🎬 REEL · VIRAL",
-   "at": "2026-11-18T09:13:32+00:00",
-   "auto": false
-  },
-  "reel_news_aft-2026-11-18": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-18T13:04:24+00:00",
-   "auto": false
-  },
-  "reel_break_night-2026-11-18": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-18T14:34:32+00:00",
-   "auto": false
-  },
-  "ca6b76d288a5": {
-   "tag": "🎬 REEL · 🎨 AI ILLUSTRATION",
-   "at": "2026-11-18T16:51:53+00:00",
-   "auto": false
-  }
- },
  "2026-11-19": {
   "reel_devotion-2026-11-19": {
    "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
@@ -1021,6 +959,13 @@
   "reel_break_night-2026-12-18": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-18T13:35:30+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-19": {
+  "reel_news_early-2026-12-19": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-19T02:33:30+00:00",
    "auto": false
   }
  }
