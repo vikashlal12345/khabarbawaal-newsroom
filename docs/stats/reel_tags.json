@@ -6943,5 +6943,36 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-19",
+  "key": "salimkhanonamitabhbachchanarbaazkhantheinvincibles",
+  "kind": "reel_break_am",
+  "secs": 16.5,
+  "at": "2026-12-19T04:34:43+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Qazi Touqeer's brother Touseef gets electric shock at M",
+   "(3 h ago) Qazi Touqeer's Brother Qazi Touseef Suffers Electric Sh",
+   "(under 1 h ago) Poonam Pandey Sends 18-Page Legal Notice To KRK Over Al",
+   "(3 h ago) Amitabh Bachchan receives fresh death threat via Nagpur",
+   "(under 1 h ago) Vijay Hazare Trophy 2026-27 Round 3 LIVE updates: Mumba",
+   "(1 h ago) Soha shares concern over use of AI in cybercrime, photo",
+   "(2 h ago) Where have all the good Hindi film songs gone? Why 2026",
+   "(2 h ago) When Salim Khan discussed his fallout with Amitabh Bach"
+  ],
+  "n_stories": 8,
+  "strength": 8,
+  "pick_no": 8,
+  "age_h": 2.1,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "portrait",
+  "sharp": 24
  }
 ]

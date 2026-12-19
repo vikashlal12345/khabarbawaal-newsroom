@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_am-2026-12-19",
+  "image": "posts/20261219-0434-reel_break_am-2026-12-19.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261219-043443-reel_break_am-2026-12-19.mp4",
+  "headline": "When Salim Khan discussed his fallout with Amitabh Bachchan",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Salim Khan on Amitabh Bachchan, Arbaaz Khan The Invincibles 🎬\nSalim Khan ne 2023 mein Arbaaz ke show The Invincibles par Amitabh se doori par baat ki.\nUnke mutabik rishta nibhane ki zimmedari Big B ki thi.\nBole: Kaam achha kiya, par dosti ka dawa kabhi nahi kiya.\nBade star ka rishta nibhana farz hai? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #bollywood #salimkhan #amitabhbachchan #arbaazkhan\n\n(Salim Khan, Amitabh Bachchan, Arbaaz Khan, The Invincibles, Salim Khan Amitabh Bachchan, Javed Akhtar, Zanjeer, Bollywood news)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maine-kabhi-claim-bhi-nahi-kia-ki-main-unka-bahut-bada-dost-hun-when-salim-khan-discussed-his-fallout-with-amitabh-bachchan/articleshow/136867106.cms",
+  "pin_comment": "Apne Salim Khan aur Amitabh fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Teri Meri Kahaani",
+    "artist": "Arijit Singh, Palak Muchhal",
+    "lang": "hindi",
+    "mood": "purani dosti ki kahaani"
+   },
+   {
+    "title": "Humnava Mere",
+    "artist": "Jubin Nautiyal",
+    "lang": "hindi",
+    "mood": "rishte aur doori ka emotion"
+   },
+   {
+    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "new",
+    "mood": "rishte ki gehraai"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "Salim-Javed ka retro touch"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-19T04:34:43+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-19",
   "image": "posts/20261219-0233-reel_news_early-2026-12-19.jpg",
   "kind": "reel",
@@ -268,50 +313,5 @@
    "fixed": []
   },
   "created_at": "2026-12-18T04:34:50+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-18",
-  "image": "posts/20261218-0235-reel_news_early-2026-12-18.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261218-023525-reel_news_early-2026-12-18.mp4",
-  "headline": "Centre Issues Advisory To Netflix Over Sukesh Chandrashekhar Documentary, Flags Juvenile Justice Act Compliance",
-  "tag": "🎬 REEL · INDIA",
-  "caption": "Netflix Sukesh Chandrashekhar documentary Centre advisory Juvenile Justice Act 📢\nInformation and Broadcasting Ministry ne Netflix ko advisory jaari ki.\nAdvisory Sukesh Chandrashekhar documentary ki release se pehle aayi.\nMantralay ne Juvenile Justice Act compliance par dhyaan dilaya.\nDocumentary release honi chahiye? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#netflix #sukeshchandrashekhar #documentary #breakingnews #reelsindia\n\n(Sukesh Chandrashekhar, Netflix documentary, Sukesh Chandrashekhar documentary, Centre advisory Netflix, Juvenile Justice Act, Information and Broadcasting Ministry, Netflix India)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/centre-issues-advisory-to-netflix-over-sukesh-chandrashekhar-documentary-flags-juvenile-justice-act-compliance-1880620",
-  "pin_comment": "Ye Netflix dekhne wale dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Antidote",
-    "artist": "Karan Aujla",
-    "lang": "hindi",
-    "mood": "edgy, dramatic news feel"
-   },
-   {
-    "title": "Ez-Ez",
-    "artist": "Hanumankind, Raj Ranjodh",
-    "lang": "hindi",
-    "mood": "intense, hard-hitting beat"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "filmy drama vibe"
-   },
-   {
-    "title": "Main Ram (From \"Ramayana\")",
-    "artist": "Prateek Walia, Kumar Vishwas",
-    "lang": "new",
-    "mood": "serious, steady tone"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-18T02:35:25+00:00"
  }
 ]
