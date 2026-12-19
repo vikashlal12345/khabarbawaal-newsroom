@@ -7033,5 +7033,35 @@
   "viral_photo": 3,
   "cover": "window",
   "sharp": 41
+ },
+ {
+  "id": "reel_news_pm-2026-12-19",
+  "key": "nagarjunanagachaitanyasamanthaseparationkadard",
+  "kind": "reel_news_pm",
+  "secs": 20.7,
+  "at": "2026-12-19T10:35:07+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Nagarjuna regrets missing Naga Chaitanya's childhood af",
+   "(under 1 h ago) Ramayana Part 2 Update: Tiwari says emotional scenes ar",
+   "(under 1 h ago) Vijay Hazare Trophy 2026-27 Round 3 LIVE updates: Jaisw",
+   "(3 h ago) Rishabh Pant finds much-needed white-ball form, smashes",
+   "(under 1 h ago) Yashasvi Jaiswal scores hundred for Mumbai against Jhar"
+  ],
+  "n_stories": 5,
+  "strength": 9,
+  "pick_no": 1,
+  "age_h": 0.4,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "emoji",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 32,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

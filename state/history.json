@@ -451,7 +451,8 @@
   "4762aba18ab5",
   "0aefb94c91fa",
   "eba56008e824",
-  "14ae8261e0a6"
+  "14ae8261e0a6",
+  "840e98606848"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -589,7 +590,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-18",
+  "reel_news_pm": "2026-12-19",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-19",
@@ -1002,7 +1003,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/guru-randhawa-s-jetpack-stunt-ends-in-a-fall-at-delhi-concert-video-goes-viral-watch-1880060",
   "https://news.abplive.com/entertainment/celebrities/at-91-he-motivated-a-60-year-old-salman-khan-reveals-how-father-salim-khan-inspired-him-after-maatrubhumi-s-failure-1880076",
   "https://www.hindustantimes.com/entertainment/bollywood/anushka-sharma-says-class-is-permanent-as-virat-kohli-scores-his-56th-odi-century-101797165952309.html",
   "https://www.hindustantimes.com/entertainment/bollywood/sidharth-malhotra-and-kiara-advani-request-privacy-after-daughter-saraayah-face-appears-in-airport-video-101795003264041.html",
@@ -1081,7 +1081,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-vs-gunmaaster-g9-box-office-collections-day-15-vs-day-22-shraddha-kapoor-film-nets-rs-109-10-cr-in-india-emraan-hashmi-starrer-ends-week-3-at-rs-78-l/articleshow/136866369.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maine-kabhi-claim-bhi-nahi-kia-ki-main-unka-bahut-bada-dost-hun-when-salim-khan-discussed-his-fallout-with-amitabh-bachchan/articleshow/136867106.cms",
   "https://news.abplive.com/entertainment/celebrities/poonam-pandey-sends-18-page-legal-notice-to-kamaal-r-khan-over-alleged-reputational-injury-seeks-rs-10-cr-1880787",
-  "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-finale-when-and-where-to-watch-finalists-prize-money/ar-AA2jUBuP"
+  "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-finale-when-and-where-to-watch-finalists-prize-money/ar-AA2jUBuP",
+  "https://www.pinkvilla.com/entertainment/south/nagarjuna-regrets-missing-naga-chaitanyas-childhood-after-separation-from-lakshmi-says-it-hurt-to-see-son-and-samantha-part-ways-1407016"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1298,10 +1299,6 @@
   }
  ],
  "songs_recent": [
-  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-  "Antidote",
-  "Ez-Ez",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
   "Main Ram (From \"Ramayana\")",
   "Jo Tum Mere Ho",
   "Pal Pal Dil Ke Paas - Title Track",
@@ -1337,7 +1334,11 @@
   "Azadi",
   "Peek A Boo",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Humnava Mere",
+  "Teri Meri Kahaani",
+  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1423,6 +1424,10 @@
   },
   {
    "title": "Bigg Boss 20 finale: When and where to watch, finalists, prize money",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Nagarjuna regrets missing Naga Chaitanya's childhood after separation from Lakshmi, says it hurt to see son and Samantha part ways",
    "date": "2026-12-19"
   }
  ],
