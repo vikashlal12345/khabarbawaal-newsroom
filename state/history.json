@@ -601,7 +601,7 @@
   "reel_news_early": "2026-12-19",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-19",
-  "reel_break_noon": "2026-12-18",
+  "reel_break_noon": "2026-12-19",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1002,7 +1002,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/bigg-boss-20-salman-khan-schools-amrapali-dubey-over-fixed-show-contract-remarks-calls-her-insecure-watch-1880063",
   "https://news.abplive.com/entertainment/celebrities/guru-randhawa-s-jetpack-stunt-ends-in-a-fall-at-delhi-concert-video-goes-viral-watch-1880060",
   "https://news.abplive.com/entertainment/celebrities/at-91-he-motivated-a-60-year-old-salman-khan-reveals-how-father-salim-khan-inspired-him-after-maatrubhumi-s-failure-1880076",
   "https://www.hindustantimes.com/entertainment/bollywood/anushka-sharma-says-class-is-permanent-as-virat-kohli-scores-his-56th-odi-century-101797165952309.html",
@@ -1081,7 +1080,8 @@
   "https://www.msn.com/en-in/entertainment/celebrities/koffee-with-karan-9-sara-and-tara-s-viral-one-liners-rock-internet/ar-AA2jRw6T",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-vs-gunmaaster-g9-box-office-collections-day-15-vs-day-22-shraddha-kapoor-film-nets-rs-109-10-cr-in-india-emraan-hashmi-starrer-ends-week-3-at-rs-78-l/articleshow/136866369.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maine-kabhi-claim-bhi-nahi-kia-ki-main-unka-bahut-bada-dost-hun-when-salim-khan-discussed-his-fallout-with-amitabh-bachchan/articleshow/136867106.cms",
-  "https://news.abplive.com/entertainment/celebrities/poonam-pandey-sends-18-page-legal-notice-to-kamaal-r-khan-over-alleged-reputational-injury-seeks-rs-10-cr-1880787"
+  "https://news.abplive.com/entertainment/celebrities/poonam-pandey-sends-18-page-legal-notice-to-kamaal-r-khan-over-alleged-reputational-injury-seeks-rs-10-cr-1880787",
+  "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-finale-when-and-where-to-watch-finalists-prize-money/ar-AA2jUBuP"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1298,10 +1298,6 @@
   }
  ],
  "songs_recent": [
-  "Judi Jodi (From \"Ramayana\")",
-  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-  "Straight Up",
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "Antidote",
   "Ez-Ez",
@@ -1337,7 +1333,11 @@
   "Toxic",
   "Tabaahi (From \"Toxic\")",
   "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")"
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Azadi",
+  "Peek A Boo",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1419,6 +1419,10 @@
   },
   {
    "title": "Poonam Pandey Sends 18-Page Legal Notice To KRK Over Alleged Reputational Injury, Seeks Rs 10 Cr",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Bigg Boss 20 finale: When and where to watch, finalists, prize money",
    "date": "2026-12-19"
   }
  ],
