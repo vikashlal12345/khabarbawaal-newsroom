@@ -456,7 +456,8 @@
   "b2c8cc8b89a2",
   "42edf44f9ffe",
   "a4f8e97903ab",
-  "ed70842edf45"
+  "ed70842edf45",
+  "c387584014fe"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -594,7 +595,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-19",
+  "reel_news_pm": "2026-12-20",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-20",
@@ -1007,7 +1008,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/alia-bhatt-becomes-cover-star-of-times-first-ever-time-100-next-india-list-talks-about-women-centric-films-says-i-am-not-going-to-stop-choosing-films-that-are-women-led/",
   "https://news.abplive.com/entertainment/celebrities/main-akeli-ho-gayi-thi-ankita-lokhande-says-vicky-jain-wasn-t-there-for-her-during-bigg-boss-1876633",
   "https://www.bollywoodhungama.com/news/features/priyanka-chopra-jonas-shares-video-of-daughter-malti-marie-chants-gayatri-mantra-actor-calls-it-beautiful-see-postx/",
   "https://english.mathrubhumi.com/movies-music/news/general-knowledge-ananya-birlas-call-to-alia-bhatt-takes-a-hilarious-turn-on-koffee-with-karan-9-lx6fzyir",
@@ -1086,7 +1086,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-may-war-rest-in-peace-box-office-collection-day-16-salman-khans-film-earns-rs-9-lakh-on-saturday-worldwide-gross-at-rs-54-84-crore/articleshow/136888106.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/soha-ali-khan-says-she-wants-to-protect-daughter-inaaya-from-the-public-eye-in-the-age-of-ai-and-photo-morphing-on-social-media-101797735761489.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vidyut-jammwal-comments-on-the-importance-of-preserving-sacred-scriptures-iski-pooja-karni-padegiisko-sadhna-padega/articleshow/136889534.cms",
-  "https://www.hindustantimes.com/entertainment/bollywood/abhishek-bachchan-jokingly-warns-fans-against-whistling-at-suhana-khan-in-king-shah-rukh-khan-requests-fans-for-no-spoilers-siddharth-anand-101797736949445.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/abhishek-bachchan-jokingly-warns-fans-against-whistling-at-suhana-khan-in-king-shah-rukh-khan-requests-fans-for-no-spoilers-siddharth-anand-101797736949445.html",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchans-jalsa-under-dispute-former-sister-in-law-ramola-bachchan-challenges-jalsas-transfer-to-jaya-bachchan-claims-1993-gift-deed-was-unstamped-and-unwitnessed-and-later-regularised/articleshow/136893568.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1303,10 +1304,6 @@
   }
  ],
  "songs_recent": [
-  "Alfaaz",
-  "Gehra Hua",
-  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
   "Teri Meri Kahaani",
   "Humnava Mere",
   "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
@@ -1342,7 +1339,11 @@
   "Tu Mil Jaaye (From \"KING\")",
   "Zaalima",
   "Daddy Cool - KING Version (From \"KING\")",
-  "Baliye (From \"Moonwalk\")"
+  "Baliye (From \"Moonwalk\")",
+  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+  "Rula Ke Gaya Ishq",
+  "Bairan"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1428,6 +1429,10 @@
   },
   {
    "title": "'Bodyguard' Abhishek Bachchan jokingly warns fans against whistling at Suhana Khan in King, Shah Rukh Khan requests fans for no spoilers",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Big B's Jalsa dispute: Ramola Bachchan challenges Jalsa's transfer to Jaya Bachchan",
    "date": "2026-12-20"
   }
  ],

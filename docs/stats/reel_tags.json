@@ -7202,5 +7202,35 @@
   "viral_photo": 3,
   "cover": "window",
   "sharp": 29
+ },
+ {
+  "id": "reel_news_pm-2026-12-20",
+  "key": "amitabhbachchanjalsadisputeramolabachchannejayabachchankotra",
+  "kind": "reel_news_pm",
+  "secs": 20.4,
+  "at": "2026-12-20T10:34:03+00:00",
+  "type": "news",
+  "bar": 4,
+  "pool": [
+   "(under 1 h ago) Bigg Boss Tamil Season 10 Winner LIVE Updates: Vinoth, ",
+   "(1 h ago) Eetha Box Office Collections: Shraddha Kapoor's film re",
+   "(under 1 h ago) Big B's Jalsa dispute: Ramola Bachchan challenges Jalsa",
+   "(2 h ago) The Chainsmokers' Drew Taggart gets hit by stray drone ",
+   "(3 h ago) 'Get Your Sh**t Together': The Chainsmokers' Drew Tagga"
+  ],
+  "n_stories": 5,
+  "strength": 9,
+  "pick_no": 3,
+  "age_h": 0.5,
+  "topic": "couple_family",
+  "kw": 7,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 31,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
