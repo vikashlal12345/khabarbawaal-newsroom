@@ -7232,5 +7232,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-20",
+  "key": "rakeshroshanhrithikroshankrrish4updatehrithikkountouchableka",
+  "kind": "reel_break_night",
+  "secs": 15.5,
+  "at": "2026-12-20T13:35:00+00:00",
+  "type": "breaking",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20 Awards: Qazi Touqeer the entertainer, Love",
+   "(3 h ago) Rakesh Roshan calls Hrithik Roshan ‘untouchable’ as an ",
+   "(under 1 h ago) 'It Was My Wish': Fan's Father Gets To Dance With Dilji",
+   "(2 h ago) Jeetendra Questions 'Ramayana's' Box Office Success, As"
+  ],
+  "n_stories": 4,
+  "strength": 9,
+  "pick_no": 2,
+  "age_h": 3.3,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 20
  }
 ]

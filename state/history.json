@@ -457,7 +457,8 @@
   "42edf44f9ffe",
   "a4f8e97903ab",
   "ed70842edf45",
-  "c387584014fe"
+  "c387584014fe",
+  "e8b78efbe6e7"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -611,7 +612,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-19"
+  "reel_break_night": "2026-12-20"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1008,7 +1009,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/main-akeli-ho-gayi-thi-ankita-lokhande-says-vicky-jain-wasn-t-there-for-her-during-bigg-boss-1876633",
   "https://www.bollywoodhungama.com/news/features/priyanka-chopra-jonas-shares-video-of-daughter-malti-marie-chants-gayatri-mantra-actor-calls-it-beautiful-see-postx/",
   "https://english.mathrubhumi.com/movies-music/news/general-knowledge-ananya-birlas-call-to-alia-bhatt-takes-a-hilarious-turn-on-koffee-with-karan-9-lx6fzyir",
   "https://news.abplive.com/entertainment/celebrities/alia-bhatt-supports-deepika-padukone-s-8-hour-shift-demand-says-it-cannot-be-arbitrary-1876709",
@@ -1087,7 +1087,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/soha-ali-khan-says-she-wants-to-protect-daughter-inaaya-from-the-public-eye-in-the-age-of-ai-and-photo-morphing-on-social-media-101797735761489.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vidyut-jammwal-comments-on-the-importance-of-preserving-sacred-scriptures-iski-pooja-karni-padegiisko-sadhna-padega/articleshow/136889534.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/abhishek-bachchan-jokingly-warns-fans-against-whistling-at-suhana-khan-in-king-shah-rukh-khan-requests-fans-for-no-spoilers-siddharth-anand-101797736949445.html",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchans-jalsa-under-dispute-former-sister-in-law-ramola-bachchan-challenges-jalsas-transfer-to-jaya-bachchan-claims-1993-gift-deed-was-unstamped-and-unwitnessed-and-later-regularised/articleshow/136893568.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchans-jalsa-under-dispute-former-sister-in-law-ramola-bachchan-challenges-jalsas-transfer-to-jaya-bachchan-claims-1993-gift-deed-was-unstamped-and-unwitnessed-and-later-regularised/articleshow/136893568.cms",
+  "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1304,10 +1305,6 @@
   }
  ],
  "songs_recent": [
-  "Teri Meri Kahaani",
-  "Humnava Mere",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
   "Toxic",
   "Tabaahi (From \"Toxic\")",
   "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
@@ -1343,7 +1340,11 @@
   "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
   "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
   "Rula Ke Gaya Ishq",
-  "Bairan"
+  "Bairan",
+  "Pehle Bhi Main",
+  "Tera Hoke Rahoon",
+  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+  "Jhumka Patola (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1433,6 +1434,10 @@
   },
   {
    "title": "Big B's Jalsa dispute: Ramola Bachchan challenges Jalsa's transfer to Jaya Bachchan",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Rakesh Roshan calls Hrithik Roshan ‘untouchable’ as an actor, says he is not getting opportunities",
    "date": "2026-12-20"
   }
  ],

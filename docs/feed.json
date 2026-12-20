@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_break_night-2026-12-20",
+  "image": "posts/20261220-1335-reel_break_night-2026-12-20.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261220-133500-reel_break_night-2026-12-20.mp4",
+  "headline": "Rakesh Roshan calls Hrithik Roshan ‘untouchable’ as an actor, says he is not getting opportunities",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Rakesh Roshan Hrithik Roshan Krrish 4 update: Hrithik ko \"untouchable\" kaha 🎬\nRakesh Roshan ke mutabiq Hrithik ko achhe mauke nahi mil rahe.\nKrrish 4 ko Hrithik khud direct karenge.\nScript almost ready hai, aur Hrithik ne 5 saal papa ko assist kiya hai.\nHrithik ko sahi mauke nahi mil rahe? HAAN ya NA likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#hrithikroshan #rakeshroshan #krrish4 #hrithik #reelsindia\n\n(Hrithik Roshan, Rakesh Roshan, Krrish 4, Krrish 4 director, Hrithik Roshan untouchable, Sudhir Chaudhary interview, War 2, Hrithik Roshan directorial debut)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html",
+  "pin_comment": "Apne Hrithik fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Pehle Bhi Main",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "hindi",
+    "mood": "father-son emotion, heartfelt vibe"
+   },
+   {
+    "title": "Tera Hoke Rahoon",
+    "artist": "Arijit Singh",
+    "lang": "hindi",
+    "mood": "warm family bond feel"
+   },
+   {
+    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+    "artist": "Shashwat Sachdev, Jasmine Sandlas",
+    "lang": "new",
+    "mood": "hype for Krrish comeback"
+   },
+   {
+    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "light, upbeat filmy mood"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Slide 2: The photo is a screenshot of a video thumbnail. The headline text in it is cut off at the bottom (\"ENOUGH OPPORTUNITIES?\" is half hidden). It also has a stray \"4K ULTRA HD\" badge and a cropped logo at the top right."
+   ],
+   "fixed": []
+  },
+  "created_at": "2026-12-20T13:35:00+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-20",
   "image": "posts/20261220-1034-reel_news_pm-2026-12-20.jpg",
   "kind": "reel",
@@ -232,95 +279,5 @@
    ]
   },
   "created_at": "2026-12-20T02:34:33+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-19",
-  "image": "posts/20261219-1333-reel_break_night-2026-12-19.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261219-133356-reel_break_night-2026-12-19.mp4",
-  "headline": "Nitesh Tiwari shares Ramayana Part 2 update: “A lot of action is remaining”",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Ramayana Part 2 update: Nitesh Tiwari on Part 2 vs Part 1 🎬\nDirectors Roundtable 2026 mein Tiwari bole: emotional portions shoot hue, lekin 'a lot of action is remaining'.\nUnke mutabik Part 2 Part 1 se 'much, much, much bigger' hai.\nPart 1 ke end mein Sunny Deol ki Hanuman jhalak ke baad ab sabki nazar unke role par.\nRamayana 2 hit hogi ya flop? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #Ramayana #NiteshTiwari #SunnyDeol #Bollywood\n\n(Nitesh Tiwari, Ramayana Part 2, Ramayana 2 update, Sunny Deol Hanuman, Directors Roundtable 2026, Hollywood Reporter India, Ramayana movie, Bollywood news)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/nitesh-tiwari-shares-ramayana-part-2-update-a-lot-of-action-is-remaining/",
-  "pin_comment": "Apne Ramayana fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Ram Siya Ram",
-    "artist": "Sachet Tandon",
-    "lang": "hindi",
-    "mood": "Ram bhakti vibe = Ramayana"
-   },
-   {
-    "title": "Dhun",
-    "artist": "Mithoon, Arijit Singh",
-    "lang": "hindi",
-    "mood": "epic emotional feel"
-   },
-   {
-    "title": "Ram Ki Sita (From \"Ramayana\")",
-    "artist": "Vivek Mishra, Kumar Vishwas",
-    "lang": "new",
-    "mood": "film ka apna gaana"
-   },
-   {
-    "title": "Mangal Rang (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "Rahman ka Ramayana sound"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-19T13:33:56+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-19",
-  "image": "posts/20261219-1035-reel_news_pm-2026-12-19.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261219-103507-reel_news_pm-2026-12-19.mp4",
-  "headline": "Nagarjuna regrets missing Naga Chaitanya's childhood after separation from Lakshmi, says it hurt to see son and Samantha part ways",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Nagarjuna Naga Chaitanya Samantha separation ka dard 💔\nNagarjuna Akkineni ne apni personal life ke emotional chapters par baat ki.\nUnhe afsos hai ki Lakshmi se alag hone ke baad Naga Chaitanya ke bachpan ka bada hissa miss kiya.\nBete aur Samantha ka alag hona dekhna bhi dukh bhara tha.\nNagarjuna ki baat par ek word likho: dil, dukh ya salaam? 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Pinkvilla (link pinned in comments 👇)\n\n#nagarjuna #nagachaitanya #bollywood #viral #reelsindia\n\n(Nagarjuna, Naga Chaitanya, Samantha, Nagarjuna Akkineni interview, Nagarjuna Lakshmi, Nagarjuna son Naga Chaitanya, Nagarjuna regrets, Akkineni family)",
-  "source": "Pinkvilla",
-  "source_url": "https://www.pinkvilla.com/entertainment/south/nagarjuna-regrets-missing-naga-chaitanyas-childhood-after-separation-from-lakshmi-says-it-hurt-to-see-son-and-samantha-part-ways-1407016",
-  "pin_comment": "Ye Nagarjuna ke har fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Humnava Mere",
-    "artist": "Jubin Nautiyal",
-    "lang": "hindi",
-    "mood": "father-son emotional distance, dard"
-   },
-   {
-    "title": "Teri Meri Kahaani",
-    "artist": "Arijit Singh, Palak Muchhal",
-    "lang": "hindi",
-    "mood": "family story, bittersweet feel"
-   },
-   {
-    "title": "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-    "artist": "Neha Karode, Anvitaa Dutt",
-    "lang": "new",
-    "mood": "adhoore rishte, dil ka bojh"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "soft emotional mood"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-19T10:35:07+00:00"
  }
 ]
