@@ -1,0 +1,212 @@
+{
+ "2026-10-19": {
+  "replies": 132,
+  "input": 290,
+  "output": 135028,
+  "cache_read": 96352380,
+  "cache_write": 1595959
+ },
+ "2026-10-20": {
+  "replies": 152,
+  "input": 352,
+  "output": 118451,
+  "cache_read": 79195927,
+  "cache_write": 1246594
+ },
+ "2026-10-21": {
+  "replies": 223,
+  "input": 532,
+  "output": 177196,
+  "cache_read": 74640501,
+  "cache_write": 2813150
+ },
+ "2026-10-22": {
+  "replies": 384,
+  "input": 792,
+  "output": 584887,
+  "cache_read": 101704283,
+  "cache_write": 6229310
+ },
+ "2026-10-23": {
+  "replies": 68,
+  "input": 142,
+  "output": 199489,
+  "cache_read": 26612452,
+  "cache_write": 2468676
+ },
+ "2026-10-24": {
+  "replies": 14,
+  "input": 26,
+  "output": 12395,
+  "cache_read": 8753795,
+  "cache_write": 710648
+ },
+ "2026-10-26": {
+  "replies": 316,
+  "input": 644,
+  "output": 262961,
+  "cache_read": 103438532,
+  "cache_write": 3050179
+ },
+ "2026-10-27": {
+  "replies": 18,
+  "input": 36,
+  "output": 6629,
+  "cache_read": 1723386,
+  "cache_write": 169803
+ },
+ "2026-10-28": {
+  "replies": 27,
+  "input": 56,
+  "output": 17104,
+  "cache_read": 3405888,
+  "cache_write": 122770
+ },
+ "2026-10-29": {
+  "replies": 234,
+  "input": 472,
+  "output": 174588,
+  "cache_read": 83846310,
+  "cache_write": 2009754
+ },
+ "2026-10-30": {
+  "replies": 348,
+  "input": 902,
+  "output": 534214,
+  "cache_read": 114582021,
+  "cache_write": 2246840
+ },
+ "2026-10-31": {
+  "replies": 106,
+  "input": 300,
+  "output": 132869,
+  "cache_read": 52882470,
+  "cache_write": 677970
+ },
+ "2026-11-01": {
+  "replies": 87,
+  "input": 214,
+  "output": 82373,
+  "cache_read": 71589446,
+  "cache_write": 3459273
+ },
+ "2026-11-04": {
+  "replies": 130,
+  "input": 282,
+  "output": 71465,
+  "cache_read": 6270910,
+  "cache_write": 1965239
+ },
+ "2026-11-05": {
+  "replies": 24,
+  "input": 56,
+  "output": 30014,
+  "cache_read": 4101918,
+  "cache_write": 184238
+ },
+ "2026-11-06": {
+  "replies": 76,
+  "input": 182,
+  "output": 73402,
+  "cache_read": 19153407,
+  "cache_write": 531634
+ },
+ "2026-11-07": {
+  "replies": 3,
+  "input": 6,
+  "output": 3707,
+  "cache_read": 692874,
+  "cache_write": 312590
+ },
+ "2026-11-08": {
+  "replies": 92,
+  "input": 222,
+  "output": 203722,
+  "cache_read": 18592281,
+  "cache_write": 309038
+ },
+ "2026-11-10": {
+  "replies": 217,
+  "input": 492,
+  "output": 177024,
+  "cache_read": 17025564,
+  "cache_write": 1244270
+ },
+ "2026-11-11": {
+  "replies": 26,
+  "input": 54,
+  "output": 23158,
+  "cache_read": 2423948,
+  "cache_write": 687424
+ },
+ "2026-11-12": {
+  "replies": 646,
+  "input": 1412,
+  "output": 576890,
+  "cache_read": 155294752,
+  "cache_write": 6067043
+ },
+ "2026-11-13": {
+  "replies": 81,
+  "input": 200,
+  "output": 94328,
+  "cache_read": 52090868,
+  "cache_write": 3908285
+ },
+ "2026-11-14": {
+  "replies": 35,
+  "input": 86,
+  "output": 43409,
+  "cache_read": 29120673,
+  "cache_write": 1928220
+ },
+ "2026-11-16": {
+  "replies": 86,
+  "input": 232,
+  "output": 37464,
+  "cache_read": 12067843,
+  "cache_write": 151695
+ },
+ "2026-11-17": {
+  "replies": 142,
+  "input": 340,
+  "output": 124215,
+  "cache_read": 31189635,
+  "cache_write": 1426455
+ },
+ "2026-11-18": {
+  "replies": 175,
+  "input": 410,
+  "output": 131856,
+  "cache_read": 66116854,
+  "cache_write": 2316909
+ },
+ "2026-11-19": {
+  "replies": 89,
+  "input": 232,
+  "output": 73281,
+  "cache_read": 49686177,
+  "cache_write": 1463167
+ },
+ "2026-11-21": {
+  "replies": 141,
+  "input": 306,
+  "output": 184449,
+  "cache_read": 61483055,
+  "cache_write": 2675433
+ },
+ "2026-11-22": {
+  "replies": 2,
+  "input": 4,
+  "output": 3019,
+  "cache_read": 964142,
+  "cache_write": 917229
+ },
+ "2026-11-23": {
+  "replies": 6,
+  "input": 12,
+  "output": 5037,
+  "cache_read": 4754496,
+  "cache_write": 928004
+ }
+}

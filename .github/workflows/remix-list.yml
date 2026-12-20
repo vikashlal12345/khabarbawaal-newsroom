@@ -1,0 +1,41 @@
+name: Remix ideas
+
+# Every day 7:00 IST: public numbers of the OTT pages (Meta Business Discovery) -> Claude writes lines for the owner's Remix -> docs/stats/remix_list.json.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 1 * * *"       # every day 7:00 IST
+
+permissions:
+  contents: write
+
+concurrency:
+  group: remix-list
+  cancel-in-progress: false
+
+jobs:
+  suggest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      META_IG_TOKEN: ${{ secrets.META_IG_TOKEN }}
+      PUSH_VAPID_KEY: ${{ secrets.PUSH_VAPID_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Install Claude Code (membership mode)
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Write the Remix ideas
+        run: python remix_list.py
+      - name: Upload
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          python save.py "Remix ideas $(date -u +%Y-%m-%dT%H:%MZ)"
