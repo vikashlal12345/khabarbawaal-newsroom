@@ -7290,5 +7290,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-21",
+  "key": "dunepartthreeboxofficeindiasundaycollectionvsavengersdoomsda",
+  "kind": "reel_break_am",
+  "secs": 16.7,
+  "at": "2026-12-21T04:35:53+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(1 h ago) ‘Dune: Part Three’ box office collection day 3",
+   "(3 h ago) 'Maatrubhumi' BO day 17: Salman Khan starrer crosses Rs",
+   "(under 1 h ago) Anvay, son of Rahul Dravid, makes List A debut for Karn",
+   "(under 1 h ago) Vijay Hazare Trophy LIVE SCORE: VHT 2026-27 Round 4 upd"
+  ],
+  "n_stories": 4,
+  "strength": 2,
+  "pick_no": 1,
+  "age_h": 1.4,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "twist",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 20
  }
 ]
