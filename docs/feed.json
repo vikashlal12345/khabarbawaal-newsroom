@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_news_early-2026-12-21",
+  "image": "posts/20261221-0234-reel_news_early-2026-12-21.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261221-023452-reel_news_early-2026-12-21.mp4",
+  "headline": "Yung DSA, 22, becomes the youngest winner ever as he beats Qazi Touqeer to lift Bigg Boss 20's trophy, takes ₹50 lakh home",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Yung DSA Bigg Boss 20 winner prize money ₹50 lakh 🏆\n22 saal ke Yung DSA Bigg Boss 20 ke sabse young contestant the aur winner bane.\nFinale mein unhone Qazi Touqeer ko haraya.\nTrophy ke saath ₹50 lakh bhi ghar le gaye.\nYung DSA ki jeet ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#BiggBoss20 #YungDSA #QaziTouqeer #BiggBoss #reelsindia\n\n(Yung DSA, Bigg Boss 20 winner, Bigg Boss 20 finale, Qazi Touqeer, Bigg Boss 20 prize money, youngest Bigg Boss 20 contestant)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/tv/yung-dsa-22-becomes-the-youngest-winner-ever-as-he-beats-qazi-touqeer-to-lift-bigg-boss-20s-trophy-101797790163690.html",
+  "pin_comment": "Apne Bigg Boss fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Ez-Ez",
+    "artist": "Hanumankind, Raj Ranjodh",
+    "lang": "hindi",
+    "mood": "winner hype entry"
+   },
+   {
+    "title": "Luxury",
+    "artist": "Cheema Y & Gur Sidhu",
+    "lang": "hindi",
+    "mood": "50 lakh jeet ka swag"
+   },
+   {
+    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+    "artist": "Shashwat Sachdev, Jasmine Sandlas",
+    "lang": "new",
+    "mood": "trophy lift = high energy"
+   },
+   {
+    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "new",
+    "mood": "emotional jeet ka pal"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article says he was the youngest contestant of Bigg Boss 20, not that he is the youngest winner ever.",
+    "Fact corrected to match the article: Article only says he was the youngest contestant of season 20."
+   ],
+   "fixed": [
+    "Bigg Boss ke sabse young winner bane. → Bigg Boss 20 ke sabse young contestant the aur winner bane.",
+    "youngest Bigg Boss winner → youngest Bigg Boss 20 contestant"
+   ]
+  },
+  "created_at": "2026-12-21T02:34:52+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-20",
   "image": "posts/20261220-1335-reel_break_night-2026-12-20.jpg",
   "kind": "reel",
@@ -230,54 +281,5 @@
    "fixed": []
   },
   "created_at": "2026-12-20T04:36:51+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-20",
-  "image": "posts/20261220-0234-reel_news_early-2026-12-20.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261220-023433-reel_news_early-2026-12-20.mp4",
-  "headline": "Day 16 Box Office collection: Salman Khan’s film earns Rs 9 lakh",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Salman Khan Maatrubhumi box office collection day 16 😳\nSalman Khan ki 'Maatrubhumi: May War Rest in Peace' ne Day 16 par net Rs 9 lakh kamaye.\nWorldwide gross ab Rs 54.84 crore tak pahuncha hai.\nFilm ke director Apoorva Lakhia hain.\nSalman ki film ko kaunsi cheez le doobi? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#salmankhan #maatrubhumi #boxoffice #bollywood #reelsindia\n\n(Salman Khan, Maatrubhumi box office, Maatrubhumi May War Rest in Peace, Maatrubhumi day 16 collection, Apoorva Lakhia, Salman Khan new film collection, Maatrubhumi worldwide gross)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-may-war-rest-in-peace-box-office-collection-day-16-salman-khans-film-earns-rs-9-lakh-on-saturday-worldwide-gross-at-rs-54-84-crore/articleshow/136888106.cms",
-  "pin_comment": "Ye Reel apne Salman fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Aaj Bhi 2",
-    "artist": "Vishal Mishra",
-    "lang": "hindi",
-    "mood": "dard bhara = slow collection"
-   },
-   {
-    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-    "artist": "Shashwat Sachdev, Shahzad Ali",
-    "lang": "hindi",
-    "mood": "intense war-film vibe"
-   },
-   {
-    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "film ka apna gaana"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "emotional, fans ke liye"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article doesn't say the film has stopped at 54 crore; it gives a gross of Rs 54.84 crore so far."
-   ],
-   "fixed": [
-    "Salman ki film ka 54 crore par ruk jaana → Salman ki film ka worldwide gross 54.84 crore par"
-   ]
-  },
-  "created_at": "2026-12-20T02:34:33+00:00"
  }
 ]

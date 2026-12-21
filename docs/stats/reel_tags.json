@@ -7259,5 +7259,36 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 20
+ },
+ {
+  "id": "reel_news_early-2026-12-21",
+  "key": "yungdsabiggboss20winnerprizemoney50lakh",
+  "kind": "reel_news_early",
+  "secs": 20.4,
+  "at": "2026-12-21T02:34:52+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Yung DSA, 22, becomes the youngest winner ever as he be",
+   "(under 1 h ago) Salman Khan Trolled Over 'Gaana Wana Gawa Dunga' Remark",
+   "(1 h ago) Mathematics sits between the sciences and humanities, s",
+   "(2 h ago) Rakul Preet Singh says she was unsure about playing Sur",
+   "(8 h ago) Tamannaah breaks silence on ozympic rumours and her phy"
+  ],
+  "n_stories": 5,
+  "strength": 8,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "other",
+  "kw": 6,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 60,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

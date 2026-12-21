@@ -1,41 +1,4 @@
 {
- "2026-11-20": {
-  "reel_devotion-2026-11-20": {
-   "tag": "🎬 REEL · 🙏 SHUBH SHUKRAVAR",
-   "at": "2026-11-20T01:03:15+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-20": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-20T02:35:42+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-20": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-20T04:35:08+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-11-20": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-20T06:35:51+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-11-20": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-20T08:34:25+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-11-20": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-20T10:35:39+00:00",
-   "auto": false
-  },
-  "reel_break_night-2026-11-20": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-20T13:33:57+00:00",
-   "auto": false
-  }
- },
  "2026-11-21": {
   "reel_devotion-2026-11-21": {
    "tag": "🎬 REEL · 🙏 JAI SHANI DEV",
@@ -976,6 +939,13 @@
   "reel_break_night-2026-12-20": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-20T13:35:00+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-21": {
+  "reel_news_early-2026-12-21": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-21T02:34:52+00:00",
    "auto": false
   }
  }

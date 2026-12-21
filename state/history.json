@@ -605,7 +605,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-20",
+  "reel_news_early": "2026-12-21",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-20",
   "reel_break_noon": "2026-12-20",
@@ -1009,7 +1009,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/priyanka-chopra-jonas-shares-video-of-daughter-malti-marie-chants-gayatri-mantra-actor-calls-it-beautiful-see-postx/",
   "https://english.mathrubhumi.com/movies-music/news/general-knowledge-ananya-birlas-call-to-alia-bhatt-takes-a-hilarious-turn-on-koffee-with-karan-9-lx6fzyir",
   "https://news.abplive.com/entertainment/celebrities/alia-bhatt-supports-deepika-padukone-s-8-hour-shift-demand-says-it-cannot-be-arbitrary-1876709",
   "https://indianexpress.com/article/entertainment/tamil/keerthy-suresh-addresses-uncomfortable-moment-with-sathyavan-savithiri-co-star-mysskin-10970255/",
@@ -1088,7 +1087,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vidyut-jammwal-comments-on-the-importance-of-preserving-sacred-scriptures-iski-pooja-karni-padegiisko-sadhna-padega/articleshow/136889534.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/abhishek-bachchan-jokingly-warns-fans-against-whistling-at-suhana-khan-in-king-shah-rukh-khan-requests-fans-for-no-spoilers-siddharth-anand-101797736949445.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchans-jalsa-under-dispute-former-sister-in-law-ramola-bachchan-challenges-jalsas-transfer-to-jaya-bachchan-claims-1993-gift-deed-was-unstamped-and-unwitnessed-and-later-regularised/articleshow/136893568.cms",
-  "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html",
+  "https://www.hindustantimes.com/entertainment/tv/yung-dsa-22-becomes-the-youngest-winner-ever-as-he-beats-qazi-touqeer-to-lift-bigg-boss-20s-trophy-101797790163690.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1305,10 +1305,6 @@
   }
  ],
  "songs_recent": [
-  "Toxic",
-  "Tabaahi (From \"Toxic\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
   "Azadi",
   "Peek A Boo",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
@@ -1344,7 +1340,11 @@
   "Pehle Bhi Main",
   "Tera Hoke Rahoon",
   "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-  "Jhumka Patola (From \"Yeh Prem Mol Liya\")"
+  "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
+  "Ez-Ez",
+  "Luxury",
+  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1368,30 +1368,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Centre Issues Advisory To Netflix Over Sukesh Chandrashekhar Documentary, Flags Juvenile Justice Act Compliance",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Neetu Kapoor reveals she takes Alia Bhatt’s side over son Ranbir Kapoor during arguments",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Anupam Kher Calls Rajinikanth A 'Phenomenon', Reveals Why He Changed Into Track Pants To Meet Him",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Aryan Khan’s cheeky dig at Shah Rukh Khan after award win: ‘His expression when someone else wins’",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Making films in 'Golmaal' franchise a responsibility, says Rohit Shetty",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Koffee with Karan 9: Sara and Tara's viral one-liners rock internet",
-   "date": "2026-12-18"
-  },
   {
    "title": "'Eetha' vs 'Gunmaaster G9' box office collections day 15 vs day 22",
    "date": "2026-12-19"
@@ -1439,6 +1415,10 @@
   {
    "title": "Rakesh Roshan calls Hrithik Roshan ‘untouchable’ as an actor, says he is not getting opportunities",
    "date": "2026-12-20"
+  },
+  {
+   "title": "Yung DSA, 22, becomes the youngest winner ever as he beats Qazi Touqeer to lift Bigg Boss 20's trophy, takes ₹50 lakh home",
+   "date": "2026-12-21"
   }
  ],
  "claude_limit": {
