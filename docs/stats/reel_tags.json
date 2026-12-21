@@ -7410,5 +7410,33 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-21",
+  "key": "ayushmannkhurranamupapaunicefrotarycolombo",
+  "kind": "reel_break_night",
+  "secs": 16.6,
+  "at": "2026-12-21T13:35:22+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Ayushmann Khurrana Credits UNICEF Role for Inspiring Ne",
+   "(3 h ago) Randeep Hooda to star in the Kannada actioner ‘Paraak’",
+   "(3 h ago) Actor Ayushmann Khurrana says UNICEF association inspir",
+   "(under 1 h ago) Vrushakarma OTT Release: When and where to watch Naga C",
+   "(2 h ago) Viral video: Badshah apologises to Northeast India for "
+  ],
+  "n_stories": 5,
+  "strength": 6,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "window",
+  "sharp": 20
  }
 ]

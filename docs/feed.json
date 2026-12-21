@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_break_night-2026-12-21",
+  "image": "posts/20261221-1335-reel_break_night-2026-12-21.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261221-133522-reel_break_night-2026-12-21.mp4",
+  "headline": "Ayushmann Khurrana Credits UNICEF Role for Inspiring New Film Mupapa",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Ayushmann Khurrana Mupapa UNICEF Rotary Colombo 🎬\nAyushmann ne bataya ki UNICEF ke saath unka kaam hi Mupapa ki prerna bana.\nColombo mein Rotary Institute for South Asia 2026 mein takreeban 1,000 Rotary leaders ke saamne bole.\nFilm mein Shreya Chaudhry saath hain, release 19 February 2027 ko.\nAyushmann ki Mupapa ko 10 mein se kitne doge? Number likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Zoom TV (link pinned in comments 👇)\n\n#ayushmannkhurrana #mupapa #bollywood #unicef #reelsindia\n\n(Ayushmann Khurrana, Mupapa, Mupapa release date, Ayushmann Khurrana UNICEF, Shreya Chaudhry, Yash Raj Films, Rotary Institute for South Asia 2026, Ayushmann Khurrana Colombo)",
+  "source": "Zoom TV",
+  "source_url": "https://www.zoomtventertainment.com/bollywood/ayushmann-khurrana-credits-unicef-role-for-inspiring-new-film-mupapa-article-156708229",
+  "pin_comment": "Apne Ayushmann fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Heeriye (feat. Arijit Singh)",
+    "artist": "Jasleen Royal, Arijit Singh",
+    "lang": "hindi",
+    "mood": "warm, feel-good star moment"
+   },
+   {
+    "title": "Humnava Mere",
+    "artist": "Jubin Nautiyal",
+    "lang": "hindi",
+    "mood": "soft, emotional inspiration"
+   },
+   {
+    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "new",
+    "mood": "gentle, heartfelt vibe"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "purpose and meaning in life"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: Article says nearly 1,000 leaders, not exactly 1,000"
+   ],
+   "fixed": [
+    "Colombo mein 1,000 Rotary leaders ke saamne bole → Colombo mein takreeban 1,000 Rotary leaders ke saamne bole"
+   ]
+  },
+  "created_at": "2026-12-21T13:35:23+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-21",
   "image": "posts/20261221-1033-reel_news_pm-2026-12-21.jpg",
   "kind": "reel",
@@ -233,97 +282,5 @@
    ]
   },
   "created_at": "2026-12-21T02:34:52+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-20",
-  "image": "posts/20261220-1335-reel_break_night-2026-12-20.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261220-133500-reel_break_night-2026-12-20.mp4",
-  "headline": "Rakesh Roshan calls Hrithik Roshan ‘untouchable’ as an actor, says he is not getting opportunities",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Rakesh Roshan Hrithik Roshan Krrish 4 update: Hrithik ko \"untouchable\" kaha 🎬\nRakesh Roshan ke mutabiq Hrithik ko achhe mauke nahi mil rahe.\nKrrish 4 ko Hrithik khud direct karenge.\nScript almost ready hai, aur Hrithik ne 5 saal papa ko assist kiya hai.\nHrithik ko sahi mauke nahi mil rahe? HAAN ya NA likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#hrithikroshan #rakeshroshan #krrish4 #hrithik #reelsindia\n\n(Hrithik Roshan, Rakesh Roshan, Krrish 4, Krrish 4 director, Hrithik Roshan untouchable, Sudhir Chaudhary interview, War 2, Hrithik Roshan directorial debut)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html",
-  "pin_comment": "Apne Hrithik fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Pehle Bhi Main",
-    "artist": "Vishal Mishra, Raj Shekhar",
-    "lang": "hindi",
-    "mood": "father-son emotion, heartfelt vibe"
-   },
-   {
-    "title": "Tera Hoke Rahoon",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "warm family bond feel"
-   },
-   {
-    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-    "artist": "Shashwat Sachdev, Jasmine Sandlas",
-    "lang": "new",
-    "mood": "hype for Krrish comeback"
-   },
-   {
-    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "light, upbeat filmy mood"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Slide 2: The photo is a screenshot of a video thumbnail. The headline text in it is cut off at the bottom (\"ENOUGH OPPORTUNITIES?\" is half hidden). It also has a stray \"4K ULTRA HD\" badge and a cropped logo at the top right."
-   ],
-   "fixed": []
-  },
-  "created_at": "2026-12-20T13:35:00+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-20",
-  "image": "posts/20261220-1034-reel_news_pm-2026-12-20.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261220-103403-reel_news_pm-2026-12-20.mp4",
-  "headline": "Big B's Jalsa dispute: Ramola Bachchan challenges Jalsa's transfer to Jaya Bachchan",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Amitabh Bachchan Jalsa dispute: Ramola Bachchan ne Jaya Bachchan ko transfer hue Jalsa par sawaal uthaye 🏠\nRamola ne Jalsa ke 1993 ke transfer aur Jaya Bachchan ko gift hue society shares ko challenge kiya hai.\nKathit taur par unka kehna hai ki deed unstamped, unwitnessed aur unregistered thi.\nBachchan parivaar ki ye property ladai ab sabke saamne hai.\nGhar ke jhagde court mein jaane chahiye? HAAN ya NA likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#amitabhbachchan #bachchanfamily #bollywoodnews #jalsa #reelsindia\n\n(Amitabh Bachchan Jalsa, Ramola Bachchan, Jaya Bachchan, Jalsa dispute, Bachchan family property, Jalsa transfer 1993, Big B Jalsa news)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchans-jalsa-under-dispute-former-sister-in-law-ramola-bachchan-challenges-jalsas-transfer-to-jaya-bachchan-claims-1993-gift-deed-was-unstamped-and-unwitnessed-and-later-regularised/articleshow/136893568.cms",
-  "pin_comment": "Ye Bachchan family ke har fan ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "afsaana = family dispute drama"
-   },
-   {
-    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Junaid Wasi",
-    "lang": "new",
-    "mood": "rishte aur zindagi ki baat"
-   },
-   {
-    "title": "Rula Ke Gaya Ishq",
-    "artist": "Stebin Ben",
-    "lang": "hindi",
-    "mood": "rishton ka dard"
-   },
-   {
-    "title": "Bairan",
-    "artist": "Banjaare",
-    "lang": "hindi",
-    "mood": "apno se doori ka dard"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-20T10:34:03+00:00"
  }
 ]

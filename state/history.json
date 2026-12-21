@@ -616,7 +616,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-20"
+  "reel_break_night": "2026-12-21"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1013,7 +1013,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-receives-death-threat-in-the-name-of-baba-siddiques-alleged-killers-police-launch-investigation-101795141254625.html",
   "https://www.hindustantimes.com/entertainment/bollywood/sharad-kapoor-says-josh-co-star-shah-rukh-khan-called-him-after-his-emotional-appeal-for-work-reveals-plan-to-meet-aryan-khan-101795140320242.html",
   "https://news.abplive.com/entertainment/celebrities/samantha-ruth-prabhu-raj-nidimoru-welcome-first-child-name-baby-boy-dev-nidimoru-1876797",
   "https://www.thehindu.com/entertainment/movies/om-operation-mole-mammootty-dhanush-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723402.ece",
@@ -1092,7 +1091,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/dune-part-three-box-office-collection-day-3-earnings-for-timothe-chalamets-latest-release-face-a-dip-over-the-weekend/articleshow/136909256.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/my-apologies-to-everyone-in-my-professional-circles-shraddha-kapoor-reveals-shakti-kapoor-scolded-her-over-work-complaints/articleshow/136910990.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tabu-says-her-bond-with-nagarjuna-is-most-important-to-her-bigg-boss-telugu-10-host-calls-drishyam-actress-my-world/articleshow/136911573.cms",
-  "https://www.hindustantimes.com/entertainment/bollywood/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-mohit-suri-to-release-in-december-2027-101797834446291.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-mohit-suri-to-release-in-december-2027-101797834446291.html",
+  "https://www.zoomtventertainment.com/bollywood/ayushmann-khurrana-credits-unicef-role-for-inspiring-new-film-mupapa-article-156708229"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1309,10 +1309,6 @@
   }
  ],
  "songs_recent": [
-  "Jo Tum Mere Ho",
-  "Arz Kiya Hai | Coke Studio Bharat",
-  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
   "Kabhi Shaam Dhale",
   "Pardesiya (From \"Param Sundari\")",
   "Ram Aarti - Siyavar Ram Ji (From \"Ramayana\")",
@@ -1348,7 +1344,11 @@
   "Dilruba Dilnasheen",
   "Teri Meri Kahaani",
   "Tu Mil Jaaye (From \"KING\")",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")"
+  "Jabse Tu Hain Mili (From \"Moonwalk\")",
+  "Heeriye (feat. Arijit Singh)",
+  "Humnava Mere",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1438,6 +1438,10 @@
   },
   {
    "title": "Saiyaara stars Aneet Padda, Ahaan Panday’s next film with Mohit Suri to release in December 2027",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Ayushmann Khurrana Credits UNICEF Role for Inspiring New Film Mupapa",
    "date": "2026-12-21"
   }
  ],
