@@ -7350,5 +7350,36 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-21",
+  "key": "tabunagarjunasalmankhanbiggbosstelugu10finalereunion",
+  "kind": "reel_break_noon",
+  "secs": 16.1,
+  "at": "2026-12-21T08:34:48+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(2 h ago) Saiyaara stars Aneet Padda, Ahaan Panday’s next film wi",
+   "(under 1 h ago) Ahaan and Aneet reunite for Mohit Suri's Satranga",
+   "(2 h ago) Seema Pahwa regrets her comments about feminism, apolog",
+   "(2 h ago) Seema apologises to women after feminism remarks spark ",
+   "(3 h ago) Tabu says her bond with Nagarjuna is most Important to ",
+   "(1 h ago) Seema Pahwa apologises for her ‘feminism has been reduc",
+   "(under 1 h ago) Randeep Hooda to make South Indian film debut with Kann"
+  ],
+  "n_stories": 7,
+  "strength": 6,
+  "pick_no": 5,
+  "age_h": 3.0,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "viral_photo": 5,
+  "cover": "window",
+  "sharp": 18
  }
 ]

@@ -460,7 +460,8 @@
   "c387584014fe",
   "e8b78efbe6e7",
   "d5563be4099f",
-  "af07e5dedcbd"
+  "af07e5dedcbd",
+  "d2b6a6ce9533"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -610,7 +611,7 @@
   "reel_news_early": "2026-12-21",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-21",
-  "reel_break_noon": "2026-12-20",
+  "reel_break_noon": "2026-12-21",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1011,7 +1012,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://indianexpress.com/article/entertainment/tamil/keerthy-suresh-addresses-uncomfortable-moment-with-sathyavan-savithiri-co-star-mysskin-10970255/",
   "https://www.hindustantimes.com/entertainment/bollywood/sameera-reddy-says-south-cinema-gave-her-far-more-respect-money-and-stardom-than-bollywood-interview-101795087996258.html",
   "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-receives-death-threat-in-the-name-of-baba-siddiques-alleged-killers-police-launch-investigation-101795141254625.html",
   "https://www.hindustantimes.com/entertainment/bollywood/sharad-kapoor-says-josh-co-star-shah-rukh-khan-called-him-after-his-emotional-appeal-for-work-reveals-plan-to-meet-aryan-khan-101795140320242.html",
@@ -1090,7 +1090,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html",
   "https://www.hindustantimes.com/entertainment/tv/yung-dsa-22-becomes-the-youngest-winner-ever-as-he-beats-qazi-touqeer-to-lift-bigg-boss-20s-trophy-101797790163690.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/dune-part-three-box-office-collection-day-3-earnings-for-timothe-chalamets-latest-release-face-a-dip-over-the-weekend/articleshow/136909256.cms",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/my-apologies-to-everyone-in-my-professional-circles-shraddha-kapoor-reveals-shakti-kapoor-scolded-her-over-work-complaints/articleshow/136910990.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/my-apologies-to-everyone-in-my-professional-circles-shraddha-kapoor-reveals-shakti-kapoor-scolded-her-over-work-complaints/articleshow/136910990.cms",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tabu-says-her-bond-with-nagarjuna-is-most-important-to-her-bigg-boss-telugu-10-host-calls-drishyam-actress-my-world/articleshow/136911573.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1307,10 +1308,6 @@
   }
  ],
  "songs_recent": [
-  "Ram Siya Ram",
-  "Dhun",
-  "Ram Ki Sita (From \"Ramayana\")",
-  "Mangal Rang (From \"Ramayana\")",
   "Aaj Bhi 2",
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
@@ -1346,7 +1343,11 @@
   "Alfaaz",
   "Sahiba",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "Ishq De Fanniyar - Female",
+  "Samjhawan",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1428,6 +1429,10 @@
   },
   {
    "title": "Shraddha Kapoor reveals Shakti Kapoor scolded her over work complaints",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Tabu says her bond with Nagarjuna is most Important to her",
    "date": "2026-12-21"
   }
  ],
