@@ -7381,5 +7381,34 @@
   "viral_photo": 5,
   "cover": "window",
   "sharp": 18
+ },
+ {
+  "id": "reel_news_pm-2026-12-21",
+  "key": "aneetpaddaahaanpandaymohitsurinextfilmdecember2027",
+  "kind": "reel_news_pm",
+  "secs": 20.7,
+  "at": "2026-12-21T10:33:27+00:00",
+  "type": "news",
+  "bar": 4,
+  "pool": [
+   "(under 1 h ago) Randeep Hooda to star in the Kannada actioner ‘Paraak’",
+   "(4 h ago) Saiyaara stars Aneet Padda, Ahaan Panday’s next film wi",
+   "(2 h ago) Ramayana: Rakul admits she hesitated over playing Surpa"
+  ],
+  "n_stories": 3,
+  "strength": 8,
+  "pick_no": 2,
+  "age_h": 3.7,
+  "topic": "promo",
+  "kw": 6,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "viral_photo": 7,
+  "cover": "window",
+  "sharp": 19,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

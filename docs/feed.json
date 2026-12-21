@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_pm-2026-12-21",
+  "image": "posts/20261221-1033-reel_news_pm-2026-12-21.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261221-103327-reel_news_pm-2026-12-21.mp4",
+  "headline": "Saiyaara stars Aneet Padda, Ahaan Panday’s next film with Mohit Suri to release in December 2027",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Aneet Padda Ahaan Panday Mohit Suri next film December 2027 🎬\nSaiyaara ki jodi Ahaan Panday aur Aneet Padda phir saath aa rahi hai.\nDirector Mohit Suri ki untitled romantic drama.\nFilm December 2027 mein release hogi.\nYe jodi phir hit degi ya flop? Pehle bol do 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#Saiyaara #AhaanPanday #AneetPadda #bollywood #reelsindia\n\n(Aneet Padda Ahaan Panday, Saiyaara jodi next film, Mohit Suri new film, Ahaan Panday Aneet Padda reunite, Saiyaara stars, Mohit Suri romantic drama 2027)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-mohit-suri-to-release-in-december-2027-101797834446291.html",
+  "pin_comment": "Apne Saiyaara wale dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Dilruba Dilnasheen",
+    "artist": "Rito Riba, Siddhant Kaushal",
+    "lang": "hindi",
+    "mood": "fresh romantic jodi vibe"
+   },
+   {
+    "title": "Teri Meri Kahaani",
+    "artist": "Arijit Singh, Palak Muchhal",
+    "lang": "hindi",
+    "mood": "love story reunion"
+   },
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Ed Sheeran",
+    "lang": "new",
+    "mood": "reunion romance"
+   },
+   {
+    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "meeting again, soft romance"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-21T10:33:27+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-21",
   "image": "posts/20261221-0834-reel_break_noon-2026-12-21.jpg",
   "kind": "reel",
@@ -280,55 +325,5 @@
    "fixed": []
   },
   "created_at": "2026-12-20T10:34:03+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-20",
-  "image": "posts/20261220-0835-reel_break_noon-2026-12-20.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261220-083513-reel_break_noon-2026-12-20.mp4",
-  "headline": "'Bodyguard' Abhishek Bachchan jokingly warns fans against whistling at Suhana Khan in King, Shah Rukh Khan requests fans for no spoilers",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Shah Rukh Khan King cast Dubai fan meet Anil Kapoor Abhishek Bachchan 🎬\nSRK ne fans se kaha: spoilers out nahi hone chahiye.\nSRK ke mutabiq Anil Kapoor aur Abhishek Bachchan mein whistle ka close muqabla hoga.\nDubai mein King cast ki masti ka mahaul.\nIs khabar par ek emoji likho: dil, gussa ya hasi? 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #ShahRukhKhan #King #AnilKapoor #AbhishekBachchan\n\n(Shah Rukh Khan, SRK, King movie, King cast Dubai, Dubai fan meet, SRK spoilers, Anil Kapoor, Abhishek Bachchan, whistle call)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/abhishek-bachchan-jokingly-warns-fans-against-whistling-at-suhana-khan-in-king-shah-rukh-khan-requests-fans-for-no-spoilers-siddharth-anand-101797736949445.html",
-  "pin_comment": "Apne SRK fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "hindi",
-    "mood": "King ka gaana, hype ke saath"
-   },
-   {
-    "title": "Zaalima",
-    "artist": "Arijit Singh, Harshdeep Kaur",
-    "lang": "hindi",
-    "mood": "Suhana-SRK pyaar bhara vibe"
-   },
-   {
-    "title": "Daddy Cool - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar",
-    "lang": "new",
-    "mood": "father-daughter King moment"
-   },
-   {
-    "title": "Baliye (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "fun fan-meet mood"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The close whistle call is Shah Rukh's prediction, so it should be attributed to him and not stated as fact."
-   ],
-   "fixed": [
-    "DUBAI MEIN KING CAST KA MASTI → DUBAI MEIN KING CAST KI MASTI",
-    "Anil Kapoor aur Abhishek Bachchan mein whistle ka close muqabla hoga. → SRK ke mutabiq Anil Kapoor aur Abhishek Bachchan mein whistle ka close muqabla hoga."
-   ]
-  },
-  "created_at": "2026-12-20T08:35:13+00:00"
  }
 ]

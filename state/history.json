@@ -461,7 +461,8 @@
   "e8b78efbe6e7",
   "d5563be4099f",
   "af07e5dedcbd",
-  "d2b6a6ce9533"
+  "d2b6a6ce9533",
+  "8f6ae479c61a"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -599,7 +600,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-20",
+  "reel_news_pm": "2026-12-21",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-21",
@@ -1012,7 +1013,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/sameera-reddy-says-south-cinema-gave-her-far-more-respect-money-and-stardom-than-bollywood-interview-101795087996258.html",
   "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-receives-death-threat-in-the-name-of-baba-siddiques-alleged-killers-police-launch-investigation-101795141254625.html",
   "https://www.hindustantimes.com/entertainment/bollywood/sharad-kapoor-says-josh-co-star-shah-rukh-khan-called-him-after-his-emotional-appeal-for-work-reveals-plan-to-meet-aryan-khan-101795140320242.html",
   "https://news.abplive.com/entertainment/celebrities/samantha-ruth-prabhu-raj-nidimoru-welcome-first-child-name-baby-boy-dev-nidimoru-1876797",
@@ -1091,7 +1091,8 @@
   "https://www.hindustantimes.com/entertainment/tv/yung-dsa-22-becomes-the-youngest-winner-ever-as-he-beats-qazi-touqeer-to-lift-bigg-boss-20s-trophy-101797790163690.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/dune-part-three-box-office-collection-day-3-earnings-for-timothe-chalamets-latest-release-face-a-dip-over-the-weekend/articleshow/136909256.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/my-apologies-to-everyone-in-my-professional-circles-shraddha-kapoor-reveals-shakti-kapoor-scolded-her-over-work-complaints/articleshow/136910990.cms",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tabu-says-her-bond-with-nagarjuna-is-most-important-to-her-bigg-boss-telugu-10-host-calls-drishyam-actress-my-world/articleshow/136911573.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tabu-says-her-bond-with-nagarjuna-is-most-important-to-her-bigg-boss-telugu-10-host-calls-drishyam-actress-my-world/articleshow/136911573.cms",
+  "https://www.hindustantimes.com/entertainment/bollywood/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-mohit-suri-to-release-in-december-2027-101797834446291.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1308,10 +1309,6 @@
   }
  ],
  "songs_recent": [
-  "Aaj Bhi 2",
-  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
   "Jo Tum Mere Ho",
   "Arz Kiya Hai | Coke Studio Bharat",
   "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
@@ -1347,7 +1344,11 @@
   "Ishq De Fanniyar - Female",
   "Samjhawan",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Dilruba Dilnasheen",
+  "Teri Meri Kahaani",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1433,6 +1434,10 @@
   },
   {
    "title": "Tabu says her bond with Nagarjuna is most Important to her",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Saiyaara stars Aneet Padda, Ahaan Panday’s next film with Mohit Suri to release in December 2027",
    "date": "2026-12-21"
   }
  ],
