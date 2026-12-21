@@ -7317,5 +7317,38 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 20
+ },
+ {
+  "id": "reel_news_am-2026-12-21",
+  "key": "shraddhakapoorshaktikapoorkidaantparbolasach",
+  "kind": "reel_news_am",
+  "secs": 19.3,
+  "at": "2026-12-21T06:36:18+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Randeep Hooda to make South Indian film debut with Kann",
+   "(under 1 h ago) Seema Pahwa regrets her comments about feminism, apolog",
+   "(under 1 h ago) Seema apologises to women after feminism remarks spark ",
+   "(1 h ago) Shraddha Kapoor reveals Shakti Kapoor scolded her over ",
+   "(under 1 h ago) Tabu says her bond with Nagarjuna is most Important to ",
+   "(1 h ago) 'Hanuman Ansh' director Vishal questions five decades o",
+   "(1 h ago) Hamstring injury sidelines Shardul Thakur from Vijay Ha",
+   "(2 h ago) Shankar Mahadevan's Son Siddharth Gets Engaged To Girlf"
+  ],
+  "n_stories": 8,
+  "strength": 9,
+  "pick_no": 4,
+  "age_h": 1.4,
+  "topic": "couple_family",
+  "kw": 7,
+  "relate": "own_life",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 22,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
