@@ -7585,5 +7585,31 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-22",
+  "key": "sanamsaeedkaindiawalabayanpakactressindiancontentbanaurranve",
+  "kind": "reel_break_night",
+  "secs": 15.9,
+  "at": "2026-12-22T13:35:35+00:00",
+  "type": "breaking",
+  "bar": 5,
+  "pool": [
+   "(4 h ago) ‘Not Your Typical Crime Drama’: Anubhav Sinha On Taapse",
+   "(3 h ago) Vishal Bhardwaj leases Juhu apartment to Nushrat Bharuc",
+   "(4 h ago) Pak Actor Sanam Saeed Says She Doesn't Miss Indian Cont"
+  ],
+  "n_stories": 3,
+  "strength": 2,
+  "pick_no": 3,
+  "age_h": 3.7,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "portrait",
+  "sharp": 18
  }
 ]

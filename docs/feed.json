@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_night-2026-12-22",
+  "image": "posts/20261222-1335-reel_break_night-2026-12-22.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261222-133535-reel_break_night-2026-12-22.mp4",
+  "headline": "Pak Actor Sanam Saeed Says She Doesn't Miss Indian Content, Backs Ban After 'Dhurandhar': 'We Should've Self-Respect'",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Sanam Saeed ka India wala bayan: Pak actress Indian content ban aur Ranveer Singh ki Dhurandhar par boli 🎬\nSanam ne Pakistan mein Indian content par ban ko sahi bataya.\nUnhone Ranveer Singh ki film Dhurandhar ko agenda-driven kaha.\nUnke mutabik ab wo Indian content miss nahi karti.\nPak content par India mein ban sahi? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ABP Live (link pinned in comments 👇)\n\n#SanamSaeed #RanveerSingh #Pakistan #Bollywood #reelsindia\n\n(Sanam Saeed, Sanam Saeed Indian content, Sanam Saeed Dhurandhar, Ranveer Singh Dhurandhar, Pakistani actress on Indian content, Indian content ban Pakistan, Pak content ban India, Dhurandhar agenda-driven)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/celebrities/pak-actor-sanam-saeed-says-she-doesn-t-miss-indian-content-backs-ban-after-dhurandhar-we-should-ve-self-respect-1881257",
+  "pin_comment": "Apne Sanam Saeed fan dost ko bhejo aur uska jawab poochho 👇",
+  "songs": [
+   {
+    "title": "Gehra Hua",
+    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
+    "lang": "hindi",
+    "mood": "gehra mood = Dhurandhar bayaan"
+   },
+   {
+    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+    "artist": "Shashwat Sachdev, Shahzad Ali",
+    "lang": "hindi",
+    "mood": "Dhurandhar ka apna gaana"
+   },
+   {
+    "title": "Namami Gange (From \"Pyaade\")",
+    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
+    "lang": "new",
+    "mood": "desi pride wala shaant mood"
+   },
+   {
+    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Junaid Wasi",
+    "lang": "new",
+    "mood": "halka dramatic background"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-22T13:35:35+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-22",
   "image": "posts/20261222-1034-reel_news_pm-2026-12-22.jpg",
   "kind": "reel",
@@ -240,54 +285,5 @@
    ]
   },
   "created_at": "2026-12-22T02:34:16+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-21",
-  "image": "posts/20261221-1335-reel_break_night-2026-12-21.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261221-133522-reel_break_night-2026-12-21.mp4",
-  "headline": "Ayushmann Khurrana Credits UNICEF Role for Inspiring New Film Mupapa",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Ayushmann Khurrana Mupapa UNICEF Rotary Colombo 🎬\nAyushmann ne bataya ki UNICEF ke saath unka kaam hi Mupapa ki prerna bana.\nColombo mein Rotary Institute for South Asia 2026 mein takreeban 1,000 Rotary leaders ke saamne bole.\nFilm mein Shreya Chaudhry saath hain, release 19 February 2027 ko.\nAyushmann ki Mupapa ko 10 mein se kitne doge? Number likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Zoom TV (link pinned in comments 👇)\n\n#ayushmannkhurrana #mupapa #bollywood #unicef #reelsindia\n\n(Ayushmann Khurrana, Mupapa, Mupapa release date, Ayushmann Khurrana UNICEF, Shreya Chaudhry, Yash Raj Films, Rotary Institute for South Asia 2026, Ayushmann Khurrana Colombo)",
-  "source": "Zoom TV",
-  "source_url": "https://www.zoomtventertainment.com/bollywood/ayushmann-khurrana-credits-unicef-role-for-inspiring-new-film-mupapa-article-156708229",
-  "pin_comment": "Apne Ayushmann fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Heeriye (feat. Arijit Singh)",
-    "artist": "Jasleen Royal, Arijit Singh",
-    "lang": "hindi",
-    "mood": "warm, feel-good star moment"
-   },
-   {
-    "title": "Humnava Mere",
-    "artist": "Jubin Nautiyal",
-    "lang": "hindi",
-    "mood": "soft, emotional inspiration"
-   },
-   {
-    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-    "artist": "Vishal Mishra, Raj Shekhar",
-    "lang": "new",
-    "mood": "gentle, heartfelt vibe"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "purpose and meaning in life"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article says nearly 1,000 leaders, not exactly 1,000"
-   ],
-   "fixed": [
-    "Colombo mein 1,000 Rotary leaders ke saamne bole → Colombo mein takreeban 1,000 Rotary leaders ke saamne bole"
-   ]
-  },
-  "created_at": "2026-12-21T13:35:23+00:00"
  }
 ]

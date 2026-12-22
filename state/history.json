@@ -466,7 +466,8 @@
   "139eefce0dbd",
   "d8a24cd923fc",
   "f143266ce5a8",
-  "61e9e5a7a753"
+  "61e9e5a7a753",
+  "992c604d6bf5"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -620,7 +621,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-21"
+  "reel_break_night": "2026-12-22"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1017,7 +1018,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.dnaindia.com/bollywood/report-ramayana-box-office-collection-day-16-yash-film-beats-kgf-2-to-become-his-biggest-blockbuster-in-india-3224422",
   "https://www.bollywoodhungama.com/news/bollywood/salman-khan-apologises-to-shraddha-kapoor-over-maatrubhumi-and-eetha-box-office-clash-i-feel-really-really-bad-about-it/",
   "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-gauahar-khan-calls-amrapali-dubey-indian-beauty-says-every-time-i-see-her-on-screen-even-without-makeup-the-screen-is-lit/articleshow/136043962.cms",
   "https://news.abplive.com/entertainment/dadasaheb-phalke-awards-2026-dhurandhar-saiyaara-lead-ranveer-singh-aneet-padda-take-top-honours-1876921",
@@ -1096,7 +1096,8 @@
   "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-says-no-amount-of-money-would-convince-him-to-do-a-film-like-dhurandhar-i-would-kick-the-guy-out-of-my-house/",
   "https://www.msn.com/en-in/entertainment/celebrities/salman-khan-hints-at-exit-from-bigg-boss/ar-AA2k4Lqe",
   "https://www.bollywoodhungama.com/news/bollywood/jim-sarbh-joins-varun-dhawan-in-yash-raj-films-first-horror-film-set-for-march-2028-release/",
-  "https://www.pinkvilla.com/entertainment/south/dhanush-gets-mobbed-by-fans-as-he-seeks-blessings-at-thiruparankundram-temple-video-1407069"
+  "https://www.pinkvilla.com/entertainment/south/dhanush-gets-mobbed-by-fans-as-he-seeks-blessings-at-thiruparankundram-temple-video-1407069",
+  "https://news.abplive.com/entertainment/celebrities/pak-actor-sanam-saeed-says-she-doesn-t-miss-indian-content-backs-ban-after-dhurandhar-we-should-ve-self-respect-1881257"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1313,10 +1314,6 @@
   }
  ],
  "songs_recent": [
-  "Ashke",
-  "Aeroplane - From \"Think Indie\"",
-  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-  "Tu Mil Jaaye (From \"KING\")",
   "Alfaaz",
   "Sahiba",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
@@ -1352,7 +1349,11 @@
   "Shree Hanuman Chalisa",
   "His Aura Hits You",
   "Mangal Rang (From \"Ramayana\")",
-  "Main Ram (From \"Ramayana\")"
+  "Main Ram (From \"Ramayana\")",
+  "Gehra Hua",
+  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+  "Namami Gange (From \"Pyaade\")",
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1442,6 +1443,10 @@
   },
   {
    "title": "Dhanush gets mobbed by fans as he seeks blessings at Thiruparankundram temple; Video",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Pak Actor Sanam Saeed Says She Doesn't Miss Indian Content, Backs Ban After 'Dhurandhar': 'We Should've Self-Respect'",
    "date": "2026-12-22"
   }
  ],
