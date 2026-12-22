@@ -7438,5 +7438,34 @@
   "hook": "question",
   "cover": "window",
   "sharp": 20
+ },
+ {
+  "id": "reel_news_early-2026-12-22",
+  "key": "koffeewithkaranseason9samayrainamalaikaarorafarahkhan",
+  "kind": "reel_news_early",
+  "secs": 20.0,
+  "at": "2026-12-22T02:34:16+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Seema Pahwa Issues Apology After Backlash Over Feminism",
+   "(1 h ago) Lance Henriksen, Actor Known For 'The Terminator' And '",
+   "(under 1 h ago) Shah Rukh Khan's film gets first-ever 5:30 AM show",
+   "(under 1 h ago) Koffee With Karan Season 9: Samay Raina roasts Malaika "
+  ],
+  "n_stories": 4,
+  "strength": 8,
+  "pick_no": 4,
+  "age_h": 0.7,
+  "topic": "gossip",
+  "kw": 6,
+  "relate": "emoji",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 29,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

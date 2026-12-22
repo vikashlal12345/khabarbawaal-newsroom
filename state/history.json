@@ -462,7 +462,8 @@
   "d5563be4099f",
   "af07e5dedcbd",
   "d2b6a6ce9533",
-  "8f6ae479c61a"
+  "8f6ae479c61a",
+  "139eefce0dbd"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -609,7 +610,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-21",
+  "reel_news_early": "2026-12-22",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-21",
   "reel_break_noon": "2026-12-21",
@@ -1013,7 +1014,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/sharad-kapoor-says-josh-co-star-shah-rukh-khan-called-him-after-his-emotional-appeal-for-work-reveals-plan-to-meet-aryan-khan-101795140320242.html",
   "https://news.abplive.com/entertainment/celebrities/samantha-ruth-prabhu-raj-nidimoru-welcome-first-child-name-baby-boy-dev-nidimoru-1876797",
   "https://www.thehindu.com/entertainment/movies/om-operation-mole-mammootty-dhanush-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723402.ece",
   "https://www.hindustantimes.com/entertainment/bollywood/anil-kapoor-meets-french-president-emmanuel-macron-in-paris-gets-a-tour-of-his-office-101795178665304.html",
@@ -1092,7 +1092,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/my-apologies-to-everyone-in-my-professional-circles-shraddha-kapoor-reveals-shakti-kapoor-scolded-her-over-work-complaints/articleshow/136910990.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tabu-says-her-bond-with-nagarjuna-is-most-important-to-her-bigg-boss-telugu-10-host-calls-drishyam-actress-my-world/articleshow/136911573.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-mohit-suri-to-release-in-december-2027-101797834446291.html",
-  "https://www.zoomtventertainment.com/bollywood/ayushmann-khurrana-credits-unicef-role-for-inspiring-new-film-mupapa-article-156708229"
+  "https://www.zoomtventertainment.com/bollywood/ayushmann-khurrana-credits-unicef-role-for-inspiring-new-film-mupapa-article-156708229",
+  "https://www.hindustantimes.com/entertainment/bollywood/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-farah-khan-says-the-comedians-dance-will-make-her-seek-therapy-101797903765716.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1309,10 +1310,6 @@
   }
  ],
  "songs_recent": [
-  "Kabhi Shaam Dhale",
-  "Pardesiya (From \"Param Sundari\")",
-  "Ram Aarti - Siyavar Ram Ji (From \"Ramayana\")",
-  "Main Ram (From \"Ramayana\")",
   "Tu Mil Jaaye (From \"KING\")",
   "Zaalima",
   "Daddy Cool - KING Version (From \"KING\")",
@@ -1348,7 +1345,11 @@
   "Heeriye (feat. Arijit Singh)",
   "Humnava Mere",
   "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Shararat",
+  "Kya Baat Hai",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Daddy Cool - KING Version (From \"KING\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1372,30 +1373,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "'Eetha' vs 'Gunmaaster G9' box office collections day 15 vs day 22",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "When Salim Khan discussed his fallout with Amitabh Bachchan",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Poonam Pandey Sends 18-Page Legal Notice To KRK Over Alleged Reputational Injury, Seeks Rs 10 Cr",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Bigg Boss 20 finale: When and where to watch, finalists, prize money",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Nagarjuna regrets missing Naga Chaitanya's childhood after separation from Lakshmi, says it hurt to see son and Samantha part ways",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Nitesh Tiwari shares Ramayana Part 2 update: “A lot of action is remaining”",
-   "date": "2026-12-19"
-  },
   {
    "title": "Day 16 Box Office collection: Salman Khan’s film earns Rs 9 lakh",
    "date": "2026-12-20"
@@ -1443,6 +1420,10 @@
   {
    "title": "Ayushmann Khurrana Credits UNICEF Role for Inspiring New Film Mupapa",
    "date": "2026-12-21"
+  },
+  {
+   "title": "Koffee With Karan Season 9: Samay Raina roasts Malaika Arora, Farah Khan says the comedian's dance will make her seek therapy",
+   "date": "2026-12-22"
   }
  ],
  "claude_limit": {

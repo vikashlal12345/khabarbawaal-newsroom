@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_news_early-2026-12-22",
+  "image": "posts/20261222-0234-reel_news_early-2026-12-22.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261222-023416-reel_news_early-2026-12-22.mp4",
+  "headline": "Koffee With Karan Season 9: Samay Raina roasts Malaika Arora, Farah Khan says the comedian's dance will make her seek therapy",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Koffee With Karan Season 9: Samay Raina, Malaika Arora, Farah Khan ☕\nSamay ne Malaika ki stand-up performance par mazaak kiya.\nFarah Khan ne Samay aur Tanmay ko 'overrated' creators bataya 😂\nShow mein Tanmay Bhat bhi masti mein shamil.\nIs roast par ek emoji likho: hasi ya gussa? 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#KoffeeWithKaran #SamayRaina #MalaikaArora #FarahKhan #reelsindia\n\n(Koffee With Karan Season 9, Samay Raina Malaika Arora, Farah Khan Koffee With Karan, Tanmay Bhat, Samay Raina roast, Karan Johar show)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-farah-khan-says-the-comedians-dance-will-make-her-seek-therapy-101797903765716.html",
+  "pin_comment": "Apne Koffee With Karan wale dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Shararat",
+    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
+    "lang": "hindi",
+    "mood": "shararti roast mood"
+   },
+   {
+    "title": "Kya Baat Hai",
+    "artist": "Bintu Pabra, Manisha Sharma, Pranjal Dahiya",
+    "lang": "hindi",
+    "mood": "cheeky reaction to roast"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "playful, filmy masti"
+   },
+   {
+    "title": "Daddy Cool - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar",
+    "lang": "new",
+    "mood": "fun, cool banter"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article says nothing about Farah mentioning therapy. It says she calls both comedians 'overrated'. The new line also makes clear that Samay is the one who didn't like the stand-up.",
+    "Fact corrected to match the article: The therapy remark is not in the article. The article says Farah calls both comedians 'overrated'."
+   ],
+   "fixed": [
+    "Stand-up use nahi jama, par Farah boli Samay ka dance therapy karwayega → Samay ko stand-up nahi jama, Farah ne comedians ko 'overrated' kaha",
+    "Farah Khan boli, comedian ka dance dekh kar unhe therapy leni padegi 😂 → Farah Khan ne Samay aur Tanmay ko 'overrated' creators bataya 😂"
+   ]
+  },
+  "created_at": "2026-12-22T02:34:16+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-21",
   "image": "posts/20261221-1335-reel_break_night-2026-12-21.jpg",
   "kind": "reel",
