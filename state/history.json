@@ -464,7 +464,8 @@
   "d2b6a6ce9533",
   "8f6ae479c61a",
   "139eefce0dbd",
-  "d8a24cd923fc"
+  "d8a24cd923fc",
+  "f143266ce5a8"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -614,7 +615,7 @@
   "reel_news_early": "2026-12-22",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-22",
-  "reel_break_noon": "2026-12-21",
+  "reel_break_noon": "2026-12-22",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1015,7 +1016,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/anil-kapoor-meets-french-president-emmanuel-macron-in-paris-gets-a-tour-of-his-office-101795178665304.html",
   "https://scroll.in/article/1097218/nikhil-gupta-sentenced-for-20-years-in-plot-to-assassinate-sikh-separatist-leader-in-new-york",
   "https://www.dnaindia.com/bollywood/report-ramayana-box-office-collection-day-16-yash-film-beats-kgf-2-to-become-his-biggest-blockbuster-in-india-3224422",
   "https://www.bollywoodhungama.com/news/bollywood/salman-khan-apologises-to-shraddha-kapoor-over-maatrubhumi-and-eetha-box-office-clash-i-feel-really-really-bad-about-it/",
@@ -1094,7 +1094,8 @@
   "https://www.zoomtventertainment.com/bollywood/ayushmann-khurrana-credits-unicef-role-for-inspiring-new-film-mupapa-article-156708229",
   "https://www.hindustantimes.com/entertainment/bollywood/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-farah-khan-says-the-comedians-dance-will-make-her-seek-therapy-101797903765716.html",
   "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-says-no-amount-of-money-would-convince-him-to-do-a-film-like-dhurandhar-i-would-kick-the-guy-out-of-my-house/",
-  "https://www.msn.com/en-in/entertainment/celebrities/salman-khan-hints-at-exit-from-bigg-boss/ar-AA2k4Lqe"
+  "https://www.msn.com/en-in/entertainment/celebrities/salman-khan-hints-at-exit-from-bigg-boss/ar-AA2k4Lqe",
+  "https://www.bollywoodhungama.com/news/bollywood/jim-sarbh-joins-varun-dhawan-in-yash-raj-films-first-horror-film-set-for-march-2028-release/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1311,10 +1312,6 @@
   }
  ],
  "songs_recent": [
-  "Pehle Bhi Main",
-  "Tera Hoke Rahoon",
-  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-  "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
   "Ez-Ez",
   "Luxury",
   "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
@@ -1350,7 +1347,11 @@
   "Khairiyat",
   "O Maahi",
   "Daddy Cool - KING Version (From \"KING\")",
-  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")"
+  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
+  "His Aura Hits You",
+  "On Top",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1432,6 +1433,10 @@
   },
   {
    "title": "Salman Khan hints at exit from Bigg Boss",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Jim Sarbh joins Varun Dhawan in Yash Raj Films' first horror film, set for March 2028 release",
    "date": "2026-12-22"
   }
  ],

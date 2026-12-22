@@ -7527,5 +7527,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-22",
+  "key": "jimsarbhyashrajfilmskipehlitheatricalhorrorfilmmein",
+  "kind": "reel_break_noon",
+  "secs": 15.0,
+  "at": "2026-12-22T08:34:30+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Jim Sarbh joins Varun Dhawan in Yash Raj Films upcoming",
+   "(3 h ago) Malayalam actor Sreenath Bhasi held for alleged drunken",
+   "(under 1 h ago) J&K avalanche: Army jawan killed, another injured in Na",
+   "(under 1 h ago) Jim Sarbh joins Varun Dhawan in Yash Raj Films' first h"
+  ],
+  "n_stories": 4,
+  "strength": 2,
+  "pick_no": 4,
+  "age_h": -0.6,
+  "photos": 2,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 31
  }
 ]
