@@ -7498,5 +7498,34 @@
   "hook": "question",
   "cover": "window",
   "sharp": 36
+ },
+ {
+  "id": "reel_news_am-2026-12-22",
+  "key": "salmankhanbiggbossexithint",
+  "kind": "reel_news_am",
+  "secs": 20.0,
+  "at": "2026-12-22T06:38:12+00:00",
+  "type": "news",
+  "bar": 3,
+  "pool": [
+   "(under 1 h ago) Salman Khan hints at exit from Bigg Boss",
+   "(2 h ago) Seema Pahwa issues apology after backlash over feminism",
+   "(under 1 h ago) Jim Sarbh joins Varun Dhawan in Yash Raj Films' first h",
+   "(under 1 h ago) 'I asked him, 'Do you trust me?': Mithun to Shah Rukh K"
+  ],
+  "n_stories": 4,
+  "strength": 7,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "gossip",
+  "kw": 7,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "full",
+  "sharp": 28,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

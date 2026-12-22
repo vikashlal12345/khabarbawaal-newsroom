@@ -605,7 +605,7 @@
   "reel_news_pm": "2026-12-21",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-21",
+  "reel_news_am": "2026-12-22",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -1015,7 +1015,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.thehindu.com/entertainment/movies/om-operation-mole-mammootty-dhanush-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723402.ece",
   "https://www.hindustantimes.com/entertainment/bollywood/anil-kapoor-meets-french-president-emmanuel-macron-in-paris-gets-a-tour-of-his-office-101795178665304.html",
   "https://scroll.in/article/1097218/nikhil-gupta-sentenced-for-20-years-in-plot-to-assassinate-sikh-separatist-leader-in-new-york",
   "https://www.dnaindia.com/bollywood/report-ramayana-box-office-collection-day-16-yash-film-beats-kgf-2-to-become-his-biggest-blockbuster-in-india-3224422",
@@ -1094,7 +1093,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-mohit-suri-to-release-in-december-2027-101797834446291.html",
   "https://www.zoomtventertainment.com/bollywood/ayushmann-khurrana-credits-unicef-role-for-inspiring-new-film-mupapa-article-156708229",
   "https://www.hindustantimes.com/entertainment/bollywood/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-farah-khan-says-the-comedians-dance-will-make-her-seek-therapy-101797903765716.html",
-  "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-says-no-amount-of-money-would-convince-him-to-do-a-film-like-dhurandhar-i-would-kick-the-guy-out-of-my-house/"
+  "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-says-no-amount-of-money-would-convince-him-to-do-a-film-like-dhurandhar-i-would-kick-the-guy-out-of-my-house/",
+  "https://www.msn.com/en-in/entertainment/celebrities/salman-khan-hints-at-exit-from-bigg-boss/ar-AA2k4Lqe"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1311,10 +1311,6 @@
   }
  ],
  "songs_recent": [
-  "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-  "Rula Ke Gaya Ishq",
-  "Bairan",
   "Pehle Bhi Main",
   "Tera Hoke Rahoon",
   "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
@@ -1350,7 +1346,11 @@
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "Straight Up",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")"
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Khairiyat",
+  "O Maahi",
+  "Daddy Cool - KING Version (From \"KING\")",
+  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1428,6 +1428,10 @@
   },
   {
    "title": "Naseeruddin Shah says no amount of money would convince him to do a film like Dhurandhar: “I would kick the guy out of my house”",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Salman Khan hints at exit from Bigg Boss",
    "date": "2026-12-22"
   }
  ],
