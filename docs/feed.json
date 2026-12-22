@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_break_am-2026-12-22",
+  "image": "posts/20261222-0434-reel_break_am-2026-12-22.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261222-043432-reel_break_am-2026-12-22.mp4",
+  "headline": "Naseeruddin Shah says no amount of money would convince him to do a film like Dhurandhar: “I would kick the guy out of my house”",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Naseeruddin Shah on Dhurandhar: Aditya Dhar ki film ka zikr karke teekhe bol 🔥\nShah bole, Dhurandhar jaisi film offer hui to offer laane wale ko ghar se nikaal denge.\nKitna bhi paisa mile, faisla nahi badlega.\nPehle woh khud ko 'dimagi naxal' bata chuke hain.\nFilm ke offer par aisi bhasha sahi hai? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#NaseeruddinShah #Dhurandhar #AdityaDhar #BollywoodNews #reelsindia\n\n(Naseeruddin Shah, Dhurandhar, Naseeruddin Shah Dhurandhar, Aditya Dhar, Naseeruddin Shah statement, Naseeruddin Shah Yuvaa, dimagi naxal, Bollywood news)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-says-no-amount-of-money-would-convince-him-to-do-a-film-like-dhurandhar-i-would-kick-the-guy-out-of-my-house/",
+  "pin_comment": "Apne Naseeruddin Shah fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+    "artist": "Shashwat Sachdev, Shahzad Ali",
+    "lang": "hindi",
+    "mood": "Dhurandhar ka apna gaana"
+   },
+   {
+    "title": "Straight Up",
+    "artist": "Karan Aujla & MXRCI",
+    "lang": "hindi",
+    "mood": "seedha, teekha bayaan"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "filmy takraar wala swag"
+   },
+   {
+    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "naya gaana, dramatic feel"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Slide 2: The photo is cropped at the bottom, so the 'DHURANDHAR' title on the poster is cut in half and hard to read. Re-crop or resize the image so the full title shows, as it does on slide 1."
+   ],
+   "fixed": []
+  },
+  "created_at": "2026-12-22T04:34:32+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-22",
   "image": "posts/20261222-0234-reel_news_early-2026-12-22.jpg",
   "kind": "reel",
@@ -282,56 +329,5 @@
    ]
   },
   "created_at": "2026-12-21T04:35:53+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-21",
-  "image": "posts/20261221-0234-reel_news_early-2026-12-21.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261221-023452-reel_news_early-2026-12-21.mp4",
-  "headline": "Yung DSA, 22, becomes the youngest winner ever as he beats Qazi Touqeer to lift Bigg Boss 20's trophy, takes ₹50 lakh home",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Yung DSA Bigg Boss 20 winner prize money ₹50 lakh 🏆\n22 saal ke Yung DSA Bigg Boss 20 ke sabse young contestant the aur winner bane.\nFinale mein unhone Qazi Touqeer ko haraya.\nTrophy ke saath ₹50 lakh bhi ghar le gaye.\nYung DSA ki jeet ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#BiggBoss20 #YungDSA #QaziTouqeer #BiggBoss #reelsindia\n\n(Yung DSA, Bigg Boss 20 winner, Bigg Boss 20 finale, Qazi Touqeer, Bigg Boss 20 prize money, youngest Bigg Boss 20 contestant)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/tv/yung-dsa-22-becomes-the-youngest-winner-ever-as-he-beats-qazi-touqeer-to-lift-bigg-boss-20s-trophy-101797790163690.html",
-  "pin_comment": "Apne Bigg Boss fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Ez-Ez",
-    "artist": "Hanumankind, Raj Ranjodh",
-    "lang": "hindi",
-    "mood": "winner hype entry"
-   },
-   {
-    "title": "Luxury",
-    "artist": "Cheema Y & Gur Sidhu",
-    "lang": "hindi",
-    "mood": "50 lakh jeet ka swag"
-   },
-   {
-    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-    "artist": "Shashwat Sachdev, Jasmine Sandlas",
-    "lang": "new",
-    "mood": "trophy lift = high energy"
-   },
-   {
-    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-    "artist": "Vishal Mishra, Raj Shekhar",
-    "lang": "new",
-    "mood": "emotional jeet ka pal"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: Article says he was the youngest contestant of Bigg Boss 20, not that he is the youngest winner ever.",
-    "Fact corrected to match the article: Article only says he was the youngest contestant of season 20."
-   ],
-   "fixed": [
-    "Bigg Boss ke sabse young winner bane. → Bigg Boss 20 ke sabse young contestant the aur winner bane.",
-    "youngest Bigg Boss winner → youngest Bigg Boss 20 contestant"
-   ]
-  },
-  "created_at": "2026-12-21T02:34:52+00:00"
  }
 ]

@@ -463,7 +463,8 @@
   "af07e5dedcbd",
   "d2b6a6ce9533",
   "8f6ae479c61a",
-  "139eefce0dbd"
+  "139eefce0dbd",
+  "d8a24cd923fc"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -612,7 +613,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-22",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-21",
+  "reel_break_am": "2026-12-22",
   "reel_break_noon": "2026-12-21",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -1014,7 +1015,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/samantha-ruth-prabhu-raj-nidimoru-welcome-first-child-name-baby-boy-dev-nidimoru-1876797",
   "https://www.thehindu.com/entertainment/movies/om-operation-mole-mammootty-dhanush-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723402.ece",
   "https://www.hindustantimes.com/entertainment/bollywood/anil-kapoor-meets-french-president-emmanuel-macron-in-paris-gets-a-tour-of-his-office-101795178665304.html",
   "https://scroll.in/article/1097218/nikhil-gupta-sentenced-for-20-years-in-plot-to-assassinate-sikh-separatist-leader-in-new-york",
@@ -1093,7 +1093,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tabu-says-her-bond-with-nagarjuna-is-most-important-to-her-bigg-boss-telugu-10-host-calls-drishyam-actress-my-world/articleshow/136911573.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-mohit-suri-to-release-in-december-2027-101797834446291.html",
   "https://www.zoomtventertainment.com/bollywood/ayushmann-khurrana-credits-unicef-role-for-inspiring-new-film-mupapa-article-156708229",
-  "https://www.hindustantimes.com/entertainment/bollywood/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-farah-khan-says-the-comedians-dance-will-make-her-seek-therapy-101797903765716.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-farah-khan-says-the-comedians-dance-will-make-her-seek-therapy-101797903765716.html",
+  "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-says-no-amount-of-money-would-convince-him-to-do-a-film-like-dhurandhar-i-would-kick-the-guy-out-of-my-house/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1310,10 +1311,6 @@
   }
  ],
  "songs_recent": [
-  "Tu Mil Jaaye (From \"KING\")",
-  "Zaalima",
-  "Daddy Cool - KING Version (From \"KING\")",
-  "Baliye (From \"Moonwalk\")",
   "Afsaana Banaaya Aapne (From \"Gunmaaster G9\")",
   "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
   "Rula Ke Gaya Ishq",
@@ -1349,7 +1346,11 @@
   "Shararat",
   "Kya Baat Hai",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Daddy Cool - KING Version (From \"KING\")"
+  "Daddy Cool - KING Version (From \"KING\")",
+  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+  "Straight Up",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1423,6 +1424,10 @@
   },
   {
    "title": "Koffee With Karan Season 9: Samay Raina roasts Malaika Arora, Farah Khan says the comedian's dance will make her seek therapy",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Naseeruddin Shah says no amount of money would convince him to do a film like Dhurandhar: “I would kick the guy out of my house”",
    "date": "2026-12-22"
   }
  ],
