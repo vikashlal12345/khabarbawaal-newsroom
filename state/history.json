@@ -465,7 +465,8 @@
   "8f6ae479c61a",
   "139eefce0dbd",
   "d8a24cd923fc",
-  "f143266ce5a8"
+  "f143266ce5a8",
+  "61e9e5a7a753"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -603,7 +604,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-21",
+  "reel_news_pm": "2026-12-22",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-22",
@@ -1016,7 +1017,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://scroll.in/article/1097218/nikhil-gupta-sentenced-for-20-years-in-plot-to-assassinate-sikh-separatist-leader-in-new-york",
   "https://www.dnaindia.com/bollywood/report-ramayana-box-office-collection-day-16-yash-film-beats-kgf-2-to-become-his-biggest-blockbuster-in-india-3224422",
   "https://www.bollywoodhungama.com/news/bollywood/salman-khan-apologises-to-shraddha-kapoor-over-maatrubhumi-and-eetha-box-office-clash-i-feel-really-really-bad-about-it/",
   "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-gauahar-khan-calls-amrapali-dubey-indian-beauty-says-every-time-i-see-her-on-screen-even-without-makeup-the-screen-is-lit/articleshow/136043962.cms",
@@ -1095,7 +1095,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/koffee-with-karan-season-9-samay-raina-roasts-malaika-arora-farah-khan-says-the-comedians-dance-will-make-her-seek-therapy-101797903765716.html",
   "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-says-no-amount-of-money-would-convince-him-to-do-a-film-like-dhurandhar-i-would-kick-the-guy-out-of-my-house/",
   "https://www.msn.com/en-in/entertainment/celebrities/salman-khan-hints-at-exit-from-bigg-boss/ar-AA2k4Lqe",
-  "https://www.bollywoodhungama.com/news/bollywood/jim-sarbh-joins-varun-dhawan-in-yash-raj-films-first-horror-film-set-for-march-2028-release/"
+  "https://www.bollywoodhungama.com/news/bollywood/jim-sarbh-joins-varun-dhawan-in-yash-raj-films-first-horror-film-set-for-march-2028-release/",
+  "https://www.pinkvilla.com/entertainment/south/dhanush-gets-mobbed-by-fans-as-he-seeks-blessings-at-thiruparankundram-temple-video-1407069"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1312,10 +1313,6 @@
   }
  ],
  "songs_recent": [
-  "Ez-Ez",
-  "Luxury",
-  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
   "Ashke",
   "Aeroplane - From \"Think Indie\"",
   "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
@@ -1351,7 +1348,11 @@
   "His Aura Hits You",
   "On Top",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Shree Hanuman Chalisa",
+  "His Aura Hits You",
+  "Mangal Rang (From \"Ramayana\")",
+  "Main Ram (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1437,6 +1438,10 @@
   },
   {
    "title": "Jim Sarbh joins Varun Dhawan in Yash Raj Films' first horror film, set for March 2028 release",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Dhanush gets mobbed by fans as he seeks blessings at Thiruparankundram temple; Video",
    "date": "2026-12-22"
   }
  ],

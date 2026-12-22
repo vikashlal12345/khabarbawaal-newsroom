@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_news_pm-2026-12-22",
+  "image": "posts/20261222-1034-reel_news_pm-2026-12-22.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261222-103432-reel_news_pm-2026-12-22.mp4",
+  "headline": "Dhanush gets mobbed by fans as he seeks blessings at Thiruparankundram temple; Video",
+  "tag": "🎬 REEL · VIRAL",
+  "caption": "Dhanush Thiruparankundram temple video: darshan karne pahunche, fans ki bheed ne ghera 🙏\nActor wahan bhagwan ka aashirwad lene gaye the.\nWahan fans ne unhe gher liya.\nMandir mein star ko fans ka gherna sahi? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Pinkvilla (link pinned in comments 👇)\n\n#Dhanush #Thiruparankundram #TempleVisit #ViralVideo #reelsindia\n\n(Dhanush, Dhanush temple video, Thiruparankundram temple, Dhanush fans crowd, Dhanush darshan, Dhanush latest news)",
+  "source": "Pinkvilla",
+  "source_url": "https://www.pinkvilla.com/entertainment/south/dhanush-gets-mobbed-by-fans-as-he-seeks-blessings-at-thiruparankundram-temple-video-1407069",
+  "pin_comment": "Apne Dhanush fan dost ko ye video bhejo 👇",
+  "songs": [
+   {
+    "title": "Shree Hanuman Chalisa",
+    "artist": "Hariharan",
+    "lang": "hindi",
+    "mood": "devotional vibe for temple darshan"
+   },
+   {
+    "title": "His Aura Hits You",
+    "artist": "Ravi Basrur, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "star aura, huge crowd"
+   },
+   {
+    "title": "Mangal Rang (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Arijit Singh",
+    "lang": "new",
+    "mood": "auspicious, festive temple mood"
+   },
+   {
+    "title": "Main Ram (From \"Ramayana\")",
+    "artist": "Prateek Walia, Kumar Vishwas",
+    "lang": "new",
+    "mood": "calm bhakti feel"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article only says fans mobbed Dhanush as he sought blessings at the temple. It says nothing about crowds while he was going in and coming out."
+   ],
+   "fixed": [
+    "Andar jaate aur bahar aate waqt unke chaaron taraf bhaari bheed thi. → Wahan fans ne unhe gher liya."
+   ]
+  },
+  "created_at": "2026-12-22T10:34:32+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-22",
   "image": "posts/20261222-0834-reel_break_noon-2026-12-22.jpg",
   "kind": "reel",
@@ -240,95 +289,5 @@
    ]
   },
   "created_at": "2026-12-21T13:35:23+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-21",
-  "image": "posts/20261221-1033-reel_news_pm-2026-12-21.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261221-103327-reel_news_pm-2026-12-21.mp4",
-  "headline": "Saiyaara stars Aneet Padda, Ahaan Panday’s next film with Mohit Suri to release in December 2027",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Aneet Padda Ahaan Panday Mohit Suri next film December 2027 🎬\nSaiyaara ki jodi Ahaan Panday aur Aneet Padda phir saath aa rahi hai.\nDirector Mohit Suri ki untitled romantic drama.\nFilm December 2027 mein release hogi.\nYe jodi phir hit degi ya flop? Pehle bol do 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#Saiyaara #AhaanPanday #AneetPadda #bollywood #reelsindia\n\n(Aneet Padda Ahaan Panday, Saiyaara jodi next film, Mohit Suri new film, Ahaan Panday Aneet Padda reunite, Saiyaara stars, Mohit Suri romantic drama 2027)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/saiyaara-stars-aneet-padda-ahaan-panday-s-next-film-with-mohit-suri-to-release-in-december-2027-101797834446291.html",
-  "pin_comment": "Apne Saiyaara wale dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Dilruba Dilnasheen",
-    "artist": "Rito Riba, Siddhant Kaushal",
-    "lang": "hindi",
-    "mood": "fresh romantic jodi vibe"
-   },
-   {
-    "title": "Teri Meri Kahaani",
-    "artist": "Arijit Singh, Palak Muchhal",
-    "lang": "hindi",
-    "mood": "love story reunion"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Ed Sheeran",
-    "lang": "new",
-    "mood": "reunion romance"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "meeting again, soft romance"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-21T10:33:27+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-21",
-  "image": "posts/20261221-0834-reel_break_noon-2026-12-21.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261221-083448-reel_break_noon-2026-12-21.mp4",
-  "headline": "Tabu says her bond with Nagarjuna is most Important to her",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Tabu Nagarjuna Salman Khan Bigg Boss Telugu 10 finale reunion 💛\nTabu ne Ninne Pelladtha (1996) ka gaana Yeto Vellipoyindhi Manasu gaaya.\nNagarjuna ne Salman ya unmein se chunne ko kaha, Tabu bolin dono se bahut pyaar hai.\nZameen wale rumour par Nagarjuna ka joke: \"This time, we paid her with money, not a plot of land.\"\nIs jodi ki dosti ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #Tabu #Nagarjuna #BiggBossTelugu #SalmanKhan\n\n(Tabu Nagarjuna, Tabu Salman Khan, Bigg Boss Telugu 10 finale, Ninne Pelladtha, Yeto Vellipoyindhi Manasu, King 100, Tabu reunion 28 years, Nagarjuna Tabu friendship)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tabu-says-her-bond-with-nagarjuna-is-most-important-to-her-bigg-boss-telugu-10-host-calls-drishyam-actress-my-world/articleshow/136911573.cms",
-  "pin_comment": "Apne Tabu ya Nagarjuna fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Ishq De Fanniyar - Female",
-    "artist": "Jyotica Tangri, Shaarib Toshi",
-    "lang": "hindi",
-    "mood": "warm bond, soft emotion"
-   },
-   {
-    "title": "Samjhawan",
-    "artist": "Jawad Ahmad, Shaarib Toshi, Arijit Singh, Shreya Ghoshal",
-    "lang": "hindi",
-    "mood": "deep friendship, heartfelt moment"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "reunion, gentle warmth"
-   },
-   {
-    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Mayur Puri",
-    "lang": "new",
-    "mood": "nostalgic, affectionate"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-21T08:34:48+00:00"
  }
 ]

@@ -7554,5 +7554,36 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 31
+ },
+ {
+  "id": "reel_news_pm-2026-12-22",
+  "key": "dhanushthiruparankundramtemplevideodarshankarnepahunchefansk",
+  "kind": "reel_news_pm",
+  "secs": 19.4,
+  "at": "2026-12-22T10:34:32+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(2 h ago) Dhanush gets mobbed by fans as he seeks blessings at Th",
+   "(under 1 h ago) ‘Not Your Typical Crime Drama’: Anubhav Sinha On Taapse",
+   "(1 h ago) Army jawan killed, another injured after avalanche hits",
+   "(2 h ago) Taapsee Pannu and Sakshi Tanwar team up to play cops in",
+   "(3 h ago) J&K avalanche: Army jawan killed, another injured in Na"
+  ],
+  "n_stories": 5,
+  "strength": 3,
+  "pick_no": 1,
+  "age_h": 2.1,
+  "topic": "other",
+  "kw": 6,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "viral_photo": 8,
+  "cover": "window",
+  "sharp": 26,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
