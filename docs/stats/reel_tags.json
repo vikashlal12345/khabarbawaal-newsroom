@@ -7675,5 +7675,36 @@
   "viral_photo": 3,
   "cover": "window",
   "sharp": 30
+ },
+ {
+  "id": "reel_news_am-2026-12-23",
+  "key": "naseeruddinshahdhurandharcontroversyfilmbodiesnemaafimaangne",
+  "kind": "reel_news_am",
+  "secs": 20.3,
+  "at": "2026-12-23T06:36:25+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) After MC Stan, Another Bigg Boss Contestant Puts Bigg B",
+   "(3 h ago) Film Bodies Condemn Naseeruddin Shah’s Remarks Against ",
+   "(2 h ago) Film bodies seek Naseeruddin Shah’s apology over Dhuran",
+   "(under 1 h ago) ‘King’: What to expect from Shah Rukh Khan’s stylistic ",
+   "(1 h ago) ED Raids Punjabi Singer Gippy Grewal’s House In Punjab",
+   "(under 1 h ago) Two film bodies demand apology from Naseeruddin Shah ov"
+  ],
+  "n_stories": 6,
+  "strength": 6,
+  "pick_no": 2,
+  "age_h": 2.7,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "portrait",
+  "sharp": 28,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

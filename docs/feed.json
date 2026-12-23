@@ -1,5 +1,58 @@
 [
  {
+  "id": "reel_news_am-2026-12-23",
+  "image": "posts/20261223-0636-reel_news_am-2026-12-23.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261223-063625-reel_news_am-2026-12-23.mp4",
+  "headline": "Film Bodies Condemn Naseeruddin Shah’s Remarks Against ‘Dhurandhar’ Makers, Demand Apology",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Naseeruddin Shah Dhurandhar controversy: film bodies ne maafi maangne ko kaha 🔥\nFWICE, IMPPA aur IFTDA ne Dhurandhar makers par unke remarks ki ninda ki.\nInterview mein Shah ne kaha tha ki agar Aditya Dhar unhe Dhurandhar offer karte, toh woh unhe ghar se nikaal dete.\nIMPPA ne unse remarks wapas lene aur bina shart public maafi maangne ko kaha.\nNaseeruddin Shah ko maafi maangni chahiye? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#reelsindia #naseeruddinshah #dhurandhar #bollywoodnews #trending\n\n(Naseeruddin Shah, Dhurandhar controversy, Aditya Dhar, IMPPA, FWICE, Naseeruddin Shah apology, Dhurandhar movie, Naseeruddin Shah viral video)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/celebrities/naseeruddin-shah-faces-backlash-from-fwice-iftda-imppa-over-remarks-against-dhurandhar-makers-demand-public-apology-1881321",
+  "pin_comment": "Har Dhurandhar fan dost ko ye bhejo 👇",
+  "songs": [
+   {
+    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+    "artist": "Shashwat Sachdev, Shahzad Ali",
+    "lang": "hindi",
+    "mood": "Dhurandhar ka apna song"
+   },
+   {
+    "title": "Ez-Ez",
+    "artist": "Hanumankind, Raj Ranjodh",
+    "lang": "hindi",
+    "mood": "tez beat, takraav wala mood"
+   },
+   {
+    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+    "artist": "Shashwat Sachdev, Jasmine Sandlas",
+    "lang": "new",
+    "mood": "power beat, bada showdown"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "filmy drama vibe"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article does not say Shah spoke about money or refusing such films. It reports the remark about kicking Aditya Dhar out of his house.",
+    "Fact corrected to match the article: The article never mentions Rakesh Bedi. It does report IMPPA's demand.",
+    "Fact corrected to match the article: The keyword names a person who is not in the article."
+   ],
+   "fixed": [
+    "Viral clip mein Shah ne kaha tha ki kitne bhi paise milein, aisi film nahi karenge. → Interview mein Shah ne kaha tha ki agar Aditya Dhar unhe Dhurandhar offer karte, toh woh unhe ghar se nikaal dete.",
+    "Rakesh Bedi ne bhi unse sawaal kiya. → IMPPA ne unse remarks wapas lene aur bina shart public maafi maangne ko kaha.",
+    "Rakesh Bedi → IMPPA"
+   ]
+  },
+  "created_at": "2026-12-23T06:36:25+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-23",
   "image": "posts/20261223-0434-reel_break_am-2026-12-23.jpg",
   "kind": "reel",
