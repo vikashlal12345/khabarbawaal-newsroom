@@ -7734,5 +7734,38 @@
   "hook": "question",
   "cover": "portrait",
   "sharp": 41
+ },
+ {
+  "id": "reel_news_pm-2026-12-23",
+  "key": "ranveerallahbadiaengagedjuhibhattkofinlandmeinkiyapropose",
+  "kind": "reel_news_pm",
+  "secs": 20.3,
+  "at": "2026-12-23T10:34:24+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Ajaz Khan Stopped By Bouncers At 'Bigg Boss 20' Success",
+   "(4 h ago) Ranveer Allahbadia Gets Engaged To Longtime Girlfriend ",
+   "(4 h ago) Clint Eastwood death: Quick facts about the legendary a",
+   "(1 h ago) Govinda joins ‘Alliance Season 2’ as Ally No. 1",
+   "(1 h ago) Jimmy Shergill recalls family not speaking to him after",
+   "(1 h ago) Bigg Boss 20: ScoutOP Unfollows Yung DSA On Instagram, ",
+   "(1 h ago) Karan pens cryptic note amid Naseeruddin-Dhurandhar row"
+  ],
+  "n_stories": 7,
+  "strength": 6,
+  "pick_no": 2,
+  "age_h": 3.6,
+  "topic": "couple_family",
+  "kw": 7,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "viral_photo": 5,
+  "cover": "window",
+  "sharp": 15,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
