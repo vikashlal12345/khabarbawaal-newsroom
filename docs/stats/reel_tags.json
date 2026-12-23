@@ -7641,5 +7641,39 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-23",
+  "key": "samayrainaauraliabhattindiasgotlatentseason2jokeswaledaavepa",
+  "kind": "reel_break_am",
+  "secs": 15.0,
+  "at": "2026-12-23T04:34:39+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Clint Eastwood death: Quick facts about the legendary a",
+   "(1 h ago) Ladakh Police seek income tax probe into Rs 32 crore do",
+   "(under 1 h ago) Shahid Kapoor’s 2026 Fashion Lookbook: The looks that m",
+   "(under 1 h ago) Nushrratt Bharuccha rents Vishal Bhardwaj's Juhu apartm",
+   "(under 1 h ago) Samay Raina DENIES claims of Alia Bhatt's team asking h",
+   "(under 1 h ago) EXCLUSIVE: Choreographer Piyush Bhagat on collaborating",
+   "(1 h ago) Suhana and Ananya filmed a crowd scene",
+   "(2 h ago) ‘Is it possible I could just hang out?’: Priyanka Matto",
+   "(2 h ago) Sangram Singh says rejection drove him to acting: 'Ever",
+   "(3 h ago) Siddharth thanks Anirudh ahead of 'King' release"
+  ],
+  "n_stories": 10,
+  "strength": 7,
+  "pick_no": 5,
+  "age_h": -3.1,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 30
  }
 ]
