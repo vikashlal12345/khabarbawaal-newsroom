@@ -7611,5 +7611,35 @@
   "hook": "name_first",
   "cover": "portrait",
   "sharp": 18
+ },
+ {
+  "id": "reel_news_early-2026-12-23",
+  "key": "salmankhankimaatrubhumiboxofficecollectionday19",
+  "kind": "reel_news_early",
+  "secs": 19.4,
+  "at": "2026-12-23T02:33:49+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Siddharth thanks Anirudh ahead of 'King' release",
+   "(2 h ago) 'Maatrubhumi' box office collections day 19: Salman Kha",
+   "(6 h ago) Siddharth Anand pens heartfelt note for Anirudh Ravicha",
+   "(6 h ago) Anup Jalota as Sangeet Samrat Tansen: At 73, theatre br",
+   "(7 h ago) All in a name: on the CBFC and the film Makkal Kavalan"
+  ],
+  "n_stories": 5,
+  "strength": 4,
+  "pick_no": 2,
+  "age_h": 2.1,
+  "topic": "other",
+  "kw": 6,
+  "relate": "own_life",
+  "hook_rule": "detail1",
+  "cover": "portrait",
+  "sharp": 42,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

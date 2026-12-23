@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_news_early-2026-12-23",
+  "image": "posts/20261223-0233-reel_news_early-2026-12-23.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261223-023349-reel_news_early-2026-12-23.mp4",
+  "headline": "'Maatrubhumi' box office collections day 19: Salman Khan starrer reaches Rs. 35.61 cr net in India",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Salman Khan ki Maatrubhumi box office collection, day 19 🎬\nTuesday ko India net kamai 7 lakh rupaye rahi.\nFilm 511 shows mein chali.\nAb tak India net total: 35.61 crore.\nAapne Salman ki Maatrubhumi dekhi? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #salmankhan #maatrubhumi #boxoffice #bollywood\n\n(Salman Khan Maatrubhumi, Maatrubhumi box office collection, Maatrubhumi day 19, Salman Khan new film, Maatrubhumi collection, Bollywood box office)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collections-day-19-salman-khan-starrer-reaches-rs-35-61-cr-net-in-india-apoorva-lakhias-war-dramas-worldwide-gross-touches-rs-55-13-cr/articleshow/136965925.cms",
+  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "To Chaloon",
+    "artist": "Anu Malik, Roopkumar Rathod",
+    "lang": "hindi",
+    "mood": "fauji film, shaant emotion"
+   },
+   {
+    "title": "Pehle Bhi Main",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "hindi",
+    "mood": "soch mein dooba mood"
+   },
+   {
+    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "isi film ka gaana"
+   },
+   {
+    "title": "Baliye (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "halka naya background"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Slide 1: The poster is cropped on the left: the film title reads 'AATRUBHUMI' (the M is cut off) and the tagline reads 'AY WAR REST IN PEACE'. Re-crop or fit the full poster width."
+   ],
+   "fixed": []
+  },
+  "created_at": "2026-12-23T02:33:49+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-22",
   "image": "posts/20261222-1335-reel_break_night-2026-12-22.jpg",
   "kind": "reel",

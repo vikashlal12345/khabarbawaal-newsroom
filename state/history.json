@@ -467,7 +467,8 @@
   "d8a24cd923fc",
   "f143266ce5a8",
   "61e9e5a7a753",
-  "992c604d6bf5"
+  "992c604d6bf5",
+  "fb2ac4aac963"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -614,7 +615,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-22",
+  "reel_news_early": "2026-12-23",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-22",
   "reel_break_noon": "2026-12-22",
@@ -1018,7 +1019,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/bollywood/salman-khan-apologises-to-shraddha-kapoor-over-maatrubhumi-and-eetha-box-office-clash-i-feel-really-really-bad-about-it/",
   "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-gauahar-khan-calls-amrapali-dubey-indian-beauty-says-every-time-i-see-her-on-screen-even-without-makeup-the-screen-is-lit/articleshow/136043962.cms",
   "https://news.abplive.com/entertainment/dadasaheb-phalke-awards-2026-dhurandhar-saiyaara-lead-ranveer-singh-aneet-padda-take-top-honours-1876921",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/suniel-shetty-hails-son-in-law-kl-rahul-after-historic-century-against-new-zealand-says-never-defined-by-conditions-or-batting-position/articleshow/136053944.cms",
@@ -1097,7 +1097,8 @@
   "https://www.msn.com/en-in/entertainment/celebrities/salman-khan-hints-at-exit-from-bigg-boss/ar-AA2k4Lqe",
   "https://www.bollywoodhungama.com/news/bollywood/jim-sarbh-joins-varun-dhawan-in-yash-raj-films-first-horror-film-set-for-march-2028-release/",
   "https://www.pinkvilla.com/entertainment/south/dhanush-gets-mobbed-by-fans-as-he-seeks-blessings-at-thiruparankundram-temple-video-1407069",
-  "https://news.abplive.com/entertainment/celebrities/pak-actor-sanam-saeed-says-she-doesn-t-miss-indian-content-backs-ban-after-dhurandhar-we-should-ve-self-respect-1881257"
+  "https://news.abplive.com/entertainment/celebrities/pak-actor-sanam-saeed-says-she-doesn-t-miss-indian-content-backs-ban-after-dhurandhar-we-should-ve-self-respect-1881257",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collections-day-19-salman-khan-starrer-reaches-rs-35-61-cr-net-in-india-apoorva-lakhias-war-dramas-worldwide-gross-touches-rs-55-13-cr/articleshow/136965925.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1314,10 +1315,6 @@
   }
  ],
  "songs_recent": [
-  "Alfaaz",
-  "Sahiba",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
   "Ishq De Fanniyar - Female",
   "Samjhawan",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
@@ -1353,7 +1350,11 @@
   "Gehra Hua",
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "Namami Gange (From \"Pyaade\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")"
+  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
+  "To Chaloon",
+  "Pehle Bhi Main",
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Baliye (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1377,30 +1378,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Day 16 Box Office collection: Salman Khan’s film earns Rs 9 lakh",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Soha Ali Khan says she wants to protect daughter Inaaya from the public eye in the age of AI and photo morphing on social media",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Vidyut Jammwal attends the Hindu Media Conference and talks about the importance of sacred scriptures",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "'Bodyguard' Abhishek Bachchan jokingly warns fans against whistling at Suhana Khan in King, Shah Rukh Khan requests fans for no spoilers",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Big B's Jalsa dispute: Ramola Bachchan challenges Jalsa's transfer to Jaya Bachchan",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Rakesh Roshan calls Hrithik Roshan ‘untouchable’ as an actor, says he is not getting opportunities",
-   "date": "2026-12-20"
-  },
   {
    "title": "Yung DSA, 22, becomes the youngest winner ever as he beats Qazi Touqeer to lift Bigg Boss 20's trophy, takes ₹50 lakh home",
    "date": "2026-12-21"
@@ -1448,6 +1425,10 @@
   {
    "title": "Pak Actor Sanam Saeed Says She Doesn't Miss Indian Content, Backs Ban After 'Dhurandhar': 'We Should've Self-Respect'",
    "date": "2026-12-22"
+  },
+  {
+   "title": "'Maatrubhumi' box office collections day 19: Salman Khan starrer reaches Rs. 35.61 cr net in India",
+   "date": "2026-12-23"
   }
  ],
  "claude_limit": {
