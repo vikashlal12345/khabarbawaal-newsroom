@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_noon-2026-12-23",
+  "image": "posts/20261223-0834-reel_break_noon-2026-12-23.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261223-083458-reel_break_noon-2026-12-23.mp4",
+  "headline": "Madhuri Dixit moves Delhi High Court to protect personality rights, seeks safeguards for signature dance steps",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Madhuri Dixit Delhi High Court case: GIFs, memes aur stickers par aitraaz\nMadhuri ne Meta Inc aur doosron par commercial suit file kiya hai.\nShikayat mein AI deepfake aur bina permission merchandise ka zikr hai.\nUnki photos wale GIFs, memes aur stickers bhi suit mein shamil hain.\nStar ke dance steps par sirf unka haq? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#MadhuriDixit #DelhiHighCourt #BollywoodNews #Deepfake #reelsindia\n\n(Madhuri Dixit, Madhuri Dixit court case, Madhuri Dixit Delhi High Court, Madhuri Dixit GIFs stickers, Madhuri Dixit memes, Madhuri Dixit deepfake, Madhuri Dixit Meta Inc suit, Madhuri Dixit dance steps)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/bollywood/madhuri-dixit-moves-delhi-high-court-to-protect-personality-rights-seeks-safeguards-for-signature-dance-steps/",
+  "pin_comment": "Apne Madhuri Dixit fan dost ko ye Reel bhejo 👇",
+  "songs": [
+   {
+    "title": "Dilruba Dilnasheen",
+    "artist": "Rito Riba, Siddhant Kaushal",
+    "lang": "hindi",
+    "mood": "diva charm = Madhuri"
+   },
+   {
+    "title": "Zaalima",
+    "artist": "Arijit Singh, Harshdeep Kaur",
+    "lang": "hindi",
+    "mood": "graceful, filmy dance feel"
+   },
+   {
+    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "dance beat = signature steps"
+   },
+   {
+    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+    "artist": "Bappi Lahiri, Vikram Montrose",
+    "lang": "new",
+    "mood": "retro dance energy"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-23T08:34:59+00:00"
+ },
+ {
   "id": "reel_news_am-2026-12-23",
   "image": "posts/20261223-0636-reel_news_am-2026-12-23.jpg",
   "kind": "reel",
@@ -237,100 +282,5 @@
    ]
   },
   "created_at": "2026-12-22T10:34:32+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-22",
-  "image": "posts/20261222-0834-reel_break_noon-2026-12-22.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261222-083430-reel_break_noon-2026-12-22.mp4",
-  "headline": "Jim Sarbh joins Varun Dhawan in Yash Raj Films' first horror film, set for March 2028 release",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Jim Sarbh Yash Raj Films ki pehli theatrical horror film mein 👻\nRocket Boys ke director Abhay Pannu ke saath phir team up.\nFilm mein Varun Dhawan bhi hain.\nWorldwide release date: 31 March 2028.\nYe film hit hogi ya flop? Pehle bol do 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#jimsarbh #yrf #abhaypannu #rocketboys #reelsindia\n\n(Jim Sarbh, Jim Sarbh new movie, YRF horror film, Yash Raj Films horror, Abhay Pannu, Rocket Boys, Varun Dhawan horror film, horror film 2028)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/bollywood/jim-sarbh-joins-varun-dhawan-in-yash-raj-films-first-horror-film-set-for-march-2028-release/",
-  "pin_comment": "Apne Jim Sarbh fan dost ko ye horror update bhejo 👇",
-  "songs": [
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "dark swag = horror entry"
-   },
-   {
-    "title": "On Top",
-    "artist": "Karan Aujla",
-    "lang": "hindi",
-    "mood": "big casting hype"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "horror film wala fun vibe"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "energetic entry announcement"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": [
-    "removed weak photo slide(s) [2]",
-    "Abhay Pannu saath → Abhay Pannu ke saath"
-   ]
-  },
-  "created_at": "2026-12-22T08:34:30+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-22",
-  "image": "posts/20261222-0638-reel_news_am-2026-12-22.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261222-063812-reel_news_am-2026-12-22.mp4",
-  "headline": "Salman Khan hints at exit from Bigg Boss",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Salman Khan Bigg Boss exit hint 👀\nSalman Khan ne Bigg Boss se alag hone ka hint diya hai.\nDhyan rahe: abhi ise sirf hint samjhein, pakka faisla nahi.\nSalman ke bina Bigg Boss dekhoge? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Newspoint (link pinned in comments 👇)\n\n#SalmanKhan #BiggBoss #BiggBoss20 #Bollywood #reelsindia\n\n(Salman Khan, Bigg Boss, Salman Khan Bigg Boss exit, Bigg Boss 20, Bigg Boss host, Salman Khan news, Salman Khan quit Bigg Boss)",
-  "source": "Newspoint",
-  "source_url": "https://www.msn.com/en-in/entertainment/celebrities/salman-khan-hints-at-exit-from-bigg-boss/ar-AA2k4Lqe",
-  "pin_comment": "Apne Bigg Boss fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Khairiyat",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "missing-you feel for exit hint"
-   },
-   {
-    "title": "O Maahi",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "soft farewell vibe"
-   },
-   {
-    "title": "Daddy Cool - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar, Boney M.",
-    "lang": "new",
-    "mood": "swag entry for bhai"
-   },
-   {
-    "title": "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-    "artist": "Neha Karode, Anvitaa Dutt",
-    "lang": "new",
-    "mood": "fans consoling their dil"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Slide 4: The headline boxes cover the lower part of Salman Khan's face (mouth and chin). Move the text lower, or reposition or zoom out the photo so the face is clear."
-   ],
-   "fixed": []
-  },
-  "created_at": "2026-12-22T06:38:12+00:00"
  }
 ]

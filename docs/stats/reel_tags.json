@@ -7706,5 +7706,33 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-23",
+  "key": "madhuridixitdelhihighcourtcasegifsmemesaurstickersparaitraaz",
+  "kind": "reel_break_noon",
+  "secs": 15.5,
+  "at": "2026-12-23T08:34:58+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Ajaz Khan Stopped By Bouncers At 'Bigg Boss 20' Success",
+   "(2 h ago) Clint Eastwood death: Quick facts about the legendary a",
+   "(under 1 h ago) Madhuri Dixit moves Delhi High Court to protect persona",
+   "(2 h ago) Ranveer Allahbadia Gets Engaged To Longtime Girlfriend ",
+   "(1 h ago) Is Vanga taking a dig at Naseeruddin Shah?"
+  ],
+  "n_stories": 5,
+  "strength": 7,
+  "pick_no": 3,
+  "age_h": -2.0,
+  "photos": 2,
+  "topic": "other",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "portrait",
+  "sharp": 41
  }
 ]

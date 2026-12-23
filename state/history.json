@@ -470,7 +470,8 @@
   "992c604d6bf5",
   "fb2ac4aac963",
   "1fc0a7b34816",
-  "382a9d4293ae"
+  "382a9d4293ae",
+  "fdd7e69e07dd"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -620,7 +621,7 @@
   "reel_news_early": "2026-12-23",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-23",
-  "reel_break_noon": "2026-12-22",
+  "reel_break_noon": "2026-12-23",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1021,7 +1022,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/suniel-shetty-hails-son-in-law-kl-rahul-after-historic-century-against-new-zealand-says-never-defined-by-conditions-or-batting-position/articleshow/136053944.cms",
   "https://news.abplive.com/entertainment/celebrities/tiger-shroff-makes-first-appearance-after-firing-incident-performs-deva-shree-ganesha-at-global-peace-honours-2026-watch-viral-video-1876977",
   "https://www.deccanherald.com/india/rajasthan/nine-including-two-children-killed-as-speeding-cruiser-rams-into-truck-in-rajasthan-4227149",
   "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-pays-tribute-to-26-11-pahalgam-attack-and-delhi-blasts-victims-at-global-peace-honours-1877014",
@@ -1100,7 +1100,8 @@
   "https://news.abplive.com/entertainment/celebrities/pak-actor-sanam-saeed-says-she-doesn-t-miss-indian-content-backs-ban-after-dhurandhar-we-should-ve-self-respect-1881257",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collections-day-19-salman-khan-starrer-reaches-rs-35-61-cr-net-in-india-apoorva-lakhias-war-dramas-worldwide-gross-touches-rs-55-13-cr/articleshow/136965925.cms",
   "https://www.bollywoodhungama.com/news/features/samay-raina-denies-claims-of-alia-bhatts-team-asking-him-to-avoid-ranbir-kapoor-and-nepotism-jokes-calls-her-easiest-guest-to-work-with/",
-  "https://news.abplive.com/entertainment/celebrities/naseeruddin-shah-faces-backlash-from-fwice-iftda-imppa-over-remarks-against-dhurandhar-makers-demand-public-apology-1881321"
+  "https://news.abplive.com/entertainment/celebrities/naseeruddin-shah-faces-backlash-from-fwice-iftda-imppa-over-remarks-against-dhurandhar-makers-demand-public-apology-1881321",
+  "https://www.bollywoodhungama.com/news/bollywood/madhuri-dixit-moves-delhi-high-court-to-protect-personality-rights-seeks-safeguards-for-signature-dance-steps/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1317,10 +1318,6 @@
   }
  ],
  "songs_recent": [
-  "Heeriye (feat. Arijit Singh)",
-  "Humnava Mere",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
   "Shararat",
   "Kya Baat Hai",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
@@ -1356,7 +1353,11 @@
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "Ez-Ez",
   "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")"
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Dilruba Dilnasheen",
+  "Zaalima",
+  "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1438,6 +1439,10 @@
   },
   {
    "title": "Film Bodies Condemn Naseeruddin Shah’s Remarks Against ‘Dhurandhar’ Makers, Demand Apology",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Madhuri Dixit moves Delhi High Court to protect personality rights, seeks safeguards for signature dance steps",
    "date": "2026-12-23"
   }
  ],
