@@ -472,7 +472,8 @@
   "1fc0a7b34816",
   "382a9d4293ae",
   "fdd7e69e07dd",
-  "ab054f0e152c"
+  "ab054f0e152c",
+  "2e96220b0c69"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -626,7 +627,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-22"
+  "reel_break_night": "2026-12-23"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1023,7 +1024,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.deccanherald.com/india/rajasthan/nine-including-two-children-killed-as-speeding-cruiser-rams-into-truck-in-rajasthan-4227149",
   "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-pays-tribute-to-26-11-pahalgam-attack-and-delhi-blasts-victims-at-global-peace-honours-1877014",
   "https://www.bollywoodhungama.com/news/bollywood/dharma-productions-and-dopamine-studios-announce-new-monster-thriller-kaaliya-starring-kartik-aaryan-set-to-release-on-may-5-2028/",
   "https://www.thehindu.com/news/national/diljit-dosanjh-questions-ban-on-his-songs-calls-decision-double-standards/article71731138.ece",
@@ -1102,7 +1102,8 @@
   "https://www.bollywoodhungama.com/news/features/samay-raina-denies-claims-of-alia-bhatts-team-asking-him-to-avoid-ranbir-kapoor-and-nepotism-jokes-calls-her-easiest-guest-to-work-with/",
   "https://news.abplive.com/entertainment/celebrities/naseeruddin-shah-faces-backlash-from-fwice-iftda-imppa-over-remarks-against-dhurandhar-makers-demand-public-apology-1881321",
   "https://www.bollywoodhungama.com/news/bollywood/madhuri-dixit-moves-delhi-high-court-to-protect-personality-rights-seeks-safeguards-for-signature-dance-steps/",
-  "https://news.abplive.com/entertainment/celebrities/ranveer-allahbadia-gets-engaged-to-longtime-girlfriend-juhi-bhatt-in-finland-under-northern-lights-1881356"
+  "https://news.abplive.com/entertainment/celebrities/ranveer-allahbadia-gets-engaged-to-longtime-girlfriend-juhi-bhatt-in-finland-under-northern-lights-1881356",
+  "https://www.bollywoodhungama.com/news/bollywood/aamir-khan-starrer-sitaare-zameen-par-to-release-in-japan-on-march-26-2027/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1319,10 +1320,6 @@
   }
  ],
  "songs_recent": [
-  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-  "Straight Up",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
   "Khairiyat",
   "O Maahi",
   "Daddy Cool - KING Version (From \"KING\")",
@@ -1358,7 +1355,11 @@
   "Sang Rahiyo",
   "Sahiba",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Zamaana Lage (From \"Metro ... In Dino\")",
+  "Dhun",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1448,6 +1449,10 @@
   },
   {
    "title": "Ranveer Allahbadia Gets Engaged To Longtime Girlfriend Juhi Bhatt In Finland Under Northern Lights",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Aamir Khan starrer Sitaare Zameen Par to release in Japan on March 26, 2027",
    "date": "2026-12-23"
   }
  ],

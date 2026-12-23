@@ -7767,5 +7767,33 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-23",
+  "key": "aamirkhankisitaarezameenparjapanrelease",
+  "kind": "reel_break_night",
+  "secs": 15.8,
+  "at": "2026-12-23T13:35:12+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepa",
+   "(under 1 h ago) CONFIRMED! Govinda joins Prime Video's Alliance season ",
+   "(2 h ago) Govinda Joins Prime Video's Alliance Season 2 As First ",
+   "(2 h ago) 'Kabhi toh control karo': Udit Narayan faces online bac",
+   "(under 1 h ago) Aamir Khan starrer Sitaare Zameen Par to release in Jap"
+  ],
+  "n_stories": 5,
+  "strength": 7,
+  "pick_no": 5,
+  "age_h": -0.1,
+  "photos": 2,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "window",
+  "sharp": 41
  }
 ]
