@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_early-2026-12-24",
+  "image": "posts/20261224-0234-reel_news_early-2026-12-24.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261224-023405-reel_news_early-2026-12-24.mp4",
+  "headline": "Shahrukh Khan King Release Live: तीन साल बाद लौटा 'किंग', थियेटर्स के बाहर नाचे फैंस, की आतिशबाजी",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Shah Rukh Khan King release: 3 saal baad 'King' ki wapsi 👑\nTheatres ke bahar fans ka dance.\nRelease par aatishbazi bhi hui.\nKing blockbuster hogi ya average? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: India Today (link pinned in comments 👇)\n\n#ShahRukhKhan #King #SRK #Bollywood #reelsindia\n\n(Shah Rukh Khan, King movie, King release, Shah Rukh Khan fans, King box office collection, SRK comeback, King movie review)",
+  "source": "India Today",
+  "source_url": "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-movie-release-live-updates-box-office-public-celebs-reaction-suhana-abhishek-anil-kapoor-tmovh-dskc-2729286-2026-12-24",
+  "pin_comment": "Apne Shah Rukh fan dost ko ye bhejo 👇",
+  "songs": [
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
+    "lang": "hindi",
+    "mood": "King ka apna gaana"
+   },
+   {
+    "title": "His Aura Hits You",
+    "artist": "Ravi Basrur, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "star entry wala swag"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "mass celebration vibe"
+   },
+   {
+    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
+    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
+    "lang": "new",
+    "mood": "theatre ke bahar party energy"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-24T02:34:05+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-23",
   "image": "posts/20261223-1335-reel_break_night-2026-12-23.jpg",
   "kind": "reel",
@@ -231,97 +276,5 @@
    "fixed": []
   },
   "created_at": "2026-12-23T04:34:39+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-23",
-  "image": "posts/20261223-0233-reel_news_early-2026-12-23.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261223-023349-reel_news_early-2026-12-23.mp4",
-  "headline": "'Maatrubhumi' box office collections day 19: Salman Khan starrer reaches Rs. 35.61 cr net in India",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Salman Khan ki Maatrubhumi box office collection, day 19 🎬\nTuesday ko India net kamai 7 lakh rupaye rahi.\nFilm 511 shows mein chali.\nAb tak India net total: 35.61 crore.\nAapne Salman ki Maatrubhumi dekhi? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #salmankhan #maatrubhumi #boxoffice #bollywood\n\n(Salman Khan Maatrubhumi, Maatrubhumi box office collection, Maatrubhumi day 19, Salman Khan new film, Maatrubhumi collection, Bollywood box office)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collections-day-19-salman-khan-starrer-reaches-rs-35-61-cr-net-in-india-apoorva-lakhias-war-dramas-worldwide-gross-touches-rs-55-13-cr/articleshow/136965925.cms",
-  "pin_comment": "Apne Salman fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "To Chaloon",
-    "artist": "Anu Malik, Roopkumar Rathod",
-    "lang": "hindi",
-    "mood": "fauji film, shaant emotion"
-   },
-   {
-    "title": "Pehle Bhi Main",
-    "artist": "Vishal Mishra, Raj Shekhar",
-    "lang": "hindi",
-    "mood": "soch mein dooba mood"
-   },
-   {
-    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "isi film ka gaana"
-   },
-   {
-    "title": "Baliye (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "halka naya background"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Slide 1: The poster is cropped on the left: the film title reads 'AATRUBHUMI' (the M is cut off) and the tagline reads 'AY WAR REST IN PEACE'. Re-crop or fit the full poster width."
-   ],
-   "fixed": []
-  },
-  "created_at": "2026-12-23T02:33:49+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-22",
-  "image": "posts/20261222-1335-reel_break_night-2026-12-22.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261222-133535-reel_break_night-2026-12-22.mp4",
-  "headline": "Pak Actor Sanam Saeed Says She Doesn't Miss Indian Content, Backs Ban After 'Dhurandhar': 'We Should've Self-Respect'",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Sanam Saeed ka India wala bayan: Pak actress Indian content ban aur Ranveer Singh ki Dhurandhar par boli 🎬\nSanam ne Pakistan mein Indian content par ban ko sahi bataya.\nUnhone Ranveer Singh ki film Dhurandhar ko agenda-driven kaha.\nUnke mutabik ab wo Indian content miss nahi karti.\nPak content par India mein ban sahi? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ABP Live (link pinned in comments 👇)\n\n#SanamSaeed #RanveerSingh #Pakistan #Bollywood #reelsindia\n\n(Sanam Saeed, Sanam Saeed Indian content, Sanam Saeed Dhurandhar, Ranveer Singh Dhurandhar, Pakistani actress on Indian content, Indian content ban Pakistan, Pak content ban India, Dhurandhar agenda-driven)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/pak-actor-sanam-saeed-says-she-doesn-t-miss-indian-content-backs-ban-after-dhurandhar-we-should-ve-self-respect-1881257",
-  "pin_comment": "Apne Sanam Saeed fan dost ko bhejo aur uska jawab poochho 👇",
-  "songs": [
-   {
-    "title": "Gehra Hua",
-    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
-    "lang": "hindi",
-    "mood": "gehra mood = Dhurandhar bayaan"
-   },
-   {
-    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-    "artist": "Shashwat Sachdev, Shahzad Ali",
-    "lang": "hindi",
-    "mood": "Dhurandhar ka apna gaana"
-   },
-   {
-    "title": "Namami Gange (From \"Pyaade\")",
-    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
-    "lang": "new",
-    "mood": "desi pride wala shaant mood"
-   },
-   {
-    "title": "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Junaid Wasi",
-    "lang": "new",
-    "mood": "halka dramatic background"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-22T13:35:35+00:00"
  }
 ]

@@ -473,7 +473,8 @@
   "382a9d4293ae",
   "fdd7e69e07dd",
   "ab054f0e152c",
-  "2e96220b0c69"
+  "2e96220b0c69",
+  "0fe6e279ec34"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -620,7 +621,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-23",
+  "reel_news_early": "2026-12-24",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-23",
   "reel_break_noon": "2026-12-23",
@@ -1024,7 +1025,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-pays-tribute-to-26-11-pahalgam-attack-and-delhi-blasts-victims-at-global-peace-honours-1877014",
   "https://www.bollywoodhungama.com/news/bollywood/dharma-productions-and-dopamine-studios-announce-new-monster-thriller-kaaliya-starring-kartik-aaryan-set-to-release-on-may-5-2028/",
   "https://www.thehindu.com/news/national/diljit-dosanjh-questions-ban-on-his-songs-calls-decision-double-standards/article71731138.ece",
   "https://www.deccanherald.com/entertainment/ramayana-box-office-film-crosses-rs-1000-crore-at-domestic-box-office-4227486",
@@ -1103,7 +1103,8 @@
   "https://news.abplive.com/entertainment/celebrities/naseeruddin-shah-faces-backlash-from-fwice-iftda-imppa-over-remarks-against-dhurandhar-makers-demand-public-apology-1881321",
   "https://www.bollywoodhungama.com/news/bollywood/madhuri-dixit-moves-delhi-high-court-to-protect-personality-rights-seeks-safeguards-for-signature-dance-steps/",
   "https://news.abplive.com/entertainment/celebrities/ranveer-allahbadia-gets-engaged-to-longtime-girlfriend-juhi-bhatt-in-finland-under-northern-lights-1881356",
-  "https://www.bollywoodhungama.com/news/bollywood/aamir-khan-starrer-sitaare-zameen-par-to-release-in-japan-on-march-26-2027/"
+  "https://www.bollywoodhungama.com/news/bollywood/aamir-khan-starrer-sitaare-zameen-par-to-release-in-japan-on-march-26-2027/",
+  "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-movie-release-live-updates-box-office-public-celebs-reaction-suhana-abhishek-anil-kapoor-tmovh-dskc-2729286-2026-12-24"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1320,10 +1321,6 @@
   }
  ],
  "songs_recent": [
-  "Khairiyat",
-  "O Maahi",
-  "Daddy Cool - KING Version (From \"KING\")",
-  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
   "His Aura Hits You",
   "On Top",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
@@ -1359,7 +1356,11 @@
   "Zamaana Lage (From \"Metro ... In Dino\")",
   "Dhun",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Tu Mil Jaaye (From \"KING\")",
+  "His Aura Hits You",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Golmaal 5 Title Track (From \"Golmaal 5\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1383,30 +1384,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Yung DSA, 22, becomes the youngest winner ever as he beats Qazi Touqeer to lift Bigg Boss 20's trophy, takes ₹50 lakh home",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "‘Dune: Part Three’ box office collection day 3",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Shraddha Kapoor reveals Shakti Kapoor scolded her over work complaints",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Tabu says her bond with Nagarjuna is most Important to her",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Saiyaara stars Aneet Padda, Ahaan Panday’s next film with Mohit Suri to release in December 2027",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Ayushmann Khurrana Credits UNICEF Role for Inspiring New Film Mupapa",
-   "date": "2026-12-21"
-  },
   {
    "title": "Koffee With Karan Season 9: Samay Raina roasts Malaika Arora, Farah Khan says the comedian's dance will make her seek therapy",
    "date": "2026-12-22"
@@ -1454,6 +1431,10 @@
   {
    "title": "Aamir Khan starrer Sitaare Zameen Par to release in Japan on March 26, 2027",
    "date": "2026-12-23"
+  },
+  {
+   "title": "Shahrukh Khan King Release Live: तीन साल बाद लौटा 'किंग', थियेटर्स के बाहर नाचे फैंस, की आतिशबाजी",
+   "date": "2026-12-24"
   }
  ],
  "claude_limit": {
