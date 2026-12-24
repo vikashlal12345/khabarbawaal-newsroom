@@ -476,7 +476,8 @@
   "2e96220b0c69",
   "0fe6e279ec34",
   "f9d8323ca1af",
-  "7f2935892826"
+  "7f2935892826",
+  "2c0f5df5840b"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -626,7 +627,7 @@
   "reel_news_early": "2026-12-24",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-24",
-  "reel_break_noon": "2026-12-23",
+  "reel_break_noon": "2026-12-24",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1027,7 +1028,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.deccanherald.com/entertainment/ramayana-box-office-film-crosses-rs-1000-crore-at-domestic-box-office-4227486",
   "https://www.hindustantimes.com/entertainment/bollywood/ar-rahman-says-he-turned-down-10-12-films-big-filmmakers-for-ramayana-reveals-spending-3-years-on-film-score-hans-zimmer-101795396688258.html",
   "https://news.abplive.com/entertainment/celebrities/ms-dhoni-rajinikanth-attend-anirudh-ravichander-kavya-maran-s-wedding-reception-in-chennai-see-pics-1877109",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-19-ranbir-kapoor-yash-film-crosses-rs-1704-cr-worldwide-earns-rs-12-70-cr-on-monday/articleshow/136116648.cms",
@@ -1106,7 +1106,8 @@
   "https://www.bollywoodhungama.com/news/bollywood/aamir-khan-starrer-sitaare-zameen-par-to-release-in-japan-on-march-26-2027/",
   "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-movie-release-live-updates-box-office-public-celebs-reaction-suhana-abhishek-anil-kapoor-tmovh-dskc-2729286-2026-12-24",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-fever-grips-mumbais-gaiety-galaxy-shah-rukh-khan-fans-flock-to-theatre-for-early-screenings-watch/articleshow/137001066.cms",
-  "https://news.abplive.com/entertainment/ott/karan-johar-breaks-silence-on-carryminati-defamation-case-on-koffee-with-karan-9-says-i-will-take-him-back-to-court-1881490"
+  "https://news.abplive.com/entertainment/ott/karan-johar-breaks-silence-on-carryminati-defamation-case-on-koffee-with-karan-9-says-i-will-take-him-back-to-court-1881490",
+  "https://indianexpress.com/article/entertainment/web-series/samay-raina-skirts-karan-johars-question-about-dating-medha-shankr-shaadi-karni-hai-yaar-11019090/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1323,10 +1324,6 @@
   }
  ],
  "songs_recent": [
-  "Gehra Hua",
-  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-  "Namami Gange (From \"Pyaade\")",
-  "Do Din Ki Zindagi (From \"Gunmaaster G9\")",
   "To Chaloon",
   "Pehle Bhi Main",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
@@ -1362,7 +1359,11 @@
   "Shararat",
   "Toxic",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")"
+  "Golmaal 5 Title Track (From \"Golmaal 5\")",
+  "Finding Her",
+  "Samjhawan",
+  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
+  "Jhumka Patola (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1444,6 +1445,10 @@
   },
   {
    "title": "Karan Johar Breaks Silence On CarryMinati Defamation Case, Says 'I Will Take Him Back To Court'",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Samay Raina skirts Karan Johar’s question about dating Medha Shankr: ‘Shaadi karni hai yaar’",
    "date": "2026-12-24"
   }
  ],

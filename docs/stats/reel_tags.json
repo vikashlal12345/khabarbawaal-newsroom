@@ -7877,5 +7877,33 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-24",
+  "key": "samayrainaaurmedhashankrkoffeewithkaran9karanjoharkadatingwa",
+  "kind": "reel_break_noon",
+  "secs": 15.6,
+  "at": "2026-12-24T08:34:56+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(2 h ago) Samay Raina skirts Karan Johar’s question about dating ",
+   "(under 1 h ago) Sunny Leone receives extortion threat demanding Rs. 10 ",
+   "(under 1 h ago) Vijay Hazare Trophy LIVE SCORE — VHT 2026-27, Porel's 1",
+   "(under 1 h ago) ‘Dada’ movie review: Balakrishna’s Telugu action film i",
+   "(under 1 h ago) Dada movie review: Nandamuri Balakrishna’s star power c"
+  ],
+  "n_stories": 5,
+  "strength": 5,
+  "pick_no": 1,
+  "age_h": 1.5,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 23
  }
 ]

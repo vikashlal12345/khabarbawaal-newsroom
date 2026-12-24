@@ -962,6 +962,11 @@
    "tag": "🎬 REEL · BOLLYWOOD",
    "at": "2026-12-24T06:34:41+00:00",
    "auto": false
+  },
+  "reel_break_noon-2026-12-24": {
+   "tag": "🎬 REEL · ⚡ BREAKING CARD",
+   "at": "2026-12-24T08:34:56+00:00",
+   "auto": false
   }
  }
 }
