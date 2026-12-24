@@ -1,5 +1,55 @@
 [
  {
+  "id": "reel_news_am-2026-12-24",
+  "image": "posts/20261224-0634-reel_news_am-2026-12-24.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261224-063441-reel_news_am-2026-12-24.mp4",
+  "headline": "Karan Johar Breaks Silence On CarryMinati Defamation Case, Says 'I Will Take Him Back To Court'",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Karan Johar CarryMinati defamation case par Karan ne todi chuppi 👀\nMaamla roast video 'Coffee With Jalan' ka hai.\nKaran ne bataya ki YouTuber Ajey Nagar ko court kyun le gaye.\nUnhone kaha ki CarryMinati ne dobara aisa kiya toh: 'I will take him back to court'.\nRoast video par court jaana sahi hai? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#karanjohar #carryminati #bollywoodnews #youtubeindia #reelsindia\n\n(Karan Johar, CarryMinati, Ajey Nagar, Karan Johar CarryMinati case, Coffee With Jalan, defamation case, Karan Johar news, CarryMinati roast)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/ott/karan-johar-breaks-silence-on-carryminati-defamation-case-on-koffee-with-karan-9-says-i-will-take-him-back-to-court-1881490",
+  "pin_comment": "Apne CarryMinati fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Shararat",
+    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
+    "lang": "hindi",
+    "mood": "cheeky vibe for roast fight"
+   },
+   {
+    "title": "Toxic",
+    "artist": "Vishal Mishra, Hanita Bhambri",
+    "lang": "hindi",
+    "mood": "title fits the bitter spat"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "filmy showdown energy"
+   },
+   {
+    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
+    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
+    "lang": "new",
+    "mood": "chaotic fun for the drama"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: In the article the quote is conditional: he will go back to court only if CarryMinati does it again."
+   ],
+   "fixed": [
+    "Karan Johar ne CarryMinati roast par case kyun? → Karan Johar ne CarryMinati roast par case kyun kiya?",
+    "Unke shabd: 'I will take him back to court'. → Unhone kaha ki CarryMinati ne dobara aisa kiya toh: 'I will take him back to court'."
+   ]
+  },
+  "created_at": "2026-12-24T06:34:41+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-24",
   "image": "posts/20261224-0433-reel_break_am-2026-12-24.jpg",
   "kind": "reel",
@@ -276,50 +326,5 @@
    ]
   },
   "created_at": "2026-12-23T06:36:25+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-23",
-  "image": "posts/20261223-0434-reel_break_am-2026-12-23.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261223-043439-reel_break_am-2026-12-23.mp4",
-  "headline": "Samay Raina DENIES claims of Alia Bhatt's team asking him to avoid Ranbir Kapoor and nepotism jokes; calls her “easiest guest to work with”",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Samay Raina aur Alia Bhatt: India's Got Latent Season 2 jokes wale daave par jawab 🎤\nAlia ki team ke jokes rokne wale daave ko Samay ne fake news bataya.\nSamay ke mutabik Alia sabse easy guest thi, saare jokes sportingly liye.\nUnka taana: \"Gaali to Alia ko hi padegi\" 👀\nHar baat par Alia ko gaali sahi? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#samayraina #aliabhatt #indiasgotlatent #bollywoodnews #reelsindia\n\n(Samay Raina, Alia Bhatt, Samay Raina Alia Bhatt, India's Got Latent Season 2, India's Got Latent Alia episode, Samay Raina fake news, Alia Bhatt jokes, Samay Raina Instagram story)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/samay-raina-denies-claims-of-alia-bhatts-team-asking-him-to-avoid-ranbir-kapoor-and-nepotism-jokes-calls-her-easiest-guest-to-work-with/",
-  "pin_comment": "Apne Samay Raina fan dost ko ye bhejo 👇",
-  "songs": [
-   {
-    "title": "Alfaaz",
-    "artist": "Hamza Malik, Zain Zohaib",
-    "lang": "hindi",
-    "mood": "words par charcha, top chart"
-   },
-   {
-    "title": "Ashke",
-    "artist": "Karan Aujla & MXRCI",
-    "lang": "hindi",
-    "mood": "swag wala comeback vibe"
-   },
-   {
-    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
-    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
-    "lang": "new",
-    "mood": "comedy masti = jokes wali story"
-   },
-   {
-    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "halka fun gossip mood"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-23T04:34:39+00:00"
  }
 ]

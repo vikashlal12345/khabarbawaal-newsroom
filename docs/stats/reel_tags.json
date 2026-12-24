@@ -7849,5 +7849,33 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 40
+ },
+ {
+  "id": "reel_news_am-2026-12-24",
+  "key": "karanjoharcarryminatidefamationcaseparkarannetodichuppi",
+  "kind": "reel_news_am",
+  "secs": 20.0,
+  "at": "2026-12-24T06:34:41+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(1 h ago) Sunny Leone allegedly receives Rs 10 cr extortion threa",
+   "(under 1 h ago) Actress Sunny Leone receives ₹10 crore extortion threat",
+   "(under 1 h ago) Karan Johar Breaks Silence On CarryMinati Defamation Ca"
+  ],
+  "n_stories": 3,
+  "strength": 7,
+  "pick_no": 3,
+  "age_h": 0.7,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 31,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

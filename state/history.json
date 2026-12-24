@@ -475,7 +475,8 @@
   "ab054f0e152c",
   "2e96220b0c69",
   "0fe6e279ec34",
-  "f9d8323ca1af"
+  "f9d8323ca1af",
+  "7f2935892826"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -616,7 +617,7 @@
   "reel_news_pm": "2026-12-23",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-23",
+  "reel_news_am": "2026-12-24",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -1026,7 +1027,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.thehindu.com/news/national/diljit-dosanjh-questions-ban-on-his-songs-calls-decision-double-standards/article71731138.ece",
   "https://www.deccanherald.com/entertainment/ramayana-box-office-film-crosses-rs-1000-crore-at-domestic-box-office-4227486",
   "https://www.hindustantimes.com/entertainment/bollywood/ar-rahman-says-he-turned-down-10-12-films-big-filmmakers-for-ramayana-reveals-spending-3-years-on-film-score-hans-zimmer-101795396688258.html",
   "https://news.abplive.com/entertainment/celebrities/ms-dhoni-rajinikanth-attend-anirudh-ravichander-kavya-maran-s-wedding-reception-in-chennai-see-pics-1877109",
@@ -1105,7 +1105,8 @@
   "https://news.abplive.com/entertainment/celebrities/ranveer-allahbadia-gets-engaged-to-longtime-girlfriend-juhi-bhatt-in-finland-under-northern-lights-1881356",
   "https://www.bollywoodhungama.com/news/bollywood/aamir-khan-starrer-sitaare-zameen-par-to-release-in-japan-on-march-26-2027/",
   "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-movie-release-live-updates-box-office-public-celebs-reaction-suhana-abhishek-anil-kapoor-tmovh-dskc-2729286-2026-12-24",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-fever-grips-mumbais-gaiety-galaxy-shah-rukh-khan-fans-flock-to-theatre-for-early-screenings-watch/articleshow/137001066.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-fever-grips-mumbais-gaiety-galaxy-shah-rukh-khan-fans-flock-to-theatre-for-early-screenings-watch/articleshow/137001066.cms",
+  "https://news.abplive.com/entertainment/ott/karan-johar-breaks-silence-on-carryminati-defamation-case-on-koffee-with-karan-9-says-i-will-take-him-back-to-court-1881490"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1322,10 +1323,6 @@
   }
  ],
  "songs_recent": [
-  "Shree Hanuman Chalisa",
-  "His Aura Hits You",
-  "Mangal Rang (From \"Ramayana\")",
-  "Main Ram (From \"Ramayana\")",
   "Gehra Hua",
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "Namami Gange (From \"Pyaade\")",
@@ -1361,7 +1358,11 @@
   "Tu Mil Jaaye (From \"KING\")",
   "Chammak Challo",
   "Golmaal 5 Title Track (From \"Golmaal 5\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "Shararat",
+  "Toxic",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Golmaal 5 Title Track (From \"Golmaal 5\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1439,6 +1440,10 @@
   },
   {
    "title": "King release: SRK fans flock to Gaiety Galaxy - WATCH",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Karan Johar Breaks Silence On CarryMinati Defamation Case, Says 'I Will Take Him Back To Court'",
    "date": "2026-12-24"
   }
  ],
