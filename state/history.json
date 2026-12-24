@@ -474,7 +474,8 @@
   "fdd7e69e07dd",
   "ab054f0e152c",
   "2e96220b0c69",
-  "0fe6e279ec34"
+  "0fe6e279ec34",
+  "f9d8323ca1af"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -623,7 +624,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-24",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-23",
+  "reel_break_am": "2026-12-24",
   "reel_break_noon": "2026-12-23",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -1025,7 +1026,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/bollywood/dharma-productions-and-dopamine-studios-announce-new-monster-thriller-kaaliya-starring-kartik-aaryan-set-to-release-on-may-5-2028/",
   "https://www.thehindu.com/news/national/diljit-dosanjh-questions-ban-on-his-songs-calls-decision-double-standards/article71731138.ece",
   "https://www.deccanherald.com/entertainment/ramayana-box-office-film-crosses-rs-1000-crore-at-domestic-box-office-4227486",
   "https://www.hindustantimes.com/entertainment/bollywood/ar-rahman-says-he-turned-down-10-12-films-big-filmmakers-for-ramayana-reveals-spending-3-years-on-film-score-hans-zimmer-101795396688258.html",
@@ -1104,7 +1104,8 @@
   "https://www.bollywoodhungama.com/news/bollywood/madhuri-dixit-moves-delhi-high-court-to-protect-personality-rights-seeks-safeguards-for-signature-dance-steps/",
   "https://news.abplive.com/entertainment/celebrities/ranveer-allahbadia-gets-engaged-to-longtime-girlfriend-juhi-bhatt-in-finland-under-northern-lights-1881356",
   "https://www.bollywoodhungama.com/news/bollywood/aamir-khan-starrer-sitaare-zameen-par-to-release-in-japan-on-march-26-2027/",
-  "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-movie-release-live-updates-box-office-public-celebs-reaction-suhana-abhishek-anil-kapoor-tmovh-dskc-2729286-2026-12-24"
+  "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-movie-release-live-updates-box-office-public-celebs-reaction-suhana-abhishek-anil-kapoor-tmovh-dskc-2729286-2026-12-24",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-fever-grips-mumbais-gaiety-galaxy-shah-rukh-khan-fans-flock-to-theatre-for-early-screenings-watch/articleshow/137001066.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1321,10 +1322,6 @@
   }
  ],
  "songs_recent": [
-  "His Aura Hits You",
-  "On Top",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
   "Shree Hanuman Chalisa",
   "His Aura Hits You",
   "Mangal Rang (From \"Ramayana\")",
@@ -1360,7 +1357,11 @@
   "Tu Mil Jaaye (From \"KING\")",
   "His Aura Hits You",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")"
+  "Golmaal 5 Title Track (From \"Golmaal 5\")",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Chammak Challo",
+  "Golmaal 5 Title Track (From \"Golmaal 5\")",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1434,6 +1435,10 @@
   },
   {
    "title": "Shahrukh Khan King Release Live: तीन साल बाद लौटा 'किंग', थियेटर्स के बाहर नाचे फैंस, की आतिशबाजी",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "King release: SRK fans flock to Gaiety Galaxy - WATCH",
    "date": "2026-12-24"
   }
  ],

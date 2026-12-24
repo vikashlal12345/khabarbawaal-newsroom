@@ -7823,5 +7823,31 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-24",
+  "key": "shahrukhkhankingreleasesrkfanskacelebration1000crorekiumeed",
+  "kind": "reel_break_am",
+  "secs": 15.2,
+  "at": "2026-12-24T04:33:45+00:00",
+  "type": "breaking",
+  "bar": 3,
+  "pool": [
+   "(4 h ago) King Movie Review and Release Live Updates",
+   "(2 h ago) King release: SRK fans flock to Gaiety Galaxy - WATCH",
+   "(2 h ago) King Early Twitter Reviews: Fans praise action and perf"
+  ],
+  "n_stories": 3,
+  "strength": 3,
+  "pick_no": 2,
+  "age_h": 1.9,
+  "photos": 2,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 40
  }
 ]
