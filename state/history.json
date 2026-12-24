@@ -478,7 +478,8 @@
   "f9d8323ca1af",
   "7f2935892826",
   "2c0f5df5840b",
-  "91358bc44822"
+  "91358bc44822",
+  "9ed3256a7fdc"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -632,7 +633,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-23"
+  "reel_break_night": "2026-12-24"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1029,7 +1030,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/ms-dhoni-rajinikanth-attend-anirudh-ravichander-kavya-maran-s-wedding-reception-in-chennai-see-pics-1877109",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-19-ranbir-kapoor-yash-film-crosses-rs-1704-cr-worldwide-earns-rs-12-70-cr-on-monday/articleshow/136116648.cms",
   "https://note.com/kabuya66/n/n25ceb405562f?hl=en",
   "https://news.abplive.com/entertainment/celebrities/aamir-khan-begins-cricket-training-for-lalkaara-moves-to-colaba-with-wife-gauri-spratt-1877506",
@@ -1108,7 +1108,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-fever-grips-mumbais-gaiety-galaxy-shah-rukh-khan-fans-flock-to-theatre-for-early-screenings-watch/articleshow/137001066.cms",
   "https://news.abplive.com/entertainment/ott/karan-johar-breaks-silence-on-carryminati-defamation-case-on-koffee-with-karan-9-says-i-will-take-him-back-to-court-1881490",
   "https://indianexpress.com/article/entertainment/web-series/samay-raina-skirts-karan-johars-question-about-dating-medha-shankr-shaadi-karni-hai-yaar-11019090/",
-  "https://indianexpress.com/article/entertainment/television/divya-agarwal-confirms-divorce-from-apurva-padgaonkar-talks-about-loyalty-in-marriage-11019498/"
+  "https://indianexpress.com/article/entertainment/television/divya-agarwal-confirms-divorce-from-apurva-padgaonkar-talks-about-loyalty-in-marriage-11019498/",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/farah-khan-says-she-stopped-making-movies-and-became-a-youtuber-i-dont-have-the-patience-to-tolerate-fools-anymore-the-industry-is-filled-with-them-their-managers-their-entourage/articleshow/137014412.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1325,10 +1326,6 @@
   }
  ],
  "songs_recent": [
-  "Alfaaz",
-  "Ashke",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")",
-  "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "Ez-Ez",
   "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
@@ -1364,7 +1361,11 @@
   "Jo Tum Mere Ho",
   "Bairan",
   "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")"
+  "Jabse Tu Hain Mili (From \"Moonwalk\")",
+  "On Top",
+  "Chammak Challo",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1454,6 +1455,10 @@
   },
   {
    "title": "Divya Agarwal confirms filing for divorce from Apurva, talks about loyalty in marriage",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Farah on why she stopped making movies: 'Can't tolerate fools anymore'",
    "date": "2026-12-24"
   }
  ],

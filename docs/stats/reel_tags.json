@@ -7939,5 +7939,33 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-24",
+  "key": "farahkhannekoffeewithkaran9parbatayayoutubekokyunpasandkarti",
+  "kind": "reel_break_night",
+  "secs": 14.7,
+  "at": "2026-12-24T13:33:49+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(3 h ago) Sunny Leone receives extortion threat demanding Rs. 10 ",
+   "(2 h ago) Farah on why she stopped making movies: 'Can't tolerate",
+   "(3 h ago) Kanye West Confirms Wedding With Bianca Censori, Shares",
+   "(3 h ago) 'You also did The Dirty Picture': Rakesh Bedi hits back"
+  ],
+  "n_stories": 4,
+  "strength": 7,
+  "pick_no": 2,
+  "age_h": 1.6,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "viral_photo": 3,
+  "cover": "full",
+  "sharp": 18
  }
 ]
