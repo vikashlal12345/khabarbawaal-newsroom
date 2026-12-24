@@ -7905,5 +7905,39 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 23
+ },
+ {
+  "id": "reel_news_pm-2026-12-24",
+  "key": "divyaagarwaldivorcenewsapurvasetalaqkeliyefilingconfirm",
+  "kind": "reel_news_pm",
+  "secs": 19.7,
+  "at": "2026-12-24T10:34:43+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Divya Agarwal confirms filing for divorce from Apurva, ",
+   "(under 1 h ago) Vijay Hazare Trophy LIVE SCORE: Abishek Porel scores 18",
+   "(under 1 h ago) Yashasvi Jaiswal smashes third consecutive century in V",
+   "(under 1 h ago) Kanye West Confirms Wedding With Bianca Censori, Says C",
+   "(under 1 h ago) Sunny Leone receives extortion threat demanding Rs. 10 ",
+   "(2 h ago) ‘Dada’ movie review: Balakrishna’s Telugu action film i",
+   "(under 1 h ago) 'King' box office collection day 1 (LIVE)",
+   "(2 h ago) Dada Twitter Review: 9 Tweets to read before watching N"
+  ],
+  "n_stories": 8,
+  "strength": 4,
+  "pick_no": 1,
+  "age_h": 1.0,
+  "topic": "couple_family",
+  "kw": 6,
+  "relate": "twist",
+  "hook_rule": "detail1",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 25,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
