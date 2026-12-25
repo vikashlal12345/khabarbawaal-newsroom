@@ -8088,5 +8088,34 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 15
+ },
+ {
+  "id": "reel_news_pm-2026-12-25",
+  "key": "koffeewithkaranseason9kebaadkhatam",
+  "kind": "reel_news_pm",
+  "secs": 20.6,
+  "at": "2026-12-25T10:34:14+00:00",
+  "type": "news",
+  "bar": 4,
+  "pool": [
+   "(under 1 h ago) Why Is Koffee With Karan Ending After Season 9? Karan J",
+   "(1 h ago) Dhanush seeks blessings and offers prayers at Tirupati ",
+   "(2 h ago) Ram Gopal Varma backs Aditya Dhar amid Naseeruddin Shah",
+   "(2 h ago) 'Your Favourite Actress Forgives You': Medha Shankr To "
+  ],
+  "n_stories": 4,
+  "strength": 9,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "gossip",
+  "kw": 6,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 44,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

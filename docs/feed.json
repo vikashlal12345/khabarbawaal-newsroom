@@ -1,5 +1,55 @@
 [
  {
+  "id": "reel_news_pm-2026-12-25",
+  "image": "posts/20261225-1034-reel_news_pm-2026-12-25.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261225-103414-reel_news_pm-2026-12-25.mp4",
+  "headline": "Why Is Koffee With Karan Ending After Season 9? Karan Johar Reveals The Real Reason",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Koffee With Karan Season 9 ke baad khatam? ☕\nKaran Johar ne show ke end hone ki asli wajah par baat ki hai.\nUnke mutabik, ab show ko alvida kehne ka waqt hai.\nKoffee With Karan band hona chahiye? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: thedailyjagran.com (link pinned in comments 👇)\n\n#koffeewithkaran #karanjohar #bollywood #bollywoodnews #reelsindia\n\n(Koffee With Karan, Karan Johar, Koffee With Karan Season 9, Koffee With Karan ending, Karan Johar show, last season KWK)",
+  "source": "thedailyjagran.com",
+  "source_url": "https://www.thedailyjagran.com/entertainment/news/why-is-koffee-with-karan-ending-after-season-9-karan-johar-reveals-the-real-reason-10339758",
+  "pin_comment": "Apne Koffee With Karan fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Kabhi Shaam Dhale",
+    "artist": "Jaani, Mohammad Faiz",
+    "lang": "hindi",
+    "mood": "soft goodbye feel"
+   },
+   {
+    "title": "Pehle Bhi Main",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "hindi",
+    "mood": "nostalgia for old seasons"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "fans' attachment to show"
+   },
+   {
+    "title": "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
+    "artist": "Neha Karode, Anvitaa Dutt",
+    "lang": "new",
+    "mood": "consoling fans at goodbye"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article says Karan has already decided to end the show after Season 9, so asking whether it will be the last season suggests it is still undecided."
+   ],
+   "fixed": [
+    "Karan Johar apna chat show Koffee With Karan Season 9 par rok rahe → Karan Johar apna chat show Koffee With Karan Season 9 ke baad band karenge",
+    "Sawaal ye hai: Season 9 aakhri season hoga? → Unke mutabik, ab show ko alvida kehne ka waqt hai."
+   ]
+  },
+  "created_at": "2026-12-25T10:34:14+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-25",
   "image": "posts/20261225-0835-reel_break_noon-2026-12-25.jpg",
   "kind": "reel",
