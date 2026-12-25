@@ -7995,5 +7995,38 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-25",
+  "key": "imrankhanaurgeneliadsouzareunionadhurehumadhuretummein18saal",
+  "kind": "reel_break_am",
+  "secs": 15.5,
+  "at": "2026-12-25T04:34:06+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) “Nobody answered my emails”: Bigg Boss 20's Qazi Touqee",
+   "(under 1 h ago) Qazi Touqeer Sets New Instagram Live Record With 1.4 Mi",
+   "(under 1 h ago) Tahil calls Shah’s reaction a “nostalgia dilemma”",
+   "(under 1 h ago) Telugu cinema in 2026: The year the underdog earned the",
+   "(under 1 h ago) Telugu cinema 2026 in review: Best films, biggest misse",
+   "(2 h ago) Kangana Praises Shraddha Kapoor’s Eetha performance",
+   "(2 h ago) Imran Khan thanks Bhumi Pednekar for making him feel sa",
+   "(2 h ago) Imran Khan and Genelia D'Souza's reunion after 18 years",
+   "(3 h ago) Eetha crosses Rs 172 cr: Film grosses Rs 172.48 cr worl",
+   "(4 h ago) Qazi Touqeer requests people not to misinterpret Salman"
+  ],
+  "n_stories": 10,
+  "strength": 6,
+  "pick_no": 8,
+  "age_h": 2.0,
+  "photos": 2,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 30
  }
 ]

@@ -480,7 +480,8 @@
   "2c0f5df5840b",
   "91358bc44822",
   "9ed3256a7fdc",
-  "8cd5ddc4a16f"
+  "8cd5ddc4a16f",
+  "d110e5110c6c"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -629,7 +630,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-25",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-24",
+  "reel_break_am": "2026-12-25",
   "reel_break_noon": "2026-12-24",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -1031,7 +1032,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://note.com/kabuya66/n/n25ceb405562f?hl=en",
   "https://news.abplive.com/entertainment/celebrities/aamir-khan-begins-cricket-training-for-lalkaara-moves-to-colaba-with-wife-gauri-spratt-1877506",
   "https://news.abplive.com/entertainment/celebrities/arjun-kapoor-sahiba-bali-fuel-dating-rumours-with-gurpurab-selfie-fans-call-it-a-soft-launch-1877497",
   "https://www.indiatoday.in/entertainment/ott/story/twinkle-khanna-pulls-akshay-kumar-leg-over-6-am-bhajans-unpaid-koffee-with-karan-9-appearance-3047055-2026-11-26",
@@ -1110,7 +1110,8 @@
   "https://indianexpress.com/article/entertainment/web-series/samay-raina-skirts-karan-johars-question-about-dating-medha-shankr-shaadi-karni-hai-yaar-11019090/",
   "https://indianexpress.com/article/entertainment/television/divya-agarwal-confirms-divorce-from-apurva-padgaonkar-talks-about-loyalty-in-marriage-11019498/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/farah-khan-says-she-stopped-making-movies-and-became-a-youtuber-i-dont-have-the-patience-to-tolerate-fools-anymore-the-industry-is-filled-with-them-their-managers-their-entourage/articleshow/137014412.cms",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-1-shah-rukh-khan-and-suhana-khans-action-thriller-earns-nearly-rs-100-crore-worldwide-becomes-the-actors-third-biggest-opening-film/articleshow/137030476.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-1-shah-rukh-khan-and-suhana-khans-action-thriller-earns-nearly-rs-100-crore-worldwide-becomes-the-actors-third-biggest-opening-film/articleshow/137030476.cms",
+  "https://www.hindustantimes.com/entertainment/bollywood/imran-khan-and-genelia-dsouza-reunion-18-years-later-in-adhure-hum-adhure-tum-is-a-nostalgic-treat-for-fans-jaane-tu-ya-jaane-na-101798163669212.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1327,10 +1328,6 @@
   }
  ],
  "songs_recent": [
-  "Dilruba Dilnasheen",
-  "Zaalima",
-  "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
   "Sang Rahiyo",
   "Sahiba",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
@@ -1366,6 +1363,10 @@
   "Tu Mil Jaaye (From \"KING\")",
   "Azadi",
   "Mangal Rang (From \"Ramayana\")",
+  "Baliye (From \"Moonwalk\")",
+  "Jo Tum Mere Ho",
+  "Pehle Bhi Main",
+  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
   "Baliye (From \"Moonwalk\")"
  ],
  "poll_recent": [
@@ -1440,6 +1441,10 @@
   },
   {
    "title": "King BO Collection: SRK's film grosses Rs 99.05 cr worldwide",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Imran Khan and Genelia D'Souza's reunion after 18 years in Adhure Hum Adhure Tum is a nostalgic treat for fans",
    "date": "2026-12-25"
   }
  ],

@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_am-2026-12-25",
+  "image": "posts/20261225-0434-reel_break_am-2026-12-25.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261225-043406-reel_break_am-2026-12-25.mp4",
+  "headline": "Imran Khan and Genelia D'Souza's reunion after 18 years in Adhure Hum Adhure Tum is a nostalgic treat for fans",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Imran Khan aur Genelia D'Souza reunion: Adhure Hum Adhure Tum mein 18 saal baad saath 🎬\nJaane Tu Ya Jaane Na wali jodi lauti, Genelia ka chhota sa cameo hai.\nNetflix par 24 December ko aayi film se Imran 11 saal se zyada baad laute hain.\nImran ne is film ko apna deeply personal project bataya. ❤️\nImran-Genelia ki jodi ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #imrankhan #geneliadsouza #adhurehumadhuretum #jaanetuyajaanena\n\n(Imran Khan, Genelia D'Souza, Adhure Hum Adhure Tum, Jaane Tu Ya Jaane Na, Imran Genelia reunion, Genelia cameo, Imran Khan comeback, Imran Khan Netflix film)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/imran-khan-and-genelia-dsouza-reunion-18-years-later-in-adhure-hum-adhure-tum-is-a-nostalgic-treat-for-fans-jaane-tu-ya-jaane-na-101798163669212.html",
+  "pin_comment": "Apne Imran-Genelia fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "soft nostalgia wala pyaar"
+   },
+   {
+    "title": "Pehle Bhi Main",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "hindi",
+    "mood": "purani yaadein taaza"
+   },
+   {
+    "title": "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
+    "artist": "Neha Karode, Anvitaa Dutt",
+    "lang": "new",
+    "mood": "isi film ka gaana"
+   },
+   {
+    "title": "Baliye (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "pyara romantic vibe"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-25T04:34:06+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-25",
   "image": "posts/20261225-0236-reel_news_early-2026-12-25.jpg",
   "kind": "reel",
@@ -234,50 +279,5 @@
    ]
   },
   "created_at": "2026-12-24T06:34:41+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-24",
-  "image": "posts/20261224-0433-reel_break_am-2026-12-24.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261224-043345-reel_break_am-2026-12-24.mp4",
-  "headline": "King release: SRK fans flock to Gaiety Galaxy - WATCH",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Shah Rukh Khan King release: SRK fans ka celebration, 1000 crore ki umeed 👑\n4 baje se hi dhol aur aatishbazi shuru ho gayi.\nTrolley se SRK ke cutout ko taj pehnaya gaya.\nTeen saal baad bade parde par wapsi, fans ko 1000 crore+ kamai ki umeed hai.\nKing 1000 crore paar karegi? Pehle bol do: HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#ShahRukhKhan #King #SRKFans #Bollywood #reelsindia\n\n(Shah Rukh Khan King, SRK fans celebration, King movie release, King 1000 crore, SRK cutout taj, King box office, Gaiety Galaxy Mumbai, SRK comeback)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-fever-grips-mumbais-gaiety-galaxy-shah-rukh-khan-fans-flock-to-theatre-for-early-screenings-watch/articleshow/137001066.cms",
-  "pin_comment": "Apne SRK fan dost ko King wala celebration bhejo 👇",
-  "songs": [
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
-    "lang": "hindi",
-    "mood": "King ka apna gaana"
-   },
-   {
-    "title": "Chammak Challo",
-    "artist": "Vishal & Shekhar, Akon",
-    "lang": "hindi",
-    "mood": "SRK nostalgia, celebration vibe"
-   },
-   {
-    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
-    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
-    "lang": "new",
-    "mood": "theatre wala party josh"
-   },
-   {
-    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "fans ka filmy pyaar"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-24T04:33:46+00:00"
  }
 ]
