@@ -8028,5 +8028,34 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 30
+ },
+ {
+  "id": "reel_news_am-2026-12-25",
+  "key": "kanganaranautneshraddhakapoorkieethadekhkarkikhulkartareef",
+  "kind": "reel_news_am",
+  "secs": 20.3,
+  "at": "2026-12-25T06:34:04+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) “Nobody answered my emails”: Bigg Boss 20's Qazi Touqee",
+   "(under 1 h ago) Kangana Ranaut praises Shraddha Kapoor after watching E",
+   "(4 h ago) Kangana Praises Shraddha Kapoor’s Eetha performance",
+   "(2 h ago) ‘Bigg Boss 20’ Winner Yung DSA Visits Siddhivinayak Tem"
+  ],
+  "n_stories": 4,
+  "strength": 6,
+  "pick_no": 2,
+  "age_h": -2.6,
+  "topic": "gossip",
+  "kw": 7,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "cover": "full",
+  "sharp": 47,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

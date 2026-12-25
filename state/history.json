@@ -481,7 +481,8 @@
   "91358bc44822",
   "9ed3256a7fdc",
   "8cd5ddc4a16f",
-  "d110e5110c6c"
+  "d110e5110c6c",
+  "38845b29f3ef"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -622,7 +623,7 @@
   "reel_news_pm": "2026-12-24",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-24",
+  "reel_news_am": "2026-12-25",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -1032,7 +1033,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/aamir-khan-begins-cricket-training-for-lalkaara-moves-to-colaba-with-wife-gauri-spratt-1877506",
   "https://news.abplive.com/entertainment/celebrities/arjun-kapoor-sahiba-bali-fuel-dating-rumours-with-gurpurab-selfie-fans-call-it-a-soft-launch-1877497",
   "https://www.indiatoday.in/entertainment/ott/story/twinkle-khanna-pulls-akshay-kumar-leg-over-6-am-bhajans-unpaid-koffee-with-karan-9-appearance-3047055-2026-11-26",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/raza-murad-slapped-ranveer-singh-24-times-during-a-scene-in-padmaavat-his-cheek-was-swollen/articleshow/136170044.cms",
@@ -1111,7 +1111,8 @@
   "https://indianexpress.com/article/entertainment/television/divya-agarwal-confirms-divorce-from-apurva-padgaonkar-talks-about-loyalty-in-marriage-11019498/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/farah-khan-says-she-stopped-making-movies-and-became-a-youtuber-i-dont-have-the-patience-to-tolerate-fools-anymore-the-industry-is-filled-with-them-their-managers-their-entourage/articleshow/137014412.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-1-shah-rukh-khan-and-suhana-khans-action-thriller-earns-nearly-rs-100-crore-worldwide-becomes-the-actors-third-biggest-opening-film/articleshow/137030476.cms",
-  "https://www.hindustantimes.com/entertainment/bollywood/imran-khan-and-genelia-dsouza-reunion-18-years-later-in-adhure-hum-adhure-tum-is-a-nostalgic-treat-for-fans-jaane-tu-ya-jaane-na-101798163669212.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/imran-khan-and-genelia-dsouza-reunion-18-years-later-in-adhure-hum-adhure-tum-is-a-nostalgic-treat-for-fans-jaane-tu-ya-jaane-na-101798163669212.html",
+  "https://www.bollywoodhungama.com/news/features/kangana-ranaut-praises-shraddha-kapoor-after-watching-eetha-your-time-is-here-my-friend/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1328,10 +1329,6 @@
   }
  ],
  "songs_recent": [
-  "Sang Rahiyo",
-  "Sahiba",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
   "Zamaana Lage (From \"Metro ... In Dino\")",
   "Dhun",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
@@ -1367,7 +1364,11 @@
   "Jo Tum Mere Ho",
   "Pehle Bhi Main",
   "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-  "Baliye (From \"Moonwalk\")"
+  "Baliye (From \"Moonwalk\")",
+  "Dilruba Dilnasheen",
+  "Kya Baat Hai",
+  "Soul Of Yellamma (From \"Yellamma\") [Hindi]",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1445,6 +1446,10 @@
   },
   {
    "title": "Imran Khan and Genelia D'Souza's reunion after 18 years in Adhure Hum Adhure Tum is a nostalgic treat for fans",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Kangana Ranaut praises Shraddha Kapoor after watching Eetha: “Your time is here, my friend”",
    "date": "2026-12-25"
   }
  ],
