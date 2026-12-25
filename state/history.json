@@ -637,7 +637,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-24"
+  "reel_break_night": "2026-12-25"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1034,7 +1034,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/raza-murad-slapped-ranveer-singh-24-times-during-a-scene-in-padmaavat-his-cheek-was-swollen/articleshow/136170044.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tanishaa-mukerji-says-yashs-ravana-in-ramayana-left-her-bit-dissatisfied-but-adds-he-really-matched-ranbir-ravan-didnt-need-to-be-just-anger-and-arrogance/articleshow/136170371.cms",
   "https://newsd.in/emraan-hashmi-removes-genelia-deshmukhs-earring-with-lips-viral-video-gets-mixed-reactions/",
   "https://www.news18.com/movies/bollywood/shah-rukh-khans-legal-team-sends-notice-to-influencer-over-viral-video-featuring-him-and-anant-ambani-ws-l-10441541.html",
@@ -1113,7 +1112,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/imran-khan-and-genelia-dsouza-reunion-18-years-later-in-adhure-hum-adhure-tum-is-a-nostalgic-treat-for-fans-jaane-tu-ya-jaane-na-101798163669212.html",
   "https://www.bollywoodhungama.com/news/features/kangana-ranaut-praises-shraddha-kapoor-after-watching-eetha-your-time-is-here-my-friend/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-set-to-get-a-revised-version-a-day-after-release-amid-durga-puja-sequence-controversy-trimming-the-drag-adding-better-vfx/articleshow/137035714.cms",
-  "https://www.thedailyjagran.com/entertainment/news/why-is-koffee-with-karan-ending-after-season-9-karan-johar-reveals-the-real-reason-10339758"
+  "https://www.thedailyjagran.com/entertainment/news/why-is-koffee-with-karan-ending-after-season-9-karan-johar-reveals-the-real-reason-10339758",
+  "https://www.news9live.com/entertainment/celebrity/salman-khan-keeps-promise-qazi-touqeer-bags-song-in-monster-3036558"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1330,10 +1330,6 @@
   }
  ],
  "songs_recent": [
-  "Tu Mil Jaaye (From \"KING\")",
-  "Chammak Challo",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
   "Shararat",
   "Toxic",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
@@ -1369,7 +1365,11 @@
   "Kabhi Shaam Dhale",
   "Pehle Bhi Main",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")"
+  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
+  "His Aura Hits You",
+  "Soulmate",
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1459,6 +1459,10 @@
   },
   {
    "title": "Why Is Koffee With Karan Ending After Season 9? Karan Johar Reveals The Real Reason",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Salman Khan keeps his promise! Bigg Boss 20’s Qazi Touqeer bags song in Monster",
    "date": "2026-12-25"
   }
  ],

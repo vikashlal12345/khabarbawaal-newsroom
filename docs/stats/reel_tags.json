@@ -8117,5 +8117,34 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-25",
+  "key": "salmankhanqazitouqeermonsterfilmgaanabiggboss20kebaadbadamau",
+  "kind": "reel_break_night",
+  "secs": 15.6,
+  "at": "2026-12-25T13:33:34+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Salman Khan keeps his promise! Bigg Boss 20’s Qazi Touq",
+   "(under 1 h ago) Ram Gopal Varma lauds Aditya Dhar for creating “unforge",
+   "(3 h ago) ‘Reality’ movie review: Kiran Abbavaram’s marriage dram",
+   "(2 h ago) Who is Mickey J Meyer? Meet the acclaimed composer as h",
+   "(1 h ago) Mukesh Rishi on Naseeruddin Shah's 'Dhurandhar' controv"
+  ],
+  "n_stories": 5,
+  "strength": 3,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 11
  }
 ]

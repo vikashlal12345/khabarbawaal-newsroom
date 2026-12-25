@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_night-2026-12-25",
+  "image": "posts/20261225-1333-reel_break_night-2026-12-25.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261225-133334-reel_break_night-2026-12-25.mp4",
+  "headline": "Salman Khan keeps his promise! Bigg Boss 20’s Qazi Touqeer bags song in Monster",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Salman Khan, Qazi Touqeer, Monster film gaana | Bigg Boss 20 ke baad bada mauka 🎤\nQazi Touqeer Salman Khan ki agli film Monster mein gaana gayenge.\nYe baat Qazi ne khud Insta Live par batayi.\nTrolling par Qazi bole: Salman ki baat out of context li gayi.\nSalman ka vaada nibhana 10 mein se kitna? Number likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: News9Live (link pinned in comments 👇)\n\n#salmankhan #qazitouqeer #biggboss20 #monster #reelsindia\n\n(Salman Khan, Qazi Touqeer, Bigg Boss 20, Monster film, Salman Khan Monster song, Qazi Touqeer song, Qazi Touqeer Insta Live, Salman Khan trolling)",
+  "source": "News9Live",
+  "source_url": "https://www.news9live.com/entertainment/celebrity/salman-khan-keeps-promise-qazi-touqeer-bags-song-in-monster-3036558",
+  "pin_comment": "Apne Salman Khan fan dost ko ye khabar bhejo 👇",
+  "songs": [
+   {
+    "title": "His Aura Hits You",
+    "artist": "Ravi Basrur, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "swag vibe = Salman ka andaaz"
+   },
+   {
+    "title": "Soulmate",
+    "artist": "Badshah, Arijit Singh",
+    "lang": "hindi",
+    "mood": "trending song, khushi wala moment"
+   },
+   {
+    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "Salman film ka naya gaana"
+   },
+   {
+    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "new",
+    "mood": "dil se judaa emotional touch"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-25T13:33:34+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-25",
   "image": "posts/20261225-1034-reel_news_pm-2026-12-25.jpg",
   "kind": "reel",
@@ -277,54 +322,5 @@
    "fixed": []
   },
   "created_at": "2026-12-24T13:33:49+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-24",
-  "image": "posts/20261224-1034-reel_news_pm-2026-12-24.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261224-103443-reel_news_pm-2026-12-24.mp4",
-  "headline": "Divya Agarwal confirms filing for divorce from Apurva, talks about loyalty in marriage",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Divya Agarwal divorce news: Apurva se talaq ke liye filing confirm 💔\nDivya ne khud confirm kiya ki woh divorce file kar rahe hain.\nUnhone shaadi mein loyalty par bhi baat ki.\nShaadi mein sabse zaroori kya? Ek word likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Indian Express (link pinned in comments 👇)\n\n#DivyaAgarwal #Divorce #CelebrityNews #BollywoodNews #reelsindia\n\n(Divya Agarwal, Divya Agarwal divorce, Divya Agarwal Apurva, Divya Agarwal news, loyalty in marriage, TV celebrity news)",
-  "source": "Indian Express",
-  "source_url": "https://indianexpress.com/article/entertainment/television/divya-agarwal-confirms-divorce-from-apurva-padgaonkar-talks-about-loyalty-in-marriage-11019498/",
-  "pin_comment": "Ye us dost ko bhejo jo Divya ko follow karta hai 👇",
-  "songs": [
-   {
-    "title": "Jo Tum Mere Ho",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "rishte wala emotional hook"
-   },
-   {
-    "title": "Bairan",
-    "artist": "Banjaare",
-    "lang": "hindi",
-    "mood": "judaai ka dard"
-   },
-   {
-    "title": "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-    "artist": "Neha Karode, Anvitaa Dutt",
-    "lang": "new",
-    "mood": "toote dil ko sambhalna"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "soft rishta nostalgia"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The article quotes her saying \"We are filing for divorce\". It does not say the divorce has already been filed."
-   ],
-   "fixed": [
-    "Divya ne khud confirm kiya ki divorce file ho chuka hai. → Divya ne khud confirm kiya ki woh divorce file kar rahe hain."
-   ]
-  },
-  "created_at": "2026-12-24T10:34:43+00:00"
  }
 ]
