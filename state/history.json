@@ -482,7 +482,8 @@
   "9ed3256a7fdc",
   "8cd5ddc4a16f",
   "d110e5110c6c",
-  "38845b29f3ef"
+  "38845b29f3ef",
+  "ce6e583ba819"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -632,7 +633,7 @@
   "reel_news_early": "2026-12-25",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-25",
-  "reel_break_noon": "2026-12-24",
+  "reel_break_noon": "2026-12-25",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1033,7 +1034,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/arjun-kapoor-sahiba-bali-fuel-dating-rumours-with-gurpurab-selfie-fans-call-it-a-soft-launch-1877497",
   "https://www.indiatoday.in/entertainment/ott/story/twinkle-khanna-pulls-akshay-kumar-leg-over-6-am-bhajans-unpaid-koffee-with-karan-9-appearance-3047055-2026-11-26",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/raza-murad-slapped-ranveer-singh-24-times-during-a-scene-in-padmaavat-his-cheek-was-swollen/articleshow/136170044.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tanishaa-mukerji-says-yashs-ravana-in-ramayana-left-her-bit-dissatisfied-but-adds-he-really-matched-ranbir-ravan-didnt-need-to-be-just-anger-and-arrogance/articleshow/136170371.cms",
@@ -1112,7 +1112,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/farah-khan-says-she-stopped-making-movies-and-became-a-youtuber-i-dont-have-the-patience-to-tolerate-fools-anymore-the-industry-is-filled-with-them-their-managers-their-entourage/articleshow/137014412.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-1-shah-rukh-khan-and-suhana-khans-action-thriller-earns-nearly-rs-100-crore-worldwide-becomes-the-actors-third-biggest-opening-film/articleshow/137030476.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/imran-khan-and-genelia-dsouza-reunion-18-years-later-in-adhure-hum-adhure-tum-is-a-nostalgic-treat-for-fans-jaane-tu-ya-jaane-na-101798163669212.html",
-  "https://www.bollywoodhungama.com/news/features/kangana-ranaut-praises-shraddha-kapoor-after-watching-eetha-your-time-is-here-my-friend/"
+  "https://www.bollywoodhungama.com/news/features/kangana-ranaut-praises-shraddha-kapoor-after-watching-eetha-your-time-is-here-my-friend/",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-set-to-get-a-revised-version-a-day-after-release-amid-durga-puja-sequence-controversy-trimming-the-drag-adding-better-vfx/articleshow/137035714.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1329,10 +1330,6 @@
   }
  ],
  "songs_recent": [
-  "Zamaana Lage (From \"Metro ... In Dino\")",
-  "Dhun",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
   "Tu Mil Jaaye (From \"KING\")",
   "His Aura Hits You",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
@@ -1368,7 +1365,11 @@
   "Dilruba Dilnasheen",
   "Kya Baat Hai",
   "Soul Of Yellamma (From \"Yellamma\") [Hindi]",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Gehra Hua",
+  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1450,6 +1451,10 @@
   },
   {
    "title": "Kangana Ranaut praises Shraddha Kapoor after watching Eetha: “Your time is here, my friend”",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "SRK's 'King' set to get a revised version a day after release amid Durga Puja sequence row",
    "date": "2026-12-25"
   }
  ],

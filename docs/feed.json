@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_break_noon-2026-12-25",
+  "image": "posts/20261225-0835-reel_break_noon-2026-12-25.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261225-083506-reel_break_noon-2026-12-25.mp4",
+  "headline": "SRK's 'King' set to get a revised version a day after release amid Durga Puja sequence row",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Shah Rukh Khan ki King ka naya version: release ke baad film dobara edit, report 🎬\nFilm se 15-17 minute katne ki taiyari hai.\nNaye shots aur behtar VFX bhi judenge.\nNaye prints Sunday, 27 December se expected.\nKing chhoti karna sahi faisla? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#ShahRukhKhan #King #SRK #Bollywood #reelsindia\n\n(Shah Rukh Khan King, SRK King, King new version, King runtime, King re-edit, Siddharth Anand King, King VFX, King 27 December)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-set-to-get-a-revised-version-a-day-after-release-amid-durga-puja-sequence-controversy-trimming-the-drag-adding-better-vfx/articleshow/137035714.cms",
+  "pin_comment": "Apne SRK fan dost ko bhejo, King ka naya version aa raha 👇",
+  "songs": [
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
+    "lang": "hindi",
+    "mood": "King ka apna gaana"
+   },
+   {
+    "title": "Gehra Hua",
+    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
+    "lang": "hindi",
+    "mood": "serious update wala feel"
+   },
+   {
+    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+    "artist": "Shashwat Sachdev, Jasmine Sandlas",
+    "lang": "new",
+    "mood": "bada action, King energy"
+   },
+   {
+    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+    "artist": "Bappi Lahiri, Vikram Montrose",
+    "lang": "new",
+    "mood": "breaking news wali raftaar"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article gives the re-edit only as a report, so the headline should attribute it rather than state it as confirmed."
+   ],
+   "fixed": [
+    "SRK ki King release ke 3 din mein badlegi → SRK ki King release ke 3 din mein badlegi: report"
+   ]
+  },
+  "created_at": "2026-12-25T08:35:07+00:00"
+ },
+ {
   "id": "reel_news_am-2026-12-25",
   "image": "posts/20261225-0634-reel_news_am-2026-12-25.jpg",
   "kind": "reel",
@@ -227,102 +276,5 @@
    ]
   },
   "created_at": "2026-12-24T10:34:43+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-24",
-  "image": "posts/20261224-0834-reel_break_noon-2026-12-24.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261224-083456-reel_break_noon-2026-12-24.mp4",
-  "headline": "Samay Raina skirts Karan Johar’s question about dating Medha Shankr: ‘Shaadi karni hai yaar’",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Samay Raina aur Medha Shankr, Koffee With Karan 9: Karan Johar ka dating wala seedha sawaal ☕\nSamay ne kaha, Medha meri bahut achhi dost hai.\nFarah Khan bolin, tumhe use date karna chahiye.\n28 saal ke Samay ne bataya: shaadi karni hai, family aur bachche chahiye.\nSamay aur Medha: DOST ya PYAAR? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Indian Express (link pinned in comments 👇)\n\n#SamayRaina #MedhaShankr #KoffeeWithKaran #FarahKhan #reelsindia\n\n(Samay Raina, Medha Shankr, Samay Raina Medha Shankr, Koffee With Karan 9, Karan Johar, Farah Khan, Samay Raina dating, Samay Raina shaadi)",
-  "source": "Indian Express",
-  "source_url": "https://indianexpress.com/article/entertainment/web-series/samay-raina-skirts-karan-johars-question-about-dating-medha-shankr-shaadi-karni-hai-yaar-11019090/",
-  "pin_comment": "Apne Samay Raina fan dost ko ye Koffee moment bhejo 👇",
-  "songs": [
-   {
-    "title": "Finding Her",
-    "artist": "Kushagra, Bharath",
-    "lang": "hindi",
-    "mood": "crush wali baat, romantic vibe"
-   },
-   {
-    "title": "Samjhawan",
-    "artist": "Jawad Ahmad, Shaarib Toshi, Arijit Singh, Shreya Ghoshal",
-    "lang": "hindi",
-    "mood": "pyaar wala sawaal"
-   },
-   {
-    "title": "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-    "artist": "Neha Karode, Anvitaa Dutt",
-    "lang": "new",
-    "mood": "dil ki baat chhupana"
-   },
-   {
-    "title": "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "shaadi wala masti vibe"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": [
-    "SHAADI PAR SAMAY KA DIL KHOLA → SHAADI PAR SAMAY NE DIL KHOLA"
-   ]
-  },
-  "created_at": "2026-12-24T08:34:56+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-24",
-  "image": "posts/20261224-0634-reel_news_am-2026-12-24.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261224-063441-reel_news_am-2026-12-24.mp4",
-  "headline": "Karan Johar Breaks Silence On CarryMinati Defamation Case, Says 'I Will Take Him Back To Court'",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Karan Johar CarryMinati defamation case par Karan ne todi chuppi 👀\nMaamla roast video 'Coffee With Jalan' ka hai.\nKaran ne bataya ki YouTuber Ajey Nagar ko court kyun le gaye.\nUnhone kaha ki CarryMinati ne dobara aisa kiya toh: 'I will take him back to court'.\nRoast video par court jaana sahi hai? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#karanjohar #carryminati #bollywoodnews #youtubeindia #reelsindia\n\n(Karan Johar, CarryMinati, Ajey Nagar, Karan Johar CarryMinati case, Coffee With Jalan, defamation case, Karan Johar news, CarryMinati roast)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/ott/karan-johar-breaks-silence-on-carryminati-defamation-case-on-koffee-with-karan-9-says-i-will-take-him-back-to-court-1881490",
-  "pin_comment": "Apne CarryMinati fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Shararat",
-    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
-    "lang": "hindi",
-    "mood": "cheeky vibe for roast fight"
-   },
-   {
-    "title": "Toxic",
-    "artist": "Vishal Mishra, Hanita Bhambri",
-    "lang": "hindi",
-    "mood": "title fits the bitter spat"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "filmy showdown energy"
-   },
-   {
-    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
-    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
-    "lang": "new",
-    "mood": "chaotic fun for the drama"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: In the article the quote is conditional: he will go back to court only if CarryMinati does it again."
-   ],
-   "fixed": [
-    "Karan Johar ne CarryMinati roast par case kyun? → Karan Johar ne CarryMinati roast par case kyun kiya?",
-    "Unke shabd: 'I will take him back to court'. → Unhone kaha ki CarryMinati ne dobara aisa kiya toh: 'I will take him back to court'."
-   ]
-  },
-  "created_at": "2026-12-24T06:34:41+00:00"
  }
 ]

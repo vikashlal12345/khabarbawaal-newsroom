@@ -8057,5 +8057,36 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-25",
+  "key": "shahrukhkhankikingkanayaversionreleasekebaadfilmdobaraeditre",
+  "kind": "reel_break_noon",
+  "secs": 15.7,
+  "at": "2026-12-25T08:35:07+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 20 winner Yung DSA seeks blessings at Siddhiv",
+   "(under 1 h ago) 'Monster' film mein': Qazi Touqeer reveals he has a son",
+   "(1 h ago) Stalin taunts Tamil Nadu CM Vijay Over 'three files'; f",
+   "(under 1 h ago) SRK's 'King' set to get a revised version a day after r",
+   "(under 1 h ago) Ram Gopal Varma backs Aditya Dhar amid Naseeruddin Shah",
+   "(under 1 h ago) Yung DSA or Qazi Touqeer? Dhruv Rathee gives his take o",
+   "(under 1 h ago) Curry Barker Wants To Reshoot ‘Obsession’, Says He Now ",
+   "(under 1 h ago) DJ Frankie returns in King: Shivohaam plays antagonist "
+  ],
+  "n_stories": 8,
+  "strength": 4,
+  "pick_no": 4,
+  "age_h": 0.2,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 15
  }
 ]
