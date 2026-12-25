@@ -1,21 +1,4 @@
 {
- "2026-11-24": {
-  "reel_devotion-2026-11-24": {
-   "tag": "🎬 REEL · 🙏 SHAHEEDI DIWAS",
-   "at": "2026-11-24T01:18:45+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-11-24": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-24T01:22:29+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-24": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-24T01:26:13+00:00",
-   "auto": false
-  }
- },
  "2026-11-25": {
   "reel_news_pm-2026-11-25": {
    "tag": "🎬 REEL · BOLLYWOOD",
@@ -976,6 +959,13 @@
   "reel_break_night-2026-12-24": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-24T13:33:49+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-25": {
+  "reel_news_early-2026-12-25": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-25T02:36:38+00:00",
    "auto": false
   }
  }

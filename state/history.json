@@ -479,7 +479,8 @@
   "7f2935892826",
   "2c0f5df5840b",
   "91358bc44822",
-  "9ed3256a7fdc"
+  "9ed3256a7fdc",
+  "8cd5ddc4a16f"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -626,7 +627,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-24",
+  "reel_news_early": "2026-12-25",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-24",
   "reel_break_noon": "2026-12-24",
@@ -1030,7 +1031,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-19-ranbir-kapoor-yash-film-crosses-rs-1704-cr-worldwide-earns-rs-12-70-cr-on-monday/articleshow/136116648.cms",
   "https://note.com/kabuya66/n/n25ceb405562f?hl=en",
   "https://news.abplive.com/entertainment/celebrities/aamir-khan-begins-cricket-training-for-lalkaara-moves-to-colaba-with-wife-gauri-spratt-1877506",
   "https://news.abplive.com/entertainment/celebrities/arjun-kapoor-sahiba-bali-fuel-dating-rumours-with-gurpurab-selfie-fans-call-it-a-soft-launch-1877497",
@@ -1109,7 +1109,8 @@
   "https://news.abplive.com/entertainment/ott/karan-johar-breaks-silence-on-carryminati-defamation-case-on-koffee-with-karan-9-says-i-will-take-him-back-to-court-1881490",
   "https://indianexpress.com/article/entertainment/web-series/samay-raina-skirts-karan-johars-question-about-dating-medha-shankr-shaadi-karni-hai-yaar-11019090/",
   "https://indianexpress.com/article/entertainment/television/divya-agarwal-confirms-divorce-from-apurva-padgaonkar-talks-about-loyalty-in-marriage-11019498/",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/farah-khan-says-she-stopped-making-movies-and-became-a-youtuber-i-dont-have-the-patience-to-tolerate-fools-anymore-the-industry-is-filled-with-them-their-managers-their-entourage/articleshow/137014412.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/farah-khan-says-she-stopped-making-movies-and-became-a-youtuber-i-dont-have-the-patience-to-tolerate-fools-anymore-the-industry-is-filled-with-them-their-managers-their-entourage/articleshow/137014412.cms",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-1-shah-rukh-khan-and-suhana-khans-action-thriller-earns-nearly-rs-100-crore-worldwide-becomes-the-actors-third-biggest-opening-film/articleshow/137030476.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1326,10 +1327,6 @@
   }
  ],
  "songs_recent": [
-  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-  "Ez-Ez",
-  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
   "Dilruba Dilnasheen",
   "Zaalima",
   "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
@@ -1365,7 +1362,11 @@
   "On Top",
   "Chammak Challo",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")"
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Azadi",
+  "Mangal Rang (From \"Ramayana\")",
+  "Baliye (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1389,30 +1390,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Koffee With Karan Season 9: Samay Raina roasts Malaika Arora, Farah Khan says the comedian's dance will make her seek therapy",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Naseeruddin Shah says no amount of money would convince him to do a film like Dhurandhar: “I would kick the guy out of my house”",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Salman Khan hints at exit from Bigg Boss",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Jim Sarbh joins Varun Dhawan in Yash Raj Films' first horror film, set for March 2028 release",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Dhanush gets mobbed by fans as he seeks blessings at Thiruparankundram temple; Video",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Pak Actor Sanam Saeed Says She Doesn't Miss Indian Content, Backs Ban After 'Dhurandhar': 'We Should've Self-Respect'",
-   "date": "2026-12-22"
-  },
   {
    "title": "'Maatrubhumi' box office collections day 19: Salman Khan starrer reaches Rs. 35.61 cr net in India",
    "date": "2026-12-23"
@@ -1460,6 +1437,10 @@
   {
    "title": "Farah on why she stopped making movies: 'Can't tolerate fools anymore'",
    "date": "2026-12-24"
+  },
+  {
+   "title": "King BO Collection: SRK's film grosses Rs 99.05 cr worldwide",
+   "date": "2026-12-25"
   }
  ],
  "claude_limit": {

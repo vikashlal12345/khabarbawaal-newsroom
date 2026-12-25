@@ -7967,5 +7967,33 @@
   "viral_photo": 3,
   "cover": "full",
   "sharp": 18
+ },
+ {
+  "id": "reel_news_early-2026-12-25",
+  "key": "shahrukhkhankingboxofficecollectionday1",
+  "kind": "reel_news_early",
+  "secs": 20.3,
+  "at": "2026-12-25T02:36:38+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) King box office collection day 1: पहले दिन किंग का दिखा",
+   "(under 1 h ago) Eetha crosses Rs 172 cr: Film grosses Rs 172.48 cr worl",
+   "(1 h ago) King BO Collection: SRK's film grosses Rs 99.05 cr worl"
+  ],
+  "n_stories": 3,
+  "strength": 2,
+  "pick_no": 3,
+  "age_h": 1.4,
+  "topic": "other",
+  "kw": 7,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 30,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

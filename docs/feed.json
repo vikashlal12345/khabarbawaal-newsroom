@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_early-2026-12-25",
+  "image": "posts/20261225-0236-reel_news_early-2026-12-25.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261225-023638-reel_news_early-2026-12-25.mp4",
+  "headline": "King BO Collection: SRK's film grosses Rs 99.05 cr worldwide",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Shah Rukh Khan King box office collection day 1 👑\nIndia net: Rs 49.25 crore\nWorldwide gross: Rs 99.05 crore\nDirector Siddharth Anand, release 24 December 2026\nKing 500 crore paar karegi? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#reelsindia #ShahRukhKhan #King #BoxOffice #Bollywood\n\n(Shah Rukh Khan, King box office collection, King day 1 collection, SRK King movie, Siddharth Anand, King worldwide collection, Shah Rukh Khan new film)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-1-shah-rukh-khan-and-suhana-khans-action-thriller-earns-nearly-rs-100-crore-worldwide-becomes-the-actors-third-biggest-opening-film/articleshow/137030476.cms",
+  "pin_comment": "Ye apne Shah Rukh fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
+    "lang": "hindi",
+    "mood": "King ka apna gaana"
+   },
+   {
+    "title": "Azadi",
+    "artist": "Dub Sharma, DIVINE",
+    "lang": "hindi",
+    "mood": "high energy = big opening"
+   },
+   {
+    "title": "Mangal Rang (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Arijit Singh",
+    "lang": "new",
+    "mood": "celebration vibe for fans"
+   },
+   {
+    "title": "Baliye (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "fresh upbeat celebration track"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-25T02:36:38+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-24",
   "image": "posts/20261224-1333-reel_break_night-2026-12-24.jpg",
   "kind": "reel",
@@ -234,95 +279,5 @@
    "fixed": []
   },
   "created_at": "2026-12-24T04:33:46+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-24",
-  "image": "posts/20261224-0234-reel_news_early-2026-12-24.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261224-023405-reel_news_early-2026-12-24.mp4",
-  "headline": "Shahrukh Khan King Release Live: तीन साल बाद लौटा 'किंग', थियेटर्स के बाहर नाचे फैंस, की आतिशबाजी",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Shah Rukh Khan King release: 3 saal baad 'King' ki wapsi 👑\nTheatres ke bahar fans ka dance.\nRelease par aatishbazi bhi hui.\nKing blockbuster hogi ya average? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: India Today (link pinned in comments 👇)\n\n#ShahRukhKhan #King #SRK #Bollywood #reelsindia\n\n(Shah Rukh Khan, King movie, King release, Shah Rukh Khan fans, King box office collection, SRK comeback, King movie review)",
-  "source": "India Today",
-  "source_url": "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-movie-release-live-updates-box-office-public-celebs-reaction-suhana-abhishek-anil-kapoor-tmovh-dskc-2729286-2026-12-24",
-  "pin_comment": "Apne Shah Rukh fan dost ko ye bhejo 👇",
-  "songs": [
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
-    "lang": "hindi",
-    "mood": "King ka apna gaana"
-   },
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "star entry wala swag"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "mass celebration vibe"
-   },
-   {
-    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
-    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
-    "lang": "new",
-    "mood": "theatre ke bahar party energy"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-24T02:34:05+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-23",
-  "image": "posts/20261223-1335-reel_break_night-2026-12-23.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261223-133512-reel_break_night-2026-12-23.mp4",
-  "headline": "Aamir Khan starrer Sitaare Zameen Par to release in Japan on March 26, 2027",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Aamir Khan ki Sitaare Zameen Par Japan release 🇯🇵\nFilm 26 March 2027 ko Japan ke theatres mein aayegi.\nIndia mein ye 20 June 2025 ko release hui thi.\nAamir isme basketball coach Gulshan bane hain.\nJapan mein ye film HIT hogi ya FLOP? Pehle bol do 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#aamirkhan #sitaarezameenpar #bollywood #japan #reelsindia\n\n(Aamir Khan, Sitaare Zameen Par, Sitaare Zameen Par Japan release, Aamir Khan Japan, Sitaare Zameen Par release date, basketball coach Gulshan, Aamir Khan new news, Bollywood films in Japan)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/bollywood/aamir-khan-starrer-sitaare-zameen-par-to-release-in-japan-on-march-26-2027/",
-  "pin_comment": "Apne Aamir Khan fan dost ko ye Japan wali khabar bhejo 👇",
-  "songs": [
-   {
-    "title": "Zamaana Lage (From \"Metro ... In Dino\")",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "warm feel-good film vibe"
-   },
-   {
-    "title": "Dhun",
-    "artist": "Mithoon, Arijit Singh",
-    "lang": "hindi",
-    "mood": "soft proud moment"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "gentle happy tune"
-   },
-   {
-    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Mayur Puri",
-    "lang": "new",
-    "mood": "khushi wali nayi khabar"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-23T13:35:12+00:00"
  }
 ]
