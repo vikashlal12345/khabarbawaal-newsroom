@@ -8261,5 +8261,38 @@
   "hook": "name_first",
   "cover": "portrait",
   "sharp": 32
+ },
+ {
+  "id": "reel_news_pm-2026-12-26",
+  "key": "samantharuthprabhukabetedevkesaathpehlachristmas",
+  "kind": "reel_news_pm",
+  "secs": 20.3,
+  "at": "2026-12-26T10:34:07+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) ‘King’: Siddharth Anand to remove Durga Puja scene from",
+   "(1 h ago) ‘King’: Shah Rukh Khan’s film to remove controversial D",
+   "(under 1 h ago) Makers of Shah Rukh Khan's 'King' to remove Durga Puja ",
+   "(under 1 h ago) King to delete Durga Puja scene after controversy: ‘Don",
+   "(2 h ago) 'King' OTT Release: When And Where Will Shah Rukh Khan'",
+   "(3 h ago) King Day 2 Worldwide Box Office: Shah Rukh Khan starrer",
+   "(3 h ago) Samantha Ruth Prabhu celebrates first Christmas with so"
+  ],
+  "n_stories": 7,
+  "strength": 3,
+  "pick_no": 7,
+  "age_h": 2.7,
+  "topic": "couple_family",
+  "kw": 6,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "viral_photo": 6,
+  "cover": "window",
+  "sharp": 20,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

@@ -487,7 +487,8 @@
   "e77480de7ed0",
   "0d784f842951",
   "616b85f6dc56",
-  "df6a1186635f"
+  "df6a1186635f",
+  "df5ad221205f"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -625,7 +626,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-25",
+  "reel_news_pm": "2026-12-26",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-26",
@@ -1038,7 +1039,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumars-son-aarav-bhatia-channels-royal-elegance-in-black-velvet-ananya-panday-says-she-is-obsessed-while-fans-feel-he-resembles-rajesh-khanna/articleshow/136176388.cms",
   "https://www.news9live.com/entertainment/celebrity/aaradhya-bachchan-princess-look-shweta-abhishek-jaya-bachchan-rare-family-photo-3027928",
   "https://www.news18.com/movies/bollywood/aamir-khan-shifts-to-luxury-apartment-in-colaba-with-gauri-spratt-as-he-prepares-for-lalkaara-report-ws-kl-10440144.html",
   "https://indianexpress.com/article/entertainment/malayalam/shijin-wins-bigg-boss-malayalam-season-8-azif-is-runner-up-11004336/",
@@ -1117,7 +1117,8 @@
   "https://news.abplive.com/entertainment/pune-police-detain-six-motorcyclists-for-noisy-celebrations-after-yung-dsa-s-bigg-boss-20-win-1881731",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ranveer-allahbadia-surprises-juhi-bhatt-with-second-proposal-christmas-celebration-takes-place-at-mumbai-home-podcaster-drops-to-one-knee-before-family/articleshow/137052962.cms",
   "https://www.bollywoodhungama.com/news/features/alia-bhatt-gives-a-peek-into-christmas-celebrations-with-ranbir-kapoor-raha-and-neetu-kapoor-see-post/",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-katrina-kaifs-low-key-christmas-celebration-without-vicky-kaushal-love-war-preps-for-mahavatar-see-pics/articleshow/137054854.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-katrina-kaifs-low-key-christmas-celebration-without-vicky-kaushal-love-war-preps-for-mahavatar-see-pics/articleshow/137054854.cms",
+  "https://www.pinkvilla.com/entertainment/south/samantha-ruth-prabhu-celebrates-first-christmas-with-son-dev-shares-glimpses-of-her-and-raj-nidimoru-from-2026-1407145"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1334,10 +1335,6 @@
   }
  ],
  "songs_recent": [
-  "Tu Mil Jaaye (From \"KING\")",
-  "Azadi",
-  "Mangal Rang (From \"Ramayana\")",
-  "Baliye (From \"Moonwalk\")",
   "Jo Tum Mere Ho",
   "Pehle Bhi Main",
   "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
@@ -1373,7 +1370,11 @@
   "Zaalima",
   "Tera Hoke Rahoon",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Teri Meri Kahaani",
+  "Sahiba",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1459,6 +1460,10 @@
   },
   {
    "title": "Inside Katrina’s low-key Christmas celebration without Vicky",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Samantha Ruth Prabhu celebrates first Christmas with son Dev; Shares glimpses of her and Raj Nidimoru from 2026",
    "date": "2026-12-26"
   }
  ],

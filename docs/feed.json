@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_news_pm-2026-12-26",
+  "image": "posts/20261226-1034-reel_news_pm-2026-12-26.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261226-103407-reel_news_pm-2026-12-26.mp4",
+  "headline": "Samantha Ruth Prabhu celebrates first Christmas with son Dev; Shares glimpses of her and Raj Nidimoru from 2026",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Samantha Ruth Prabhu ka bete Dev ke saath pehla Christmas 🎄\nRaj Nidimoru ke saath 2026 ki jhalkiyan bhi share ki.\nSaal ke end par unhone 2026 ki yaadein taaza ki ❤️\nSamantha ke is family moment ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Pinkvilla (link pinned in comments 👇)\n\n#reelsindia #samantharuthprabhu #samantha #christmas2026 #bollywoodnews\n\n(Samantha Ruth Prabhu, Samantha son Dev, Raj Nidimoru, Samantha Christmas 2026, Samantha first Christmas with son, Samantha Raj Nidimoru photos)",
+  "source": "Pinkvilla",
+  "source_url": "https://www.pinkvilla.com/entertainment/south/samantha-ruth-prabhu-celebrates-first-christmas-with-son-dev-shares-glimpses-of-her-and-raj-nidimoru-from-2026-1407145",
+  "pin_comment": "Apne Samantha fan dost ko ye pyaara moment bhejo 👇",
+  "songs": [
+   {
+    "title": "Teri Meri Kahaani",
+    "artist": "Arijit Singh, Palak Muchhal",
+    "lang": "hindi",
+    "mood": "soft love, family yaadein"
+   },
+   {
+    "title": "Sahiba",
+    "artist": "Aditya Rikhari",
+    "lang": "hindi",
+    "mood": "warm romantic vibe"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "bachcha = jeene ki wajah"
+   },
+   {
+    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "zindagi mein nayi khushi"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article only says she shared glimpses from 2026; it does not say she expressed thanks or gratitude. 'Yaadein jataya' is also ungrammatical."
+   ],
+   "fixed": [
+    "Saal ke end par unhone apni yaadein aur shukriya jataya → Saal ke end par unhone 2026 ki yaadein taaza ki"
+   ]
+  },
+  "created_at": "2026-12-26T10:34:07+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-26",
   "image": "posts/20261226-0835-reel_break_noon-2026-12-26.jpg",
   "kind": "reel",
