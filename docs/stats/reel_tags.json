@@ -8206,5 +8206,34 @@
   "viral_photo": 3,
   "cover": "window",
   "sharp": 19
+ },
+ {
+  "id": "reel_news_am-2026-12-26",
+  "key": "aliabhattchristmascelebrationwithranbirkapoorrahaaurneetukap",
+  "kind": "reel_news_am",
+  "secs": 19.7,
+  "at": "2026-12-26T06:31:00+00:00",
+  "type": "news",
+  "bar": 5,
+  "pool": [
+   "(1 h ago) 'King' faces legal notice over THIS scene",
+   "(3 h ago) Viral Video: Amitabh Bachchan's granddaughter Aaradhya ",
+   "(under 1 h ago) Alia Bhatt gives a peek into Christmas celebrations wit"
+  ],
+  "n_stories": 3,
+  "strength": 5,
+  "pick_no": 3,
+  "age_h": -1.7,
+  "topic": "couple_family",
+  "kw": 7,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "viral_photo": 7,
+  "cover": "window",
+  "sharp": 24,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
