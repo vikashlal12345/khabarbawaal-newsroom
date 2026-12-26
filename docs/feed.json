@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_news_early-2026-12-26",
+  "image": "posts/20261226-0234-reel_news_early-2026-12-26.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261226-023416-reel_news_early-2026-12-26.mp4",
+  "headline": "Pune Police Detain Six Motorcyclists For Noisy Celebrations After Yung DSA's 'Bigg Boss 20' Win",
+  "tag": "🎬 REEL · VIRAL",
+  "caption": "Yung DSA ki Bigg Boss 20 jeet ke baad Pune mein police action 🏆\nShor wale celebration par Pune police ne 6 motorcyclists ko detain kiya.\nAarop hai ki unhone disturbance paida kiya.\nPolice ka action sahi tha? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#biggboss20 #yungdsa #biggboss #pune #reelsindia\n\n(Yung DSA, Bigg Boss 20 winner, Yung DSA Pune celebration, Pune police bikers, Bigg Boss 20, Yung DSA win)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/pune-police-detain-six-motorcyclists-for-noisy-celebrations-after-yung-dsa-s-bigg-boss-20-win-1881731",
+  "pin_comment": "Apne Bigg Boss fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Millionaire",
+    "artist": "Yo Yo Honey Singh",
+    "lang": "hindi",
+    "mood": "winner wala hype"
+   },
+   {
+    "title": "Aaj Ki Raat",
+    "artist": "Sachin-Jigar, Madhubanti Bagchi",
+    "lang": "hindi",
+    "mood": "party night celebration"
+   },
+   {
+    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
+    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
+    "lang": "new",
+    "mood": "shor-sharaba jashn"
+   },
+   {
+    "title": "Satya Hai (From \"Golmaal 5\")",
+    "artist": "Yashraj Mukhate, Alok Ranjan Srivastava",
+    "lang": "new",
+    "mood": "quirky twist after win"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": [
+    "Aarop hai ki unhone kathit taur par disturbance paida kiya. → Aarop hai ki unhone disturbance paida kiya."
+   ]
+  },
+  "created_at": "2026-12-26T02:34:16+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-25",
   "image": "posts/20261225-1333-reel_break_night-2026-12-25.jpg",
   "kind": "reel",
@@ -277,50 +324,5 @@
    "fixed": []
   },
   "created_at": "2026-12-25T02:36:38+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-24",
-  "image": "posts/20261224-1333-reel_break_night-2026-12-24.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261224-133349-reel_break_night-2026-12-24.mp4",
-  "headline": "Farah on why she stopped making movies: 'Can't tolerate fools anymore'",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Farah Khan ne Koffee With Karan 9 par bataya YouTube ko kyun pasand karti hain 🎬\n\"Fools ko jhelne ka patience nahi\", Farah ka industry par taana.\nYouTube ki kamaai ne bhi unhe motivate kiya.\nWahan koi order nahi deta, aur Farah ko maza aa raha hai.\nFarah ki baat sahi hai? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#FarahKhan #Bollywood #YouTube #BollywoodNews #reelsindia\n\n(Farah Khan, Farah Khan YouTube, Farah Khan Koffee With Karan, Koffee With Karan 9, Farah Khan filmmaking, Farah Khan on Bollywood, Farah Khan vlogs, Bollywood news)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/farah-khan-says-she-stopped-making-movies-and-became-a-youtuber-i-dont-have-the-patience-to-tolerate-fools-anymore-the-industry-is-filled-with-them-their-managers-their-entourage/articleshow/137014412.cms",
-  "pin_comment": "Apne Farah Khan fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "On Top",
-    "artist": "Karan Aujla",
-    "lang": "hindi",
-    "mood": "bindaas confidence, seedha jawaab"
-   },
-   {
-    "title": "Chammak Challo",
-    "artist": "Vishal & Shekhar, Akon",
-    "lang": "hindi",
-    "mood": "filmy Bollywood throwback vibe"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "nayi shuruaat wali feel"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "filmy tadka, tez jawaab"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-24T13:33:49+00:00"
  }
 ]

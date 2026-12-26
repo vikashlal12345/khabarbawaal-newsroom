@@ -483,7 +483,8 @@
   "8cd5ddc4a16f",
   "d110e5110c6c",
   "38845b29f3ef",
-  "ce6e583ba819"
+  "ce6e583ba819",
+  "e77480de7ed0"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -630,7 +631,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-25",
+  "reel_news_early": "2026-12-26",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-25",
   "reel_break_noon": "2026-12-25",
@@ -1034,7 +1035,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tanishaa-mukerji-says-yashs-ravana-in-ramayana-left-her-bit-dissatisfied-but-adds-he-really-matched-ranbir-ravan-didnt-need-to-be-just-anger-and-arrogance/articleshow/136170371.cms",
   "https://newsd.in/emraan-hashmi-removes-genelia-deshmukhs-earring-with-lips-viral-video-gets-mixed-reactions/",
   "https://www.news18.com/movies/bollywood/shah-rukh-khans-legal-team-sends-notice-to-influencer-over-viral-video-featuring-him-and-anant-ambani-ws-l-10441541.html",
   "https://www.idiva.com/entertainment/bollywood/tara-sutaria-veer-pahariya-spark-reconciliation-rumours-after-his-comment-on-her-birthday-video/18099034",
@@ -1113,7 +1113,8 @@
   "https://www.bollywoodhungama.com/news/features/kangana-ranaut-praises-shraddha-kapoor-after-watching-eetha-your-time-is-here-my-friend/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-set-to-get-a-revised-version-a-day-after-release-amid-durga-puja-sequence-controversy-trimming-the-drag-adding-better-vfx/articleshow/137035714.cms",
   "https://www.thedailyjagran.com/entertainment/news/why-is-koffee-with-karan-ending-after-season-9-karan-johar-reveals-the-real-reason-10339758",
-  "https://www.news9live.com/entertainment/celebrity/salman-khan-keeps-promise-qazi-touqeer-bags-song-in-monster-3036558"
+  "https://www.news9live.com/entertainment/celebrity/salman-khan-keeps-promise-qazi-touqeer-bags-song-in-monster-3036558",
+  "https://news.abplive.com/entertainment/pune-police-detain-six-motorcyclists-for-noisy-celebrations-after-yung-dsa-s-bigg-boss-20-win-1881731"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1330,10 +1331,6 @@
   }
  ],
  "songs_recent": [
-  "Shararat",
-  "Toxic",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")",
   "Finding Her",
   "Samjhawan",
   "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
@@ -1369,7 +1366,11 @@
   "His Aura Hits You",
   "Soulmate",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Millionaire",
+  "Aaj Ki Raat",
+  "Golmaal 5 Title Track (From \"Golmaal 5\")",
+  "Satya Hai (From \"Golmaal 5\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1393,30 +1394,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "'Maatrubhumi' box office collections day 19: Salman Khan starrer reaches Rs. 35.61 cr net in India",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Samay Raina DENIES claims of Alia Bhatt's team asking him to avoid Ranbir Kapoor and nepotism jokes; calls her “easiest guest to work with”",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Film Bodies Condemn Naseeruddin Shah’s Remarks Against ‘Dhurandhar’ Makers, Demand Apology",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Madhuri Dixit moves Delhi High Court to protect personality rights, seeks safeguards for signature dance steps",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Ranveer Allahbadia Gets Engaged To Longtime Girlfriend Juhi Bhatt In Finland Under Northern Lights",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Aamir Khan starrer Sitaare Zameen Par to release in Japan on March 26, 2027",
-   "date": "2026-12-23"
-  },
   {
    "title": "Shahrukh Khan King Release Live: तीन साल बाद लौटा 'किंग', थियेटर्स के बाहर नाचे फैंस, की आतिशबाजी",
    "date": "2026-12-24"
@@ -1464,6 +1441,10 @@
   {
    "title": "Salman Khan keeps his promise! Bigg Boss 20’s Qazi Touqeer bags song in Monster",
    "date": "2026-12-25"
+  },
+  {
+   "title": "Pune Police Detain Six Motorcyclists For Noisy Celebrations After Yung DSA's 'Bigg Boss 20' Win",
+   "date": "2026-12-26"
   }
  ],
  "claude_limit": {

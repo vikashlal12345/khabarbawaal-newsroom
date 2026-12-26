@@ -8146,5 +8146,35 @@
   "viral_photo": 3,
   "cover": "window",
   "sharp": 11
+ },
+ {
+  "id": "reel_news_early-2026-12-26",
+  "key": "yungdsakibiggboss20jeetkebaadpunemeinpoliceaction",
+  "kind": "reel_news_early",
+  "secs": 20.3,
+  "at": "2026-12-26T02:34:16+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Pune Police Detain Six Motorcyclists For Noisy Celebrat",
+   "(6 h ago) Drunk Mehmood once offered Rajiv Gandhi a film, handed ",
+   "(2 h ago) 'King' box office collections day 2",
+   "(7 h ago) Mehmood slapped Rajesh Khanna on ‘Janta Hawaldar’ set o"
+  ],
+  "n_stories": 4,
+  "strength": 4,
+  "pick_no": 1,
+  "age_h": 0.6,
+  "topic": "other",
+  "kw": 6,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "viral_photo": 4,
+  "cover": "window",
+  "sharp": 39,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
