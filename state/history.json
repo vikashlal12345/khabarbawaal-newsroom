@@ -484,7 +484,8 @@
   "d110e5110c6c",
   "38845b29f3ef",
   "ce6e583ba819",
-  "e77480de7ed0"
+  "e77480de7ed0",
+  "0d784f842951"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -633,7 +634,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-26",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-25",
+  "reel_break_am": "2026-12-26",
   "reel_break_noon": "2026-12-25",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -1035,7 +1036,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://newsd.in/emraan-hashmi-removes-genelia-deshmukhs-earring-with-lips-viral-video-gets-mixed-reactions/",
   "https://www.news18.com/movies/bollywood/shah-rukh-khans-legal-team-sends-notice-to-influencer-over-viral-video-featuring-him-and-anant-ambani-ws-l-10441541.html",
   "https://www.idiva.com/entertainment/bollywood/tara-sutaria-veer-pahariya-spark-reconciliation-rumours-after-his-comment-on-her-birthday-video/18099034",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumars-son-aarav-bhatia-channels-royal-elegance-in-black-velvet-ananya-panday-says-she-is-obsessed-while-fans-feel-he-resembles-rajesh-khanna/articleshow/136176388.cms",
@@ -1114,7 +1114,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-set-to-get-a-revised-version-a-day-after-release-amid-durga-puja-sequence-controversy-trimming-the-drag-adding-better-vfx/articleshow/137035714.cms",
   "https://www.thedailyjagran.com/entertainment/news/why-is-koffee-with-karan-ending-after-season-9-karan-johar-reveals-the-real-reason-10339758",
   "https://www.news9live.com/entertainment/celebrity/salman-khan-keeps-promise-qazi-touqeer-bags-song-in-monster-3036558",
-  "https://news.abplive.com/entertainment/pune-police-detain-six-motorcyclists-for-noisy-celebrations-after-yung-dsa-s-bigg-boss-20-win-1881731"
+  "https://news.abplive.com/entertainment/pune-police-detain-six-motorcyclists-for-noisy-celebrations-after-yung-dsa-s-bigg-boss-20-win-1881731",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ranveer-allahbadia-surprises-juhi-bhatt-with-second-proposal-christmas-celebration-takes-place-at-mumbai-home-podcaster-drops-to-one-knee-before-family/articleshow/137052962.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1331,10 +1332,6 @@
   }
  ],
  "songs_recent": [
-  "Finding Her",
-  "Samjhawan",
-  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-  "Jhumka Patola (From \"Yeh Prem Mol Liya\")",
   "Jo Tum Mere Ho",
   "Bairan",
   "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
@@ -1370,7 +1367,11 @@
   "Millionaire",
   "Aaj Ki Raat",
   "Golmaal 5 Title Track (From \"Golmaal 5\")",
-  "Satya Hai (From \"Golmaal 5\")"
+  "Satya Hai (From \"Golmaal 5\")",
+  "Sang Rahiyo",
+  "Heeriye (feat. Arijit Singh)",
+  "Judi Jodi (From \"Ramayana\")",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1444,6 +1445,10 @@
   },
   {
    "title": "Pune Police Detain Six Motorcyclists For Noisy Celebrations After Yung DSA's 'Bigg Boss 20' Win",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Ranveer Allahbadia surprises Juhi Bhatt with second proposal",
    "date": "2026-12-26"
   }
  ],

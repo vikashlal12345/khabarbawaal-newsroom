@@ -8176,5 +8176,35 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-26",
+  "key": "ranveerallahbadiaaurjuhibhattmumbaimeinchristmaspardoosrapro",
+  "kind": "reel_break_am",
+  "secs": 14.7,
+  "at": "2026-12-26T04:34:29+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Ranveer Allahbadia surprises Juhi Bhatt with second pro",
+   "(3 h ago) Ranveer Allahbadia Surprises Fiancée Juhi Bhatt With An",
+   "(under 1 h ago) King Charles champions humanity in AI-driven world",
+   "(2 h ago) Naseeruddin Shah says Jaane Bhi Do Yaaro’s Mahabharat s",
+   "(2 h ago) 'Eetha' box office collections day 22 vs 'Gunmaaster G9",
+   "(4 h ago) 'King' box office collections day 2"
+  ],
+  "n_stories": 6,
+  "strength": 4,
+  "pick_no": 1,
+  "age_h": 0.7,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 19
  }
 ]
