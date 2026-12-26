@@ -488,7 +488,8 @@
   "0d784f842951",
   "616b85f6dc56",
   "df6a1186635f",
-  "df5ad221205f"
+  "df5ad221205f",
+  "c8b5170c79b3"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -642,7 +643,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-25"
+  "reel_break_night": "2026-12-26"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1039,7 +1040,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.news9live.com/entertainment/celebrity/aaradhya-bachchan-princess-look-shweta-abhishek-jaya-bachchan-rare-family-photo-3027928",
   "https://www.news18.com/movies/bollywood/aamir-khan-shifts-to-luxury-apartment-in-colaba-with-gauri-spratt-as-he-prepares-for-lalkaara-report-ws-kl-10440144.html",
   "https://indianexpress.com/article/entertainment/malayalam/shijin-wins-bigg-boss-malayalam-season-8-azif-is-runner-up-11004336/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/eetha-actor-shraddha-kapoor-nearly-confirms-relationship-with-rahul-mody-mere-dil-ke-kareeb-hi-hai/articleshow/136714798.cms",
@@ -1118,7 +1118,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ranveer-allahbadia-surprises-juhi-bhatt-with-second-proposal-christmas-celebration-takes-place-at-mumbai-home-podcaster-drops-to-one-knee-before-family/articleshow/137052962.cms",
   "https://www.bollywoodhungama.com/news/features/alia-bhatt-gives-a-peek-into-christmas-celebrations-with-ranbir-kapoor-raha-and-neetu-kapoor-see-post/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-katrina-kaifs-low-key-christmas-celebration-without-vicky-kaushal-love-war-preps-for-mahavatar-see-pics/articleshow/137054854.cms",
-  "https://www.pinkvilla.com/entertainment/south/samantha-ruth-prabhu-celebrates-first-christmas-with-son-dev-shares-glimpses-of-her-and-raj-nidimoru-from-2026-1407145"
+  "https://www.pinkvilla.com/entertainment/south/samantha-ruth-prabhu-celebrates-first-christmas-with-son-dev-shares-glimpses-of-her-and-raj-nidimoru-from-2026-1407145",
+  "https://www.thehindu.com/entertainment/movies/king-siddharth-anand-to-remove-durga-puja-scene-from-shah-rukh-khan-starrer/article71858789.ece"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1335,10 +1336,6 @@
   }
  ],
  "songs_recent": [
-  "Jo Tum Mere Ho",
-  "Pehle Bhi Main",
-  "Dil Tu Sambhal Lega Na (From \"Adhure Hum Adhure Tum\")",
-  "Baliye (From \"Moonwalk\")",
   "Dilruba Dilnasheen",
   "Kya Baat Hai",
   "Soul Of Yellamma (From \"Yellamma\") [Hindi]",
@@ -1374,7 +1371,11 @@
   "Teri Meri Kahaani",
   "Sahiba",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")"
+  "Jabse Tu Hain Mili (From \"Moonwalk\")",
+  "Jaan ‘Nisaar (Arijit)",
+  "Alfaaz",
+  "Mangal Rang (From \"Ramayana\")",
+  "Namami Gange (From \"Pyaade\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1464,6 +1465,10 @@
   },
   {
    "title": "Samantha Ruth Prabhu celebrates first Christmas with son Dev; Shares glimpses of her and Raj Nidimoru from 2026",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "‘King’: Siddharth Anand to remove Durga Puja scene from Shah Rukh Khan starrer",
    "date": "2026-12-26"
   }
  ],

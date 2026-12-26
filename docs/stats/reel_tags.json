@@ -8294,5 +8294,34 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-26",
+  "key": "shahrukhkhankingdurgapujafightscenesiddharthanandkascenehata",
+  "kind": "reel_break_night",
+  "secs": 15.5,
+  "at": "2026-12-26T13:34:11+00:00",
+  "type": "breaking",
+  "bar": 4,
+  "pool": [
+   "(under 1 h ago) Bigg Boss 8 winner Gautam Gulati takes a jibe at MC Sta",
+   "(4 h ago) ‘King’: Siddharth Anand to remove Durga Puja scene from",
+   "(2 h ago) King box office collection day 3 (updated live): Shah R",
+   "(under 1 h ago) King creates box office history with Bollywood’s bigges",
+   "(3 h ago) Shah Rukh Khan Gets Death Threat Over Durga Puja Scene "
+  ],
+  "n_stories": 5,
+  "strength": 3,
+  "pick_no": 2,
+  "age_h": 3.6,
+  "photos": 2,
+  "topic": "other",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "viral_photo": 7,
+  "cover": "window",
+  "sharp": 22
  }
 ]
