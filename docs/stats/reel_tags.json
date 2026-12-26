@@ -8235,5 +8235,31 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-26",
+  "key": "katrinakaifchristmaspyjamapartyinmumbai",
+  "kind": "reel_break_noon",
+  "secs": 15.8,
+  "at": "2026-12-26T08:35:25+00:00",
+  "type": "breaking",
+  "bar": 4,
+  "pool": [
+   "(2 h ago) Clint Eastwood's Son Scott Shares First Post After Acto",
+   "(2 h ago) Inside Katrina’s low-key Christmas celebration without ",
+   "(under 1 h ago) Samantha Ruth Prabhu celebrates first Christmas with so"
+  ],
+  "n_stories": 3,
+  "strength": 4,
+  "pick_no": 2,
+  "age_h": 2.5,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 9,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "portrait",
+  "sharp": 32
  }
 ]

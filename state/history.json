@@ -486,7 +486,8 @@
   "ce6e583ba819",
   "e77480de7ed0",
   "0d784f842951",
-  "616b85f6dc56"
+  "616b85f6dc56",
+  "df6a1186635f"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -636,7 +637,7 @@
   "reel_news_early": "2026-12-26",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-26",
-  "reel_break_noon": "2026-12-25",
+  "reel_break_noon": "2026-12-26",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1037,7 +1038,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.idiva.com/entertainment/bollywood/tara-sutaria-veer-pahariya-spark-reconciliation-rumours-after-his-comment-on-her-birthday-video/18099034",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumars-son-aarav-bhatia-channels-royal-elegance-in-black-velvet-ananya-panday-says-she-is-obsessed-while-fans-feel-he-resembles-rajesh-khanna/articleshow/136176388.cms",
   "https://www.news9live.com/entertainment/celebrity/aaradhya-bachchan-princess-look-shweta-abhishek-jaya-bachchan-rare-family-photo-3027928",
   "https://www.news18.com/movies/bollywood/aamir-khan-shifts-to-luxury-apartment-in-colaba-with-gauri-spratt-as-he-prepares-for-lalkaara-report-ws-kl-10440144.html",
@@ -1116,7 +1116,8 @@
   "https://www.news9live.com/entertainment/celebrity/salman-khan-keeps-promise-qazi-touqeer-bags-song-in-monster-3036558",
   "https://news.abplive.com/entertainment/pune-police-detain-six-motorcyclists-for-noisy-celebrations-after-yung-dsa-s-bigg-boss-20-win-1881731",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ranveer-allahbadia-surprises-juhi-bhatt-with-second-proposal-christmas-celebration-takes-place-at-mumbai-home-podcaster-drops-to-one-knee-before-family/articleshow/137052962.cms",
-  "https://www.bollywoodhungama.com/news/features/alia-bhatt-gives-a-peek-into-christmas-celebrations-with-ranbir-kapoor-raha-and-neetu-kapoor-see-post/"
+  "https://www.bollywoodhungama.com/news/features/alia-bhatt-gives-a-peek-into-christmas-celebrations-with-ranbir-kapoor-raha-and-neetu-kapoor-see-post/",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-katrina-kaifs-low-key-christmas-celebration-without-vicky-kaushal-love-war-preps-for-mahavatar-see-pics/articleshow/137054854.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1333,10 +1334,6 @@
   }
  ],
  "songs_recent": [
-  "On Top",
-  "Chammak Challo",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
   "Tu Mil Jaaye (From \"KING\")",
   "Azadi",
   "Mangal Rang (From \"Ramayana\")",
@@ -1372,7 +1369,11 @@
   "Samjhawan",
   "Baarish Mein Tum",
   "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Zaalima",
+  "Tera Hoke Rahoon",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1454,6 +1455,10 @@
   },
   {
    "title": "Alia Bhatt gives a peek into Christmas celebrations with Ranbir Kapoor, Raha and Neetu Kapoor; see post",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Inside Katrina’s low-key Christmas celebration without Vicky",
    "date": "2026-12-26"
   }
  ],
