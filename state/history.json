@@ -493,7 +493,8 @@
   "e6972b232e41",
   "d697c6c68a43",
   "9ac4a9eccde3",
-  "f239b46b916a"
+  "f239b46b916a",
+  "dd9fc06841b5"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -647,7 +648,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-26"
+  "reel_break_night": "2026-12-27"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1044,7 +1045,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-18-amitabh-bachchan-recalls-travelling-without-a-ticket-during-his-student-days-in-nainital/",
   "https://www.pinkvilla.com/entertainment/box-office/ramayana-box-office-ranbir-kapoor-starrer-collects-rs-1048-crore-in-39-days-inches-closer-to-becoming-highest-grosser-bollywood-film-1406927",
   "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-sooryavanshi-hits-ton-on-captaincy-debut-sudharsan-slams-double-century-pant-disappoints-101797251290376.html",
   "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-hits-back-at-absent-father-jibe-after-ibrahim-ali-khan-koffee-with-karan-confession-sara-ali-khan-comes-out-in-his-support-101797297052577.html",
@@ -1123,7 +1123,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/hbd-salman-khan-from-rs-75-first-paycheck-to-bollywood-dominance-actor-celebrates-61st-birthday-decades-after-maine-pyar-kiya-launch/articleshow/137074110.cms",
   "https://www.bollywoodhungama.com/news/features/rumy-jafrys-fun-rapid-fire-answers-aditya-dhar-would-do-justice-to-hero-no-1-remake-picks-ahaan-panday-for-govindas-role-in-haseena-maan-jaayegi-remake-kartik-aa/",
   "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
-  "https://www.deccanherald.com/entertainment/monster-first-look-salman-khan-turns-ruthless-beast-in-vamshi-paidipally-actioner-release-date-set-for-may-2027-4268984"
+  "https://www.deccanherald.com/entertainment/monster-first-look-salman-khan-turns-ruthless-beast-in-vamshi-paidipally-actioner-release-date-set-for-may-2027-4268984",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/the-role-was-akshay-kumars-arbaaz-khan-reveals-he-turned-down-khiladi-which-could-have-been-his-debut-film/articleshow/137082229.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1340,10 +1341,6 @@
   }
  ],
  "songs_recent": [
-  "Sang Rahiyo",
-  "Heeriye (feat. Arijit Singh)",
-  "Judi Jodi (From \"Ramayana\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
   "Samjhawan",
   "Baarish Mein Tum",
   "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
@@ -1379,6 +1376,10 @@
   "His Aura Hits You",
   "On Top",
   "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Kabhi Shaam Dhale",
+  "Pal Pal",
+  "Baliye (From \"Moonwalk\")",
   "Gabbar Singh (From \"Hero Ki Horrorine\")"
  ],
  "poll_recent": [
@@ -1469,6 +1470,10 @@
   },
   {
    "title": "'Monster' first look: Salman Khan turns ruthless beast in Vamshi Paidipally actioner; release date set for May 2027",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Arbaaz Khan reveals he turned down 'Khiladi', which could have been his debut film",
    "date": "2026-12-27"
   }
  ],

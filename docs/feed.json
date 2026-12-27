@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_night-2026-12-27",
+  "image": "posts/20261227-1334-reel_break_night-2026-12-27.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261227-133428-reel_break_night-2026-12-27.mp4",
+  "headline": "Arbaaz Khan reveals he turned down 'Khiladi', which could have been his debut film",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Arbaaz Khan ne Akshay Kumar wali Khiladi (1992) ka role thukraya tha 😮\nArbaaz dusri film ko pehle hi zubaan de chuke the.\nWoh film kabhi bani hi nahi.\nPhir 1996 mein Daraar se debut hua, negative role ke saath.\nZubaan ke liye Khiladi chhodna sahi? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#arbaazkhan #akshaykumar #khiladi #daraar #reelsindia\n\n(Arbaaz Khan, Akshay Kumar, Khiladi 1992, Arbaaz Khan debut, Daraar 1996, Akshay Kumar Khiladi role, Arbaaz Khan negative role, Arbaaz Khan Khiladi)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/the-role-was-akshay-kumars-arbaaz-khan-reveals-he-turned-down-khiladi-which-could-have-been-his-debut-film/articleshow/137082229.cms",
+  "pin_comment": "Apne Akshay Kumar fan dost ko ye Khiladi wala kissa bhejo 👇",
+  "songs": [
+   {
+    "title": "Kabhi Shaam Dhale",
+    "artist": "Jaani, Mohammad Faiz",
+    "lang": "hindi",
+    "mood": "nostalgic feel = purana mauka"
+   },
+   {
+    "title": "Pal Pal",
+    "artist": "Afusic, AliSoomroMusic",
+    "lang": "hindi",
+    "mood": "yaadon wala throwback vibe"
+   },
+   {
+    "title": "Baliye (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "light filmy kissa mood"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "retro Bollywood twist"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-27T13:34:28+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-27",
   "image": "posts/20261227-1033-reel_news_pm-2026-12-27.jpg",
   "kind": "reel",
@@ -227,99 +272,5 @@
    "fixed": []
   },
   "created_at": "2026-12-27T02:34:20+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-26",
-  "image": "posts/20261226-1334-reel_break_night-2026-12-26.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261226-133411-reel_break_night-2026-12-26.mp4",
-  "headline": "‘King’: Siddharth Anand to remove Durga Puja scene from Shah Rukh Khan starrer",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Shah Rukh Khan King Durga Puja fight scene: Siddharth Anand ka scene hatane ka faisla 🎬\nScene mein SRK Durga Puja pandal mein women assassins se ladte hain.\nKuch logon ne kaha ki isse religious sentiments hurt hue.\nDirector Siddharth Anand ke mutabik naya version chhota bhi hoga.\nMakers ka scene hatana sahi? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: The Hindu (link pinned in comments 👇)\n\n#ShahRukhKhan #King #DurgaPuja #SiddharthAnand #reelsindia\n\n(Shah Rukh Khan King, SRK Durga Puja scene, King Durga Puja fight, Siddharth Anand statement, King scene removed, King new version, SRK women assassins scene, Shah Rukh Khan news)",
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/entertainment/movies/king-siddharth-anand-to-remove-durga-puja-scene-from-shah-rukh-khan-starrer/article71858789.ece",
-  "pin_comment": "Apne SRK fan dost ko King ki ye khabar bhejo 👇",
-  "songs": [
-   {
-    "title": "Jaan ‘Nisaar (Arijit)",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "serious update, calm mood"
-   },
-   {
-    "title": "Alfaaz",
-    "artist": "Hamza Malik, Zain Zohaib",
-    "lang": "hindi",
-    "mood": "soft, thehra hua feel"
-   },
-   {
-    "title": "Mangal Rang (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Arijit Singh",
-    "lang": "new",
-    "mood": "puja wala festive rang"
-   },
-   {
-    "title": "Namami Gange (From \"Pyaade\")",
-    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
-    "lang": "new",
-    "mood": "shraddha wala calm tone"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-26T13:34:11+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-26",
-  "image": "posts/20261226-1034-reel_news_pm-2026-12-26.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261226-103407-reel_news_pm-2026-12-26.mp4",
-  "headline": "Samantha Ruth Prabhu celebrates first Christmas with son Dev; Shares glimpses of her and Raj Nidimoru from 2026",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Samantha Ruth Prabhu ka bete Dev ke saath pehla Christmas 🎄\nRaj Nidimoru ke saath 2026 ki jhalkiyan bhi share ki.\nSaal ke end par unhone 2026 ki yaadein taaza ki ❤️\nSamantha ke is family moment ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Pinkvilla (link pinned in comments 👇)\n\n#reelsindia #samantharuthprabhu #samantha #christmas2026 #bollywoodnews\n\n(Samantha Ruth Prabhu, Samantha son Dev, Raj Nidimoru, Samantha Christmas 2026, Samantha first Christmas with son, Samantha Raj Nidimoru photos)",
-  "source": "Pinkvilla",
-  "source_url": "https://www.pinkvilla.com/entertainment/south/samantha-ruth-prabhu-celebrates-first-christmas-with-son-dev-shares-glimpses-of-her-and-raj-nidimoru-from-2026-1407145",
-  "pin_comment": "Apne Samantha fan dost ko ye pyaara moment bhejo 👇",
-  "songs": [
-   {
-    "title": "Teri Meri Kahaani",
-    "artist": "Arijit Singh, Palak Muchhal",
-    "lang": "hindi",
-    "mood": "soft love, family yaadein"
-   },
-   {
-    "title": "Sahiba",
-    "artist": "Aditya Rikhari",
-    "lang": "hindi",
-    "mood": "warm romantic vibe"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "bachcha = jeene ki wajah"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "zindagi mein nayi khushi"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The article only says she shared glimpses from 2026; it does not say she expressed thanks or gratitude. 'Yaadein jataya' is also ungrammatical."
-   ],
-   "fixed": [
-    "Saal ke end par unhone apni yaadein aur shukriya jataya → Saal ke end par unhone 2026 ki yaadein taaza ki"
-   ]
-  },
-  "created_at": "2026-12-26T10:34:07+00:00"
  }
 ]

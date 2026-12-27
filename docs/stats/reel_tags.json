@@ -8469,5 +8469,34 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-27",
+  "key": "arbaazkhanneakshaykumarwalikhiladi1992karolethukrayatha",
+  "kind": "reel_break_night",
+  "secs": 15.0,
+  "at": "2026-12-27T13:34:28+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Arbaaz Khan reveals he turned down 'Khiladi', which cou",
+   "(under 1 h ago) Salman Khan launches Being Heroes Global Awards to hono",
+   "(under 1 h ago) Vidyut Jammwal Questions 'Radha On The Dance Floor' Son",
+   "(3 h ago) CBFC chairman Shashi Shekhar Vempati clarifies board me",
+   "(under 1 h ago) Ranveer Singh in Dhurandhar 2, Ajay Devgn in Drishyam 3",
+   "(2 h ago) ‘The Apothecary Diaries’ Season 3 Cour 1 review: In fin"
+  ],
+  "n_stories": 6,
+  "strength": 5,
+  "pick_no": 1,
+  "age_h": 0.8,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 17
  }
 ]
