@@ -1,0 +1,23 @@
+name: Inbox check
+
+# Started by the Cloudflare alarm clock ONLY when a request is waiting (no timer here): looks at the app's inbox once and starts "Create post" when you sent a
+# Create / Remake request (replaces the old always-waiting chain). Nothing is posted here.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      INBOX_BACK: "1500"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 inbox_watch.py 1
