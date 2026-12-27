@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_news_pm-2026-12-27",
+  "image": "posts/20261227-1033-reel_news_pm-2026-12-27.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261227-103354-reel_news_pm-2026-12-27.mp4",
+  "headline": "'Monster' first look: Salman Khan turns ruthless beast in Vamshi Paidipally actioner; release date set for May 2027",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Salman Khan Monster first look out 🔥\nVamshi Paidipally ki action film mein Bhaijaan ka ruthless beast avatar.\nRelease May 2027 mein set hai.\nSalman ka Monster look 10 mein se kitna? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Deccan Herald (link pinned in comments 👇)\n\n#SalmanKhan #Monster #Bollywood #Bhaijaan #reelsindia\n\n(Salman Khan, Monster first look, Salman Khan Monster, Vamshi Paidipally, Monster release date, Salman Khan new movie 2027, Bhaijaan new look)",
+  "source": "Deccan Herald",
+  "source_url": "https://www.deccanherald.com/entertainment/monster-first-look-salman-khan-turns-ruthless-beast-in-vamshi-paidipally-actioner-release-date-set-for-may-2027-4268984",
+  "pin_comment": "Apne Salman fan dost ko ye Monster look bhejo 👇",
+  "songs": [
+   {
+    "title": "His Aura Hits You",
+    "artist": "Ravi Basrur, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "aura hype = beast avatar"
+   },
+   {
+    "title": "On Top",
+    "artist": "Karan Aujla",
+    "lang": "hindi",
+    "mood": "swag beat for Bhaijaan entry"
+   },
+   {
+    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+    "artist": "Shashwat Sachdev, Jasmine Sandlas",
+    "lang": "new",
+    "mood": "big action energy"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "menacing, filmy villain vibe"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Slide 1: The poster is cropped so the vertical film title reads only 'MONST' (the last letters are cut off, and the first letters touch the edge). Use an uncropped poster or fit the whole image in the frame."
+   ],
+   "fixed": []
+  },
+  "created_at": "2026-12-27T10:33:54+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-27",
   "image": "posts/20261227-0834-reel_break_noon-2026-12-27.jpg",
   "kind": "reel",
@@ -274,55 +321,5 @@
    ]
   },
   "created_at": "2026-12-26T10:34:07+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-26",
-  "image": "posts/20261226-0835-reel_break_noon-2026-12-26.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261226-083525-reel_break_noon-2026-12-26.mp4",
-  "headline": "Inside Katrina’s low-key Christmas celebration without Vicky",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Katrina Kaif Christmas pyjama party in Mumbai 🎄\nPati Vicky Kaushal Love And War promotions aur Mahavatar prep mein busy the.\nKatrina ke saath behen Isabelle, Karishma Kohli aur Mini Mathur thi.\nSabne milkar tree sajaya aur khana pakaya.\nKatrina ke simple Christmas ko 10 mein kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#KatrinaKaif #Christmas #PyjamaParty #Bollywood #reelsindia\n\n(Katrina Kaif, Katrina Kaif Christmas, Katrina pyjama party, Vicky Kaushal, Isabelle Kaif, Karishma Kohli, Mini Mathur, Love And War, Mahavatar)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-katrina-kaifs-low-key-christmas-celebration-without-vicky-kaushal-love-war-preps-for-mahavatar-see-pics/articleshow/137054854.cms",
-  "pin_comment": "Apne Katrina fan dost ko ye pyjama party wali Reel bhejo 👇",
-  "songs": [
-   {
-    "title": "Zaalima",
-    "artist": "Arijit Singh, Harshdeep Kaur",
-    "lang": "hindi",
-    "mood": "pyaare ki yaad wala romance"
-   },
-   {
-    "title": "Tera Hoke Rahoon",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "door rehkar bhi saath"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "soft romantic couple feel"
-   },
-   {
-    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-    "artist": "Vishal Mishra, Raj Shekhar",
-    "lang": "new",
-    "mood": "couple wala pyaar"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The slide line has no subject and follows the headline about Katrina, so it reads as if Katrina is busy. The article says Vicky Kaushal is the one busy with these.",
-    "Slide 2: The photo strip is badly cropped: Katrina's face is cut off above the nose, so her eyes and forehead are missing. Re-crop or reposition the photo to show the full face. The slide was not dropped because it carries the main story text."
-   ],
-   "fixed": [
-    "Love And War promotions, Mahavatar prep mein busy → Vicky Love And War promotions, Mahavatar prep mein busy"
-   ]
-  },
-  "created_at": "2026-12-26T08:35:25+00:00"
  }
 ]

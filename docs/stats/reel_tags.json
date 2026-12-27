@@ -8441,5 +8441,33 @@
   "hook": "question",
   "cover": "window",
   "sharp": 37
+ },
+ {
+  "id": "reel_news_pm-2026-12-27",
+  "key": "salmankhanmonsterfirstlookout",
+  "kind": "reel_news_pm",
+  "secs": 20.0,
+  "at": "2026-12-27T10:33:54+00:00",
+  "type": "news",
+  "bar": 0,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) 'Monster' first look: Salman Khan turns ruthless beast "
+  ],
+  "n_stories": 1,
+  "strength": 3,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "promo",
+  "kw": 7,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "viral_photo": 8,
+  "cover": "window",
+  "sharp": 18,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

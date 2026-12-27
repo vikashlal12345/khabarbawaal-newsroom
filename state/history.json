@@ -631,7 +631,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-26",
+  "reel_news_pm": "2026-12-27",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-27",
@@ -1044,7 +1044,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.zoomtventertainment.com/bollywood/disha-patani-addresses-rumours-koffee-with-karan-season-9-article-156670590",
   "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-18-amitabh-bachchan-recalls-travelling-without-a-ticket-during-his-student-days-in-nainital/",
   "https://www.pinkvilla.com/entertainment/box-office/ramayana-box-office-ranbir-kapoor-starrer-collects-rs-1048-crore-in-39-days-inches-closer-to-becoming-highest-grosser-bollywood-film-1406927",
   "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-sooryavanshi-hits-ton-on-captaincy-debut-sudharsan-slams-double-century-pant-disappoints-101797251290376.html",
@@ -1123,7 +1122,8 @@
   "https://news.abplive.com/entertainment/celebrities/genelia-deshmukh-responds-to-backlash-over-feminism-remark-says-i-ll-never-bow-down-1881840",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/hbd-salman-khan-from-rs-75-first-paycheck-to-bollywood-dominance-actor-celebrates-61st-birthday-decades-after-maine-pyar-kiya-launch/articleshow/137074110.cms",
   "https://www.bollywoodhungama.com/news/features/rumy-jafrys-fun-rapid-fire-answers-aditya-dhar-would-do-justice-to-hero-no-1-remake-picks-ahaan-panday-for-govindas-role-in-haseena-maan-jaayegi-remake-kartik-aa/",
-  "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS"
+  "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
+  "https://www.deccanherald.com/entertainment/monster-first-look-salman-khan-turns-ruthless-beast-in-vamshi-paidipally-actioner-release-date-set-for-may-2027-4268984"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1340,10 +1340,6 @@
   }
  ],
  "songs_recent": [
-  "Millionaire",
-  "Aaj Ki Raat",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")",
-  "Satya Hai (From \"Golmaal 5\")",
   "Sang Rahiyo",
   "Heeriye (feat. Arijit Singh)",
   "Judi Jodi (From \"Ramayana\")",
@@ -1379,7 +1375,11 @@
   "Rula Ke Gaya Ishq",
   "Humnava Mere",
   "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "His Aura Hits You",
+  "On Top",
+  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1465,6 +1465,10 @@
   },
   {
    "title": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "'Monster' first look: Salman Khan turns ruthless beast in Vamshi Paidipally actioner; release date set for May 2027",
    "date": "2026-12-27"
   }
  ],
