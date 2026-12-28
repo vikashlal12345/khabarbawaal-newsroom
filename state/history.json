@@ -495,7 +495,8 @@
   "9ac4a9eccde3",
   "f239b46b916a",
   "dd9fc06841b5",
-  "7673761a678e"
+  "7673761a678e",
+  "e637eccad871"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -644,7 +645,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-28",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-27",
+  "reel_break_am": "2026-12-28",
   "reel_break_noon": "2026-12-27",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -1046,7 +1047,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-sooryavanshi-hits-ton-on-captaincy-debut-sudharsan-slams-double-century-pant-disappoints-101797251290376.html",
   "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-hits-back-at-absent-father-jibe-after-ibrahim-ali-khan-koffee-with-karan-confession-sara-ali-khan-comes-out-in-his-support-101797297052577.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mahesh-babu-says-ss-rajamoulis-varanasi-will-be-five-or-six-times-bigger-than-rrr-promises-indiana-jones-style-adventure/articleshow/136743298.cms",
   "https://news.abplive.com/entertainment/celebrities/kangana-ranaut-loses-her-cool-after-x-user-calls-her-public-servant-says-servant-my-foot-1880233",
@@ -1125,7 +1125,8 @@
   "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
   "https://www.deccanherald.com/entertainment/monster-first-look-salman-khan-turns-ruthless-beast-in-vamshi-paidipally-actioner-release-date-set-for-may-2027-4268984",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/the-role-was-akshay-kumars-arbaaz-khan-reveals-he-turned-down-khiladi-which-could-have-been-his-debut-film/articleshow/137082229.cms",
-  "https://www.hindustantimes.com/htcity/cinema/director-apoorva-lakhia-on-the-failure-of-maatrubhumi-it-s-a-lesson-one-learns-to-live-with-101798397491129.html"
+  "https://www.hindustantimes.com/htcity/cinema/director-apoorva-lakhia-on-the-failure-of-maatrubhumi-it-s-a-lesson-one-learns-to-live-with-101798397491129.html",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-buys-her-first-home-performs-griha-pravesh-ceremony-with-ganesh-puja-watch/articleshow/137094108.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1342,10 +1343,6 @@
   }
  ],
  "songs_recent": [
-  "Zaalima",
-  "Tera Hoke Rahoon",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
   "Teri Meri Kahaani",
   "Sahiba",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
@@ -1381,7 +1378,11 @@
   "Dhun",
   "Aaj Bhi 2",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")"
+  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
+  "Narayan Mil Jayega",
+  "Sang Rahiyo",
+  "Mangal Rang (From \"Ramayana\")",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1455,6 +1456,10 @@
   },
   {
    "title": "Exclusive| Director Apoorva Lakhia on the failure of Maatrubhumi: It’s a lesson one learns to live with",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Sara Ali Khan buys her first home; performs Ganesh Puja - WATCH",
    "date": "2026-12-28"
   }
  ],
