@@ -494,7 +494,8 @@
   "d697c6c68a43",
   "9ac4a9eccde3",
   "f239b46b916a",
-  "dd9fc06841b5"
+  "dd9fc06841b5",
+  "7673761a678e"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -641,7 +642,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-27",
+  "reel_news_early": "2026-12-28",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-27",
   "reel_break_noon": "2026-12-27",
@@ -1045,7 +1046,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.pinkvilla.com/entertainment/box-office/ramayana-box-office-ranbir-kapoor-starrer-collects-rs-1048-crore-in-39-days-inches-closer-to-becoming-highest-grosser-bollywood-film-1406927",
   "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-sooryavanshi-hits-ton-on-captaincy-debut-sudharsan-slams-double-century-pant-disappoints-101797251290376.html",
   "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-hits-back-at-absent-father-jibe-after-ibrahim-ali-khan-koffee-with-karan-confession-sara-ali-khan-comes-out-in-his-support-101797297052577.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mahesh-babu-says-ss-rajamoulis-varanasi-will-be-five-or-six-times-bigger-than-rrr-promises-indiana-jones-style-adventure/articleshow/136743298.cms",
@@ -1124,7 +1124,8 @@
   "https://www.bollywoodhungama.com/news/features/rumy-jafrys-fun-rapid-fire-answers-aditya-dhar-would-do-justice-to-hero-no-1-remake-picks-ahaan-panday-for-govindas-role-in-haseena-maan-jaayegi-remake-kartik-aa/",
   "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
   "https://www.deccanherald.com/entertainment/monster-first-look-salman-khan-turns-ruthless-beast-in-vamshi-paidipally-actioner-release-date-set-for-may-2027-4268984",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/the-role-was-akshay-kumars-arbaaz-khan-reveals-he-turned-down-khiladi-which-could-have-been-his-debut-film/articleshow/137082229.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/the-role-was-akshay-kumars-arbaaz-khan-reveals-he-turned-down-khiladi-which-could-have-been-his-debut-film/articleshow/137082229.cms",
+  "https://www.hindustantimes.com/htcity/cinema/director-apoorva-lakhia-on-the-failure-of-maatrubhumi-it-s-a-lesson-one-learns-to-live-with-101798397491129.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1341,10 +1342,6 @@
   }
  ],
  "songs_recent": [
-  "Samjhawan",
-  "Baarish Mein Tum",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
   "Zaalima",
   "Tera Hoke Rahoon",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
@@ -1380,7 +1377,11 @@
   "Kabhi Shaam Dhale",
   "Pal Pal",
   "Baliye (From \"Moonwalk\")",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")"
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Dhun",
+  "Aaj Bhi 2",
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1404,30 +1405,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "King BO Collection: SRK's film grosses Rs 99.05 cr worldwide",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Imran Khan and Genelia D'Souza's reunion after 18 years in Adhure Hum Adhure Tum is a nostalgic treat for fans",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Kangana Ranaut praises Shraddha Kapoor after watching Eetha: “Your time is here, my friend”",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "SRK's 'King' set to get a revised version a day after release amid Durga Puja sequence row",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Why Is Koffee With Karan Ending After Season 9? Karan Johar Reveals The Real Reason",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Salman Khan keeps his promise! Bigg Boss 20’s Qazi Touqeer bags song in Monster",
-   "date": "2026-12-25"
-  },
   {
    "title": "Pune Police Detain Six Motorcyclists For Noisy Celebrations After Yung DSA's 'Bigg Boss 20' Win",
    "date": "2026-12-26"
@@ -1475,6 +1452,10 @@
   {
    "title": "Arbaaz Khan reveals he turned down 'Khiladi', which could have been his debut film",
    "date": "2026-12-27"
+  },
+  {
+   "title": "Exclusive| Director Apoorva Lakhia on the failure of Maatrubhumi: It’s a lesson one learns to live with",
+   "date": "2026-12-28"
   }
  ],
  "claude_limit": {
