@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_break_noon-2026-12-28",
+  "image": "posts/20261228-0834-reel_break_noon-2026-12-28.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261228-083446-reel_break_noon-2026-12-28.mp4",
+  "headline": "'King' box office collectiond ay 5 (LIVE)",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "King box office collection Day 5: Shah Rukh Khan aur Suhana Khan ki film 🎬\nGauri Khan ke update ke mutabik 3 din mein ₹271.05 crore worldwide.\nSRK ka Suhana ko message: 'May you always work this hard' ❤️\nVideo mein action rehearsal, bruises aur mehnat dikhi.\nSuhana ki mehnat ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#KingMovie #KingBoxOffice #ShahRukhKhan #SuhanaKhan #reelsindia\n\n(King box office collection, King Day 5 collection, King worldwide collection, King movie, Shah Rukh Khan King, Suhana Khan action rehearsal, SRK message Suhana, Gauri Khan)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collectiond-ay-5-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-crosses-rs-200-crore-gross-in-india-monday-shows-may-see-a-drop/articleshow/137101322.cms",
+  "pin_comment": "Apne King aur SRK fan dost ko ye update bhejo 👇",
+  "songs": [
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
+    "lang": "hindi",
+    "mood": "King ka apna gaana"
+   },
+   {
+    "title": "Straight Up",
+    "artist": "Karan Aujla & MXRCI",
+    "lang": "hindi",
+    "mood": "swag wala SRK action vibe"
+   },
+   {
+    "title": "Satya Hai (From \"Golmaal 5\")",
+    "artist": "Yashraj Mukhate, Alok Ranjan Srivastava",
+    "lang": "new",
+    "mood": "naya, catchy filmy vibe"
+   },
+   {
+    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+    "artist": "Bappi Lahiri, Vikram Montrose",
+    "lang": "new",
+    "mood": "action hype beat"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": [
+    "collectiond ay → collection Day"
+   ]
+  },
+  "created_at": "2026-12-28T08:34:46+00:00"
+ },
+ {
   "id": "reel_news_am-2026-12-28",
   "image": "posts/20261228-0633-reel_news_am-2026-12-28.jpg",
   "kind": "reel",
@@ -225,97 +272,5 @@
    "fixed": []
   },
   "created_at": "2026-12-27T10:33:54+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-27",
-  "image": "posts/20261227-0834-reel_break_noon-2026-12-27.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261227-083422-reel_break_noon-2026-12-27.mp4",
-  "headline": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Sai Sudharsan 88 par retired hurt: Tamil Nadu, Vijay Hazare Trophy 🏏\nBack injury ke baad Sai ko 7-10 din aaram ki salah mili hai.\nWoh Vijay Hazare ke last 2 league match miss karenge.\nUnki jagah Andre Siddarth Tamil Nadu ki kaptaani karenge.\nTN bina Sai jeetega? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ESPNcricinfo (link pinned in comments 👇)\n\n#SaiSudharsan #VijayHazareTrophy #TamilNadu #AndreSiddarth #reelsindia\n\n(Sai Sudharsan injury, Sai Sudharsan retired hurt, Sai Sudharsan back injury, Vijay Hazare Trophy, Tamil Nadu cricket, Andre Siddarth captain, Tamil Nadu captain)",
-  "source": "ESPNcricinfo",
-  "source_url": "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
-  "pin_comment": "Apne Sai Sudharsan fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Rula Ke Gaya Ishq",
-    "artist": "Stebin Ben",
-    "lang": "hindi",
-    "mood": "dard wala injury moment"
-   },
-   {
-    "title": "Humnava Mere",
-    "artist": "Jubin Nautiyal",
-    "lang": "hindi",
-    "mood": "emotional, fans ki fikar"
-   },
-   {
-    "title": "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
-    "artist": "Harshavardhan Rameshwar, Raqueeb Alam",
-    "lang": "new",
-    "mood": "wapsi ki umeed"
-   },
-   {
-    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "dard = back injury"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-27T08:34:22+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-27",
-  "image": "posts/20261227-0636-reel_news_am-2026-12-27.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261227-063610-reel_news_am-2026-12-27.mp4",
-  "headline": "Rumy Jafry’s fun rapid-fire answers: “Aditya Dhar would do justice to Hero No 1 remake”; picks Ahaan Panday for Govinda’s role in Haseena Maan Jaayegi remake; Kartik Aaryan and Varun Dhawan for Mujhse Shaadi Karogi remake",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Rumy Jafry rapid-fire: Govinda ki Haseena Maan Jaayegi remake mein Ahaan Panday 🎬\nHero No 1 remake ke saath Aditya Dhar justice karenge, unka kehna hai.\nMujhse Shaadi Karogi remake ke liye Kartik Aaryan aur Varun Dhawan ko chuna.\nGovinda ki jagah Ahaan Panday? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#govinda #ahaanpanday #90sbollywood #bollywoodnews #reelsindia\n\n(Rumy Jafry interview, Govinda, Ahaan Panday, Haseena Maan Jaayegi remake, Hero No 1 remake, Mujhse Shaadi Karogi remake, Kartik Aaryan Varun Dhawan)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/rumy-jafrys-fun-rapid-fire-answers-aditya-dhar-would-do-justice-to-hero-no-1-remake-picks-ahaan-panday-for-govindas-role-in-haseena-maan-jaayegi-remake-kartik-aa/",
-  "pin_comment": "Apne Govinda fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Shararat",
-    "artist": "Jasmine Sandlas, Madhubanti Bagchi",
-    "lang": "hindi",
-    "mood": "masti wala comedy remake vibe"
-   },
-   {
-    "title": "Zara Zara",
-    "artist": "Omkar Singh",
-    "lang": "hindi",
-    "mood": "nostalgia feel, purani yaadein"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "retro Bappi da energy"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "filmy retro fun"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": [
-    "remake ke Ahaan chuna → remake ke liye Ahaan ko chuna"
-   ]
-  },
-  "created_at": "2026-12-27T06:36:10+00:00"
  }
 ]

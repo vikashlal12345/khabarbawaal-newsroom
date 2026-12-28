@@ -8586,5 +8586,34 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-28",
+  "key": "kingboxofficecollectionday5shahrukhkhanaursuhanakhankifilm",
+  "kind": "reel_break_noon",
+  "secs": 14.9,
+  "at": "2026-12-28T08:34:46+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Who is Dhanush Manjunath? All about Bigg Boss Kannada 1",
+   "(2 h ago) Bigg Boss Kannada 13: Dhanush Manjunath Lifts Trophy, T",
+   "(1 h ago) 'King' box office collectiond ay 5 (LIVE)",
+   "(2 h ago) Salman Naseer takes a dig at the IPL: 'PSL has shaken u",
+   "(3 h ago) Veteran Malayalam film producer Siyad Koker dies"
+  ],
+  "n_stories": 5,
+  "strength": 2,
+  "pick_no": 3,
+  "age_h": 1.1,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook_fallback": 1,
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 32
  }
 ]

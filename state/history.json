@@ -497,7 +497,8 @@
   "dd9fc06841b5",
   "7673761a678e",
   "e637eccad871",
-  "321eaa6864e3"
+  "321eaa6864e3",
+  "36c2711e659f"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -647,7 +648,7 @@
   "reel_news_early": "2026-12-28",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-28",
-  "reel_break_noon": "2026-12-27",
+  "reel_break_noon": "2026-12-28",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1048,7 +1049,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mahesh-babu-says-ss-rajamoulis-varanasi-will-be-five-or-six-times-bigger-than-rrr-promises-indiana-jones-style-adventure/articleshow/136743298.cms",
   "https://news.abplive.com/entertainment/celebrities/kangana-ranaut-loses-her-cool-after-x-user-calls-her-public-servant-says-servant-my-foot-1880233",
   "https://www.hindustantimes.com/entertainment/bollywood/shikhar-pahariya-calls-janhvi-kapoor-a-relentless-fighter-in-an-emotional-post-as-she-launches-her-beauty-brand-jahn-101797319468096.html",
   "https://scroll.in/reel/1097757/watch-shah-rukh-khan-plays-a-protective-dad-in-king",
@@ -1127,7 +1127,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/the-role-was-akshay-kumars-arbaaz-khan-reveals-he-turned-down-khiladi-which-could-have-been-his-debut-film/articleshow/137082229.cms",
   "https://www.hindustantimes.com/htcity/cinema/director-apoorva-lakhia-on-the-failure-of-maatrubhumi-it-s-a-lesson-one-learns-to-live-with-101798397491129.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-buys-her-first-home-performs-griha-pravesh-ceremony-with-ganesh-puja-watch/articleshow/137094108.cms",
-  "https://news.abplive.com/entertainment/celebrities/indian-idol-legends-return-winner-sayli-kamble-patil-and-ashish-kulkarni-lift-trophy-1881985"
+  "https://news.abplive.com/entertainment/celebrities/indian-idol-legends-return-winner-sayli-kamble-patil-and-ashish-kulkarni-lift-trophy-1881985",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collectiond-ay-5-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-crosses-rs-200-crore-gross-in-india-monday-shows-may-see-a-drop/articleshow/137101322.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1344,10 +1345,6 @@
   }
  ],
  "songs_recent": [
-  "Jaan ‘Nisaar (Arijit)",
-  "Alfaaz",
-  "Mangal Rang (From \"Ramayana\")",
-  "Namami Gange (From \"Pyaade\")",
   "Azadi",
   "For A Reason",
   "Soul Of Yellamma (From \"Yellamma\") [Hindi]",
@@ -1383,7 +1380,11 @@
   "Soulmate",
   "Heeriye (feat. Arijit Singh)",
   "Judi Jodi (From \"Ramayana\")",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Straight Up",
+  "Satya Hai (From \"Golmaal 5\")",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1465,6 +1466,10 @@
   },
   {
    "title": "Indian Idol Legends Return Winner: Sayli Kamble Patil And Ashish Kulkarni Lift Trophy",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "'King' box office collectiond ay 5 (LIVE)",
    "date": "2026-12-28"
   }
  ],
