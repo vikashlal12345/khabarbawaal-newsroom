@@ -8642,5 +8642,38 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-28",
+  "key": "johnabrahamkimaakodementiaoffscriptpodcastpardardbharakhulas",
+  "kind": "reel_break_night",
+  "secs": 15.8,
+  "at": "2026-12-28T13:34:54+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Koffee With Karan 9: Malaika Arora, Rhea Chakraborty, O",
+   "(2 h ago) Naseeruddin Shah backs Virat Kohli amid Kabini incident",
+   "(1 h ago) Hombale Films announces new Kannada film with Ganesh",
+   "(2 h ago) John Abraham says his mother no longer recognises him d",
+   "(under 1 h ago) Anjalee Kapoor Rai, who played one of the Bengali women",
+   "(1 h ago) Piyush Mishra says left ideology ‘ruined my mind’ as he",
+   "(2 h ago) Uday Saharan smashes most sixes in an innings in Vijay ",
+   "(under 1 h ago) Koffee With Karan 9: Neha, Rannvijay, Rhea, Malaika, Ma",
+   "(1 h ago) Naseeruddin come out in support of Virat-Anushka after ",
+   "(under 1 h ago) Delhi HC rejects Sukesh Chandrashekhar’s plea to take d"
+  ],
+  "n_stories": 11,
+  "strength": 9,
+  "pick_no": 4,
+  "age_h": 2.0,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "finish_it",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 33
  }
 ]

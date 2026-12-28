@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_night-2026-12-28",
+  "image": "posts/20261228-1334-reel_break_night-2026-12-28.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261228-133454-reel_break_night-2026-12-28.mp4",
+  "headline": "John Abraham says his mother no longer recognises him due to dementia",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "John Abraham ki maa ko dementia: Off Script podcast par dard bhara khulasa 💔\nMaa ab John ko nahi pehchaanti, lekin unke pita ko pehchaanti hain.\nWoh Iran se hain, par ab Persian nahi bol paati.\nUnhe Yazd-Shiraz le jaana John ka sapna tha.\nJohn aur unki maa ke liye ek word likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#johnabraham #bollywoodnews #dementia #bollywood #reelsindia\n\n(John Abraham, John Abraham mother, John Abraham maa, John Abraham dementia, John Abraham podcast, Off Script Neeraj Bhatia, John Abraham mother Iran, John Abraham Yazd Shiraz)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/john-abraham-says-his-mother-no-longer-recognises-him-as-he-opens-up-on-her-battle-with-dementia-she-recognises-my-father/articleshow/137108525.cms",
+  "pin_comment": "Apne John Abraham fan dost ko yeh Reel bhejo 👇",
+  "songs": [
+   {
+    "title": "Teri Meri Kahaani",
+    "artist": "Arijit Singh, Palak Muchhal",
+    "lang": "hindi",
+    "mood": "soft emotional rishte wali feel"
+   },
+   {
+    "title": "Tenu Sang Rakhna (From \"Jigra\")",
+    "artist": "Varun Grover, Achint",
+    "lang": "hindi",
+    "mood": "apno ko saath rakhne ka ehsaas"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "maa jeene ki wajah"
+   },
+   {
+    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "gentle, dil chhoone wali dhun"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-28T13:34:54+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-28",
   "image": "posts/20261228-1034-reel_news_pm-2026-12-28.jpg",
   "kind": "reel",
@@ -225,50 +270,5 @@
    "fixed": []
   },
   "created_at": "2026-12-28T02:34:32+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-27",
-  "image": "posts/20261227-1334-reel_break_night-2026-12-27.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261227-133428-reel_break_night-2026-12-27.mp4",
-  "headline": "Arbaaz Khan reveals he turned down 'Khiladi', which could have been his debut film",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Arbaaz Khan ne Akshay Kumar wali Khiladi (1992) ka role thukraya tha 😮\nArbaaz dusri film ko pehle hi zubaan de chuke the.\nWoh film kabhi bani hi nahi.\nPhir 1996 mein Daraar se debut hua, negative role ke saath.\nZubaan ke liye Khiladi chhodna sahi? HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#arbaazkhan #akshaykumar #khiladi #daraar #reelsindia\n\n(Arbaaz Khan, Akshay Kumar, Khiladi 1992, Arbaaz Khan debut, Daraar 1996, Akshay Kumar Khiladi role, Arbaaz Khan negative role, Arbaaz Khan Khiladi)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/the-role-was-akshay-kumars-arbaaz-khan-reveals-he-turned-down-khiladi-which-could-have-been-his-debut-film/articleshow/137082229.cms",
-  "pin_comment": "Apne Akshay Kumar fan dost ko ye Khiladi wala kissa bhejo 👇",
-  "songs": [
-   {
-    "title": "Kabhi Shaam Dhale",
-    "artist": "Jaani, Mohammad Faiz",
-    "lang": "hindi",
-    "mood": "nostalgic feel = purana mauka"
-   },
-   {
-    "title": "Pal Pal",
-    "artist": "Afusic, AliSoomroMusic",
-    "lang": "hindi",
-    "mood": "yaadon wala throwback vibe"
-   },
-   {
-    "title": "Baliye (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "light filmy kissa mood"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "retro Bollywood twist"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-27T13:34:28+00:00"
  }
 ]

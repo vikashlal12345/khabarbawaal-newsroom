@@ -498,7 +498,8 @@
   "7673761a678e",
   "e637eccad871",
   "321eaa6864e3",
-  "36c2711e659f"
+  "36c2711e659f",
+  "cd8d19c10c90"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -652,7 +653,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-27"
+  "reel_break_night": "2026-12-28"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1049,7 +1050,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/shikhar-pahariya-calls-janhvi-kapoor-a-relentless-fighter-in-an-emotional-post-as-she-launches-her-beauty-brand-jahn-101797319468096.html",
   "https://scroll.in/reel/1097757/watch-shah-rukh-khan-plays-a-protective-dad-in-king",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-was-told-mahesh-bhatt-married-5-times-the-actress-recalls-her-father-talking-to-her-about-his-affair-with-soni-razdan-alcohol-addiction-there-is-still-so-much-stigma-attached-to-it/articleshow/136758210.cms",
   "https://www.livemint.com/news/world/from-putins-return-to-trump-xi-bonhomie-to-india-us-trade-deal-key-takeaways-from-g20-summit-in-miami-11797387334233.html",
@@ -1128,7 +1128,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-buys-her-first-home-performs-griha-pravesh-ceremony-with-ganesh-puja-watch/articleshow/137094108.cms",
   "https://news.abplive.com/entertainment/celebrities/indian-idol-legends-return-winner-sayli-kamble-patil-and-ashish-kulkarni-lift-trophy-1881985",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collectiond-ay-5-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-crosses-rs-200-crore-gross-in-india-monday-shows-may-see-a-drop/articleshow/137101322.cms",
-  "https://www.bollywoodhungama.com/news/bollywood/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-play-cop-saas-bahu-duo-in-murder-mystery/"
+  "https://www.bollywoodhungama.com/news/bollywood/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-play-cop-saas-bahu-duo-in-murder-mystery/",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/john-abraham-says-his-mother-no-longer-recognises-him-as-he-opens-up-on-her-battle-with-dementia-she-recognises-my-father/articleshow/137108525.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1345,10 +1346,6 @@
   }
  ],
  "songs_recent": [
-  "Luxury",
-  "Apna Bana Le",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")",
   "Shararat",
   "Zara Zara",
   "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
@@ -1384,7 +1381,11 @@
   "Madhosh",
   "Peek A Boo",
   "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-  "Satya Hai (From \"Golmaal 5\")"
+  "Satya Hai (From \"Golmaal 5\")",
+  "Teri Meri Kahaani",
+  "Tenu Sang Rakhna (From \"Jigra\")",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1474,6 +1475,10 @@
   },
   {
    "title": "Baawri trailer: Taapsee Pannu and Sakshi Tanwar play cop saas-bahu duo in murder mystery",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "John Abraham says his mother no longer recognises him due to dementia",
    "date": "2026-12-28"
   }
  ],
