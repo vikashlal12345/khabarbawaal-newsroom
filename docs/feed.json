@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_am-2026-12-28",
+  "image": "posts/20261228-0633-reel_news_am-2026-12-28.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261228-063340-reel_news_am-2026-12-28.mp4",
+  "headline": "Indian Idol Legends Return Winner: Sayli Kamble Patil And Ashish Kulkarni Lift Trophy",
+  "tag": "🎬 REEL · VIRAL",
+  "caption": "Indian Idol Legends Return winner: Sayli Kamble Patil aur Ashish Kulkarni 🏆\nDono ne show ka pehla season jeet liya.\nBaaki duos ko peeche chhod kar trophy apne naam ki. 🎤\nIs jodi ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#reelsindia #IndianIdol #SayliKamble #AshishKulkarni #IndianIdolLegendsReturn\n\n(Indian Idol Legends Return winner, Sayli Kamble Patil, Ashish Kulkarni, Sayli Kamble Ashish Kulkarni trophy, Indian Idol 2026, Indian Idol winner duo, Indian Idol Legends finale)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/celebrities/indian-idol-legends-return-winner-sayli-kamble-patil-and-ashish-kulkarni-lift-trophy-1881985",
+  "pin_comment": "Apne Indian Idol fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Soulmate",
+    "artist": "Badshah, Arijit Singh",
+    "lang": "hindi",
+    "mood": "jodi wali jeet"
+   },
+   {
+    "title": "Heeriye (feat. Arijit Singh)",
+    "artist": "Jasleen Royal, Arijit Singh",
+    "lang": "hindi",
+    "mood": "melodious duet vibe"
+   },
+   {
+    "title": "Judi Jodi (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "jodi ka jashn"
+   },
+   {
+    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "new",
+    "mood": "naya soulful melody"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-28T06:33:40+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-28",
   "image": "posts/20261228-0434-reel_break_am-2026-12-28.jpg",
   "kind": "reel",
@@ -272,50 +317,5 @@
    ]
   },
   "created_at": "2026-12-27T06:36:10+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-27",
-  "image": "posts/20261227-0434-reel_break_am-2026-12-27.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261227-043428-reel_break_am-2026-12-27.mp4",
-  "headline": "HBD Salman Khan: From Rs 75 first paycheck to Bollywood dominance",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Salman Khan ki pehli kamai: Taj Hotel dance se Maine Pyar Kiya tak 💸\nFilms se pehle Mumbai ke Taj Hotel mein dance performance ke Rs 75 mile the.\nPhir Campa Cola ad ke Rs 750, aur Maine Pyar Kiya se pehle Rs 1,500.\nBiwi Ho To Aisi se debut, aur 1989 mein Maine Pyar Kiya ne leading actor bana diya.\nAapki pehli kamai kitni thi? NUMBER likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#SalmanKhan #MainePyarKiya #TajHotel #Bollywood #reelsindia\n\n(Salman Khan, Salman Khan first salary, Salman Khan pehli kamai, Salman Khan Taj Hotel dance, Salman Khan Campa Cola ad, Maine Pyar Kiya, Biwi Ho To Aisi)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/hbd-salman-khan-from-rs-75-first-paycheck-to-bollywood-dominance-actor-celebrates-61st-birthday-decades-after-maine-pyar-kiya-launch/articleshow/137074110.cms",
-  "pin_comment": "Apne Salman Khan fan dost ko ye pehli kamai wali kahani bhejo 👇",
-  "songs": [
-   {
-    "title": "Luxury",
-    "artist": "Cheema Y & Gur Sidhu",
-    "lang": "hindi",
-    "mood": "Rs 75 se luxury tak"
-   },
-   {
-    "title": "Apna Bana Le",
-    "artist": "Sachin-Jigar, Arijit Singh",
-    "lang": "hindi",
-    "mood": "fans ka pyaar, soft nostalgia"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "filmy swag for Bhaijaan"
-   },
-   {
-    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
-    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
-    "lang": "new",
-    "mood": "hype for success journey"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-27T04:34:28+00:00"
  }
 ]

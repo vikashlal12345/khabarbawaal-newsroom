@@ -496,7 +496,8 @@
   "f239b46b916a",
   "dd9fc06841b5",
   "7673761a678e",
-  "e637eccad871"
+  "e637eccad871",
+  "321eaa6864e3"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -637,7 +638,7 @@
   "reel_news_pm": "2026-12-27",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-27",
+  "reel_news_am": "2026-12-28",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -1047,7 +1048,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-hits-back-at-absent-father-jibe-after-ibrahim-ali-khan-koffee-with-karan-confession-sara-ali-khan-comes-out-in-his-support-101797297052577.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mahesh-babu-says-ss-rajamoulis-varanasi-will-be-five-or-six-times-bigger-than-rrr-promises-indiana-jones-style-adventure/articleshow/136743298.cms",
   "https://news.abplive.com/entertainment/celebrities/kangana-ranaut-loses-her-cool-after-x-user-calls-her-public-servant-says-servant-my-foot-1880233",
   "https://www.hindustantimes.com/entertainment/bollywood/shikhar-pahariya-calls-janhvi-kapoor-a-relentless-fighter-in-an-emotional-post-as-she-launches-her-beauty-brand-jahn-101797319468096.html",
@@ -1126,7 +1126,8 @@
   "https://www.deccanherald.com/entertainment/monster-first-look-salman-khan-turns-ruthless-beast-in-vamshi-paidipally-actioner-release-date-set-for-may-2027-4268984",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/the-role-was-akshay-kumars-arbaaz-khan-reveals-he-turned-down-khiladi-which-could-have-been-his-debut-film/articleshow/137082229.cms",
   "https://www.hindustantimes.com/htcity/cinema/director-apoorva-lakhia-on-the-failure-of-maatrubhumi-it-s-a-lesson-one-learns-to-live-with-101798397491129.html",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-buys-her-first-home-performs-griha-pravesh-ceremony-with-ganesh-puja-watch/articleshow/137094108.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-buys-her-first-home-performs-griha-pravesh-ceremony-with-ganesh-puja-watch/articleshow/137094108.cms",
+  "https://news.abplive.com/entertainment/celebrities/indian-idol-legends-return-winner-sayli-kamble-patil-and-ashish-kulkarni-lift-trophy-1881985"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1343,10 +1344,6 @@
   }
  ],
  "songs_recent": [
-  "Teri Meri Kahaani",
-  "Sahiba",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")",
   "Jaan ‘Nisaar (Arijit)",
   "Alfaaz",
   "Mangal Rang (From \"Ramayana\")",
@@ -1382,7 +1379,11 @@
   "Narayan Mil Jayega",
   "Sang Rahiyo",
   "Mangal Rang (From \"Ramayana\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Soulmate",
+  "Heeriye (feat. Arijit Singh)",
+  "Judi Jodi (From \"Ramayana\")",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1460,6 +1461,10 @@
   },
   {
    "title": "Sara Ali Khan buys her first home; performs Ganesh Puja - WATCH",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Indian Idol Legends Return Winner: Sayli Kamble Patil And Ashish Kulkarni Lift Trophy",
    "date": "2026-12-28"
   }
  ],
