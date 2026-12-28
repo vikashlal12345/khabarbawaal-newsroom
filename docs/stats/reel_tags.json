@@ -8615,5 +8615,32 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 32
+ },
+ {
+  "id": "reel_news_pm-2026-12-28",
+  "key": "baawritrailermeintaapseepannuaursakshitanwar",
+  "kind": "reel_news_pm",
+  "secs": 19.4,
+  "at": "2026-12-28T10:34:38+00:00",
+  "type": "news",
+  "bar": 0,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Baawri trailer: Taapsee Pannu and Sakshi Tanwar play co"
+  ],
+  "n_stories": 1,
+  "strength": 2,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "promo",
+  "kw": 6,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 17,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

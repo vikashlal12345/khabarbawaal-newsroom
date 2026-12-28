@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_pm-2026-12-28",
+  "image": "posts/20261228-1034-reel_news_pm-2026-12-28.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261228-103438-reel_news_pm-2026-12-28.mp4",
+  "headline": "Baawri trailer: Taapsee Pannu and Sakshi Tanwar play cop saas-bahu duo in murder mystery",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Baawri trailer mein Taapsee Pannu aur Sakshi Tanwar 🕵️‍♀️\nDono cop saas-bahu ke role mein hain.\nFilmi twist: ek murder mystery.\nAapka kya kehna hai? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#Baawri #TaapseePannu #BollywoodNews #SakshiTanwar #reelsindia\n\n(Baawri, Baawri trailer, Taapsee Pannu, Sakshi Tanwar, Hindi murder mystery, cop drama)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/bollywood/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-play-cop-saas-bahu-duo-in-murder-mystery/",
+  "pin_comment": "Apne ghar ke detective dost ko ye bhejo 👇",
+  "songs": [
+   {
+    "title": "Madhosh",
+    "artist": "Tanishk Bagchi, Faheem Abdullah",
+    "lang": "hindi",
+    "mood": "suspense wala dheema mood"
+   },
+   {
+    "title": "Peek A Boo",
+    "artist": "Vishal Mishra",
+    "lang": "hindi",
+    "mood": "killer dhoondhne wali vibe"
+   },
+   {
+    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+    "artist": "Bappi Lahiri, Vikram Montrose",
+    "lang": "new",
+    "mood": "detective entry energy"
+   },
+   {
+    "title": "Satya Hai (From \"Golmaal 5\")",
+    "artist": "Yashraj Mukhate, Alok Ranjan Srivastava",
+    "lang": "new",
+    "mood": "sach ki talaash wala hook"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-28T10:34:38+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-28",
   "image": "posts/20261228-0834-reel_break_noon-2026-12-28.jpg",
   "kind": "reel",
@@ -225,52 +270,5 @@
    "fixed": []
   },
   "created_at": "2026-12-27T13:34:28+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-27",
-  "image": "posts/20261227-1033-reel_news_pm-2026-12-27.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261227-103354-reel_news_pm-2026-12-27.mp4",
-  "headline": "'Monster' first look: Salman Khan turns ruthless beast in Vamshi Paidipally actioner; release date set for May 2027",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Salman Khan Monster first look out 🔥\nVamshi Paidipally ki action film mein Bhaijaan ka ruthless beast avatar.\nRelease May 2027 mein set hai.\nSalman ka Monster look 10 mein se kitna? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Deccan Herald (link pinned in comments 👇)\n\n#SalmanKhan #Monster #Bollywood #Bhaijaan #reelsindia\n\n(Salman Khan, Monster first look, Salman Khan Monster, Vamshi Paidipally, Monster release date, Salman Khan new movie 2027, Bhaijaan new look)",
-  "source": "Deccan Herald",
-  "source_url": "https://www.deccanherald.com/entertainment/monster-first-look-salman-khan-turns-ruthless-beast-in-vamshi-paidipally-actioner-release-date-set-for-may-2027-4268984",
-  "pin_comment": "Apne Salman fan dost ko ye Monster look bhejo 👇",
-  "songs": [
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "aura hype = beast avatar"
-   },
-   {
-    "title": "On Top",
-    "artist": "Karan Aujla",
-    "lang": "hindi",
-    "mood": "swag beat for Bhaijaan entry"
-   },
-   {
-    "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-    "artist": "Shashwat Sachdev, Jasmine Sandlas",
-    "lang": "new",
-    "mood": "big action energy"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "menacing, filmy villain vibe"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Slide 1: The poster is cropped so the vertical film title reads only 'MONST' (the last letters are cut off, and the first letters touch the edge). Use an uncropped poster or fit the whole image in the frame."
-   ],
-   "fixed": []
-  },
-  "created_at": "2026-12-27T10:33:54+00:00"
  }
 ]

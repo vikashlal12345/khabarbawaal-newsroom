@@ -636,7 +636,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-27",
+  "reel_news_pm": "2026-12-28",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-28",
@@ -1049,7 +1049,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/kangana-ranaut-loses-her-cool-after-x-user-calls-her-public-servant-says-servant-my-foot-1880233",
   "https://www.hindustantimes.com/entertainment/bollywood/shikhar-pahariya-calls-janhvi-kapoor-a-relentless-fighter-in-an-emotional-post-as-she-launches-her-beauty-brand-jahn-101797319468096.html",
   "https://scroll.in/reel/1097757/watch-shah-rukh-khan-plays-a-protective-dad-in-king",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-was-told-mahesh-bhatt-married-5-times-the-actress-recalls-her-father-talking-to-her-about-his-affair-with-soni-razdan-alcohol-addiction-there-is-still-so-much-stigma-attached-to-it/articleshow/136758210.cms",
@@ -1128,7 +1127,8 @@
   "https://www.hindustantimes.com/htcity/cinema/director-apoorva-lakhia-on-the-failure-of-maatrubhumi-it-s-a-lesson-one-learns-to-live-with-101798397491129.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-buys-her-first-home-performs-griha-pravesh-ceremony-with-ganesh-puja-watch/articleshow/137094108.cms",
   "https://news.abplive.com/entertainment/celebrities/indian-idol-legends-return-winner-sayli-kamble-patil-and-ashish-kulkarni-lift-trophy-1881985",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collectiond-ay-5-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-crosses-rs-200-crore-gross-in-india-monday-shows-may-see-a-drop/articleshow/137101322.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collectiond-ay-5-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-crosses-rs-200-crore-gross-in-india-monday-shows-may-see-a-drop/articleshow/137101322.cms",
+  "https://www.bollywoodhungama.com/news/bollywood/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-play-cop-saas-bahu-duo-in-murder-mystery/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1345,10 +1345,6 @@
   }
  ],
  "songs_recent": [
-  "Azadi",
-  "For A Reason",
-  "Soul Of Yellamma (From \"Yellamma\") [Hindi]",
-  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
   "Luxury",
   "Apna Bana Le",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
@@ -1384,7 +1380,11 @@
   "Tu Mil Jaaye (From \"KING\")",
   "Straight Up",
   "Satya Hai (From \"Golmaal 5\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Madhosh",
+  "Peek A Boo",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Satya Hai (From \"Golmaal 5\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1470,6 +1470,10 @@
   },
   {
    "title": "'King' box office collectiond ay 5 (LIVE)",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Baawri trailer: Taapsee Pannu and Sakshi Tanwar play cop saas-bahu duo in murder mystery",
    "date": "2026-12-28"
   }
  ],
