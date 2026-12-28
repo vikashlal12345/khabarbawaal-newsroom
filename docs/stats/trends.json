@@ -1,10 +1,10 @@
 {
- "at": "2026-12-28T19:21:09+00:00",
+ "at": "2026-12-28T22:31:23+00:00",
  "known": {
-  "https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026": "2026-12-28T19:21:09+00:00",
-  "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026": "2026-12-28T19:21:09+00:00",
-  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026": "2026-12-28T19:21:09+00:00",
-  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026": "2026-12-28T19:21:09+00:00",
+  "https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026": "2026-12-28T22:31:23+00:00",
+  "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026": "2026-12-28T22:31:23+00:00",
+  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026": "2026-12-28T22:31:23+00:00",
+  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026": "2026-12-28T22:31:23+00:00",
   "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": "2026-12-27T22:31:37+00:00",
   "https://www.deccanherald.com/india/gujarat/why-was-booth-pramukh-chosen-to-replace-gujarat-bjp-head-4268517": "2026-12-27T22:31:37+00:00",
   "https://www.deccanherald.com/india/west-bengal/ncpi-seeks-parity-with-jdu-tdp-but-bengal-bjp-resists-making-room-4269217": "2026-12-27T22:31:37+00:00",
@@ -68,20 +68,35 @@
   "https://timesofindia.indiatimes.com/india/bodies-of-4-soldiers-killed-in-avalanche-found-kashmir-death-toll-rises-to-18/articleshow/137120796.cms": "2026-12-28T19:21:09+00:00",
   "https://www.hindustantimes.com/world-news/us-news/putin-admits-responsibility-for-missile-entering-finland-101798484269399.html": "2026-12-28T19:21:09+00:00",
   "https://timesofindia.indiatimes.com/india/hc-stays-nhrc-order-on-compensation-to-jk-man-used-as-human-shield-by-army-in-2017/articleshow/137120770.cms": "2026-12-28T19:21:09+00:00",
-  "https://www.hindustantimes.com/world-news/us-news/powerful-us-storms-bring-heavy-rain-and-snow-to-the-east-and-west-coasts-101798484209212.html": "2026-12-28T19:21:09+00:00"
+  "https://www.hindustantimes.com/world-news/us-news/powerful-us-storms-bring-heavy-rain-and-snow-to-the-east-and-west-coasts-101798484209212.html": "2026-12-28T19:21:09+00:00",
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": "2026-12-28T22:31:23+00:00",
+  "https://www.deccanherald.com/india/karnataka/karnataka-govt-plans-to-open-state-warehouses-to-itbt-firms-4270634": "2026-12-28T22:31:23+00:00",
+  "https://timesofindia.indiatimes.com/business/india-business/regulator-to-tata-trusts-settle-disputes-by-january-15/articleshow/137123905.cms": "2026-12-28T22:31:23+00:00",
+  "https://www.livemint.com/news/us-news/san-francisco-california-coast-brace-for-floods-as-heavy-storm-arrives-11798496510790.html": "2026-12-28T22:31:23+00:00",
+  "https://www.deccanherald.com/india/karnataka/muda-scam-karnataka-high-court-refuses-to-quash-ed-proceedings-against-executive-director-of-trust-4270631": "2026-12-28T22:31:23+00:00",
+  "https://www.deccanherald.com/india/karnataka/pro-kannada-outfit-chief-narayana-gowda-denies-targeting-reddy-community-calls-for-restraint-4270629": "2026-12-28T22:31:23+00:00"
  },
  "x": [],
  "google": [
-  "al ahly vs al ittihad",
-  "layoff",
-  "marítimo vs braga",
-  "meta glasses",
-  "quadrantid meteor shower 2027",
-  "six kings slam 2026",
-  "weather moradabad",
-  "carlos alcaraz"
+  "liga portugal",
+  "weather bareilly",
+  "porto vs nacional",
+  "rahul gandhi",
+  "mammootty",
+  "once upon a time in hollywood",
+  "dubai",
+  "viral video",
+  "weather aligarh",
+  "stranger things"
  ],
  "stories": [
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "category": "tech",
+   "hours": 0
+  },
   {
    "title": "iPhone Air gets Rs 59,910 discount: Check the deal",
    "source": "India Today",
@@ -111,45 +126,38 @@
    "hours": 0
   },
   {
-   "title": "John Abraham gets candid about his mother's dementia: “It’s heartbreaking my mom doesn’t recognise me anymore”",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/features/john-abraham-gets-candid-about-his-mothers-dementia-its-heartbreaking-my-mom-doesnt-recognise-me-anymore/",
-   "category": "viral",
-   "hours": 0
-  },
-  {
-   "title": "How Hinge is courting an AI-wary Gen Z",
-   "source": "TechCrunch",
-   "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-   "category": "tech",
-   "hours": 0
-  },
-  {
-   "title": "J&K: Bodies of 4 soldiers killed in avalanche found; Kashmir death toll rises to 18",
-   "source": "Times of India",
-   "link": "https://timesofindia.indiatimes.com/india/bodies-of-4-soldiers-killed-in-avalanche-found-kashmir-death-toll-rises-to-18/articleshow/137120796.cms",
-   "category": "viral",
-   "hours": 0
-  },
-  {
-   "title": "Putin admits 'responsibility' for missile entering Finland",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/world-news/us-news/putin-admits-responsibility-for-missile-entering-finland-101798484269399.html",
-   "category": "world",
-   "hours": 0
-  },
-  {
-   "title": "HC stays NHRC order on compensation to J&K man used as human shield by Army in 2017",
-   "source": "Times of India",
-   "link": "https://timesofindia.indiatimes.com/india/hc-stays-nhrc-order-on-compensation-to-jk-man-used-as-human-shield-by-army-in-2017/articleshow/137120770.cms",
+   "title": "Karnataka govt plans to open state warehouses to IT/BT firms",
+   "source": "Deccan Herald",
+   "link": "https://www.deccanherald.com/india/karnataka/karnataka-govt-plans-to-open-state-warehouses-to-itbt-firms-4270634",
    "category": "news",
    "hours": 0
   },
   {
-   "title": "Powerful US storms bring heavy rain and snow to the East and West coasts",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/world-news/us-news/powerful-us-storms-bring-heavy-rain-and-snow-to-the-east-and-west-coasts-101798484209212.html",
-   "category": "world",
+   "title": "Regulator to Tata Trusts: Settle disputes by Jan 15",
+   "source": "Times of India",
+   "link": "https://timesofindia.indiatimes.com/business/india-business/regulator-to-tata-trusts-settle-disputes-by-january-15/articleshow/137123905.cms",
+   "category": "viral",
+   "hours": 0
+  },
+  {
+   "title": "San Francisco, California Coast Brace for Floods as Heavy Storm Arrives",
+   "source": "Mint",
+   "link": "https://www.livemint.com/news/us-news/san-francisco-california-coast-brace-for-floods-as-heavy-storm-arrives-11798496510790.html",
+   "category": "news",
+   "hours": 0
+  },
+  {
+   "title": "MUDA scam: Karnataka High Court refuses to quash ED proceedings against executive director of trust",
+   "source": "Deccan Herald",
+   "link": "https://www.deccanherald.com/india/karnataka/muda-scam-karnataka-high-court-refuses-to-quash-ed-proceedings-against-executive-director-of-trust-4270631",
+   "category": "news",
+   "hours": 0
+  },
+  {
+   "title": "Pro-Kannada outfit chief Narayana Gowda denies targeting Reddy community, calls for restraint",
+   "source": "Deccan Herald",
+   "link": "https://www.deccanherald.com/india/karnataka/pro-kannada-outfit-chief-narayana-gowda-denies-targeting-reddy-community-calls-for-restraint-4270629",
+   "category": "news",
    "hours": 0
   }
  ]
