@@ -1,135 +1,4 @@
 {
- "2026-11-24": {
-  "reel_devotion": {
-   "posts": 0,
-   "requests": 5,
-   "input": 16,
-   "output": 5148,
-   "cache_read": 55281,
-   "cache_write": 159506,
-   "value_usd": 0.6966,
-   "by_purpose": {
-    "devotion plan": {
-     "requests": 1,
-     "tokens": 98928
-    },
-    "flux pick": {
-     "requests": 1,
-     "tokens": 12921
-    },
-    "devotion writing": {
-     "requests": 1,
-     "tokens": 47595
-    },
-    "joke judge": {
-     "requests": 1,
-     "tokens": 44115
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 16392
-    }
-   }
-  },
-  "reel_news_early": {
-   "posts": 0,
-   "requests": 13,
-   "input": 38,
-   "output": 10780,
-   "cache_read": 25672,
-   "cache_write": 383260,
-   "value_usd": 1.6492,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 61966
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 45011
-    },
-    "photo check": {
-     "requests": 2,
-     "tokens": 31801
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 43874
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 13628
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 8945
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 10820
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 48664
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 44695
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 90797
-    },
-    "proofreading": {
-     "requests": 1,
-     "tokens": 19549
-    }
-   }
-  },
-  "reel_break_am": {
-   "posts": 0,
-   "requests": 11,
-   "input": 34,
-   "output": 11633,
-   "cache_read": 46060,
-   "cache_write": 289051,
-   "value_usd": 1.283,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 62044
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 44550
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 51210
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 10199
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 48832
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 48335
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 44435
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 37173
-    }
-   }
-  }
- },
  "2026-11-25": {
   "reel_news_pm": {
    "posts": 0,
@@ -10988,6 +10857,18 @@
      "tokens": 26339
     }
    }
+  }
+ },
+ "2026-12-30": {
+  "night_learn": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
   }
  }
 }
