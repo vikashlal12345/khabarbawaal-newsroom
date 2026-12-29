@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_break_noon-2026-12-29",
+  "image": "posts/20261229-0834-reel_break_noon-2026-12-29.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261229-083454-reel_break_noon-2026-12-29.mp4",
+  "headline": "King: Abhijeet slams SRK over Durga Puja scene",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Abhijeet Bhattacharya vs King: Shah Rukh Khan ki film ke Durga Puja scene par bawaal 🔥\nAbhijeet bole, Maa Durga ka apmaan bardasht nahi karunga.\nScene mein apni aawaz aur gaane ke istemaal par bhi unhe aitraaz hai.\nBacklash ke baad makers ne vivadit scene film se hata diya.\nAbhijeet ka gussa sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#AbhijeetBhattacharya #King #DurgaPuja #bollywoodnews #reelsindia\n\n(Abhijeet Bhattacharya, King Durga Puja scene, King movie controversy, Abhijeet Bhattacharya King, Shah Rukh Khan King, Maa Durga scene, King scene removed, Siddharth Anand)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-abhijeet-bhattacharya-slams-shah-rukh-khan-over-durga-puja-scene-let-me-go-to-bombay/articleshow/137131855.cms",
+  "pin_comment": "Apne Abhijeet ke gaano wale fan dost ko ye King bawaal bhejo 👇",
+  "songs": [
+   {
+    "title": "His Aura Hits You",
+    "artist": "Ravi Basrur, Vishal Mishra",
+    "lang": "hindi",
+    "mood": "tez drama = SRK vivaad"
+   },
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
+    "lang": "hindi",
+    "mood": "King film ka hi gaana"
+   },
+   {
+    "title": "Soul Of Yellamma (From \"Yellamma\") [Hindi]",
+    "artist": "Devi Sri Prasad, Raqueeb Alam",
+    "lang": "new",
+    "mood": "intense beat, garma-garam mamla"
+   },
+   {
+    "title": "Namami Gange (From \"Pyaade\")",
+    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
+    "lang": "new",
+    "mood": "shaant, aastha wala mood"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": [
+    "Bole: Maa Durga ka apmaan → Abhijeet bole: Maa Durga ka apmaan"
+   ]
+  },
+  "created_at": "2026-12-29T08:34:54+00:00"
+ },
+ {
   "id": "reel_news_am-2026-12-29",
   "image": "posts/20261229-0636-reel_news_am-2026-12-29.jpg",
   "kind": "reel",
@@ -231,52 +278,5 @@
    "fixed": []
   },
   "created_at": "2026-12-28T10:34:38+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-28",
-  "image": "posts/20261228-0834-reel_break_noon-2026-12-28.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261228-083446-reel_break_noon-2026-12-28.mp4",
-  "headline": "'King' box office collectiond ay 5 (LIVE)",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "King box office collection Day 5: Shah Rukh Khan aur Suhana Khan ki film 🎬\nGauri Khan ke update ke mutabik 3 din mein ₹271.05 crore worldwide.\nSRK ka Suhana ko message: 'May you always work this hard' ❤️\nVideo mein action rehearsal, bruises aur mehnat dikhi.\nSuhana ki mehnat ko 10 mein se kitne? Number likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#KingMovie #KingBoxOffice #ShahRukhKhan #SuhanaKhan #reelsindia\n\n(King box office collection, King Day 5 collection, King worldwide collection, King movie, Shah Rukh Khan King, Suhana Khan action rehearsal, SRK message Suhana, Gauri Khan)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collectiond-ay-5-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-crosses-rs-200-crore-gross-in-india-monday-shows-may-see-a-drop/articleshow/137101322.cms",
-  "pin_comment": "Apne King aur SRK fan dost ko ye update bhejo 👇",
-  "songs": [
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
-    "lang": "hindi",
-    "mood": "King ka apna gaana"
-   },
-   {
-    "title": "Straight Up",
-    "artist": "Karan Aujla & MXRCI",
-    "lang": "hindi",
-    "mood": "swag wala SRK action vibe"
-   },
-   {
-    "title": "Satya Hai (From \"Golmaal 5\")",
-    "artist": "Yashraj Mukhate, Alok Ranjan Srivastava",
-    "lang": "new",
-    "mood": "naya, catchy filmy vibe"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "action hype beat"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": [
-    "collectiond ay → collection Day"
-   ]
-  },
-  "created_at": "2026-12-28T08:34:46+00:00"
  }
 ]

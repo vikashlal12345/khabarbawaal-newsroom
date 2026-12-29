@@ -8757,5 +8757,31 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-29",
+  "key": "abhijeetbhattacharyavskingshahrukhkhankifilmkedurgapujascene",
+  "kind": "reel_break_noon",
+  "secs": 15.8,
+  "at": "2026-12-29T08:34:54+00:00",
+  "type": "breaking",
+  "bar": 5,
+  "pool": [
+   "(2 h ago) Ahaan Panday's maternal cousin Ronit Kanuga dies; his l",
+   "(2 h ago) Irandu Vaanam Box Office: Vishnu Vishal and Mamitha Bai",
+   "(1 h ago) King: Abhijeet slams SRK over Durga Puja scene"
+  ],
+  "n_stories": 3,
+  "strength": 2,
+  "pick_no": 3,
+  "age_h": 1.1,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 42
  }
 ]

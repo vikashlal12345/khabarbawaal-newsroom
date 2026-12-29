@@ -501,7 +501,8 @@
   "36c2711e659f",
   "cd8d19c10c90",
   "4819a55ab771",
-  "f2cd395cfc0a"
+  "f2cd395cfc0a",
+  "4c1dd33f18fd"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -651,7 +652,7 @@
   "reel_news_early": "2026-12-29",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-29",
-  "reel_break_noon": "2026-12-28",
+  "reel_break_noon": "2026-12-29",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1052,7 +1053,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html",
   "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/",
   "https://www.msn.com/en-in/entertainment/other/oscars-2027-india-s-gondhal-angh-and-ramayana-out-of-race/ar-AA2jDO1k",
   "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/",
@@ -1131,7 +1131,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/john-abraham-says-his-mother-no-longer-recognises-him-as-he-opens-up-on-her-battle-with-dementia-she-recognises-my-father/articleshow/137108525.cms",
   "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-season-18-amitabh-bachchan-teases-golmaal-5-cast-over-marriage-hacks-says-saalgirah-kabhi-mat-bhuliyega/",
   "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-expresses-sincere-sympathies-to-virat-kohli-and-anushka-sharma-after-kabini-mobbing-incident-it-is-terrifying/",
-  "https://www.bollywoodhungama.com/news/features/vijay-deverakonda-speaks-on-being-misunderstood-after-koffee-with-karan-backlash-i-find-it-kind-of-arrogant-to-believe/"
+  "https://www.bollywoodhungama.com/news/features/vijay-deverakonda-speaks-on-being-misunderstood-after-koffee-with-karan-backlash-i-find-it-kind-of-arrogant-to-believe/",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-abhijeet-bhattacharya-slams-shah-rukh-khan-over-durga-puja-scene-let-me-go-to-bombay/articleshow/137131855.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1348,10 +1349,6 @@
   }
  ],
  "songs_recent": [
-  "Kabhi Shaam Dhale",
-  "Pal Pal",
-  "Baliye (From \"Moonwalk\")",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
   "Dhun",
   "Aaj Bhi 2",
   "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
@@ -1387,7 +1384,11 @@
   "Jo Tum Mere Ho",
   "Khat",
   "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "His Aura Hits You",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Soul Of Yellamma (From \"Yellamma\") [Hindi]",
+  "Namami Gange (From \"Pyaade\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1469,6 +1470,10 @@
   },
   {
    "title": "Vijay Deverakonda speaks on being misunderstood after Koffee With Karan backlash: “I find it kind of arrogant to believe…”",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "King: Abhijeet slams SRK over Durga Puja scene",
    "date": "2026-12-29"
   }
  ],
