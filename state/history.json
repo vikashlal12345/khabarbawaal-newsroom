@@ -502,7 +502,8 @@
   "cd8d19c10c90",
   "4819a55ab771",
   "f2cd395cfc0a",
-  "4c1dd33f18fd"
+  "4c1dd33f18fd",
+  "3b62fb9094bb"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -640,7 +641,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-28",
+  "reel_news_pm": "2026-12-29",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-29",
@@ -1053,7 +1054,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/",
   "https://www.msn.com/en-in/entertainment/other/oscars-2027-india-s-gondhal-angh-and-ramayana-out-of-race/ar-AA2jDO1k",
   "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/",
   "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962",
@@ -1132,7 +1132,8 @@
   "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-season-18-amitabh-bachchan-teases-golmaal-5-cast-over-marriage-hacks-says-saalgirah-kabhi-mat-bhuliyega/",
   "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-expresses-sincere-sympathies-to-virat-kohli-and-anushka-sharma-after-kabini-mobbing-incident-it-is-terrifying/",
   "https://www.bollywoodhungama.com/news/features/vijay-deverakonda-speaks-on-being-misunderstood-after-koffee-with-karan-backlash-i-find-it-kind-of-arrogant-to-believe/",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-abhijeet-bhattacharya-slams-shah-rukh-khan-over-durga-puja-scene-let-me-go-to-bombay/articleshow/137131855.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-abhijeet-bhattacharya-slams-shah-rukh-khan-over-durga-puja-scene-let-me-go-to-bombay/articleshow/137131855.cms",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-inches-towards-rs-200-crore-net-in-india-crosses-rs-350-crore-worldwide/articleshow/137132420.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1349,10 +1350,6 @@
   }
  ],
  "songs_recent": [
-  "Dhun",
-  "Aaj Bhi 2",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
   "Narayan Mil Jayega",
   "Sang Rahiyo",
   "Mangal Rang (From \"Ramayana\")",
@@ -1388,7 +1385,11 @@
   "His Aura Hits You",
   "Tu Mil Jaaye (From \"KING\")",
   "Soul Of Yellamma (From \"Yellamma\") [Hindi]",
-  "Namami Gange (From \"Pyaade\")"
+  "Namami Gange (From \"Pyaade\")",
+  "Tu Mil Jaaye (From \"KING\")",
+  "On Top",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Golmaal 5 Title Track (From \"Golmaal 5\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1474,6 +1475,10 @@
   },
   {
    "title": "King: Abhijeet slams SRK over Durga Puja scene",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "'King' box office collection day 6 (LIVE)",
    "date": "2026-12-29"
   }
  ],

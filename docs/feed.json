@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_pm-2026-12-29",
+  "image": "posts/20261229-1034-reel_news_pm-2026-12-29.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261229-103450-reel_news_pm-2026-12-29.mp4",
+  "headline": "'King' box office collection day 6 (LIVE)",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Shah Rukh Khan King box office collection day 6 👑\n5 din ke baad India net: Rs 184.15 crore.\nDay 6 (Tuesday) dopahar tak Rs 2.36 crore aur jude, din abhi baaki hai.\nKing ke liye aapka verdict: HIT ya FLOP? Ek word 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#ShahRukhKhan #King #SRK #BoxOffice #reelsindia\n\n(Shah Rukh Khan, King box office collection, King day 6 collection, SRK King, King movie, Shah Rukh Khan King)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-inches-towards-rs-200-crore-net-in-india-crosses-rs-350-crore-worldwide/articleshow/137132420.cms",
+  "pin_comment": "Apne Shah Rukh fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
+    "lang": "hindi",
+    "mood": "King ka apna gaana"
+   },
+   {
+    "title": "On Top",
+    "artist": "Karan Aujla",
+    "lang": "hindi",
+    "mood": "hype for big numbers"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "massy swag entry"
+   },
+   {
+    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
+    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
+    "lang": "new",
+    "mood": "theatre wala full josh"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-29T10:34:50+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-29",
   "image": "posts/20261229-0834-reel_break_noon-2026-12-29.jpg",
   "kind": "reel",
@@ -233,50 +278,5 @@
    "fixed": []
   },
   "created_at": "2026-12-28T13:34:54+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-28",
-  "image": "posts/20261228-1034-reel_news_pm-2026-12-28.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261228-103438-reel_news_pm-2026-12-28.mp4",
-  "headline": "Baawri trailer: Taapsee Pannu and Sakshi Tanwar play cop saas-bahu duo in murder mystery",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Baawri trailer mein Taapsee Pannu aur Sakshi Tanwar 🕵️‍♀️\nDono cop saas-bahu ke role mein hain.\nFilmi twist: ek murder mystery.\nAapka kya kehna hai? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#Baawri #TaapseePannu #BollywoodNews #SakshiTanwar #reelsindia\n\n(Baawri, Baawri trailer, Taapsee Pannu, Sakshi Tanwar, Hindi murder mystery, cop drama)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/bollywood/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-play-cop-saas-bahu-duo-in-murder-mystery/",
-  "pin_comment": "Apne ghar ke detective dost ko ye bhejo 👇",
-  "songs": [
-   {
-    "title": "Madhosh",
-    "artist": "Tanishk Bagchi, Faheem Abdullah",
-    "lang": "hindi",
-    "mood": "suspense wala dheema mood"
-   },
-   {
-    "title": "Peek A Boo",
-    "artist": "Vishal Mishra",
-    "lang": "hindi",
-    "mood": "killer dhoondhne wali vibe"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "detective entry energy"
-   },
-   {
-    "title": "Satya Hai (From \"Golmaal 5\")",
-    "artist": "Yashraj Mukhate, Alok Ranjan Srivastava",
-    "lang": "new",
-    "mood": "sach ki talaash wala hook"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-28T10:34:38+00:00"
  }
 ]

@@ -8783,5 +8783,33 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 42
+ },
+ {
+  "id": "reel_news_pm-2026-12-29",
+  "key": "shahrukhkhankingboxofficecollectionday6",
+  "kind": "reel_news_pm",
+  "secs": 19.4,
+  "at": "2026-12-29T10:34:50+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Vijay Hazare Trophy LIVE SCORE: VHT 2026-27 updates; Kr",
+   "(2 h ago) Padmini reviews niece Shraddha Kapoor's Eetha",
+   "(3 h ago) 'King' box office collection day 6 (LIVE)"
+  ],
+  "n_stories": 3,
+  "strength": 4,
+  "pick_no": 3,
+  "age_h": 2.7,
+  "topic": "other",
+  "kw": 6,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 20,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
