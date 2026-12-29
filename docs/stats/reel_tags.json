@@ -8703,5 +8703,31 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-29",
+  "key": "naseeruddinshahkaviratkohliauranushkasharmakosupportkabinimo",
+  "kind": "reel_break_am",
+  "secs": 15.3,
+  "at": "2026-12-29T04:34:45+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Naseeruddin Shah expresses “sincere sympathies” to Vira",
+   "(under 1 h ago) ‘People Going Ape Around Celebrities Isn’t Love’: Nasee",
+   "(2 h ago) Naseeruddin Shah offers sympathies to Virat Kohli, Anus"
+  ],
+  "n_stories": 3,
+  "strength": 7,
+  "pick_no": 1,
+  "age_h": -3.3,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 7,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "portrait",
+  "sharp": 28
  }
 ]

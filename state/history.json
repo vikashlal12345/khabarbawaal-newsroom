@@ -500,7 +500,8 @@
   "321eaa6864e3",
   "36c2711e659f",
   "cd8d19c10c90",
-  "4819a55ab771"
+  "4819a55ab771",
+  "f2cd395cfc0a"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -649,7 +650,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-29",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-28",
+  "reel_break_am": "2026-12-29",
   "reel_break_noon": "2026-12-28",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -1051,7 +1052,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-was-told-mahesh-bhatt-married-5-times-the-actress-recalls-her-father-talking-to-her-about-his-affair-with-soni-razdan-alcohol-addiction-there-is-still-so-much-stigma-attached-to-it/articleshow/136758210.cms",
   "https://www.livemint.com/news/world/from-putins-return-to-trump-xi-bonhomie-to-india-us-trade-deal-key-takeaways-from-g20-summit-in-miami-11797387334233.html",
   "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html",
   "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/",
@@ -1130,7 +1130,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collectiond-ay-5-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-crosses-rs-200-crore-gross-in-india-monday-shows-may-see-a-drop/articleshow/137101322.cms",
   "https://www.bollywoodhungama.com/news/bollywood/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-play-cop-saas-bahu-duo-in-murder-mystery/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/john-abraham-says-his-mother-no-longer-recognises-him-as-he-opens-up-on-her-battle-with-dementia-she-recognises-my-father/articleshow/137108525.cms",
-  "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-season-18-amitabh-bachchan-teases-golmaal-5-cast-over-marriage-hacks-says-saalgirah-kabhi-mat-bhuliyega/"
+  "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-season-18-amitabh-bachchan-teases-golmaal-5-cast-over-marriage-hacks-says-saalgirah-kabhi-mat-bhuliyega/",
+  "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-expresses-sincere-sympathies-to-virat-kohli-and-anushka-sharma-after-kabini-mobbing-incident-it-is-terrifying/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1347,10 +1348,6 @@
   }
  ],
  "songs_recent": [
-  "Rula Ke Gaya Ishq",
-  "Humnava Mere",
-  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
   "His Aura Hits You",
   "On Top",
   "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
@@ -1386,7 +1383,11 @@
   "Baarish Mein Tum",
   "Tum Se Tum Tak",
   "Satya Hai (From \"Golmaal 5\")",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")"
+  "Golmaal 5 Title Track (From \"Golmaal 5\")",
+  "Ehsaas",
+  "Sahiba",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1460,6 +1461,10 @@
   },
   {
    "title": "Kaun Banega Crorepati Season 18: Amitabh Bachchan teases Golmaal 5 cast over marriage hacks; says, \"Saalgirah kabhi mat bhuliyega\"",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Naseeruddin Shah expresses “sincere sympathies” to Virat Kohli and Anushka Sharma after Kabini mobbing incident: “It is terrifying”",
    "date": "2026-12-29"
   }
  ],
