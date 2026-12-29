@@ -503,7 +503,8 @@
   "4819a55ab771",
   "f2cd395cfc0a",
   "4c1dd33f18fd",
-  "3b62fb9094bb"
+  "3b62fb9094bb",
+  "30a412989669"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -657,7 +658,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-28"
+  "reel_break_night": "2026-12-29"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1054,7 +1055,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.msn.com/en-in/entertainment/other/oscars-2027-india-s-gondhal-angh-and-ramayana-out-of-race/ar-AA2jDO1k",
   "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/",
   "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-kiara-advani-insisted-sidharth-malhotra-talk-to-her-parents-the-couple-got-engaged-during-their-first-joint-family-vacation/articleshow/136806626.cms",
@@ -1133,7 +1133,8 @@
   "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-expresses-sincere-sympathies-to-virat-kohli-and-anushka-sharma-after-kabini-mobbing-incident-it-is-terrifying/",
   "https://www.bollywoodhungama.com/news/features/vijay-deverakonda-speaks-on-being-misunderstood-after-koffee-with-karan-backlash-i-find-it-kind-of-arrogant-to-believe/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-abhijeet-bhattacharya-slams-shah-rukh-khan-over-durga-puja-scene-let-me-go-to-bombay/articleshow/137131855.cms",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-inches-towards-rs-200-crore-net-in-india-crosses-rs-350-crore-worldwide/articleshow/137132420.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-inches-towards-rs-200-crore-net-in-india-crosses-rs-350-crore-worldwide/articleshow/137132420.cms",
+  "https://www.bollywoodhungama.com/news/bollywood/exclusive-the-koffee-with-karan-9-episode-youll-never-get-to-see-why-alia-bhatt-requested-karan-johar-to-shelve-her-episode-with-mahesh-bhatt-and-shaheen-bhatt/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1350,10 +1351,6 @@
   }
  ],
  "songs_recent": [
-  "Narayan Mil Jayega",
-  "Sang Rahiyo",
-  "Mangal Rang (From \"Ramayana\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
   "Soulmate",
   "Heeriye (feat. Arijit Singh)",
   "Judi Jodi (From \"Ramayana\")",
@@ -1389,7 +1386,11 @@
   "Tu Mil Jaaye (From \"KING\")",
   "On Top",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")"
+  "Golmaal 5 Title Track (From \"Golmaal 5\")",
+  "Tu hai kahan",
+  "Pehle Bhi Main",
+  "Baliye (From \"Moonwalk\")",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1479,6 +1480,10 @@
   },
   {
    "title": "'King' box office collection day 6 (LIVE)",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "EXCLUSIVE: The Koffee With Karan 9 episode you'll NEVER get to see: Why Alia Bhatt requested Karan Johar to SHELVE her episode with Mahesh Bhatt and Shaheen Bhatt",
    "date": "2026-12-29"
   }
  ],

@@ -8811,5 +8811,35 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-29",
+  "key": "aliabhattaurpapamaheshbhattwalakoffeewithkaran9episodeshelve",
+  "kind": "reel_break_night",
+  "secs": 15.9,
+  "at": "2026-12-29T13:34:24+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) 11 explosive controversies that rocked 'Koffee With Kar",
+   "(1 h ago) SRK’s production house Red Chillies Entertainment's web",
+   "(2 h ago) Fresh trouble for SRK? Red Chillies website reportedly ",
+   "(4 h ago) EXCLUSIVE: The Koffee With Karan 9 episode you'll NEVER",
+   "(under 1 h ago) Alia Bhatt, Shaheen And Mahesh Bhatt's 'KWK 9' Episode ",
+   "(under 1 h ago) Vijay Hazare Trophy 2026/27 quarterfinals — Which teams",
+   "(4 h ago) Mardaani 4 Exclusive: Rani Mukerji starrer to go on flo"
+  ],
+  "n_stories": 7,
+  "strength": 8,
+  "pick_no": 4,
+  "age_h": 3.6,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "portrait",
+  "sharp": 24
  }
 ]
