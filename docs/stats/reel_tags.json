@@ -8675,5 +8675,33 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 33
+ },
+ {
+  "id": "reel_news_early-2026-12-29",
+  "key": "amitabhbachchankbc18golmaal5specialepisode",
+  "kind": "reel_news_early",
+  "secs": 19.7,
+  "at": "2026-12-29T02:34:13+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(5 h ago) Virat-Anushka pose for paparazzi amid privacy row - WAT",
+   "(8 h ago) Kaun Banega Crorepati Season 18: Amitabh Bachchan tease",
+   "(8 h ago) 'King' lands in fresh legal trouble for hurting Muslim "
+  ],
+  "n_stories": 3,
+  "strength": 7,
+  "pick_no": 2,
+  "age_h": 7.7,
+  "topic": "couple_family",
+  "kw": 7,
+  "relate": "own_life",
+  "hook_rule": "detail1",
+  "cover": "portrait",
+  "sharp": 24,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

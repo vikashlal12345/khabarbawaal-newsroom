@@ -499,7 +499,8 @@
   "e637eccad871",
   "321eaa6864e3",
   "36c2711e659f",
-  "cd8d19c10c90"
+  "cd8d19c10c90",
+  "4819a55ab771"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -646,7 +647,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-28",
+  "reel_news_early": "2026-12-29",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-28",
   "reel_break_noon": "2026-12-28",
@@ -1050,7 +1051,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://scroll.in/reel/1097757/watch-shah-rukh-khan-plays-a-protective-dad-in-king",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-was-told-mahesh-bhatt-married-5-times-the-actress-recalls-her-father-talking-to-her-about-his-affair-with-soni-razdan-alcohol-addiction-there-is-still-so-much-stigma-attached-to-it/articleshow/136758210.cms",
   "https://www.livemint.com/news/world/from-putins-return-to-trump-xi-bonhomie-to-india-us-trade-deal-key-takeaways-from-g20-summit-in-miami-11797387334233.html",
   "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html",
@@ -1129,7 +1129,8 @@
   "https://news.abplive.com/entertainment/celebrities/indian-idol-legends-return-winner-sayli-kamble-patil-and-ashish-kulkarni-lift-trophy-1881985",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collectiond-ay-5-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-crosses-rs-200-crore-gross-in-india-monday-shows-may-see-a-drop/articleshow/137101322.cms",
   "https://www.bollywoodhungama.com/news/bollywood/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-play-cop-saas-bahu-duo-in-murder-mystery/",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/john-abraham-says-his-mother-no-longer-recognises-him-as-he-opens-up-on-her-battle-with-dementia-she-recognises-my-father/articleshow/137108525.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/john-abraham-says-his-mother-no-longer-recognises-him-as-he-opens-up-on-her-battle-with-dementia-she-recognises-my-father/articleshow/137108525.cms",
+  "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-season-18-amitabh-bachchan-teases-golmaal-5-cast-over-marriage-hacks-says-saalgirah-kabhi-mat-bhuliyega/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1346,10 +1347,6 @@
   }
  ],
  "songs_recent": [
-  "Shararat",
-  "Zara Zara",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
   "Rula Ke Gaya Ishq",
   "Humnava Mere",
   "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
@@ -1385,7 +1382,11 @@
   "Teri Meri Kahaani",
   "Tenu Sang Rakhna (From \"Jigra\")",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")"
+  "Jabse Tu Hain Mili (From \"Moonwalk\")",
+  "Baarish Mein Tum",
+  "Tum Se Tum Tak",
+  "Satya Hai (From \"Golmaal 5\")",
+  "Golmaal 5 Title Track (From \"Golmaal 5\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1409,30 +1410,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Pune Police Detain Six Motorcyclists For Noisy Celebrations After Yung DSA's 'Bigg Boss 20' Win",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Ranveer Allahbadia surprises Juhi Bhatt with second proposal",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Alia Bhatt gives a peek into Christmas celebrations with Ranbir Kapoor, Raha and Neetu Kapoor; see post",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Inside Katrina’s low-key Christmas celebration without Vicky",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Samantha Ruth Prabhu celebrates first Christmas with son Dev; Shares glimpses of her and Raj Nidimoru from 2026",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "‘King’: Siddharth Anand to remove Durga Puja scene from Shah Rukh Khan starrer",
-   "date": "2026-12-26"
-  },
   {
    "title": "Genelia Deshmukh Responds To Backlash Over 'Feminism' Remark, Says 'I'll Never Bow Down'",
    "date": "2026-12-27"
@@ -1480,6 +1457,10 @@
   {
    "title": "John Abraham says his mother no longer recognises him due to dementia",
    "date": "2026-12-28"
+  },
+  {
+   "title": "Kaun Banega Crorepati Season 18: Amitabh Bachchan teases Golmaal 5 cast over marriage hacks; says, \"Saalgirah kabhi mat bhuliyega\"",
+   "date": "2026-12-29"
   }
  ],
  "claude_limit": {
