@@ -642,7 +642,7 @@
   "reel_news_pm": "2026-12-28",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-28",
+  "reel_news_am": "2026-12-29",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -1052,7 +1052,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.livemint.com/news/world/from-putins-return-to-trump-xi-bonhomie-to-india-us-trade-deal-key-takeaways-from-g20-summit-in-miami-11797387334233.html",
   "https://www.hindustantimes.com/entertainment/bollywood/priyanka-chopra-cheers-as-pranav-bhasins-we-were-here-makes-it-to-oscars-2027-shortlist-101797385268908.html",
   "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/",
   "https://www.msn.com/en-in/entertainment/other/oscars-2027-india-s-gondhal-angh-and-ramayana-out-of-race/ar-AA2jDO1k",
@@ -1131,7 +1130,8 @@
   "https://www.bollywoodhungama.com/news/bollywood/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-play-cop-saas-bahu-duo-in-murder-mystery/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/john-abraham-says-his-mother-no-longer-recognises-him-as-he-opens-up-on-her-battle-with-dementia-she-recognises-my-father/articleshow/137108525.cms",
   "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-season-18-amitabh-bachchan-teases-golmaal-5-cast-over-marriage-hacks-says-saalgirah-kabhi-mat-bhuliyega/",
-  "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-expresses-sincere-sympathies-to-virat-kohli-and-anushka-sharma-after-kabini-mobbing-incident-it-is-terrifying/"
+  "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-expresses-sincere-sympathies-to-virat-kohli-and-anushka-sharma-after-kabini-mobbing-incident-it-is-terrifying/",
+  "https://www.bollywoodhungama.com/news/features/vijay-deverakonda-speaks-on-being-misunderstood-after-koffee-with-karan-backlash-i-find-it-kind-of-arrogant-to-believe/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1348,10 +1348,6 @@
   }
  ],
  "songs_recent": [
-  "His Aura Hits You",
-  "On Top",
-  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
   "Kabhi Shaam Dhale",
   "Pal Pal",
   "Baliye (From \"Moonwalk\")",
@@ -1387,7 +1383,11 @@
   "Ehsaas",
   "Sahiba",
   "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Jo Tum Mere Ho",
+  "Khat",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1465,6 +1465,10 @@
   },
   {
    "title": "Naseeruddin Shah expresses “sincere sympathies” to Virat Kohli and Anushka Sharma after Kabini mobbing incident: “It is terrifying”",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Vijay Deverakonda speaks on being misunderstood after Koffee With Karan backlash: “I find it kind of arrogant to believe…”",
    "date": "2026-12-29"
   }
  ],

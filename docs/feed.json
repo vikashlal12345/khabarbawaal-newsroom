@@ -1,5 +1,58 @@
 [
  {
+  "id": "reel_news_am-2026-12-29",
+  "image": "posts/20261229-0636-reel_news_am-2026-12-29.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261229-063636-reel_news_am-2026-12-29.mp4",
+  "headline": "Vijay Deverakonda speaks on being misunderstood after Koffee With Karan backlash: “I find it kind of arrogant to believe…”",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Vijay Deverakonda ne Koffee With Karan backlash par todi chuppi ☕\nShow par wo wife Rashmika Mandanna ke saath aaye the.\nKuch viewers ne unke response par sawaal uthaye the.\nAb Vijay ne galat samjhe jaane par baat ki hai.\nVijay par uthe sawaal sahi the? HAAN ya NA 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#VijayDeverakonda #RashmikaMandanna #KoffeeWithKaran #bollywood #reelsindia\n\n(Vijay Deverakonda Koffee With Karan, Vijay Deverakonda Rashmika Mandanna, Koffee With Karan 9, Vijay Deverakonda backlash, Vijay Deverakonda criticism, Rashmika Vijay interview, Karan Johar show)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/features/vijay-deverakonda-speaks-on-being-misunderstood-after-koffee-with-karan-backlash-i-find-it-kind-of-arrogant-to-believe/",
+  "pin_comment": "Apne Vijay-Rashmika fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "soft couple vibe"
+   },
+   {
+    "title": "Khat",
+    "artist": "Navjot Ahuja",
+    "lang": "hindi",
+    "mood": "dil ki baat kehna"
+   },
+   {
+    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "new",
+    "mood": "romantic couple moment"
+   },
+   {
+    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "dil dukha wala feel"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article doesn't say anyone called him a 'red flag'. It says some viewers criticised and questioned his response to Rashmika's proposal.",
+    "Fact corrected to match the article: The 'red flag' label isn't in the article, so the poll (slide and caption) is reworded to the criticism it does report.",
+    "Fact corrected to match the article: The 'red flag' label isn't supported by the article."
+   ],
+   "fixed": [
+    "Kuch viewers ne unhe 'red flag' kaha tha. → Kuch viewers ne unke response par sawaal uthaye the.",
+    "Vijay ko 'red flag' kehna sahi tha? → Vijay par uthe sawaal sahi the?",
+    "Vijay Deverakonda red flag → Vijay Deverakonda criticism"
+   ]
+  },
+  "created_at": "2026-12-29T06:36:36+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-29",
   "image": "posts/20261229-0434-reel_break_am-2026-12-29.jpg",
   "kind": "reel",
@@ -225,50 +278,5 @@
    ]
   },
   "created_at": "2026-12-28T08:34:46+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-28",
-  "image": "posts/20261228-0633-reel_news_am-2026-12-28.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261228-063340-reel_news_am-2026-12-28.mp4",
-  "headline": "Indian Idol Legends Return Winner: Sayli Kamble Patil And Ashish Kulkarni Lift Trophy",
-  "tag": "🎬 REEL · VIRAL",
-  "caption": "Indian Idol Legends Return winner: Sayli Kamble Patil aur Ashish Kulkarni 🏆\nDono ne show ka pehla season jeet liya.\nBaaki duos ko peeche chhod kar trophy apne naam ki. 🎤\nIs jodi ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#reelsindia #IndianIdol #SayliKamble #AshishKulkarni #IndianIdolLegendsReturn\n\n(Indian Idol Legends Return winner, Sayli Kamble Patil, Ashish Kulkarni, Sayli Kamble Ashish Kulkarni trophy, Indian Idol 2026, Indian Idol winner duo, Indian Idol Legends finale)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/indian-idol-legends-return-winner-sayli-kamble-patil-and-ashish-kulkarni-lift-trophy-1881985",
-  "pin_comment": "Apne Indian Idol fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Soulmate",
-    "artist": "Badshah, Arijit Singh",
-    "lang": "hindi",
-    "mood": "jodi wali jeet"
-   },
-   {
-    "title": "Heeriye (feat. Arijit Singh)",
-    "artist": "Jasleen Royal, Arijit Singh",
-    "lang": "hindi",
-    "mood": "melodious duet vibe"
-   },
-   {
-    "title": "Judi Jodi (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "jodi ka jashn"
-   },
-   {
-    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-    "artist": "Vishal Mishra, Raj Shekhar",
-    "lang": "new",
-    "mood": "naya soulful melody"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-28T06:33:40+00:00"
  }
 ]
