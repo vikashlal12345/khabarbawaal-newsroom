@@ -1,5 +1,52 @@
 [
  {
+  "id": "reel_news_pm-2026-12-30",
+  "image": "posts/20261230-1036-reel_news_pm-2026-12-30.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261230-103654-reel_news_pm-2026-12-30.mp4",
+  "headline": "Kaveri Kapur says parents Shekhar Kapur, Suchitra Krishnamoorthi's divorce was ‘godsend’, recalls getting her mother on dating app",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Kaveri Kapur ne parents Shekhar Kapur aur Suchitra Krishnamoorthi ke divorce par khulkar baat ki 💔\nUnhone divorce ko 'godsend' yaani raahat bataya.\nKaveri ke mutabik, parents ki mushkil shaadi ne unhe divorce se zyada affect kiya.\nUnhone apni maa ko dating app par laane ka kissa bhi yaad kiya.\nRishta nibhana ya sukoon? Ek word likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#KaveriKapur #ShekharKapur #SuchitraKrishnamoorthi #Bollywood #reelsindia\n\n(Kaveri Kapur, Shekhar Kapur, Suchitra Krishnamoorthi, Kaveri Kapur parents divorce, Shekhar Kapur daughter, Bollywood family news)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/kaveri-kapur-says-parents-shekhar-kapur-suchitra-krishnamoorthi-separation-was-godsend-recalls-putting-her-mother-on-dating-app-101798615722049.html",
+  "pin_comment": "Ye kisi aise dost ko bhejo jo family ko samajhta hai 👇",
+  "songs": [
+   {
+    "title": "Kabhi Shaam Dhale",
+    "artist": "Jaani, Mohammad Faiz",
+    "lang": "hindi",
+    "mood": "gentle, emotional family memory"
+   },
+   {
+    "title": "Darkhaast",
+    "artist": "Mithoon, Arijit Singh, Sunidhi Chauhan, Sayeed Quadri",
+    "lang": "hindi",
+    "mood": "soft tone for personal story"
+   },
+   {
+    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "calm, maa-beti warmth"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "maa-beti bond"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": [
+    "maa ko dating karwayi → maa ko dating app join karwaya"
+   ]
+  },
+  "created_at": "2026-12-30T10:36:54+00:00"
+ },
+ {
   "id": "reel_break_noon-2026-12-30",
   "image": "posts/20261230-0834-reel_break_noon-2026-12-30.jpg",
   "kind": "reel",
@@ -233,97 +280,5 @@
    ]
   },
   "created_at": "2026-12-29T13:34:24+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-29",
-  "image": "posts/20261229-1034-reel_news_pm-2026-12-29.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261229-103450-reel_news_pm-2026-12-29.mp4",
-  "headline": "'King' box office collection day 6 (LIVE)",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Shah Rukh Khan King box office collection day 6 👑\n5 din ke baad India net: Rs 184.15 crore.\nDay 6 (Tuesday) dopahar tak Rs 2.36 crore aur jude, din abhi baaki hai.\nKing ke liye aapka verdict: HIT ya FLOP? Ek word 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#ShahRukhKhan #King #SRK #BoxOffice #reelsindia\n\n(Shah Rukh Khan, King box office collection, King day 6 collection, SRK King, King movie, Shah Rukh Khan King)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-inches-towards-rs-200-crore-net-in-india-crosses-rs-350-crore-worldwide/articleshow/137132420.cms",
-  "pin_comment": "Apne Shah Rukh fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
-    "lang": "hindi",
-    "mood": "King ka apna gaana"
-   },
-   {
-    "title": "On Top",
-    "artist": "Karan Aujla",
-    "lang": "hindi",
-    "mood": "hype for big numbers"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "massy swag entry"
-   },
-   {
-    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
-    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
-    "lang": "new",
-    "mood": "theatre wala full josh"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-29T10:34:50+00:00"
- },
- {
-  "id": "reel_break_noon-2026-12-29",
-  "image": "posts/20261229-0834-reel_break_noon-2026-12-29.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261229-083454-reel_break_noon-2026-12-29.mp4",
-  "headline": "King: Abhijeet slams SRK over Durga Puja scene",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Abhijeet Bhattacharya vs King: Shah Rukh Khan ki film ke Durga Puja scene par bawaal 🔥\nAbhijeet bole, Maa Durga ka apmaan bardasht nahi karunga.\nScene mein apni aawaz aur gaane ke istemaal par bhi unhe aitraaz hai.\nBacklash ke baad makers ne vivadit scene film se hata diya.\nAbhijeet ka gussa sahi tha? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#AbhijeetBhattacharya #King #DurgaPuja #bollywoodnews #reelsindia\n\n(Abhijeet Bhattacharya, King Durga Puja scene, King movie controversy, Abhijeet Bhattacharya King, Shah Rukh Khan King, Maa Durga scene, King scene removed, Siddharth Anand)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-abhijeet-bhattacharya-slams-shah-rukh-khan-over-durga-puja-scene-let-me-go-to-bombay/articleshow/137131855.cms",
-  "pin_comment": "Apne Abhijeet ke gaano wale fan dost ko ye King bawaal bhejo 👇",
-  "songs": [
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "tez drama = SRK vivaad"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
-    "lang": "hindi",
-    "mood": "King film ka hi gaana"
-   },
-   {
-    "title": "Soul Of Yellamma (From \"Yellamma\") [Hindi]",
-    "artist": "Devi Sri Prasad, Raqueeb Alam",
-    "lang": "new",
-    "mood": "intense beat, garma-garam mamla"
-   },
-   {
-    "title": "Namami Gange (From \"Pyaade\")",
-    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
-    "lang": "new",
-    "mood": "shaant, aastha wala mood"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": [
-    "Bole: Maa Durga ka apmaan → Abhijeet bole: Maa Durga ka apmaan"
-   ]
-  },
-  "created_at": "2026-12-29T08:34:54+00:00"
  }
 ]

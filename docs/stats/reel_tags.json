@@ -8960,5 +8960,35 @@
   "hook": "question",
   "cover": "full",
   "sharp": 20
+ },
+ {
+  "id": "reel_news_pm-2026-12-30",
+  "key": "kaverikapurneparentsshekharkapuraursuchitrakrishnamoorthiked",
+  "kind": "reel_news_pm",
+  "secs": 20.4,
+  "at": "2026-12-30T10:36:54+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Ajay Devgn, Rohit Shetty And Golmaal 5 Cast To Join Kap",
+   "(2 h ago) Guru Randhawa faces backlash over Guru Nanak Dev's pict",
+   "(under 1 h ago) Shraddha Kapoor calls word-of-mouth appreciation for Ee",
+   "(under 1 h ago) ‘Sometimes We Bump Into Wrong People’: Selvaraghavan An",
+   "(1 h ago) Kaveri Kapur says parents Shekhar Kapur, Suchitra Krish"
+  ],
+  "n_stories": 5,
+  "strength": 7,
+  "pick_no": 5,
+  "age_h": 1.3,
+  "topic": "couple_family",
+  "kw": 6,
+  "relate": "twist",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 30,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
