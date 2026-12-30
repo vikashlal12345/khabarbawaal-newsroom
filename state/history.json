@@ -506,7 +506,8 @@
   "3b62fb9094bb",
   "30a412989669",
   "98a2c93b3f4f",
-  "cdf8cdd706f7"
+  "cdf8cdd706f7",
+  "efc81d761198"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -647,7 +648,7 @@
   "reel_news_pm": "2026-12-29",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-29",
+  "reel_news_am": "2026-12-30",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -1057,7 +1058,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-kiara-advani-insisted-sidharth-malhotra-talk-to-her-parents-the-couple-got-engaged-during-their-first-joint-family-vacation/articleshow/136806626.cms",
   "https://www.mid-day.com/entertainment/bollywood-news/article/koffee-with-karan-9-tara-sutaria-takes-a-dig-at-janhvi-kapoor-after-her-concert-jibe-23664397",
   "https://www.indiatoday.in/entertainment/ott/story/call-me-bae-2-review-ananya-panday-leads-a-stylish-silly-return-with-heart-3063005-2026-12-17",
   "https://www.hindustantimes.com/entertainment/bollywood/aamir-khan-visibly-irritated-as-fan-approaches-him-for-selfie-at-airport-he-says-you-are-disturbing-me-101797484977810.html",
@@ -1136,7 +1136,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-inches-towards-rs-200-crore-net-in-india-crosses-rs-350-crore-worldwide/articleshow/137132420.cms",
   "https://www.bollywoodhungama.com/news/bollywood/exclusive-the-koffee-with-karan-9-episode-youll-never-get-to-see-why-alia-bhatt-requested-karan-johar-to-shelve-her-episode-with-mahesh-bhatt-and-shaheen-bhatt/",
   "https://sportstar.thehindu.com/chess/magnus-carlsen-broke-rules-abused-mid-match-says-hans-niemann-controversy-world-rapid-blitz-championship/article71871155.ece",
-  "https://news.abplive.com/entertainment/celebrities/arijit-singh-ditches-car-for-scooter-to-reach-goa-concert-amid-massive-traffic-jam-video-goes-viral-1882264"
+  "https://news.abplive.com/entertainment/celebrities/arijit-singh-ditches-car-for-scooter-to-reach-goa-concert-amid-massive-traffic-jam-video-goes-viral-1882264",
+  "https://www.hindustantimes.com/entertainment/bollywood/neetu-kapoor-cheers-for-rahat-fateh-ali-khan-sings-with-pakistani-actor-humayun-saeed-at-dubai-year-end-party-riddhima-kapoor-sahni-101798608970701.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1353,10 +1354,6 @@
   }
  ],
  "songs_recent": [
-  "Madhosh",
-  "Peek A Boo",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-  "Satya Hai (From \"Golmaal 5\")",
   "Teri Meri Kahaani",
   "Tenu Sang Rakhna (From \"Jigra\")",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
@@ -1392,7 +1389,11 @@
   "Zaalima",
   "Dhun",
   "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
-  "Baliye (From \"Moonwalk\")"
+  "Baliye (From \"Moonwalk\")",
+  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+  "Arz Kiya Hai | Coke Studio Bharat",
+  "Wo Ladki - KING Version (From \"KING\")",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1470,6 +1471,10 @@
   },
   {
    "title": "Arijit Singh Ditches Car For Scooter To Reach Goa Concert Amid Massive Traffic Jam; Video Goes Viral",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Neetu Kapoor cheers for Rahat Fateh Ali Khan, sings with Pakistani actor Humayun Saeed at Dubai bash",
    "date": "2026-12-30"
   }
  ],

@@ -1,5 +1,55 @@
 [
  {
+  "id": "reel_news_am-2026-12-30",
+  "image": "posts/20261230-0634-reel_news_am-2026-12-30.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261230-063426-reel_news_am-2026-12-30.mp4",
+  "headline": "Neetu Kapoor cheers for Rahat Fateh Ali Khan, sings with Pakistani actor Humayun Saeed at Dubai bash",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Neetu Kapoor Dubai party: Rahat Fateh Ali Khan ki qawwali night 🎶\nBeti Riddhima, Reema Jain aur doston ke saath pahunchin.\nPakistani actor Humayun Saeed ke saath gaati bhi nazar aayin.\nNeetu ji ka Rahat show enjoy karna: SAHI ya GALAT? 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#NeetuKapoor #RahatFatehAliKhan #KapoorFamily #BollywoodNews #reelsindia\n\n(Neetu Kapoor, Neetu Kapoor Dubai party, Rahat Fateh Ali Khan, Humayun Saeed, Riddhima Kapoor Sahni, Reema Jain, Rahat qawwali night Dubai, Kapoor family)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/neetu-kapoor-cheers-for-rahat-fateh-ali-khan-sings-with-pakistani-actor-humayun-saeed-at-dubai-year-end-party-riddhima-kapoor-sahni-101798608970701.html",
+  "pin_comment": "Apne Kapoor family fan dost ko ye Reel bhejo 👇",
+  "songs": [
+   {
+    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+    "artist": "Shashwat Sachdev, Shahzad Ali",
+    "lang": "hindi",
+    "mood": "qawwali vibe = qawwali night"
+   },
+   {
+    "title": "Arz Kiya Hai | Coke Studio Bharat",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "mehfil feel, soft shayari"
+   },
+   {
+    "title": "Wo Ladki - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar, Anu Malik",
+    "lang": "new",
+    "mood": "party mood for Neetu"
+   },
+   {
+    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Mayur Puri",
+    "lang": "new",
+    "mood": "cheerful celebration feel"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article gives no date for the party, only that it was a year-end celebration.",
+    "Slide 1: The cover headline is about Neetu Kapoor, but the woman in the right-hand photo has a different outfit and hair colour from the woman singing on slides 2 and 4, and Neetu does not appear to be in the cover collage. Readers may take this other guest for Neetu. Check the photo, and if it isn't her, use a frame of Neetu (such as the one on slide 2 or 4) on the cover."
+   ],
+   "fixed": [
+    "29 December ko beti Riddhima → Beti Riddhima"
+   ]
+  },
+  "created_at": "2026-12-30T06:34:26+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-30",
   "image": "posts/20261230-0434-reel_break_am-2026-12-30.jpg",
   "kind": "reel",
@@ -283,50 +333,5 @@
    ]
   },
   "created_at": "2026-12-29T06:36:36+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-29",
-  "image": "posts/20261229-0434-reel_break_am-2026-12-29.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261229-043445-reel_break_am-2026-12-29.mp4",
-  "headline": "Naseeruddin Shah expresses “sincere sympathies” to Virat Kohli and Anushka Sharma after Kabini mobbing incident: “It is terrifying”",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Naseeruddin Shah ka Virat Kohli aur Anushka Sharma ko support: Kabini mobbing incident 🙏\nKabini trip pe fans ne Virat-Anushka ki gaadi gher li thi.\nShah ne kaha, mere aur mere bachchon ke saath bhi aisa hua hai.\n2018 mein Shah ne Kohli ko criticise kiya tha.\nFans ne hadd paar ki? HAAN ya NA 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#viratkohli #anushkasharma #naseeruddinshah #bollywoodnews #reelsindia\n\n(Virat Kohli Anushka Sharma, Naseeruddin Shah, Virat Kohli Kabini, Kohli mobbing video, Naseeruddin Shah on Virat Kohli, Anushka Sharma news, Kabini fans incident)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/naseeruddin-shah-expresses-sincere-sympathies-to-virat-kohli-and-anushka-sharma-after-kabini-mobbing-incident-it-is-terrifying/",
-  "pin_comment": "Apne Virat-Anushka fan dost ko ye Reel bhejo 👇",
-  "songs": [
-   {
-    "title": "Ehsaas",
-    "artist": "Faheem Abdullah, Duha Shah",
-    "lang": "hindi",
-    "mood": "gambhir, calm mood"
-   },
-   {
-    "title": "Sahiba",
-    "artist": "Aditya Rikhari",
-    "lang": "hindi",
-    "mood": "couple wala soft vibe"
-   },
-   {
-    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-    "artist": "Vishal Mishra, Raj Shekhar",
-    "lang": "new",
-    "mood": "apno ki fikar"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "jodi ke liye soft"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-29T04:34:45+00:00"
  }
 ]

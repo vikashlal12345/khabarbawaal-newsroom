@@ -8905,5 +8905,33 @@
   "viral_photo": 5,
   "cover": "window",
   "sharp": 15
+ },
+ {
+  "id": "reel_news_am-2026-12-30",
+  "key": "neetukapoordubaipartyrahatfatehalikhankiqawwalinight",
+  "kind": "reel_news_am",
+  "secs": 20.0,
+  "at": "2026-12-30T06:34:26+00:00",
+  "type": "news",
+  "bar": 5,
+  "pool": [
+   "(1 h ago) Guru Randhawa Deletes AI-Generated Picture With Guru Na",
+   "(under 1 h ago) Neetu Kapoor cheers for Rahat Fateh Ali Khan, sings wit",
+   "(1 h ago) Neetu enjoys Rahat’s show in Dubai, Pakistani actor joi"
+  ],
+  "n_stories": 3,
+  "strength": 5,
+  "pick_no": 2,
+  "age_h": 0.2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 21,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
