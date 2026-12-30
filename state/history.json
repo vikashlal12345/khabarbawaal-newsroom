@@ -509,7 +509,8 @@
   "cdf8cdd706f7",
   "efc81d761198",
   "815a6fbd0c5b",
-  "84ee5f0df549"
+  "84ee5f0df549",
+  "d5761629639f"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -663,7 +664,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-29"
+  "reel_break_night": "2026-12-30"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1060,7 +1061,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/aamir-khan-visibly-irritated-as-fan-approaches-him-for-selfie-at-airport-he-says-you-are-disturbing-me-101797484977810.html",
   "https://news.abplive.com/entertainment/celebrities/anupam-kher-recalls-working-with-salman-khan-calls-actor-a-man-with-a-large-heart-1880583",
   "https://www.hindustantimes.com/htcity/cinema/allu-arjun-assembles-hyderabad-for-india-s-first-screening-of-avengers-doomsday-101797508540921.html",
   "https://news.abplive.com/entertainment/centre-issues-advisory-to-netflix-over-sukesh-chandrashekhar-documentary-flags-juvenile-justice-act-compliance-1880620",
@@ -1139,7 +1139,8 @@
   "https://news.abplive.com/entertainment/celebrities/arijit-singh-ditches-car-for-scooter-to-reach-goa-concert-amid-massive-traffic-jam-video-goes-viral-1882264",
   "https://www.hindustantimes.com/entertainment/bollywood/neetu-kapoor-cheers-for-rahat-fateh-ali-khan-sings-with-pakistani-actor-humayun-saeed-at-dubai-year-end-party-riddhima-kapoor-sahni-101798608970701.html",
   "https://news.abplive.com/entertainment/celebrities/rajat-bedi-praises-suhana-khan-performance-in-srk-king-teases-aryan-khan-bads-of-bollywood-sequel-1882334",
-  "https://www.hindustantimes.com/entertainment/bollywood/kaveri-kapur-says-parents-shekhar-kapur-suchitra-krishnamoorthi-separation-was-godsend-recalls-putting-her-mother-on-dating-app-101798615722049.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/kaveri-kapur-says-parents-shekhar-kapur-suchitra-krishnamoorthi-separation-was-godsend-recalls-putting-her-mother-on-dating-app-101798615722049.html",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/guru-randhawa-removes-guru-nanak-dev-ji-artwork-after-criticism-says-i-never-want-to-hurt-the-sentiments-of-my-people/articleshow/137171201.cms"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1356,10 +1357,6 @@
   }
  ],
  "songs_recent": [
-  "Ehsaas",
-  "Sahiba",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
   "Jo Tum Mere Ho",
   "Khat",
   "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
@@ -1395,7 +1392,11 @@
   "Kabhi Shaam Dhale",
   "Darkhaast",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Humnava Mere",
+  "Narayan Mil Jayega",
+  "O Ragho (From \"Ramayana\")",
+  "Namami Gange (From \"Pyaade\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1485,6 +1486,10 @@
   },
   {
    "title": "Kaveri Kapur says parents Shekhar Kapur, Suchitra Krishnamoorthi's divorce was ‘godsend’, recalls getting her mother on dating app",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Guru Randhawa removes Guru Nanak Dev Ji artwork after criticism; says, 'I never want to hurt'",
    "date": "2026-12-30"
   }
  ],

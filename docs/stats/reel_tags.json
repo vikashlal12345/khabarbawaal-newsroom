@@ -8990,5 +8990,34 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2026-12-30",
+  "key": "gururandhawaapologygurunanakdevjiartworkparvivaad",
+  "kind": "reel_break_night",
+  "secs": 16.6,
+  "at": "2026-12-30T13:34:34+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Ajay Devgn, Rohit Shetty And Golmaal 5 Cast To Join Kap",
+   "(2 h ago) Dhanush’s brother and director Selvaraghavan announces ",
+   "(3 h ago) Shraddha Kapoor calls word-of-mouth appreciation for Ee",
+   "(4 h ago) ‘Sometimes We Bump Into Wrong People’: Selvaraghavan An",
+   "(under 1 h ago) Guru Randhawa removes Guru Nanak Dev Ji artwork after c",
+   "(2 h ago) Chen, Baekhyun And Xiumin To Exit 'EXO' In January 2027"
+  ],
+  "n_stories": 6,
+  "strength": 7,
+  "pick_no": 5,
+  "age_h": 0.8,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 47
  }
 ]
