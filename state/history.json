@@ -505,7 +505,8 @@
   "4c1dd33f18fd",
   "3b62fb9094bb",
   "30a412989669",
-  "98a2c93b3f4f"
+  "98a2c93b3f4f",
+  "cdf8cdd706f7"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -654,7 +655,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2026-12-30",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-29",
+  "reel_break_am": "2026-12-30",
   "reel_break_noon": "2026-12-29",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -1056,7 +1057,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-kiara-advani-insisted-sidharth-malhotra-talk-to-her-parents-the-couple-got-engaged-during-their-first-joint-family-vacation/articleshow/136806626.cms",
   "https://www.mid-day.com/entertainment/bollywood-news/article/koffee-with-karan-9-tara-sutaria-takes-a-dig-at-janhvi-kapoor-after-her-concert-jibe-23664397",
   "https://www.indiatoday.in/entertainment/ott/story/call-me-bae-2-review-ananya-panday-leads-a-stylish-silly-return-with-heart-3063005-2026-12-17",
@@ -1135,7 +1135,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-abhijeet-bhattacharya-slams-shah-rukh-khan-over-durga-puja-scene-let-me-go-to-bombay/articleshow/137131855.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-inches-towards-rs-200-crore-net-in-india-crosses-rs-350-crore-worldwide/articleshow/137132420.cms",
   "https://www.bollywoodhungama.com/news/bollywood/exclusive-the-koffee-with-karan-9-episode-youll-never-get-to-see-why-alia-bhatt-requested-karan-johar-to-shelve-her-episode-with-mahesh-bhatt-and-shaheen-bhatt/",
-  "https://sportstar.thehindu.com/chess/magnus-carlsen-broke-rules-abused-mid-match-says-hans-niemann-controversy-world-rapid-blitz-championship/article71871155.ece"
+  "https://sportstar.thehindu.com/chess/magnus-carlsen-broke-rules-abused-mid-match-says-hans-niemann-controversy-world-rapid-blitz-championship/article71871155.ece",
+  "https://news.abplive.com/entertainment/celebrities/arijit-singh-ditches-car-for-scooter-to-reach-goa-concert-amid-massive-traffic-jam-video-goes-viral-1882264"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1352,10 +1353,6 @@
   }
  ],
  "songs_recent": [
-  "Tu Mil Jaaye (From \"KING\")",
-  "Straight Up",
-  "Satya Hai (From \"Golmaal 5\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
   "Madhosh",
   "Peek A Boo",
   "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
@@ -1391,7 +1388,11 @@
   "For A Reason",
   "Azadi",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Zaalima",
+  "Dhun",
+  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
+  "Baliye (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1465,6 +1466,10 @@
   },
   {
    "title": "Magnus Carlsen swore mid-match, alleges Hans Niemann after draw at World Rapid and Blitz Chess Championship",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Arijit Singh Ditches Car For Scooter To Reach Goa Concert Amid Massive Traffic Jam; Video Goes Viral",
    "date": "2026-12-30"
   }
  ],

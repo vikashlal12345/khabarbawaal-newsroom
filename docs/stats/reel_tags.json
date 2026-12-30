@@ -8876,5 +8876,34 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-30",
+  "key": "arijitsinghscooterentryhomefestivalgoaconcerttrafficjam",
+  "kind": "reel_break_am",
+  "secs": 16.1,
+  "at": "2026-12-30T04:34:01+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Arijit Singh Ditches Car For Scooter To Reach Goa Conce",
+   "(under 1 h ago) Kriti Sanon to headline Maddock Films’ dark psychologic",
+   "(under 1 h ago) Padmini Kolhapure says niece Shraddha Kapoor has taken ",
+   "(2 h ago) Inside Genelia D'Souza and Riteish Deshmukh's Rs 70 cr ",
+   "(2 h ago) Raja Kumari opens up about women in Indian rap"
+  ],
+  "n_stories": 5,
+  "strength": 5,
+  "pick_no": 1,
+  "age_h": 0.6,
+  "photos": 2,
+  "topic": "other",
+  "kw": 7,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "feeling",
+  "viral_photo": 5,
+  "cover": "window",
+  "sharp": 15
  }
 ]
