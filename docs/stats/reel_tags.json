@@ -8841,5 +8841,40 @@
   "hook": "name_first",
   "cover": "portrait",
   "sharp": 24
+ },
+ {
+  "id": "reel_news_early-2026-12-30",
+  "key": "magnuscarlsenvshansniemannworldrapidandblitzchesschampionshi",
+  "kind": "reel_news_early",
+  "secs": 20.0,
+  "at": "2026-12-30T02:35:58+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(2 h ago) Two F-16 fighter jets collide at Arizona airport",
+   "(under 1 h ago) FBI probing theft of Google's Gemini AI model code afte",
+   "(under 1 h ago) Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "(under 1 h ago) Magnus Carlsen swore mid-match, alleges Hans Niemann af",
+   "(under 1 h ago) Google says cutting-edge AI code stolen in Christmas ha",
+   "(under 1 h ago) ‘US patience with Cuban dictatorship not unlimited’: Tr",
+   "(under 1 h ago) Delhi government on ‘cloud mine’ over Monday’s rain, ex",
+   "(6 h ago) Kapp, Tryon turn on the style as South Africa square T2",
+   "(under 1 h ago) ‘US will never seek permission to defend itself’: Trump",
+   "(under 1 h ago) Maldives president Muizzu's aide denied entry, MEA says"
+  ],
+  "n_stories": 12,
+  "strength": 3,
+  "pick_no": 4,
+  "age_h": 0.2,
+  "topic": "sports",
+  "kw": 6,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 40,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

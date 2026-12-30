@@ -1,56 +1,4 @@
 {
- "2026-11-30": {
-  "reel_news_early-2026-11-30": {
-   "tag": "🎬 REEL · 👀 KUCH NOTICE KIYA?",
-   "at": "2026-11-30T03:22:48+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-11-30": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-30T05:54:27+00:00",
-   "auto": false
-  },
-  "reel_ai_koffee-2026-11-30": {
-   "tag": "🎬 REEL · ☕ FICTIONAL AI SHOW",
-   "at": "2026-11-30T05:47:14+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-11-30": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-11-30T08:24:00+00:00",
-   "auto": false
-  },
-  "reel_ai_koffee_village-2026-11-30": {
-   "tag": "🎬 REEL · 🌾 FICTIONAL AI SHOW",
-   "at": "2026-11-30T08:19:52+00:00",
-   "auto": false
-  },
-  "reel_ai_koffee2-2026-11-30": {
-   "tag": "🎬 REEL · ☕ FICTIONAL AI SHOW",
-   "at": "2026-11-30T07:26:48+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-11-30": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-30T10:54:46+00:00",
-   "auto": false
-  },
-  "reel_ai_koffee_bhojpuri-2026-11-30": {
-   "tag": "🎬 REEL · 🌾 FICTIONAL AI SHOW",
-   "at": "2026-11-30T08:35:42+00:00",
-   "auto": false
-  },
-  "reel_break_night-2026-11-30": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-11-30T13:24:37+00:00",
-   "auto": false
-  },
-  "reel_ai_wonder-2026-11-30": {
-   "tag": "🎬 REEL · 🦸‍♀️ FICTIONAL AI HERO",
-   "at": "2026-11-30T17:36:38+00:00",
-   "auto": false
-  }
- },
  "2026-12-01": {
   "reel_news_early-2026-12-01": {
    "tag": "🎬 REEL · BOLLYWOOD",
@@ -1006,6 +954,13 @@
   "reel_break_night-2026-12-29": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-29T13:34:24+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-30": {
+  "reel_news_early-2026-12-30": {
+   "tag": "🎬 REEL · SPORTS",
+   "at": "2026-12-30T02:35:58+00:00",
    "auto": false
   }
  }

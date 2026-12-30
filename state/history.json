@@ -504,7 +504,8 @@
   "f2cd395cfc0a",
   "4c1dd33f18fd",
   "3b62fb9094bb",
-  "30a412989669"
+  "30a412989669",
+  "98a2c93b3f4f"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -651,7 +652,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-29",
+  "reel_news_early": "2026-12-30",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-29",
   "reel_break_noon": "2026-12-29",
@@ -1055,7 +1056,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/taapsee-pannu-reveals-she-was-surprised-to-feature-on-time100-next-india-2026-list-i-never-believed-that-such-a-thing-would-happen/",
   "https://www.pinkvilla.com/cinema/karan-johar-opens-up-on-his-romance-life-as-he-misses-being-in-love-says-theres-a-loneliness-1406962",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-kiara-advani-insisted-sidharth-malhotra-talk-to-her-parents-the-couple-got-engaged-during-their-first-joint-family-vacation/articleshow/136806626.cms",
   "https://www.mid-day.com/entertainment/bollywood-news/article/koffee-with-karan-9-tara-sutaria-takes-a-dig-at-janhvi-kapoor-after-her-concert-jibe-23664397",
@@ -1134,7 +1134,8 @@
   "https://www.bollywoodhungama.com/news/features/vijay-deverakonda-speaks-on-being-misunderstood-after-koffee-with-karan-backlash-i-find-it-kind-of-arrogant-to-believe/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-abhijeet-bhattacharya-slams-shah-rukh-khan-over-durga-puja-scene-let-me-go-to-bombay/articleshow/137131855.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-inches-towards-rs-200-crore-net-in-india-crosses-rs-350-crore-worldwide/articleshow/137132420.cms",
-  "https://www.bollywoodhungama.com/news/bollywood/exclusive-the-koffee-with-karan-9-episode-youll-never-get-to-see-why-alia-bhatt-requested-karan-johar-to-shelve-her-episode-with-mahesh-bhatt-and-shaheen-bhatt/"
+  "https://www.bollywoodhungama.com/news/bollywood/exclusive-the-koffee-with-karan-9-episode-youll-never-get-to-see-why-alia-bhatt-requested-karan-johar-to-shelve-her-episode-with-mahesh-bhatt-and-shaheen-bhatt/",
+  "https://sportstar.thehindu.com/chess/magnus-carlsen-broke-rules-abused-mid-match-says-hans-niemann-controversy-world-rapid-blitz-championship/article71871155.ece"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1351,10 +1352,6 @@
   }
  ],
  "songs_recent": [
-  "Soulmate",
-  "Heeriye (feat. Arijit Singh)",
-  "Judi Jodi (From \"Ramayana\")",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
   "Tu Mil Jaaye (From \"KING\")",
   "Straight Up",
   "Satya Hai (From \"Golmaal 5\")",
@@ -1390,7 +1387,11 @@
   "Tu hai kahan",
   "Pehle Bhi Main",
   "Baliye (From \"Moonwalk\")",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")"
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "For A Reason",
+  "Azadi",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1414,30 +1415,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Genelia Deshmukh Responds To Backlash Over 'Feminism' Remark, Says 'I'll Never Bow Down'",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "HBD Salman Khan: From Rs 75 first paycheck to Bollywood dominance",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Rumy Jafry’s fun rapid-fire answers: “Aditya Dhar would do justice to Hero No 1 remake”; picks Ahaan Panday for Govinda’s role in Haseena Maan Jaayegi remake; Kartik Aaryan and Varun Dhawan for Mujhse Shaadi Karogi remake",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "'Monster' first look: Salman Khan turns ruthless beast in Vamshi Paidipally actioner; release date set for May 2027",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Arbaaz Khan reveals he turned down 'Khiladi', which could have been his debut film",
-   "date": "2026-12-27"
-  },
   {
    "title": "Exclusive| Director Apoorva Lakhia on the failure of Maatrubhumi: It’s a lesson one learns to live with",
    "date": "2026-12-28"
@@ -1485,6 +1462,10 @@
   {
    "title": "EXCLUSIVE: The Koffee With Karan 9 episode you'll NEVER get to see: Why Alia Bhatt requested Karan Johar to SHELVE her episode with Mahesh Bhatt and Shaheen Bhatt",
    "date": "2026-12-29"
+  },
+  {
+   "title": "Magnus Carlsen swore mid-match, alleges Hans Niemann after draw at World Rapid and Blitz Chess Championship",
+   "date": "2026-12-30"
   }
  ],
  "claude_limit": {

@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_early-2026-12-30",
+  "image": "posts/20261230-0235-reel_news_early-2026-12-30.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261230-023558-reel_news_early-2026-12-30.mp4",
+  "headline": "Magnus Carlsen swore mid-match, alleges Hans Niemann after draw at World Rapid and Blitz Chess Championship",
+  "tag": "🎬 REEL · SPORTS",
+  "caption": "Magnus Carlsen vs Hans Niemann: World Rapid and Blitz Chess Championship mein vivaad ♟️\nNiemann ka aarop hai ki draw wale match ke beech Carlsen ne apshabd kahe.\nNiemann ne unke bartaav ki shikayat arbiter se ki.\nKhel ke beech gaali, maaf ya saza? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Sportstar (link pinned in comments 👇)\n\n#reelsindia #chess #magnuscarlsen #hansniemann #sportsnews\n\n(Magnus Carlsen, Hans Niemann, Carlsen Niemann controversy, World Rapid and Blitz Chess Championship, chess drama, chess news Hindi)",
+  "source": "Sportstar",
+  "source_url": "https://sportstar.thehindu.com/chess/magnus-carlsen-broke-rules-abused-mid-match-says-hans-niemann-controversy-world-rapid-blitz-championship/article71871155.ece",
+  "pin_comment": "Apne chess wale dost ko ye Carlsen drama bhejo 👇",
+  "songs": [
+   {
+    "title": "For A Reason",
+    "artist": "Karan Aujla & Ikky",
+    "lang": "hindi",
+    "mood": "attitude beat for rivalry"
+   },
+   {
+    "title": "Azadi",
+    "artist": "Dub Sharma, DIVINE",
+    "lang": "hindi",
+    "mood": "aggressive rap = face-off"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "villain energy, table drama"
+   },
+   {
+    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+    "artist": "Bappi Lahiri, Vikram Montrose",
+    "lang": "new",
+    "mood": "retro fight-scene vibe"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-30T02:35:58+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-29",
   "image": "posts/20261229-1334-reel_break_night-2026-12-29.jpg",
   "kind": "reel",
@@ -238,95 +283,5 @@
    "fixed": []
   },
   "created_at": "2026-12-29T04:34:45+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-29",
-  "image": "posts/20261229-0234-reel_news_early-2026-12-29.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261229-023413-reel_news_early-2026-12-29.mp4",
-  "headline": "Kaun Banega Crorepati Season 18: Amitabh Bachchan teases Golmaal 5 cast over marriage hacks; says, \"Saalgirah kabhi mat bhuliyega\"",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Amitabh Bachchan KBC 18 Golmaal 5 special episode 😄\nShow par Big B ne film ki cast se marriage hacks par baat ki.\nUnki salah: \"Saalgirah kabhi mat bhuliyega\" ❤️\nShaadi khush rakhne ka aapka hack? Ek word likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#amitabhbachchan #kbc #golmaal5 #bollywood #reelsindia\n\n(Amitabh Bachchan KBC, KBC Season 18, Golmaal 5 cast KBC, Kaun Banega Crorepati, Big B marriage advice, Golmaal 5, Amitabh Bachchan shaadi tips)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/features/kaun-banega-crorepati-season-18-amitabh-bachchan-teases-golmaal-5-cast-over-marriage-hacks-says-saalgirah-kabhi-mat-bhuliyega/",
-  "pin_comment": "Ye apne shaadi-shuda dost ko bhejo, anniversary yaad rahegi 👇",
-  "songs": [
-   {
-    "title": "Baarish Mein Tum",
-    "artist": "Neha Kakkar, Rohanpreet Singh",
-    "lang": "hindi",
-    "mood": "sweet married couple vibe"
-   },
-   {
-    "title": "Tum Se Tum Tak",
-    "artist": "Niyam",
-    "lang": "hindi",
-    "mood": "light romantic feel"
-   },
-   {
-    "title": "Satya Hai (From \"Golmaal 5\")",
-    "artist": "Yashraj Mukhate, Alok Ranjan Srivastava",
-    "lang": "new",
-    "mood": "Golmaal 5 fun moment"
-   },
-   {
-    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
-    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
-    "lang": "new",
-    "mood": "matches Golmaal cast episode"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-29T02:34:13+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-28",
-  "image": "posts/20261228-1334-reel_break_night-2026-12-28.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261228-133454-reel_break_night-2026-12-28.mp4",
-  "headline": "John Abraham says his mother no longer recognises him due to dementia",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "John Abraham ki maa ko dementia: Off Script podcast par dard bhara khulasa 💔\nMaa ab John ko nahi pehchaanti, lekin unke pita ko pehchaanti hain.\nWoh Iran se hain, par ab Persian nahi bol paati.\nUnhe Yazd-Shiraz le jaana John ka sapna tha.\nJohn aur unki maa ke liye ek word likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#johnabraham #bollywoodnews #dementia #bollywood #reelsindia\n\n(John Abraham, John Abraham mother, John Abraham maa, John Abraham dementia, John Abraham podcast, Off Script Neeraj Bhatia, John Abraham mother Iran, John Abraham Yazd Shiraz)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/john-abraham-says-his-mother-no-longer-recognises-him-as-he-opens-up-on-her-battle-with-dementia-she-recognises-my-father/articleshow/137108525.cms",
-  "pin_comment": "Apne John Abraham fan dost ko yeh Reel bhejo 👇",
-  "songs": [
-   {
-    "title": "Teri Meri Kahaani",
-    "artist": "Arijit Singh, Palak Muchhal",
-    "lang": "hindi",
-    "mood": "soft emotional rishte wali feel"
-   },
-   {
-    "title": "Tenu Sang Rakhna (From \"Jigra\")",
-    "artist": "Varun Grover, Achint",
-    "lang": "hindi",
-    "mood": "apno ko saath rakhne ka ehsaas"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "maa jeene ki wajah"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "gentle, dil chhoone wali dhun"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-28T13:34:54+00:00"
  }
 ]
