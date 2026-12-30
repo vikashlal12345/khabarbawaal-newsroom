@@ -8933,5 +8933,32 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-30",
+  "key": "aryankhanrajatbediaursuhanakhankingdekhnekebaadrajatkitareef",
+  "kind": "reel_break_noon",
+  "secs": 15.0,
+  "at": "2026-12-30T08:34:10+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Guru Randhawa faces backlash over Guru Nanak Dev's pict",
+   "(2 h ago) Kangana Ranaut, R Madhavan reunite a decade after Tanu ",
+   "(1 h ago) Saumya denies calling Naseeruddin’s Dhurandhar comments",
+   "(under 1 h ago) Rajat Bedi Praises Suhana Khan’s Performance In SRK’s ‘"
+  ],
+  "n_stories": 4,
+  "strength": 3,
+  "pick_no": 4,
+  "age_h": 0.4,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "full",
+  "sharp": 20
  }
 ]

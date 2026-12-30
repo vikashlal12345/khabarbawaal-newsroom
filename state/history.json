@@ -507,7 +507,8 @@
   "30a412989669",
   "98a2c93b3f4f",
   "cdf8cdd706f7",
-  "efc81d761198"
+  "efc81d761198",
+  "815a6fbd0c5b"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -657,7 +658,7 @@
   "reel_news_early": "2026-12-30",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-30",
-  "reel_break_noon": "2026-12-29",
+  "reel_break_noon": "2026-12-30",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1058,7 +1059,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.mid-day.com/entertainment/bollywood-news/article/koffee-with-karan-9-tara-sutaria-takes-a-dig-at-janhvi-kapoor-after-her-concert-jibe-23664397",
   "https://www.indiatoday.in/entertainment/ott/story/call-me-bae-2-review-ananya-panday-leads-a-stylish-silly-return-with-heart-3063005-2026-12-17",
   "https://www.hindustantimes.com/entertainment/bollywood/aamir-khan-visibly-irritated-as-fan-approaches-him-for-selfie-at-airport-he-says-you-are-disturbing-me-101797484977810.html",
   "https://news.abplive.com/entertainment/celebrities/anupam-kher-recalls-working-with-salman-khan-calls-actor-a-man-with-a-large-heart-1880583",
@@ -1137,7 +1137,8 @@
   "https://www.bollywoodhungama.com/news/bollywood/exclusive-the-koffee-with-karan-9-episode-youll-never-get-to-see-why-alia-bhatt-requested-karan-johar-to-shelve-her-episode-with-mahesh-bhatt-and-shaheen-bhatt/",
   "https://sportstar.thehindu.com/chess/magnus-carlsen-broke-rules-abused-mid-match-says-hans-niemann-controversy-world-rapid-blitz-championship/article71871155.ece",
   "https://news.abplive.com/entertainment/celebrities/arijit-singh-ditches-car-for-scooter-to-reach-goa-concert-amid-massive-traffic-jam-video-goes-viral-1882264",
-  "https://www.hindustantimes.com/entertainment/bollywood/neetu-kapoor-cheers-for-rahat-fateh-ali-khan-sings-with-pakistani-actor-humayun-saeed-at-dubai-year-end-party-riddhima-kapoor-sahni-101798608970701.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/neetu-kapoor-cheers-for-rahat-fateh-ali-khan-sings-with-pakistani-actor-humayun-saeed-at-dubai-year-end-party-riddhima-kapoor-sahni-101798608970701.html",
+  "https://news.abplive.com/entertainment/celebrities/rajat-bedi-praises-suhana-khan-performance-in-srk-king-teases-aryan-khan-bads-of-bollywood-sequel-1882334"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1354,10 +1355,6 @@
   }
  ],
  "songs_recent": [
-  "Teri Meri Kahaani",
-  "Tenu Sang Rakhna (From \"Jigra\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")",
   "Baarish Mein Tum",
   "Tum Se Tum Tak",
   "Satya Hai (From \"Golmaal 5\")",
@@ -1393,7 +1390,11 @@
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "Arz Kiya Hai | Coke Studio Bharat",
   "Wo Ladki - KING Version (From \"KING\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")"
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Tu Mil Jaaye (From \"KING\")",
+  "Straight Up",
+  "Wo Ladki - KING Version (From \"KING\")",
+  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1475,6 +1476,10 @@
   },
   {
    "title": "Neetu Kapoor cheers for Rahat Fateh Ali Khan, sings with Pakistani actor Humayun Saeed at Dubai bash",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Rajat Bedi Praises Suhana Khan’s Performance In SRK’s ‘King’; Teases Aryan Khan’s ‘Ba***ds Of Bollywood’ Sequel",
    "date": "2026-12-30"
   }
  ],
