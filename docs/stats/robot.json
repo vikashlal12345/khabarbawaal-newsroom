@@ -1,108 +1,4 @@
 {
- "2026-11-25": {
-  "reel_news_pm": {
-   "posts": 0,
-   "requests": 14,
-   "input": 43,
-   "output": 11352,
-   "cache_read": 30019,
-   "cache_write": 395070,
-   "value_usd": 1.7031,
-   "by_purpose": {
-    "reel news pick": {
-     "requests": 1,
-     "tokens": 62516
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 48028
-    },
-    "photo check": {
-     "requests": 2,
-     "tokens": 25663
-    },
-    "quote video": {
-     "requests": 1,
-     "tokens": 43907
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 13391
-    },
-    "people crops": {
-     "requests": 1,
-     "tokens": 8778
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 10052
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 48626
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 44649
-    },
-    "news story lines": {
-     "requests": 2,
-     "tokens": 90775
-    },
-    "proofreading": {
-     "requests": 2,
-     "tokens": 40099
-    }
-   }
-  },
-  "reel_break_night": {
-   "posts": 0,
-   "requests": 13,
-   "input": 42,
-   "output": 12606,
-   "cache_read": 47464,
-   "cache_write": 305799,
-   "value_usd": 1.3607,
-   "by_purpose": {
-    "breaking pick": {
-     "requests": 1,
-     "tokens": 63758
-    },
-    "story strength": {
-     "requests": 1,
-     "tokens": 44540
-    },
-    "photo check": {
-     "requests": 3,
-     "tokens": 40351
-    },
-    "people photos": {
-     "requests": 1,
-     "tokens": 13544
-    },
-    "cover photo": {
-     "requests": 1,
-     "tokens": 10084
-    },
-    "breaking card write": {
-     "requests": 1,
-     "tokens": 48477
-    },
-    "hook contest": {
-     "requests": 1,
-     "tokens": 48491
-    },
-    "hook meaning": {
-     "requests": 1,
-     "tokens": 44587
-    },
-    "proofreading": {
-     "requests": 3,
-     "tokens": 52079
-    }
-   }
-  }
- },
  "2026-11-26": {
   "reel_news_early": {
    "posts": 0,
@@ -11205,6 +11101,18 @@
      "tokens": 28457
     }
    }
+  }
+ },
+ "2026-12-31": {
+  "night_learn": {
+   "posts": 0,
+   "requests": 0,
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0,
+   "value_usd": 0.0,
+   "by_purpose": {}
   }
  }
 }
