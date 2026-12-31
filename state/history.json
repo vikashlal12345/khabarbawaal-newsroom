@@ -652,7 +652,7 @@
   "reel_news_pm": "2026-12-30",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-30",
+  "reel_news_am": "2026-12-31",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -1062,7 +1062,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/centre-issues-advisory-to-netflix-over-sukesh-chandrashekhar-documentary-flags-juvenile-justice-act-compliance-1880620",
   "https://www.bollywoodhungama.com/news/features/neetu-kapoor-reveals-she-takes-alia-bhatt-side-over-son-ranbir-kapoor-during-arguments/",
   "https://news.abplive.com/entertainment/celebrities/anupam-kher-calls-rajinikanth-a-phenomenon-reveals-why-he-changed-into-track-pants-to-meet-him-1880664",
   "https://indianexpress.com/article/entertainment/web-series/aryan-khan-cheeky-dig-shah-rukh-khan-filmfare-win-his-expression-when-someone-else-wins-11011080/",
@@ -1141,7 +1140,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/kaveri-kapur-says-parents-shekhar-kapur-suchitra-krishnamoorthi-separation-was-godsend-recalls-putting-her-mother-on-dating-app-101798615722049.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/guru-randhawa-removes-guru-nanak-dev-ji-artwork-after-criticism-says-i-never-want-to-hurt-the-sentiments-of-my-people/articleshow/137171201.cms",
   "https://www.hungamaexpress.com/news/58550-karan-johar-addresses-removal-of-kangana-ranauts-nepotism-remark-from-final-cut",
-  "https://www.hindustantimes.com/entertainment/bollywood/deepak-tijori-65-announces-second-marriage-to-yoga-instructor-mandeep-kaur-sandhu-101798685257822.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/deepak-tijori-65-announces-second-marriage-to-yoga-instructor-mandeep-kaur-sandhu-101798685257822.html",
+  "https://www.ndtv.com/entertainment/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-12533280"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1358,10 +1358,6 @@
   }
  ],
  "songs_recent": [
-  "Tu Mil Jaaye (From \"KING\")",
-  "On Top",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")",
   "Tu hai kahan",
   "Pehle Bhi Main",
   "Baliye (From \"Moonwalk\")",
@@ -1397,7 +1393,11 @@
   "Jo Tum Mere Ho",
   "Tere Hawaale",
   "Mangal Rang (From \"Ramayana\")",
-  "Judi Jodi (From \"Ramayana\")"
+  "Judi Jodi (From \"Ramayana\")",
+  "Khat",
+  "Hawayein",
+  "Wo Ladki - KING Version (From \"KING\")",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1475,6 +1475,10 @@
   },
   {
    "title": "Deepak Tijori, 65, announces second marriage to yoga instructor Mandeep Kaur Sandhu",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Malaika Arora Names Ex Arjun Kapoor As The Most 'Consistent' Guest On Koffee With Karan",
    "date": "2026-12-31"
   }
  ],

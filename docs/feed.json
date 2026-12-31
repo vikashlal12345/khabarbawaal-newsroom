@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_am-2026-12-31",
+  "image": "posts/20261231-0634-reel_news_am-2026-12-31.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261231-063455-reel_news_am-2026-12-31.mp4",
+  "headline": "Malaika Arora Names Ex Arjun Kapoor As The Most 'Consistent' Guest On Koffee With Karan",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Malaika Arora ne Koffee With Karan par ex Arjun Kapoor ka naam liya ☕\nShow ka sabse 'consistent' guest kaun? Malaika ka jawab: Arjun Kapoor.\nDono pehle ek couple the, isliye ye naam charcha mein hai 👀\nEx ka naam lena: COOL ya AWKWARD? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: NDTV (link pinned in comments 👇)\n\n#MalaikaArora #ArjunKapoor #KoffeeWithKaran #bollywoodnews #reelsindia\n\n(Malaika Arora, Arjun Kapoor, Koffee With Karan, Malaika Arora Arjun Kapoor, Malaika Arora Koffee With Karan, Karan Johar show, Bollywood news)",
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/entertainment/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-12533280",
+  "pin_comment": "Apne Koffee With Karan fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Khat",
+    "artist": "Navjot Ahuja",
+    "lang": "hindi",
+    "mood": "soft nod to an old bond"
+   },
+   {
+    "title": "Hawayein",
+    "artist": "Pritam, Arijit Singh",
+    "lang": "hindi",
+    "mood": "nostalgic love, past relationship feel"
+   },
+   {
+    "title": "Wo Ladki - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar, Anu Malik",
+    "lang": "new",
+    "mood": "playful vibe for light gossip"
+   },
+   {
+    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
+    "lang": "new",
+    "mood": "filmy heartbreak wink for ex talk"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-31T06:34:55+00:00"
+ },
+ {
   "id": "reel_break_am-2026-12-31",
   "image": "posts/20261231-0434-reel_break_am-2026-12-31.jpg",
   "kind": "reel",
@@ -233,55 +278,5 @@
    "fixed": []
   },
   "created_at": "2026-12-30T08:34:10+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-30",
-  "image": "posts/20261230-0634-reel_news_am-2026-12-30.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261230-063426-reel_news_am-2026-12-30.mp4",
-  "headline": "Neetu Kapoor cheers for Rahat Fateh Ali Khan, sings with Pakistani actor Humayun Saeed at Dubai bash",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Neetu Kapoor Dubai party: Rahat Fateh Ali Khan ki qawwali night 🎶\nBeti Riddhima, Reema Jain aur doston ke saath pahunchin.\nPakistani actor Humayun Saeed ke saath gaati bhi nazar aayin.\nNeetu ji ka Rahat show enjoy karna: SAHI ya GALAT? 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#NeetuKapoor #RahatFatehAliKhan #KapoorFamily #BollywoodNews #reelsindia\n\n(Neetu Kapoor, Neetu Kapoor Dubai party, Rahat Fateh Ali Khan, Humayun Saeed, Riddhima Kapoor Sahni, Reema Jain, Rahat qawwali night Dubai, Kapoor family)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/neetu-kapoor-cheers-for-rahat-fateh-ali-khan-sings-with-pakistani-actor-humayun-saeed-at-dubai-year-end-party-riddhima-kapoor-sahni-101798608970701.html",
-  "pin_comment": "Apne Kapoor family fan dost ko ye Reel bhejo 👇",
-  "songs": [
-   {
-    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-    "artist": "Shashwat Sachdev, Shahzad Ali",
-    "lang": "hindi",
-    "mood": "qawwali vibe = qawwali night"
-   },
-   {
-    "title": "Arz Kiya Hai | Coke Studio Bharat",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "mehfil feel, soft shayari"
-   },
-   {
-    "title": "Wo Ladki - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar, Anu Malik",
-    "lang": "new",
-    "mood": "party mood for Neetu"
-   },
-   {
-    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Mayur Puri",
-    "lang": "new",
-    "mood": "cheerful celebration feel"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The article gives no date for the party, only that it was a year-end celebration.",
-    "Slide 1: The cover headline is about Neetu Kapoor, but the woman in the right-hand photo has a different outfit and hair colour from the woman singing on slides 2 and 4, and Neetu does not appear to be in the cover collage. Readers may take this other guest for Neetu. Check the photo, and if it isn't her, use a frame of Neetu (such as the one on slide 2 or 4) on the cover."
-   ],
-   "fixed": [
-    "29 December ko beti Riddhima → Beti Riddhima"
-   ]
-  },
-  "created_at": "2026-12-30T06:34:26+00:00"
  }
 ]

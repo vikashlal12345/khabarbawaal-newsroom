@@ -9079,5 +9079,36 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 33
+ },
+ {
+  "id": "reel_news_am-2026-12-31",
+  "key": "malaikaaroranekoffeewithkaranparexarjunkapoorkanaamliya",
+  "kind": "reel_news_am",
+  "secs": 19.7,
+  "at": "2026-12-31T06:34:55+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Malaika Arora Names Ex Arjun Kapoor As The Most 'Consis",
+   "(under 1 h ago) Yeh Hai Mohabbatein actress Krishna Mukherjee and Chira",
+   "(under 1 h ago) From a ₹1900-crore blockbuster to a film that streamed ",
+   "(2 h ago) King box office Day 7: Shah Rukh Khan film earns Rs 410",
+   "(3 h ago) King Box Office: Shah Rukh Khan film earns Rs. 10.50 Cr"
+  ],
+  "n_stories": 5,
+  "strength": 8,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "gossip",
+  "kw": 7,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 42,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]
