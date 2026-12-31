@@ -667,7 +667,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2026-12-30"
+  "reel_break_night": "2026-12-31"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1064,7 +1064,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://indianexpress.com/article/entertainment/web-series/aryan-khan-cheeky-dig-shah-rukh-khan-filmfare-win-his-expression-when-someone-else-wins-11011080/",
   "https://www.hindustantimes.com/entertainment/bollywood/making-films-in-golmaal-franchise-a-responsibility-says-rohit-shetty-101797588604609.html",
   "https://www.msn.com/en-in/entertainment/celebrities/koffee-with-karan-9-sara-and-tara-s-viral-one-liners-rock-internet/ar-AA2jRw6T",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-vs-gunmaaster-g9-box-office-collections-day-15-vs-day-22-shraddha-kapoor-film-nets-rs-109-10-cr-in-india-emraan-hashmi-starrer-ends-week-3-at-rs-78-l/articleshow/136866369.cms",
@@ -1143,7 +1142,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/deepak-tijori-65-announces-second-marriage-to-yoga-instructor-mandeep-kaur-sandhu-101798685257822.html",
   "https://www.ndtv.com/entertainment/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-12533280",
   "https://news.abplive.com/entertainment/celebrities/salman-khan-team-hasn-t-contacted-me-or-sent-money-for-treatment-dinesh-shailendra-wife-natasha-1882446",
-  "https://news.abplive.com/entertainment/ranbir-kapoor-s-ramayana-screening-in-bihar-village-brings-together-3-000-people-video-goes-viral-watch-1882468"
+  "https://news.abplive.com/entertainment/ranbir-kapoor-s-ramayana-screening-in-bihar-village-brings-together-3-000-people-video-goes-viral-watch-1882468",
+  "https://www.indiatvnews.com/entertainment/news/karan-johar-to-return-to-direction-in-2027-bids-goodbye-to-koffee-with-karan-2026-12-31-1063315"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1360,10 +1360,6 @@
   }
  ],
  "songs_recent": [
-  "For A Reason",
-  "Azadi",
-  "Gabbar Singh (From \"Hero Ki Horrorine\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
   "Zaalima",
   "Dhun",
   "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
@@ -1399,7 +1395,11 @@
   "Khat",
   "Teri Meri Kahaani",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "O Ragho (From \"Ramayana\")"
+  "O Ragho (From \"Ramayana\")",
+  "Tera Hoke Rahoon",
+  "Zamaana Lage (From \"Metro ... In Dino\")",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1489,6 +1489,10 @@
   },
   {
    "title": "Ranbir Kapoor's 'Ramayana' Screening In Bihar Brings Together 3,000 People; Video Goes Viral: WATCH",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Karan Johar to return to direction in 2027, bids goodbye to Koffee With Karan: 'I'll miss it'",
    "date": "2026-12-31"
   }
  ],

@@ -9158,5 +9158,34 @@
   ],
   "n_stories": 5,
   "strength": 6
+ },
+ {
+  "id": "reel_break_night-2026-12-31",
+  "key": "karanjoharnekoffeewithkaranhostkeroopmeingoodbyeaur2027direc",
+  "kind": "reel_break_night",
+  "secs": 15.4,
+  "at": "2026-12-31T13:34:38+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Karan Johar to return to direction in 2027, bids goodby",
+   "(under 1 h ago) ‘Jumanji: Open World’ movie review: For a final throw o",
+   "(1 h ago) Rajinikanth and Suriya’s earn Rs 850 cr each, power Tam",
+   "(3 h ago) Kriti Kharbanda humorously tackles marriage trouble rum",
+   "(3 h ago) Margot Robbie Locked To Lead Pirates of The Caribbean 6"
+  ],
+  "n_stories": 5,
+  "strength": 7,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 21
  }
 ]

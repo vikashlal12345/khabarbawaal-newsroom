@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_night-2026-12-31",
+  "image": "posts/20261231-1334-reel_break_night-2026-12-31.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261231-133438-reel_break_night-2026-12-31.mp4",
+  "headline": "Karan Johar to return to direction in 2027, bids goodbye to Koffee With Karan: 'I'll miss it'",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Karan Johar ne Koffee With Karan host ke roop mein goodbye aur 2027 direction comeback par likha ☕🎬\nShow se kaafi kuch mila, \"a fair share of trouble\" bhi\n2027 mein phir director ki kursi sambhalenge\nLikha: debutant jaisa excited aur nervous hoon\nKoffee With Karan miss karoge? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: India TV News (link pinned in comments 👇)\n\n#reelsindia #karanjohar #koffeewithkaran #bollywood #bollywoodnews\n\n(Karan Johar, Koffee With Karan, Koffee With Karan goodbye, Karan Johar Koffee With Karan trouble, Karan Johar director comeback 2027, Karan Johar note, Rocky Aur Rani Kii Prem Kahaani, Dharma Productions)",
+  "source": "India TV News",
+  "source_url": "https://www.indiatvnews.com/entertainment/news/karan-johar-to-return-to-direction-in-2027-bids-goodbye-to-koffee-with-karan-2026-12-31-1063315",
+  "pin_comment": "Apne Karan Johar fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Tera Hoke Rahoon",
+    "artist": "Arijit Singh",
+    "lang": "hindi",
+    "mood": "soft farewell feel"
+   },
+   {
+    "title": "Zamaana Lage (From \"Metro ... In Dino\")",
+    "artist": "Pritam, Arijit Singh",
+    "lang": "hindi",
+    "mood": "nostalgic, show ki yaadein"
+   },
+   {
+    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+    "artist": "Vishal Mishra, Raj Shekhar",
+    "lang": "new",
+    "mood": "pyaara show, dil se judav"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "emotional goodbye vibe"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-31T13:34:38+00:00"
+ },
+ {
   "id": "reel_news_pm-2026-12-31",
   "image": "posts/20261231-1036-reel_news_pm-2026-12-31.jpg",
   "kind": "reel",
@@ -226,99 +271,5 @@
    "fixed": []
   },
   "created_at": "2026-12-31T02:33:49+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-30",
-  "image": "posts/20261230-1334-reel_break_night-2026-12-30.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261230-133434-reel_break_night-2026-12-30.mp4",
-  "headline": "Guru Randhawa removes Guru Nanak Dev Ji artwork after criticism; says, 'I never want to hurt'",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Guru Randhawa apology: Guru Nanak Dev Ji artwork par vivaad 🙏\nArtwork mein Guru Nanak Dev Ji singer ko gale lagate dikhe.\nRandhawa bole, stadium show se pehle fan ne diya tha; criticism ke baad post delete ki.\nUnhone likha: 'Nothing is above my Waheguru'.\nGuru Randhawa ki maafi kaafi hai? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#gururandhawa #gurunanakdevji #punjabisinger #viralnews #reelsindia\n\n(Guru Randhawa, Guru Randhawa apology, Guru Randhawa maafi, Guru Randhawa artwork, Guru Nanak Dev Ji artwork, Guru Randhawa controversy, Punjabi singer Guru Randhawa, Waheguru)",
-  "source": "Times of India",
-  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/guru-randhawa-removes-guru-nanak-dev-ji-artwork-after-criticism-says-i-never-want-to-hurt-the-sentiments-of-my-people/articleshow/137171201.cms",
-  "pin_comment": "Apne Guru Randhawa fan dost ko ye khabar bhejo 👇",
-  "songs": [
-   {
-    "title": "Humnava Mere",
-    "artist": "Jubin Nautiyal",
-    "lang": "hindi",
-    "mood": "shaant, serious tone"
-   },
-   {
-    "title": "Narayan Mil Jayega",
-    "artist": "Payal Dev, Jubin Nautiyal",
-    "lang": "hindi",
-    "mood": "bhakti wala calm feel"
-   },
-   {
-    "title": "O Ragho (From \"Ramayana\")",
-    "artist": "Shubham Shirule, Kumar Vishwas",
-    "lang": "new",
-    "mood": "shraddha bhara shaant mood"
-   },
-   {
-    "title": "Namami Gange (From \"Pyaade\")",
-    "artist": "Vickey Prasad, Sanjay Dhoopa Mishra",
-    "lang": "new",
-    "mood": "respectful calm background"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": [
-    "Guru bole → Randhawa bole"
-   ]
-  },
-  "created_at": "2026-12-30T13:34:34+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-30",
-  "image": "posts/20261230-1036-reel_news_pm-2026-12-30.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261230-103654-reel_news_pm-2026-12-30.mp4",
-  "headline": "Kaveri Kapur says parents Shekhar Kapur, Suchitra Krishnamoorthi's divorce was ‘godsend’, recalls getting her mother on dating app",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Kaveri Kapur ne parents Shekhar Kapur aur Suchitra Krishnamoorthi ke divorce par khulkar baat ki 💔\nUnhone divorce ko 'godsend' yaani raahat bataya.\nKaveri ke mutabik, parents ki mushkil shaadi ne unhe divorce se zyada affect kiya.\nUnhone apni maa ko dating app par laane ka kissa bhi yaad kiya.\nRishta nibhana ya sukoon? Ek word likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#KaveriKapur #ShekharKapur #SuchitraKrishnamoorthi #Bollywood #reelsindia\n\n(Kaveri Kapur, Shekhar Kapur, Suchitra Krishnamoorthi, Kaveri Kapur parents divorce, Shekhar Kapur daughter, Bollywood family news)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/kaveri-kapur-says-parents-shekhar-kapur-suchitra-krishnamoorthi-separation-was-godsend-recalls-putting-her-mother-on-dating-app-101798615722049.html",
-  "pin_comment": "Ye kisi aise dost ko bhejo jo family ko samajhta hai 👇",
-  "songs": [
-   {
-    "title": "Kabhi Shaam Dhale",
-    "artist": "Jaani, Mohammad Faiz",
-    "lang": "hindi",
-    "mood": "gentle, emotional family memory"
-   },
-   {
-    "title": "Darkhaast",
-    "artist": "Mithoon, Arijit Singh, Sunidhi Chauhan, Sayeed Quadri",
-    "lang": "hindi",
-    "mood": "soft tone for personal story"
-   },
-   {
-    "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "calm, maa-beti warmth"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "maa-beti bond"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": [
-    "maa ko dating karwayi → maa ko dating app join karwaya"
-   ]
-  },
-  "created_at": "2026-12-30T10:36:54+00:00"
  }
 ]
