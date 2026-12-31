@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_break_am-2026-12-31",
+  "image": "posts/20261231-0434-reel_break_am-2026-12-31.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261231-043441-reel_break_am-2026-12-31.mp4",
+  "headline": "Deepak Tijori, 65, announces second marriage to yoga instructor Mandeep Kaur Sandhu",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Deepak Tijori second marriage: Mandeep Kaur Sandhu ke saath doosri shaadi ❤️\nDulhan Mandeep Mumbai ki yoga instructor hain aur 2018 mein Mrs India Worldwide bani thi.\nJoint post mein likha: shaadi ko doosra mauka dena zindagi ka sabse bada turning point nikla.\nPyaar ki koi umar hoti hai? HAAN ya NA likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#DeepakTijori #MandeepKaurSandhu #SecondMarriage #MrsIndiaWorldwide #reelsindia\n\n(Deepak Tijori, Deepak Tijori second marriage, Deepak Tijori wife, Deepak Tijori wedding, Mandeep Kaur Sandhu, Deepak Tijori dulhan, Mrs India Worldwide 2018, Mumbai yoga instructor)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/deepak-tijori-65-announces-second-marriage-to-yoga-instructor-mandeep-kaur-sandhu-101798685257822.html",
+  "pin_comment": "Apne Deepak Tijori fan dost ko ye shaadi wali khabar bhejo 👇",
+  "songs": [
+   {
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "lang": "hindi",
+    "mood": "soft love for new couple"
+   },
+   {
+    "title": "Tere Hawaale",
+    "artist": "Pritam, Arijit Singh",
+    "lang": "hindi",
+    "mood": "romantic surrender, shaadi feel"
+   },
+   {
+    "title": "Mangal Rang (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Arijit Singh",
+    "lang": "new",
+    "mood": "auspicious wedding vibe"
+   },
+   {
+    "title": "Judi Jodi (From \"Ramayana\")",
+    "artist": "A.R. Rahman, Kumar Vishwas",
+    "lang": "new",
+    "mood": "jodi ban gayi moment"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The sources disagree on the quote: Moneycontrol has 'He showed me' and ABP has 'She showed me', so it is not certain Deepak wrote it. Both fit a post announcing the marriage, and Moneycontrol calls it a joint post.",
+    "Fact corrected to match the article: Same as the caption: the quote comes from the joint Instagram post and may be Mandeep's words, so it shouldn't be attributed to Deepak alone."
+   ],
+   "fixed": [
+    "Deepak ne likha: → Joint post mein likha:",
+    "Deepak: Doosra mauka → Joint post: Doosra mauka"
+   ]
+  },
+  "created_at": "2026-12-31T04:34:41+00:00"
+ },
+ {
   "id": "reel_news_early-2026-12-31",
   "image": "posts/20261231-0233-reel_news_early-2026-12-31.jpg",
   "kind": "reel",
@@ -232,95 +283,5 @@
    ]
   },
   "created_at": "2026-12-30T06:34:26+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-30",
-  "image": "posts/20261230-0434-reel_break_am-2026-12-30.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261230-043401-reel_break_am-2026-12-30.mp4",
-  "headline": "Arijit Singh Ditches Car For Scooter To Reach Goa Concert Amid Massive Traffic Jam; Video Goes Viral",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Arijit Singh scooter entry | Home Festival Goa concert traffic jam 🛵\nHome Festival ki bheed se Goa ki sadkein jam, Arijit car chhodkar scooter se nikle.\nWardrobe change ka time nahi mila, unhi kapdon mein stage par pahunche.\nStage se raasta dene walon ko kaha thank you 🎤\nArijit ki is simplicity ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ABP Live (link pinned in comments 👇)\n\n#arijitsingh #homefestival #goa #arijitsinghconcert #reelsindia\n\n(Arijit Singh, Arijit Singh scooter entry, Arijit Singh scooter video, Arijit Singh Goa concert, Home Festival Goa, Goa traffic jam, Arijit Singh concert)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/arijit-singh-ditches-car-for-scooter-to-reach-goa-concert-amid-massive-traffic-jam-video-goes-viral-1882264",
-  "pin_comment": "Apne Arijit Singh fan dost ko ye Reel bhejo 👇",
-  "songs": [
-   {
-    "title": "Zaalima",
-    "artist": "Arijit Singh, Harshdeep Kaur",
-    "lang": "hindi",
-    "mood": "Arijit ki awaaz, fan vibe"
-   },
-   {
-    "title": "Dhun",
-    "artist": "Mithoon, Arijit Singh",
-    "lang": "hindi",
-    "mood": "Arijit concert wala feel"
-   },
-   {
-    "title": "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
-    "artist": "Harshavardhan Rameshwar, Raqueeb Alam",
-    "lang": "new",
-    "mood": "hype entry, jam paar"
-   },
-   {
-    "title": "Baliye (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "masti bhara safar"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-30T04:34:01+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-30",
-  "image": "posts/20261230-0235-reel_news_early-2026-12-30.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261230-023558-reel_news_early-2026-12-30.mp4",
-  "headline": "Magnus Carlsen swore mid-match, alleges Hans Niemann after draw at World Rapid and Blitz Chess Championship",
-  "tag": "🎬 REEL · SPORTS",
-  "caption": "Magnus Carlsen vs Hans Niemann: World Rapid and Blitz Chess Championship mein vivaad ♟️\nNiemann ka aarop hai ki draw wale match ke beech Carlsen ne apshabd kahe.\nNiemann ne unke bartaav ki shikayat arbiter se ki.\nKhel ke beech gaali, maaf ya saza? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Sportstar (link pinned in comments 👇)\n\n#reelsindia #chess #magnuscarlsen #hansniemann #sportsnews\n\n(Magnus Carlsen, Hans Niemann, Carlsen Niemann controversy, World Rapid and Blitz Chess Championship, chess drama, chess news Hindi)",
-  "source": "Sportstar",
-  "source_url": "https://sportstar.thehindu.com/chess/magnus-carlsen-broke-rules-abused-mid-match-says-hans-niemann-controversy-world-rapid-blitz-championship/article71871155.ece",
-  "pin_comment": "Apne chess wale dost ko ye Carlsen drama bhejo 👇",
-  "songs": [
-   {
-    "title": "For A Reason",
-    "artist": "Karan Aujla & Ikky",
-    "lang": "hindi",
-    "mood": "attitude beat for rivalry"
-   },
-   {
-    "title": "Azadi",
-    "artist": "Dub Sharma, DIVINE",
-    "lang": "hindi",
-    "mood": "aggressive rap = face-off"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "villain energy, table drama"
-   },
-   {
-    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
-    "artist": "Bappi Lahiri, Vikram Montrose",
-    "lang": "new",
-    "mood": "retro fight-scene vibe"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-30T02:35:58+00:00"
  }
 ]

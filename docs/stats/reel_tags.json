@@ -9049,5 +9049,35 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2026-12-31",
+  "key": "deepaktijorisecondmarriagemandeepkaursandhukesaathdoosrishaa",
+  "kind": "reel_break_am",
+  "secs": 16.6,
+  "at": "2026-12-31T04:34:41+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) As strong as Rhea Chakraborty: Karan Johar's big praise",
+   "(1 h ago) Deepak Tijori, 65, announces second marriage to yoga in",
+   "(3 h ago) Deepak Tijori announces second marriage",
+   "(under 1 h ago) ‘Aashiqui’ Actor Deepak Tijori Announces Second Marriag",
+   "(1 h ago) King worldwide box office collection day 7: Shah Rukh K",
+   "(2 h ago) Will Shah Rukh Khan Appear On 'Koffee With Karan 9' Fin",
+   "(3 h ago) SRK weighs in on next film; signs director Nelson Dilip"
+  ],
+  "n_stories": 7,
+  "strength": 6,
+  "pick_no": 2,
+  "age_h": 1.4,
+  "photos": 2,
+  "topic": "couple_family",
+  "kw": 8,
+  "relate": "twist",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 33
  }
 ]
