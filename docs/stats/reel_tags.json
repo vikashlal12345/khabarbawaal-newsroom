@@ -9110,5 +9110,35 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2026-12-31",
+  "key": "geetkarshailendrakebetedineshshailendrakimadadpatninatashash",
+  "kind": "reel_break_noon",
+  "secs": 15.3,
+  "at": "2026-12-31T08:33:59+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Shah Rukh Khan's 'King' makers issue newspaper apology",
+   "(under 1 h ago) Eetha Box Office: Shraddha Kapoor's film collects Rs 1.",
+   "(1 h ago) King box office collection day 7: Shah Rukh Khan film e",
+   "(2 h ago) Kusha Kapila To Address 'Paani Pairon Pe' Row, Says Apo",
+   "(2 h ago) ‘Salman Khan’s Team Hasn’t Contacted Me Or Sent Money F",
+   "(2 h ago) From a ₹1900-crore blockbuster to a film that streamed ",
+   "(3 h ago) Koffee With Karan 9 Finale: Is Shah Rukh Khan returning"
+  ],
+  "n_stories": 7,
+  "strength": 7,
+  "pick_no": 5,
+  "age_h": 1.9,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "window",
+  "sharp": 23
  }
 ]
