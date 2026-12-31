@@ -9019,5 +9019,35 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 47
+ },
+ {
+  "id": "reel_news_early-2026-12-31",
+  "key": "karanjoharonkanganaranautkanepotismremark",
+  "kind": "reel_news_early",
+  "secs": 19.0,
+  "at": "2026-12-31T02:33:49+00:00",
+  "type": "news",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) Karan Johar addresses removal of Kangana Ranaut's 'nepo",
+   "(1 h ago) Deepak Tijori announces second marriage",
+   "(8 h ago) Shah Rukh Khan in talks with Jailer 2 director Nelson; ",
+   "(1 h ago) SRK weighs in on next film; signs director Nelson Dilip"
+  ],
+  "n_stories": 4,
+  "strength": 6,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "gossip",
+  "kw": 6,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "viral_photo": 6,
+  "cover": "window",
+  "sharp": 26,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

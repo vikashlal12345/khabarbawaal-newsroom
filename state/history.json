@@ -657,7 +657,7 @@
   "reel_news_aft": "2026-11-19",
   "reel_poll": "2026-10-19",
   "reel_official": "2026-10-28",
-  "reel_news_early": "2026-12-30",
+  "reel_news_early": "2026-12-31",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2026-12-30",
   "reel_break_noon": "2026-12-30",
@@ -1061,7 +1061,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/anupam-kher-recalls-working-with-salman-khan-calls-actor-a-man-with-a-large-heart-1880583",
   "https://www.hindustantimes.com/htcity/cinema/allu-arjun-assembles-hyderabad-for-india-s-first-screening-of-avengers-doomsday-101797508540921.html",
   "https://news.abplive.com/entertainment/centre-issues-advisory-to-netflix-over-sukesh-chandrashekhar-documentary-flags-juvenile-justice-act-compliance-1880620",
   "https://www.bollywoodhungama.com/news/features/neetu-kapoor-reveals-she-takes-alia-bhatt-side-over-son-ranbir-kapoor-during-arguments/",
@@ -1140,7 +1139,8 @@
   "https://www.hindustantimes.com/entertainment/bollywood/neetu-kapoor-cheers-for-rahat-fateh-ali-khan-sings-with-pakistani-actor-humayun-saeed-at-dubai-year-end-party-riddhima-kapoor-sahni-101798608970701.html",
   "https://news.abplive.com/entertainment/celebrities/rajat-bedi-praises-suhana-khan-performance-in-srk-king-teases-aryan-khan-bads-of-bollywood-sequel-1882334",
   "https://www.hindustantimes.com/entertainment/bollywood/kaveri-kapur-says-parents-shekhar-kapur-suchitra-krishnamoorthi-separation-was-godsend-recalls-putting-her-mother-on-dating-app-101798615722049.html",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/guru-randhawa-removes-guru-nanak-dev-ji-artwork-after-criticism-says-i-never-want-to-hurt-the-sentiments-of-my-people/articleshow/137171201.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/guru-randhawa-removes-guru-nanak-dev-ji-artwork-after-criticism-says-i-never-want-to-hurt-the-sentiments-of-my-people/articleshow/137171201.cms",
+  "https://www.hungamaexpress.com/news/58550-karan-johar-addresses-removal-of-kangana-ranauts-nepotism-remark-from-final-cut"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1357,10 +1357,6 @@
   }
  ],
  "songs_recent": [
-  "Jo Tum Mere Ho",
-  "Khat",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
   "His Aura Hits You",
   "Tu Mil Jaaye (From \"KING\")",
   "Soul Of Yellamma (From \"Yellamma\") [Hindi]",
@@ -1396,7 +1392,11 @@
   "Humnava Mere",
   "Narayan Mil Jayega",
   "O Ragho (From \"Ramayana\")",
-  "Namami Gange (From \"Pyaade\")"
+  "Namami Gange (From \"Pyaade\")",
+  "Alfaaz",
+  "Khairiyat",
+  "Satya Hai (From \"Golmaal 5\")",
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1420,30 +1420,6 @@
   "2115105371945922853"
  ],
  "reel_news_recent": [
-  {
-   "title": "Exclusive| Director Apoorva Lakhia on the failure of Maatrubhumi: It’s a lesson one learns to live with",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Sara Ali Khan buys her first home; performs Ganesh Puja - WATCH",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Indian Idol Legends Return Winner: Sayli Kamble Patil And Ashish Kulkarni Lift Trophy",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "'King' box office collectiond ay 5 (LIVE)",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Baawri trailer: Taapsee Pannu and Sakshi Tanwar play cop saas-bahu duo in murder mystery",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "John Abraham says his mother no longer recognises him due to dementia",
-   "date": "2026-12-28"
-  },
   {
    "title": "Kaun Banega Crorepati Season 18: Amitabh Bachchan teases Golmaal 5 cast over marriage hacks; says, \"Saalgirah kabhi mat bhuliyega\"",
    "date": "2026-12-29"
@@ -1491,6 +1467,10 @@
   {
    "title": "Guru Randhawa removes Guru Nanak Dev Ji artwork after criticism; says, 'I never want to hurt'",
    "date": "2026-12-30"
+  },
+  {
+   "title": "Karan Johar addresses removal of Kangana Ranaut's 'nepotism' remark from final cut",
+   "date": "2026-12-31"
   }
  ],
  "claude_limit": {

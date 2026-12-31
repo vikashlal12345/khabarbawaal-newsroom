@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_news_early-2026-12-31",
+  "image": "posts/20261231-0233-reel_news_early-2026-12-31.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20261231-023349-reel_news_early-2026-12-31.mp4",
+  "headline": "Karan Johar addresses removal of Kangana Ranaut's 'nepotism' remark from final cut",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Karan Johar on Kangana Ranaut ka 'nepotism' remark 👀\nFinal cut se remark hatane ke mudde par Karan ne ab baat ki hai.\nKangana aur 'nepotism' wali behas phir charcha mein.\nRemark hatana sahi hota? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: hungamaexpress (link pinned in comments 👇)\n\n#reelsindia #karanjohar #kanganaranaut #koffeewithkaran #bollywoodnews\n\n(Karan Johar Kangana Ranaut, Kangana nepotism remark, Koffee With Karan, Karan Johar nepotism, Kangana Ranaut, Karan Johar latest news)",
+  "source": "hungamaexpress",
+  "source_url": "https://www.hungamaexpress.com/news/58550-karan-johar-addresses-removal-of-kangana-ranauts-nepotism-remark-from-final-cut",
+  "pin_comment": "Apne Koffee With Karan fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Alfaaz",
+    "artist": "Hamza Malik, Zain Zohaib",
+    "lang": "hindi",
+    "mood": "words wali behas = Alfaaz"
+   },
+   {
+    "title": "Khairiyat",
+    "artist": "Pritam, Arijit Singh",
+    "lang": "hindi",
+    "mood": "calm, thoughtful tone"
+   },
+   {
+    "title": "Satya Hai (From \"Golmaal 5\")",
+    "artist": "Yashraj Mukhate, Alok Ranjan Srivastava",
+    "lang": "new",
+    "mood": "sach wali baat, playful"
+   },
+   {
+    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+    "artist": "Himesh Reshammiya",
+    "lang": "new",
+    "mood": "slow dramatic background"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2026-12-31T02:33:49+00:00"
+ },
+ {
   "id": "reel_break_night-2026-12-30",
   "image": "posts/20261230-1334-reel_break_night-2026-12-30.jpg",
   "kind": "reel",

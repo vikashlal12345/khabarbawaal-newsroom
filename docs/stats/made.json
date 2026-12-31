@@ -1,36 +1,4 @@
 {
- "2026-12-01": {
-  "reel_news_early-2026-12-01": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-12-01T03:30:32+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-12-01": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-12-01T05:54:09+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-12-01": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-12-01T08:24:44+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-12-01": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-12-01T10:54:11+00:00",
-   "auto": false
-  },
-  "reel_break_night-2026-12-01": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-12-01T13:24:43+00:00",
-   "auto": false
-  },
-  "reel_ai_mahila2-2026-12-01": {
-   "tag": "🎬 REEL · 🤖 FICTIONAL AI CITIZENS",
-   "at": "2026-12-01T14:29:45+00:00",
-   "auto": false
-  }
- },
  "2026-12-02": {
   "reel_news_early-2026-12-02": {
    "tag": "🎬 REEL · WORLD",
@@ -986,6 +954,13 @@
   "reel_break_night-2026-12-30": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-30T13:34:34+00:00",
+   "auto": false
+  }
+ },
+ "2026-12-31": {
+  "reel_news_early-2026-12-31": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2026-12-31T02:33:49+00:00",
    "auto": false
   }
  }

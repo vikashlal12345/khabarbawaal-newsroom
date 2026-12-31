@@ -1,20 +1,11 @@
 {
- "at": "2026-12-31T00:31:48+00:00",
+ "at": "2026-12-31T02:34:10+00:00",
  "known": {
-  "https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026": "2026-12-31T00:31:48+00:00",
-  "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026": "2026-12-31T00:31:48+00:00",
-  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026": "2026-12-31T00:31:48+00:00",
-  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026": "2026-12-31T00:31:48+00:00",
-  "https://www.aajtak.in/india/maharashtra/story/bombay-hc-permits-26-weeks-pregnant-unmarried-dental-student-abortion-ntc-drmt-rptc-2734388-2026-12-30": "2026-12-30T00:31:52+00:00",
-  "https://www.aajtak.in/uttar-pradesh/story/mainpuri-10-year-old-naitik-murder-accuse-encounter-injured-arrest-ntc-drmt-dskc-2734387-2026-12-30": "2026-12-30T00:31:52+00:00",
+  "https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026": "2026-12-31T02:34:10+00:00",
+  "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026": "2026-12-31T02:34:10+00:00",
+  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026": "2026-12-31T02:34:10+00:00",
+  "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026": "2026-12-31T02:34:10+00:00",
   "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss": "2026-12-30T02:36:10+00:00",
-  "https://www.indiatoday.in/world/story/trumps-paid-truth-social-posts-access-likely-violates-constitution-us-judge-says-3071332-2026-12-30": "2026-12-30T00:31:52+00:00",
-  "https://www.deccanherald.com/india/karnataka/hubballi-ankola-rail-line-pralhad-joshi-karnataka-bjp-mps-meet-union-ministers-4271787": "2026-12-30T00:31:52+00:00",
-  "https://www.deccanherald.com/india/karnataka/karnataka-special-postal-cover-for-vijayapura-kadlekayi-parishe-4271792": "2026-12-30T00:31:52+00:00",
-  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/": "2026-12-30T00:31:52+00:00",
-  "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss": "2026-12-30T00:31:52+00:00",
-  "https://www.deccanherald.com/india/karnataka/bengaluru-mysuru-highway-fewer-mishaps-deaths-up-22-in-one-year-4271799": "2026-12-30T00:31:52+00:00",
-  "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss": "2026-12-30T00:31:52+00:00",
   "https://www.aajtak.in/india/news/story/delh-ncr-new-year-weather-western-disturbance-dense-fog-snowfall-north-india-flight-train-updates-ntc-aktw-rptc-2734403-2026-12-30": "2026-12-30T02:36:10+00:00",
   "https://www.aajtak.in/technology/tech-news/story/google-gemini-ai-cyber-attack-code-stolen-ttecr-dskc-2734400-2026-12-30": "2026-12-30T02:36:10+00:00",
   "https://www.aajtak.in/india/news/story/surat-diamond-baron-savji-dholakia-nephews-gift-bmw-cars-gold-coins-employees-ntc-aktw-dskc-2734398-2026-12-30": "2026-12-30T02:36:10+00:00",
@@ -80,18 +71,29 @@
   "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss": "2026-12-31T00:31:48+00:00",
   "https://www.deccanherald.com/india/karnataka/bengaluru/bye-bye-chaos-hello-bliss-for-many-bengalureans-as-they-head-out-4273021": "2026-12-31T00:31:48+00:00",
   "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss": "2026-12-31T00:31:48+00:00",
-  "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss": "2026-12-31T00:31:48+00:00"
+  "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss": "2026-12-31T00:31:48+00:00",
+  "https://sportstar.thehindu.com/football/epl/aston-villa-vs-liverpool-player-ratings-chiesa-wirtz-mac-allister-goals-avl-v-liv-premier-league-highlights/article71875131.ece": "2026-12-31T02:34:10+00:00",
+  "https://www.thehindu.com/news/national/manipur/thousands-gather-in-manipurs-ukhrul-to-bid-farewell-to-seven-nagas-killed-in-attack/article71875115.ece": "2026-12-31T02:34:10+00:00",
+  "https://www.thehindu.com/news/national/karnataka/nagarhole-tribals-seek-written-explanation-from-karnataka-govt-over-missing-national-park-record/article71873466.ece": "2026-12-31T02:34:10+00:00",
+  "https://www.hindustantimes.com/india-news/gujarats-banni-grasslands-likely-to-welcome-12-new-african-cheetahs-in-2027-101798683142749.html": "2026-12-31T02:34:10+00:00",
+  "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html": "2026-12-31T02:34:10+00:00",
+  "https://www.hindustantimes.com/india-news/rewind-2026-oil-shocks-el-nino-and-ai-put-country-s-economy-to-the-test-101798683432055.html": "2026-12-31T02:34:10+00:00"
  },
  "x": [],
  "google": [
-  "cyber attacks banks",
-  "mom and son",
-  "dow jones industrial average",
-  "aston villa vs liverpool f.c. standings",
-  "joão pedro",
-  "aston villa vs liverpool f.c."
+  "bulls vs celtics",
+  "raptors vs wizards",
+  "irctc stock recommendation december 31",
+  "suns vs 76ers"
  ],
  "stories": [
+  {
+   "title": "Aston Villa vs Liverpool player ratings — Reds end Villa’s 13-game unbeaten streak with 5-2 win",
+   "source": "Sportstar",
+   "link": "https://sportstar.thehindu.com/football/epl/aston-villa-vs-liverpool-player-ratings-chiesa-wirtz-mac-allister-goals-avl-v-liv-premier-league-highlights/article71875131.ece",
+   "category": "cricket",
+   "hours": 0
+  },
   {
    "title": "iPhone Air gets Rs 59,910 discount: Check the deal",
    "source": "India Today",
@@ -121,45 +123,38 @@
    "hours": 0
   },
   {
-   "title": "Congress' party-govt panel: A balm to fix cracks or kicking up new storm?",
-   "source": "Deccan Herald",
-   "link": "https://www.deccanherald.com/india/karnataka/congress-party-govt-panel-a-balm-to-fix-cracks-or-kicking-up-new-storm-4273037",
+   "title": "Thousands gather in Manipur's Ukhrul to bid farewell to seven Nagas killed in attack",
+   "source": "The Hindu",
+   "link": "https://www.thehindu.com/news/national/manipur/thousands-gather-in-manipurs-ukhrul-to-bid-farewell-to-seven-nagas-killed-in-attack/article71875115.ece",
    "category": "news",
    "hours": 0
   },
   {
-   "title": "Karnataka: Now, drive to check drunk driving on state, national highways",
-   "source": "Deccan Herald",
-   "link": "https://www.deccanherald.com/india/karnataka/karnataka-now-drive-to-check-drunk-driving-on-state-national-highways-4273030",
+   "title": "Nagarhole tribals seek written explanation from Karnataka govt. over ‘missing’ National Park record",
+   "source": "The Hindu",
+   "link": "https://www.thehindu.com/news/national/karnataka/nagarhole-tribals-seek-written-explanation-from-karnataka-govt-over-missing-national-park-record/article71873466.ece",
    "category": "news",
    "hours": 0
   },
   {
-   "title": "Why does Gadarif matter in Sudan’s war?",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-   "category": "world",
+   "title": "Gujarat’s Banni grasslands likely to welcome 12 new African cheetahs in 2027",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/india-news/gujarats-banni-grasslands-likely-to-welcome-12-new-african-cheetahs-in-2027-101798683142749.html",
+   "category": "india/politics",
    "hours": 0
   },
   {
-   "title": "Bye bye chaos, hello bliss for many Bengalureans as they head out",
-   "source": "Deccan Herald",
-   "link": "https://www.deccanherald.com/india/karnataka/bengaluru/bye-bye-chaos-hello-bliss-for-many-bengalureans-as-they-head-out-4273021",
+   "title": "Stock Market LIVE: GIFT Nifty signals negative open on year's final trading day; most Asia mkts fall",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html",
    "category": "news",
    "hours": 0
   },
   {
-   "title": "Hong Kong lights up skies with its largest-ever drone show",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-   "category": "world",
-   "hours": 0
-  },
-  {
-   "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-   "source": "Al Jazeera",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-   "category": "world",
+   "title": "Rewind 2026: Oil shocks, El Nino and AI put country’s economy to the test",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/india-news/rewind-2026-oil-shocks-el-nino-and-ai-put-country-s-economy-to-the-test-101798683432055.html",
+   "category": "india/politics",
    "hours": 0
   }
  ]
