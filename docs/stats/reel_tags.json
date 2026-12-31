@@ -9140,5 +9140,23 @@
   "hook": "question",
   "cover": "window",
   "sharp": 23
+ },
+ {
+  "id": "reel_news_pm-2026-12-31",
+  "key": "ranbirkapoorsramayanascreeninginbiharbringstogether3000peopl",
+  "kind": "reel_news_pm",
+  "secs": 18.4,
+  "at": "2026-12-31T10:36:11+00:00",
+  "type": "news",
+  "bar": 3,
+  "pool": [
+   "(under 1 h ago) Karan Johar returns to directing in 2027",
+   "(4 h ago) Kusha Kapila To Address 'Paani Pairon Pe' Row, Says Apo",
+   "(under 1 h ago) Aditya Dhar’s B62 studios leases three commercial prope",
+   "(under 1 h ago) King Worldwide Box Office: Shah Rukh Khan starrer gross",
+   "(2 h ago) Who are Jhon Arockiasamy and Vishnu Reddy? Tamil Nadu C"
+  ],
+  "n_stories": 5,
+  "strength": 6
  }
 ]

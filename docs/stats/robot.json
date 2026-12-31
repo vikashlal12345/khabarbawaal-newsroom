@@ -11331,6 +11331,29 @@
      "tokens": 14335
     }
    }
+  },
+  "reel_news_pm": {
+   "posts": 0,
+   "requests": 15,
+   "input": 48,
+   "output": 20562,
+   "cache_read": 57176,
+   "cache_write": 395901,
+   "value_usd": 1.7948,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 3,
+     "tokens": 223315
+    },
+    "story strength": {
+     "requests": 3,
+     "tokens": 169878
+    },
+    "photo check": {
+     "requests": 9,
+     "tokens": 80494
+    }
+   }
   }
  }
 }

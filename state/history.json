@@ -512,7 +512,8 @@
   "84ee5f0df549",
   "d5761629639f",
   "3b8c36367cd8",
-  "60492aa9a172"
+  "60492aa9a172",
+  "b25922fc5535"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -650,7 +651,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-30",
+  "reel_news_pm": "2026-12-31",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2026-12-31",
@@ -1063,7 +1064,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/anupam-kher-calls-rajinikanth-a-phenomenon-reveals-why-he-changed-into-track-pants-to-meet-him-1880664",
   "https://indianexpress.com/article/entertainment/web-series/aryan-khan-cheeky-dig-shah-rukh-khan-filmfare-win-his-expression-when-someone-else-wins-11011080/",
   "https://www.hindustantimes.com/entertainment/bollywood/making-films-in-golmaal-franchise-a-responsibility-says-rohit-shetty-101797588604609.html",
   "https://www.msn.com/en-in/entertainment/celebrities/koffee-with-karan-9-sara-and-tara-s-viral-one-liners-rock-internet/ar-AA2jRw6T",
@@ -1142,7 +1142,8 @@
   "https://www.hungamaexpress.com/news/58550-karan-johar-addresses-removal-of-kangana-ranauts-nepotism-remark-from-final-cut",
   "https://www.hindustantimes.com/entertainment/bollywood/deepak-tijori-65-announces-second-marriage-to-yoga-instructor-mandeep-kaur-sandhu-101798685257822.html",
   "https://www.ndtv.com/entertainment/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-12533280",
-  "https://news.abplive.com/entertainment/celebrities/salman-khan-team-hasn-t-contacted-me-or-sent-money-for-treatment-dinesh-shailendra-wife-natasha-1882446"
+  "https://news.abplive.com/entertainment/celebrities/salman-khan-team-hasn-t-contacted-me-or-sent-money-for-treatment-dinesh-shailendra-wife-natasha-1882446",
+  "https://news.abplive.com/entertainment/ranbir-kapoor-s-ramayana-screening-in-bihar-village-brings-together-3-000-people-video-goes-viral-watch-1882468"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1484,6 +1485,10 @@
   },
   {
    "title": "‘Salman Khan’s Team Hasn’t Contacted Me Or Sent Money For Treatment’: Dinesh Shailendra’s Wife Natasha",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Ranbir Kapoor's 'Ramayana' Screening In Bihar Brings Together 3,000 People; Video Goes Viral: WATCH",
    "date": "2026-12-31"
   }
  ],

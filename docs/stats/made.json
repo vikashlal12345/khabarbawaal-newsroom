@@ -977,6 +977,16 @@
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-31T08:33:59+00:00",
    "auto": false
+  },
+  "reel_news_pm-2026-12-31": {
+   "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
+   "at": "2026-12-31T10:36:11+00:00",
+   "auto": true
+  },
+  "20261231-1450-reel_bhajan_tu_hi_sambhalega-2026-12-31": {
+   "tag": "🎬 REEL · 🙏 BHAJAN (AI song + video)",
+   "at": "2026-12-31T09:15:37+00:00",
+   "auto": false
   }
  }
 }
