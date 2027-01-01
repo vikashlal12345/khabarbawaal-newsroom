@@ -9187,5 +9187,34 @@
   "viral_photo": 3,
   "cover": "window",
   "sharp": 21
+ },
+ {
+  "id": "reel_news_early-2027-01-01",
+  "key": "koffeewithkaranseason9finaleshahrukhkhanvickykaushalaurdilji",
+  "kind": "reel_news_early",
+  "secs": 20.0,
+  "at": "2027-01-01T02:33:20+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Koffee With Karan Season 9 Finale: SRK, Vicky Kaushal A",
+   "(1 h ago) Kusha Kapila apologizes for viral event remark",
+   "(2 h ago) Allu Arjun and Atlee's 'Raaka' delayed to 2028?",
+   "(2 h ago) 'King' box office collection day 8: Shah Rukh Khan star"
+  ],
+  "n_stories": 4,
+  "strength": 4,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "gossip",
+  "kw": 7,
+  "relate": "finish_it",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 23,
+  "hook": "question",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

@@ -1,26 +1,4 @@
 {
- "2026-12-02": {
-  "reel_news_early-2026-12-02": {
-   "tag": "🎬 REEL · WORLD",
-   "at": "2026-12-02T10:11:37+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-12-02": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-12-02T11:08:26+00:00",
-   "auto": false
-  },
-  "reel_break_night-2026-12-02": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-12-02T13:33:23+00:00",
-   "auto": false
-  },
-  "reel_devotion-2026-12-02": {
-   "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-   "at": "2026-12-02T13:47:26+00:00",
-   "auto": false
-  }
- },
  "2026-12-03": {
   "reel_devotion-2026-12-03": {
    "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
@@ -991,6 +969,13 @@
   "reel_break_night-2026-12-31": {
    "tag": "🎬 REEL · ⚡ BREAKING CARD",
    "at": "2026-12-31T13:34:38+00:00",
+   "auto": false
+  }
+ },
+ "2027-01-01": {
+  "reel_news_early-2027-01-01": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2027-01-01T02:33:20+00:00",
    "auto": false
   }
  }
