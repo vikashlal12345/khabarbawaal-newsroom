@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_break_night-2027-01-01",
+  "image": "posts/20270101-1334-reel_break_night-2027-01-01.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20270101-133408-reel_break_night-2027-01-01.mp4",
+  "headline": "PIC: Salman Khan shares warm hug with rumoured GF Iulia Vantur",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Salman Khan ne Iulia Vantur ko gale lagate hue photo share ki ❤️\nSalman ki is photo par koi caption nahi hai.\nIulia ne bhi New Year post mein ek baby pic dali.\nDono ne apna rishta kabhi publicly confirm nahi kiya.\n2027 mein Salman ki shaadi? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Times of India (link pinned in comments 👇)\n\n#salmankhan #iuliavantur #salmaniulia #bollywood #reelsindia\n\n(Salman Khan, Iulia Vantur, Salman Khan Iulia Vantur, Salman Iulia hug photo, Salman Khan new photo, Iulia Vantur baby pic, Salman Khan shaadi 2027)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-shares-warm-hug-with-rumoured-girlfriend-iulia-vantur-days-after-her-the-only-monster-i-love-birthday-wish-picture-sets-the-internet-talking/articleshow/137222412.cms",
+  "pin_comment": "Apne Salman Khan fan dost ko ye Iulia wali photo bhejo 👇",
+  "songs": [
+   {
+    "title": "Zaalima",
+    "artist": "Arijit Singh, Harshdeep Kaur",
+    "lang": "hindi",
+    "mood": "romantic vibe, jodi ki photo"
+   },
+   {
+    "title": "Tum Se Tum Tak",
+    "artist": "Niyam",
+    "lang": "hindi",
+    "mood": "soft love wala mood"
+   },
+   {
+    "title": "Wo Ladki - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar, Anu Malik",
+    "lang": "new",
+    "mood": "khaas ladki wali feel"
+   },
+   {
+    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Kumaar",
+    "lang": "new",
+    "mood": "pyaar ka izhaar vibe"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: 'Apple mein' is a garbled phrase from one source and reads as if it means the Apple company. The article supports that Iulia shared the baby picture in her New Year post."
+   ],
+   "fixed": [
+    "Apple mein → New Year post mein"
+   ]
+  },
+  "created_at": "2027-01-01T13:34:08+00:00"
+ },
+ {
   "id": "reel_news_pm-2027-01-01",
   "image": "posts/20270101-1033-reel_news_pm-2027-01-01.jpg",
   "kind": "reel",
@@ -278,27 +327,5 @@
    "fixed": []
   },
   "created_at": "2026-12-31T13:34:38+00:00"
- },
- {
-  "id": "reel_news_pm-2026-12-31",
-  "image": "posts/20261231-1036-reel_news_pm-2026-12-31.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261231-103611-reel_news_pm-2026-12-31.mp4",
-  "headline": "Ranbir Kapoor's 'Ramayana' Screening In Bihar Brings Together 3,000 People; Video Goes Viral: WATCH",
-  "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
-  "caption": "Ranbir Kapoor's 'Ramayana' Screening In Bihar Brings Together 3,000 People; Video Goes Viral: WATCH\nThe screening in Purnia district brought together residents of different age groups together.\nFor Chauhan, the occasion was about more than bringing a large audience together.\nKya ye sahi hai? Comment karo HAAN ya NA 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#reelsindia #bollywood #trending #india #entertainment",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/ranbir-kapoor-s-ramayana-screening-in-bihar-village-brings-together-3-000-people-video-goes-viral-watch-1882468",
-  "pin_comment": "Kisi dost ko bhejo jo ye jaanna chahta hai 👇",
-  "songs": [],
-  "proof": {
-   "state": "check",
-   "fixed": [],
-   "issues": [
-    "⚙️ AUTO MODE: the planned AI Reel could not be made this time (no usable story with enough photos / a readable article), so this simple card was made WITHOUT AI. Claude's limit is NOT the reason. The words are copied from the article and nothing was fact-checked or reworded: please read it before posting."
-   ]
-  },
-  "created_at": "2026-12-31T10:36:11+00:00"
  }
 ]

@@ -9341,5 +9341,36 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2027-01-01",
+  "key": "salmankhanneiuliavanturkogalelagatehuephotoshareki",
+  "kind": "reel_break_night",
+  "secs": 16.0,
+  "at": "2027-01-01T13:34:08+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(1 h ago) Bigg Boss 20’s Mahhi Vij’s Father Passes Away; She Brea",
+   "(2 h ago) 'In my own city?: Diljit Dosanjh questions petitions ag",
+   "(2 h ago) PIC: Salman Khan shares warm hug with rumoured GF Iulia",
+   "(1 h ago) Samantha Ruth Prabhu makes first public appearance with",
+   "(2 h ago) Qazi Touqeer Breaks Down Singing Mohammed Rafi’s Song F",
+   "(2 h ago) Salman Khan shares cosy photo with rumoured girlfriend ",
+   "(under 1 h ago) Love & War: New posters of Ranbir Kapoor, Alia Bhatt an"
+  ],
+  "n_stories": 7,
+  "strength": 8,
+  "pick_no": 3,
+  "age_h": 2.5,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 7,
+  "relate": "predict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "viral_photo": 8,
+  "cover": "window",
+  "sharp": 30
  }
 ]
