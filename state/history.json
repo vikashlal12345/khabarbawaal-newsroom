@@ -665,7 +665,7 @@
   "reel_news_early": "2027-01-01",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2027-01-01",
-  "reel_break_noon": "2026-12-31",
+  "reel_break_noon": "2027-01-01",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1066,7 +1066,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maine-kabhi-claim-bhi-nahi-kia-ki-main-unka-bahut-bada-dost-hun-when-salim-khan-discussed-his-fallout-with-amitabh-bachchan/articleshow/136867106.cms",
   "https://news.abplive.com/entertainment/celebrities/poonam-pandey-sends-18-page-legal-notice-to-kamaal-r-khan-over-alleged-reputational-injury-seeks-rs-10-cr-1880787",
   "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-finale-when-and-where-to-watch-finalists-prize-money/ar-AA2jUBuP",
   "https://www.pinkvilla.com/entertainment/south/nagarjuna-regrets-missing-naga-chaitanyas-childhood-after-separation-from-lakshmi-says-it-hurt-to-see-son-and-samantha-part-ways-1407016",
@@ -1145,7 +1144,8 @@
   "https://www.indiatvnews.com/entertainment/news/karan-johar-to-return-to-direction-in-2027-bids-goodbye-to-koffee-with-karan-2026-12-31-1063315",
   "https://www.filmibeat.com/bollywood/news/2026/koffee-with-karan-season-9-finale-srk-vicky-kaushal-and-diljit-dosanjh-on-one-couch-heres-what-w-542797.html",
   "https://news.abplive.com/entertainment/celebrities/hina-khan-on-qazi-touqeer-s-bigg-boss-20-defeat-how-hypocritical-is-that-1882525",
-  "https://www.hindustantimes.com/entertainment/bollywood/hrithik-roshan-goes-wow-seeing-suhana-khan-practise-martial-arts-in-intense-action-training-for-king-101798772042415.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/hrithik-roshan-goes-wow-seeing-suhana-khan-practise-martial-arts-in-intense-action-training-for-king-101798772042415.html",
+  "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1362,10 +1362,6 @@
   }
  ],
  "songs_recent": [
-  "Kabhi Shaam Dhale",
-  "Darkhaast",
-  "Jabse Tu Hain Mili (From \"Moonwalk\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
   "Humnava Mere",
   "Narayan Mil Jayega",
   "O Ragho (From \"Ramayana\")",
@@ -1401,7 +1397,11 @@
   "Antidote",
   "For A Reason",
   "Wo Ladki - KING Version (From \"KING\")",
-  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")"
+  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
+  "Ishq",
+  "Tere Liye",
+  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+  "Baliye (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1483,6 +1483,10 @@
   },
   {
    "title": "Hrithik Roshan goes ‘wow’ seeing Suhana Khan practise martial arts in intense action training for King",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Spirit Pre-Teaser: Prabhas and Triptii Dimri's romance takes centre stage in Sandeep Reddy Vanga's cop flick glimpse",
    "date": "2027-01-01"
   }
  ],

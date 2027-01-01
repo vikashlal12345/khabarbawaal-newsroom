@@ -9282,5 +9282,30 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_noon-2027-01-01",
+  "key": "prabhastriptiidimrispiritpreteaserdhadkanterigaana",
+  "kind": "reel_break_noon",
+  "secs": 15.0,
+  "at": "2027-01-01T08:33:42+00:00",
+  "type": "breaking",
+  "bar": 4,
+  "mega": 1,
+  "pool": [
+   "(under 1 h ago) Spirit Pre-Teaser: Prabhas and Triptii Dimri's romance "
+  ],
+  "n_stories": 1,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "promo",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 41
  }
 ]

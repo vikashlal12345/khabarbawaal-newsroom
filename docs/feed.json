@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_break_noon-2027-01-01",
+  "image": "posts/20270101-0833-reel_break_noon-2027-01-01.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20270101-083342-reel_break_noon-2027-01-01.mp4",
+  "headline": "Spirit Pre-Teaser: Prabhas and Triptii Dimri's romance takes centre stage in Sandeep Reddy Vanga's cop flick glimpse",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Prabhas Triptii Dimri Spirit pre-teaser: 'Dhadkan Teri' gaana 🎶\nVishal Mishra ki awaaz mein Prabhas-Triptii ka romance.\nIs jhalak mein action nahi, nazdeekiyon par focus.\nFilm 29 October 2027 ko release hogi.\nPrabhas ka romantic andaaz 10 mein kitna? Number likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #prabhas #spirit #triptiidimri #dhadkanteri\n\n(Prabhas, Triptii Dimri, Spirit movie, Prabhas Spirit romance, Dhadkan Teri song, Vishal Mishra, Spirit pre teaser, Spirit release date 2027)",
+  "source": "Bollywood Hungama",
+  "source_url": "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/",
+  "pin_comment": "Apne Prabhas fan dost ko Spirit ka romance bhejo 👇",
+  "songs": [
+   {
+    "title": "Ishq",
+    "artist": "Faheem Abdullah, Rauhan Malik",
+    "lang": "hindi",
+    "mood": "romance wali jhalak par fit"
+   },
+   {
+    "title": "Tere Liye",
+    "artist": "Sachin Gupta, Atif Aslam, Shreya Ghoshal, Sameer Anjaan",
+    "lang": "hindi",
+    "mood": "jodi ke liye romantic vibe"
+   },
+   {
+    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Mayur Puri",
+    "lang": "new",
+    "mood": "naya romantic mood"
+   },
+   {
+    "title": "Baliye (From \"Moonwalk\")",
+    "artist": "A R Rahman",
+    "lang": "new",
+    "mood": "pyaar wala fresh track"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article says only this pre-teaser focuses on romance instead of action. The film itself is expected to include action."
+   ],
+   "fixed": [
+    "Prabhas ki Spirit mein action nahi, romance kyun? → Spirit ki jhalak mein action nahi, romance kyun?"
+   ]
+  },
+  "created_at": "2027-01-01T08:33:42+00:00"
+ },
+ {
   "id": "reel_news_am-2027-01-01",
   "image": "posts/20270101-0635-reel_news_am-2027-01-01.jpg",
   "kind": "reel",
