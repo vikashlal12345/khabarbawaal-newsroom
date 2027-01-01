@@ -514,7 +514,8 @@
   "3b8c36367cd8",
   "60492aa9a172",
   "b25922fc5535",
-  "464883b915d7"
+  "464883b915d7",
+  "91805284cfa7"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -655,7 +656,7 @@
   "reel_news_pm": "2026-12-31",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2026-12-31",
+  "reel_news_am": "2027-01-01",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -1065,7 +1066,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-vs-gunmaaster-g9-box-office-collections-day-15-vs-day-22-shraddha-kapoor-film-nets-rs-109-10-cr-in-india-emraan-hashmi-starrer-ends-week-3-at-rs-78-l/articleshow/136866369.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maine-kabhi-claim-bhi-nahi-kia-ki-main-unka-bahut-bada-dost-hun-when-salim-khan-discussed-his-fallout-with-amitabh-bachchan/articleshow/136867106.cms",
   "https://news.abplive.com/entertainment/celebrities/poonam-pandey-sends-18-page-legal-notice-to-kamaal-r-khan-over-alleged-reputational-injury-seeks-rs-10-cr-1880787",
   "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-finale-when-and-where-to-watch-finalists-prize-money/ar-AA2jUBuP",
@@ -1144,7 +1144,8 @@
   "https://news.abplive.com/entertainment/ranbir-kapoor-s-ramayana-screening-in-bihar-village-brings-together-3-000-people-video-goes-viral-watch-1882468",
   "https://www.indiatvnews.com/entertainment/news/karan-johar-to-return-to-direction-in-2027-bids-goodbye-to-koffee-with-karan-2026-12-31-1063315",
   "https://www.filmibeat.com/bollywood/news/2026/koffee-with-karan-season-9-finale-srk-vicky-kaushal-and-diljit-dosanjh-on-one-couch-heres-what-w-542797.html",
-  "https://news.abplive.com/entertainment/celebrities/hina-khan-on-qazi-touqeer-s-bigg-boss-20-defeat-how-hypocritical-is-that-1882525"
+  "https://news.abplive.com/entertainment/celebrities/hina-khan-on-qazi-touqeer-s-bigg-boss-20-defeat-how-hypocritical-is-that-1882525",
+  "https://www.hindustantimes.com/entertainment/bollywood/hrithik-roshan-goes-wow-seeing-suhana-khan-practise-martial-arts-in-intense-action-training-for-king-101798772042415.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1361,10 +1362,6 @@
   }
  ],
  "songs_recent": [
-  "Tu Mil Jaaye (From \"KING\")",
-  "Straight Up",
-  "Wo Ladki - KING Version (From \"KING\")",
-  "Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version)",
   "Kabhi Shaam Dhale",
   "Darkhaast",
   "Jabse Tu Hain Mili (From \"Moonwalk\")",
@@ -1400,6 +1397,10 @@
   "Azadi",
   "On Top",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
+  "Antidote",
+  "For A Reason",
+  "Wo Ladki - KING Version (From \"KING\")",
   "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")"
  ],
  "poll_recent": [
@@ -1478,6 +1479,10 @@
   },
   {
    "title": "Hina Khan On Qazi Touqeer's 'Bigg Boss 20' Defeat: 'How Hypocritical Is That'",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Hrithik Roshan goes ‘wow’ seeing Suhana Khan practise martial arts in intense action training for King",
    "date": "2027-01-01"
   }
  ],

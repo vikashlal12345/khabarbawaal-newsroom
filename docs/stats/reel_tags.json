@@ -9247,5 +9247,40 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 34
+ },
+ {
+  "id": "reel_news_am-2027-01-01",
+  "key": "suhanakhankikingactiontrainingparhrithikroshankareaction",
+  "kind": "reel_news_am",
+  "secs": 20.4,
+  "at": "2027-01-01T06:35:13+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Kapil Sharma rings in 2027 from Dubai with fans; shares",
+   "(1 h ago) Ahaan Panday bids emotional farewell to cousin Ronit Ka",
+   "(under 1 h ago) Akshay Kumar begins 2027 on a devotional note with ‘Shi",
+   "(under 1 h ago) Kusha Kapila apologises for “Paani pairon pe” remark at",
+   "(under 1 h ago) Ranveer Singh to reunite with Aditya Dhar for an ambiti",
+   "(under 1 h ago) Veteran star Meenakshi Seshadri confirms second innings",
+   "(1 h ago) Salman Khan Films Shares ‘Monster’ BTS Amid AI Claims O",
+   "(1 h ago) Hrithik Roshan goes ‘wow’ seeing Suhana Khan practise m",
+   "(1 h ago) Nushrratt Bharuccha posts about spending 93 days in bed",
+   "(2 h ago) Friday OTT releases (January 1, 2027): 'The Twin', 'May"
+  ],
+  "n_stories": 13,
+  "strength": 9,
+  "pick_no": 8,
+  "age_h": 1.2,
+  "topic": "other",
+  "kw": 6,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "cover": "full",
+  "sharp": 31,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

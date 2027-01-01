@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_news_am-2027-01-01",
+  "image": "posts/20270101-0635-reel_news_am-2027-01-01.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20270101-063512-reel_news_am-2027-01-01.mp4",
+  "headline": "Hrithik Roshan goes ‘wow’ seeing Suhana Khan practise martial arts in intense action training for King",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Suhana Khan ki King action training par Hrithik Roshan ka reaction 🔥\nVideo mein Suhana martial arts aur stunts practise karti dikhi.\nFilm King ke action sequences ki taiyari thi.\nHrithik ne fire emoji se react kiya.\nSuhana ke action ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #SuhanaKhan #HrithikRoshan #King #bollywoodnews\n\n(Suhana Khan, Hrithik Roshan, Suhana Khan action training, King movie Suhana Khan, Suhana Khan martial arts, Shah Rukh Khan King)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/hrithik-roshan-goes-wow-seeing-suhana-khan-practise-martial-arts-in-intense-action-training-for-king-101798772042415.html",
+  "pin_comment": "Apne SRK fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Antidote",
+    "artist": "Karan Aujla",
+    "lang": "hindi",
+    "mood": "training wali high energy"
+   },
+   {
+    "title": "For A Reason",
+    "artist": "Karan Aujla & Ikky",
+    "lang": "hindi",
+    "mood": "mehnat wali swag vibe"
+   },
+   {
+    "title": "Wo Ladki - KING Version (From \"KING\")",
+    "artist": "Sachin-Jigar, Anu Malik",
+    "lang": "new",
+    "mood": "King ka hi gaana"
+   },
+   {
+    "title": "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
+    "artist": "Harshavardhan Rameshwar, Raqueeb Alam",
+    "lang": "new",
+    "mood": "rise, jeet wali feel"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article only says Hrithik responded with a fire emoji. It does not say he said 'wow'.",
+    "Fact corrected to match the article: The 'wow' quote is not in the article. Only the fire emoji is supported."
+   ],
+   "fixed": [
+    "Hrithik bole wow → Hrithik ka fire emoji",
+    "Hrithik ne 'wow' kaha aur fire emoji diya. → Hrithik ne fire emoji se react kiya."
+   ]
+  },
+  "created_at": "2027-01-01T06:35:13+00:00"
+ },
+ {
   "id": "reel_break_am-2027-01-01",
   "image": "posts/20270101-0434-reel_break_am-2027-01-01.jpg",
   "kind": "reel",
@@ -220,101 +271,5 @@
    "fixed": []
   },
   "created_at": "2026-12-31T08:33:59+00:00"
- },
- {
-  "id": "reel_news_am-2026-12-31",
-  "image": "posts/20261231-0634-reel_news_am-2026-12-31.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261231-063455-reel_news_am-2026-12-31.mp4",
-  "headline": "Malaika Arora Names Ex Arjun Kapoor As The Most 'Consistent' Guest On Koffee With Karan",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Malaika Arora ne Koffee With Karan par ex Arjun Kapoor ka naam liya ☕\nShow ka sabse 'consistent' guest kaun? Malaika ka jawab: Arjun Kapoor.\nDono pehle ek couple the, isliye ye naam charcha mein hai 👀\nEx ka naam lena: COOL ya AWKWARD? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: NDTV (link pinned in comments 👇)\n\n#MalaikaArora #ArjunKapoor #KoffeeWithKaran #bollywoodnews #reelsindia\n\n(Malaika Arora, Arjun Kapoor, Koffee With Karan, Malaika Arora Arjun Kapoor, Malaika Arora Koffee With Karan, Karan Johar show, Bollywood news)",
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/entertainment/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-12533280",
-  "pin_comment": "Apne Koffee With Karan fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Khat",
-    "artist": "Navjot Ahuja",
-    "lang": "hindi",
-    "mood": "soft nod to an old bond"
-   },
-   {
-    "title": "Hawayein",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "nostalgic love, past relationship feel"
-   },
-   {
-    "title": "Wo Ladki - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar, Anu Malik",
-    "lang": "new",
-    "mood": "playful vibe for light gossip"
-   },
-   {
-    "title": "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-    "artist": "Himesh Reshammiya, Sonia Kapoor Reshammiya",
-    "lang": "new",
-    "mood": "filmy heartbreak wink for ex talk"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-31T06:34:55+00:00"
- },
- {
-  "id": "reel_break_am-2026-12-31",
-  "image": "posts/20261231-0434-reel_break_am-2026-12-31.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261231-043441-reel_break_am-2026-12-31.mp4",
-  "headline": "Deepak Tijori, 65, announces second marriage to yoga instructor Mandeep Kaur Sandhu",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Deepak Tijori second marriage: Mandeep Kaur Sandhu ke saath doosri shaadi ❤️\nDulhan Mandeep Mumbai ki yoga instructor hain aur 2018 mein Mrs India Worldwide bani thi.\nJoint post mein likha: shaadi ko doosra mauka dena zindagi ka sabse bada turning point nikla.\nPyaar ki koi umar hoti hai? HAAN ya NA likho 👇 Save bhi kar lo 🔖\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#DeepakTijori #MandeepKaurSandhu #SecondMarriage #MrsIndiaWorldwide #reelsindia\n\n(Deepak Tijori, Deepak Tijori second marriage, Deepak Tijori wife, Deepak Tijori wedding, Mandeep Kaur Sandhu, Deepak Tijori dulhan, Mrs India Worldwide 2018, Mumbai yoga instructor)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/deepak-tijori-65-announces-second-marriage-to-yoga-instructor-mandeep-kaur-sandhu-101798685257822.html",
-  "pin_comment": "Apne Deepak Tijori fan dost ko ye shaadi wali khabar bhejo 👇",
-  "songs": [
-   {
-    "title": "Jo Tum Mere Ho",
-    "artist": "Anuv Jain",
-    "lang": "hindi",
-    "mood": "soft love for new couple"
-   },
-   {
-    "title": "Tere Hawaale",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "romantic surrender, shaadi feel"
-   },
-   {
-    "title": "Mangal Rang (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Arijit Singh",
-    "lang": "new",
-    "mood": "auspicious wedding vibe"
-   },
-   {
-    "title": "Judi Jodi (From \"Ramayana\")",
-    "artist": "A.R. Rahman, Kumar Vishwas",
-    "lang": "new",
-    "mood": "jodi ban gayi moment"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The sources disagree on the quote: Moneycontrol has 'He showed me' and ABP has 'She showed me', so it is not certain Deepak wrote it. Both fit a post announcing the marriage, and Moneycontrol calls it a joint post.",
-    "Fact corrected to match the article: Same as the caption: the quote comes from the joint Instagram post and may be Mandeep's words, so it shouldn't be attributed to Deepak alone."
-   ],
-   "fixed": [
-    "Deepak ne likha: → Joint post mein likha:",
-    "Deepak: Doosra mauka → Joint post: Doosra mauka"
-   ]
-  },
-  "created_at": "2026-12-31T04:34:41+00:00"
  }
 ]
