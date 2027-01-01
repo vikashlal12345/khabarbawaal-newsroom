@@ -9216,5 +9216,36 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2027-01-01",
+  "key": "hinakhanonqazitouqeerkibiggboss20haaraurjksupport",
+  "kind": "reel_break_am",
+  "secs": 15.3,
+  "at": "2027-01-01T04:34:18+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Kapil Sharma rings in 2027 from Dubai with fans; shares",
+   "(3 h ago) Kusha Kapila apologizes for viral event remark",
+   "(under 1 h ago) Qazi Touqeer Hyderabad Concert: Woman Breaks Down On St",
+   "(under 1 h ago) Shruti Sharma: With three films, I have high hope with ",
+   "(under 1 h ago) Hina Khan On Qazi Touqeer's 'Bigg Boss 20' Defeat: 'How",
+   "(1 h ago) Aryan Khan not directing 'TBOB' Season 2?",
+   "(2 h ago) Celeb Spotted | Shirley Setia, Nia Sharma, Kiku Sharda ",
+   "(3 h ago) From SS Rajamouli's epic saga to a carousel of pan-Indi"
+  ],
+  "n_stories": 8,
+  "strength": 4,
+  "pick_no": 5,
+  "age_h": 0.5,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 34
  }
 ]

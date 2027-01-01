@@ -1,5 +1,50 @@
 [
  {
+  "id": "reel_break_am-2027-01-01",
+  "image": "posts/20270101-0434-reel_break_am-2027-01-01.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20270101-043418-reel_break_am-2027-01-01.mp4",
+  "headline": "Hina Khan On Qazi Touqeer's 'Bigg Boss 20' Defeat: 'How Hypocritical Is That'",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Hina Khan on Qazi Touqeer ki Bigg Boss 20 haar aur J&K support 👀\nHina ke mutabik unke paas 500 se zyada awards, par J&K se ek bhi appreciation letter nahi.\nNarrative tha ki Qazi Kashmiri pehchaan ki wajah se haare.\nHina ne kaha: Kashmiri artists, khaaskar mahilaon ko apne hi support nahi karte.\nHina ki baat sahi? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ABP Live (link pinned in comments 👇)\n\n#hinakhan #qazitouqeer #jammukashmir #kashmir #reelsindia\n\n(Hina Khan, Qazi Touqeer, Hina Khan on Qazi Touqeer, Hina Khan 500 awards, Hina Khan J&K, Bigg Boss 20, Kashmiri artists, Kashmiri women support)",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/celebrities/hina-khan-on-qazi-touqeer-s-bigg-boss-20-defeat-how-hypocritical-is-that-1882525",
+  "pin_comment": "Apne Hina Khan fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Azadi",
+    "artist": "Dub Sharma, DIVINE",
+    "lang": "hindi",
+    "mood": "khul kar bolne wala tone"
+   },
+   {
+    "title": "On Top",
+    "artist": "Karan Aujla",
+    "lang": "hindi",
+    "mood": "bold jawab wali energy"
+   },
+   {
+    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+    "artist": "Vikram Montrose, Raamlaxman",
+    "lang": "new",
+    "mood": "reality show drama"
+   },
+   {
+    "title": "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
+    "artist": "Harshavardhan Rameshwar, Raqueeb Alam",
+    "lang": "new",
+    "mood": "haar ke baad uthna"
+   }
+  ],
+  "proof": {
+   "state": "ok",
+   "issues": [],
+   "fixed": []
+  },
+  "created_at": "2027-01-01T04:34:18+00:00"
+ },
+ {
   "id": "reel_news_early-2027-01-01",
   "image": "posts/20270101-0233-reel_news_early-2027-01-01.jpg",
   "kind": "reel",
@@ -271,50 +316,5 @@
    ]
   },
   "created_at": "2026-12-31T04:34:41+00:00"
- },
- {
-  "id": "reel_news_early-2026-12-31",
-  "image": "posts/20261231-0233-reel_news_early-2026-12-31.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261231-023349-reel_news_early-2026-12-31.mp4",
-  "headline": "Karan Johar addresses removal of Kangana Ranaut's 'nepotism' remark from final cut",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Karan Johar on Kangana Ranaut ka 'nepotism' remark 👀\nFinal cut se remark hatane ke mudde par Karan ne ab baat ki hai.\nKangana aur 'nepotism' wali behas phir charcha mein.\nRemark hatana sahi hota? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: hungamaexpress (link pinned in comments 👇)\n\n#reelsindia #karanjohar #kanganaranaut #koffeewithkaran #bollywoodnews\n\n(Karan Johar Kangana Ranaut, Kangana nepotism remark, Koffee With Karan, Karan Johar nepotism, Kangana Ranaut, Karan Johar latest news)",
-  "source": "hungamaexpress",
-  "source_url": "https://www.hungamaexpress.com/news/58550-karan-johar-addresses-removal-of-kangana-ranauts-nepotism-remark-from-final-cut",
-  "pin_comment": "Apne Koffee With Karan fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Alfaaz",
-    "artist": "Hamza Malik, Zain Zohaib",
-    "lang": "hindi",
-    "mood": "words wali behas = Alfaaz"
-   },
-   {
-    "title": "Khairiyat",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "calm, thoughtful tone"
-   },
-   {
-    "title": "Satya Hai (From \"Golmaal 5\")",
-    "artist": "Yashraj Mukhate, Alok Ranjan Srivastava",
-    "lang": "new",
-    "mood": "sach wali baat, playful"
-   },
-   {
-    "title": "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
-    "artist": "Himesh Reshammiya",
-    "lang": "new",
-    "mood": "slow dramatic background"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-31T02:33:49+00:00"
  }
 ]

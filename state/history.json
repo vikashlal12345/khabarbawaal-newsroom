@@ -513,7 +513,8 @@
   "d5761629639f",
   "3b8c36367cd8",
   "60492aa9a172",
-  "b25922fc5535"
+  "b25922fc5535",
+  "464883b915d7"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -662,7 +663,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2027-01-01",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2026-12-31",
+  "reel_break_am": "2027-01-01",
   "reel_break_noon": "2026-12-31",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -1064,7 +1065,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.msn.com/en-in/entertainment/celebrities/koffee-with-karan-9-sara-and-tara-s-viral-one-liners-rock-internet/ar-AA2jRw6T",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-vs-gunmaaster-g9-box-office-collections-day-15-vs-day-22-shraddha-kapoor-film-nets-rs-109-10-cr-in-india-emraan-hashmi-starrer-ends-week-3-at-rs-78-l/articleshow/136866369.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maine-kabhi-claim-bhi-nahi-kia-ki-main-unka-bahut-bada-dost-hun-when-salim-khan-discussed-his-fallout-with-amitabh-bachchan/articleshow/136867106.cms",
   "https://news.abplive.com/entertainment/celebrities/poonam-pandey-sends-18-page-legal-notice-to-kamaal-r-khan-over-alleged-reputational-injury-seeks-rs-10-cr-1880787",
@@ -1143,7 +1143,8 @@
   "https://news.abplive.com/entertainment/celebrities/salman-khan-team-hasn-t-contacted-me-or-sent-money-for-treatment-dinesh-shailendra-wife-natasha-1882446",
   "https://news.abplive.com/entertainment/ranbir-kapoor-s-ramayana-screening-in-bihar-village-brings-together-3-000-people-video-goes-viral-watch-1882468",
   "https://www.indiatvnews.com/entertainment/news/karan-johar-to-return-to-direction-in-2027-bids-goodbye-to-koffee-with-karan-2026-12-31-1063315",
-  "https://www.filmibeat.com/bollywood/news/2026/koffee-with-karan-season-9-finale-srk-vicky-kaushal-and-diljit-dosanjh-on-one-couch-heres-what-w-542797.html"
+  "https://www.filmibeat.com/bollywood/news/2026/koffee-with-karan-season-9-finale-srk-vicky-kaushal-and-diljit-dosanjh-on-one-couch-heres-what-w-542797.html",
+  "https://news.abplive.com/entertainment/celebrities/hina-khan-on-qazi-touqeer-s-bigg-boss-20-defeat-how-hypocritical-is-that-1882525"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1360,10 +1361,6 @@
   }
  ],
  "songs_recent": [
-  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-  "Arz Kiya Hai | Coke Studio Bharat",
-  "Wo Ladki - KING Version (From \"KING\")",
-  "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
   "Tu Mil Jaaye (From \"KING\")",
   "Straight Up",
   "Wo Ladki - KING Version (From \"KING\")",
@@ -1399,7 +1396,11 @@
   "His Aura Hits You",
   "Thumkeshwari",
   "Golmaal 5 Title Track (From \"Golmaal 5\")",
-  "Wo Ladki - KING Version (From \"KING\")"
+  "Wo Ladki - KING Version (From \"KING\")",
+  "Azadi",
+  "On Top",
+  "Gabbar Singh (From \"Hero Ki Horrorine\")",
+  "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1473,6 +1474,10 @@
   },
   {
    "title": "Koffee With Karan Season 9 Finale: SRK, Vicky Kaushal And Diljit Dosanjh On One Couch? Here's What We Know",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Hina Khan On Qazi Touqeer's 'Bigg Boss 20' Defeat: 'How Hypocritical Is That'",
    "date": "2027-01-01"
   }
  ],
