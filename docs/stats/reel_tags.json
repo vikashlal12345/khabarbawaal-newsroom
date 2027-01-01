@@ -9307,5 +9307,39 @@
   "viral_photo": 3,
   "cover": "window",
   "sharp": 41
+ },
+ {
+  "id": "reel_news_pm-2027-01-01",
+  "key": "varundhawandaughterlara2027kipehlipostbetikenaam",
+  "kind": "reel_news_pm",
+  "secs": 19.7,
+  "at": "2027-01-01T10:33:41+00:00",
+  "type": "news",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Varun Dhawan shares adorable photos with daughter Lara ",
+   "(under 1 h ago) Vijay Hazare Trophy quarterfinals — Schedule, timings, ",
+   "(1 h ago) Ranveer Singh to reunite with Aditya Dhar for an ambiti",
+   "(2 h ago) Robert Eggers’ ‘Werwulf’ Denied CBFC Certification Over",
+   "(3 h ago) Jumanji Open World Opening Day Box Office: Dwayne Johns",
+   "(3 h ago) Irandu Vaanam Opening Week India Box Office: Vishnu Vis",
+   "(3 h ago) Amitabh Bachchan's Jalsa Named In Another Bomb Threat, ",
+   "(2 h ago) Akshay Kumar welcomes 2027 with devotional song ‘Shiv M"
+  ],
+  "n_stories": 8,
+  "strength": 2,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "topic": "couple_family",
+  "kw": 7,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "viral_photo": 4,
+  "cover": "window",
+  "sharp": 25,
+  "hook": "feeling",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

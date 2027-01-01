@@ -653,7 +653,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2026-12-31",
+  "reel_news_pm": "2027-01-01",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2027-01-01",
@@ -1066,7 +1066,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://news.abplive.com/entertainment/celebrities/poonam-pandey-sends-18-page-legal-notice-to-kamaal-r-khan-over-alleged-reputational-injury-seeks-rs-10-cr-1880787",
   "https://www.msn.com/en-in/entertainment/tv/bigg-boss-20-finale-when-and-where-to-watch-finalists-prize-money/ar-AA2jUBuP",
   "https://www.pinkvilla.com/entertainment/south/nagarjuna-regrets-missing-naga-chaitanyas-childhood-after-separation-from-lakshmi-says-it-hurt-to-see-son-and-samantha-part-ways-1407016",
   "https://www.bollywoodhungama.com/news/features/nitesh-tiwari-shares-ramayana-part-2-update-a-lot-of-action-is-remaining/",
@@ -1145,7 +1144,8 @@
   "https://www.filmibeat.com/bollywood/news/2026/koffee-with-karan-season-9-finale-srk-vicky-kaushal-and-diljit-dosanjh-on-one-couch-heres-what-w-542797.html",
   "https://news.abplive.com/entertainment/celebrities/hina-khan-on-qazi-touqeer-s-bigg-boss-20-defeat-how-hypocritical-is-that-1882525",
   "https://www.hindustantimes.com/entertainment/bollywood/hrithik-roshan-goes-wow-seeing-suhana-khan-practise-martial-arts-in-intense-action-training-for-king-101798772042415.html",
-  "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/"
+  "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/",
+  "https://ianslive.in/varun-dhawan-shares-adorable-photos-with-daughter-lara-in-first-post-of-2027--20270101120603"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1362,10 +1362,6 @@
   }
  ],
  "songs_recent": [
-  "Humnava Mere",
-  "Narayan Mil Jayega",
-  "O Ragho (From \"Ramayana\")",
-  "Namami Gange (From \"Pyaade\")",
   "Alfaaz",
   "Khairiyat",
   "Satya Hai (From \"Golmaal 5\")",
@@ -1401,7 +1397,11 @@
   "Ishq",
   "Tere Liye",
   "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-  "Baliye (From \"Moonwalk\")"
+  "Baliye (From \"Moonwalk\")",
+  "Sang Rahiyo",
+  "Dhun",
+  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+  "Jabse Tu Hain Mili (From \"Moonwalk\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1487,6 +1487,10 @@
   },
   {
    "title": "Spirit Pre-Teaser: Prabhas and Triptii Dimri's romance takes centre stage in Sandeep Reddy Vanga's cop flick glimpse",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Varun Dhawan shares adorable photos with daughter Lara in first post of 2027",
    "date": "2027-01-01"
   }
  ],
