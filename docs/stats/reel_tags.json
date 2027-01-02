@@ -9400,5 +9400,33 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_am-2027-01-02",
+  "key": "salmankhaneyeinjurychehreparmedicaltapedekhfanspareshan",
+  "kind": "reel_break_am",
+  "secs": 15.3,
+  "at": "2027-01-02T04:33:48+00:00",
+  "type": "breaking",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Salman Khan leaves fans concerned with latest Instagram",
+   "(under 1 h ago) Prakash Belawadi reviews 'Dhurandhar' and 'Dhurandhar 2",
+   "(1 h ago) National Award-winning director Chitrarth passes away",
+   "(1 h ago) Qazi Touqeer's Brother, Yung DSA, Kanika Mann, Shehnaaz",
+   "(3 h ago) Nitesh Tiwari thanks Ramayana’s ‘extraordinary’ cast an"
+  ],
+  "n_stories": 5,
+  "strength": 7,
+  "pick_no": 1,
+  "age_h": 0.0,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "finish_it",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "cover": "window",
+  "sharp": 22
  }
 ]

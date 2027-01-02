@@ -666,7 +666,7 @@
   "reel_official": "2026-10-28",
   "reel_news_early": "2027-01-02",
   "reel_rotate": "2026-10-22",
-  "reel_break_am": "2027-01-01",
+  "reel_break_am": "2027-01-02",
   "reel_break_noon": "2027-01-01",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
@@ -1068,7 +1068,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.bollywoodhungama.com/news/features/nitesh-tiwari-shares-ramayana-part-2-update-a-lot-of-action-is-remaining/",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-may-war-rest-in-peace-box-office-collection-day-16-salman-khans-film-earns-rs-9-lakh-on-saturday-worldwide-gross-at-rs-54-84-crore/articleshow/136888106.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/soha-ali-khan-says-she-wants-to-protect-daughter-inaaya-from-the-public-eye-in-the-age-of-ai-and-photo-morphing-on-social-media-101797735761489.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vidyut-jammwal-comments-on-the-importance-of-preserving-sacred-scriptures-iski-pooja-karni-padegiisko-sadhna-padega/articleshow/136889534.cms",
@@ -1147,7 +1146,8 @@
   "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/",
   "https://ianslive.in/varun-dhawan-shares-adorable-photos-with-daughter-lara-in-first-post-of-2027--20270101120603",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-shares-warm-hug-with-rumoured-girlfriend-iulia-vantur-days-after-her-the-only-monster-i-love-birthday-wish-picture-sets-the-internet-talking/articleshow/137222412.cms",
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-neetu-kapoors-luxury-properties-look-inside-her-rs-250-cr-krishna-raj-mansion-owns-rs-17-4-cr-bkc-apartment-features-six-storey-luxury-layout/articleshow/137237055.cms"
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-neetu-kapoors-luxury-properties-look-inside-her-rs-250-cr-krishna-raj-mansion-owns-rs-17-4-cr-bkc-apartment-features-six-storey-luxury-layout/articleshow/137237055.cms",
+  "https://www.wionews.com/entertainment/bollywood/salman-khan-leaves-fans-concerned-with-latest-instagram-post-fans-ask-are-you-okay-1798857430157"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1365,10 +1365,6 @@
  ],
  "songs_recent": [
   "Khat",
-  "Hawayein",
-  "Wo Ladki - KING Version (From \"KING\")",
-  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-  "Khat",
   "Teri Meri Kahaani",
   "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
   "O Ragho (From \"Ramayana\")",
@@ -1403,7 +1399,11 @@
   "Luxury",
   "Kya Baat Hai",
   "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")"
+  "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+  "Humnava Mere",
+  "Sahiba",
+  "Dhadkan Teri (From \"SPIRIT\") [Hindi]",
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1477,6 +1477,10 @@
   },
   {
    "title": "Inside Neetu Kapoor’s luxury properties; look inside her Rs. 250 cr Krishna Raj mansion",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Salman Khan leaves fans concerned with latest Instagram post; fans ask 'Are you okay?'",
    "date": "2027-01-02"
   }
  ],
