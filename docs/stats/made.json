@@ -1,51 +1,4 @@
 {
- "2026-12-03": {
-  "reel_devotion-2026-12-03": {
-   "tag": "🎬 REEL · 🙏 JAI SHRI HARI",
-   "at": "2026-12-03T12:33:57+00:00",
-   "auto": false
-  },
-  "reel_news_early-2026-12-03": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-12-03T02:34:30+00:00",
-   "auto": false
-  },
-  "reel_break_am-2026-12-03": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-12-03T04:34:07+00:00",
-   "auto": false
-  },
-  "reel_news_am-2026-12-03": {
-   "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
-   "at": "2026-12-03T06:36:28+00:00",
-   "auto": true
-  },
-  "cb0601a09a5c": {
-   "tag": "🎬 REEL · BOLLYWOOD",
-   "at": "2026-12-03T06:18:09+00:00",
-   "auto": false
-  },
-  "reel_break_noon-2026-12-03": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-12-03T08:36:25+00:00",
-   "auto": false
-  },
-  "reel_sanatan_test-2026-12-03": {
-   "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
-   "at": "2026-12-03T09:09:26+00:00",
-   "auto": false
-  },
-  "reel_news_pm-2026-12-03": {
-   "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
-   "at": "2026-12-03T10:33:06+00:00",
-   "auto": true
-  },
-  "reel_break_night-2026-12-03": {
-   "tag": "🎬 REEL · ⚡ BREAKING CARD",
-   "at": "2026-12-03T13:36:35+00:00",
-   "auto": false
-  }
- },
  "2026-12-04": {
   "reel_devotion-2026-12-04": {
    "tag": "🎬 REEL · 🔱 SANATAN VIGYAN",
@@ -1006,6 +959,13 @@
   "20260101-2000-reel_hanuman_rap_atulit_bal_dhama-2027-01-01": {
    "tag": "🎬 REEL · 🔥 HANUMAN RAP (AI song + video)",
    "at": "2027-01-01T15:23:00+00:00",
+   "auto": false
+  }
+ },
+ "2027-01-02": {
+  "reel_news_early-2027-01-02": {
+   "tag": "🎬 REEL · BOLLYWOOD",
+   "at": "2027-01-02T02:34:07+00:00",
    "auto": false
   }
  }

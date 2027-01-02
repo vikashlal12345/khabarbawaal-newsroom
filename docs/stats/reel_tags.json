@@ -9372,5 +9372,33 @@
   "viral_photo": 8,
   "cover": "window",
   "sharp": 30
+ },
+ {
+  "id": "reel_news_early-2027-01-02",
+  "key": "neetukapoorkeparivaarkakrishnarajmansion",
+  "kind": "reel_news_early",
+  "secs": 20.0,
+  "at": "2027-01-02T02:34:07+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(2 h ago) 'King' box office collection day 9: SRK-Suhana starrer ",
+   "(1 h ago) Nitesh Tiwari thanks Ramayana’s ‘extraordinary’ cast an",
+   "(1 h ago) Inside Neetu Kapoor’s luxury properties; look inside he"
+  ],
+  "n_stories": 3,
+  "strength": 5,
+  "pick_no": 3,
+  "age_h": 1.1,
+  "topic": "other",
+  "kw": 6,
+  "relate": "own_life",
+  "hook_rule": "detail1",
+  "cover": "window",
+  "sharp": 42,
+  "hook": "name_first",
+  "photos": 2,
+  "short": true,
+  "flow": 1
  }
 ]

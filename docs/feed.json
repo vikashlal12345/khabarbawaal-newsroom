@@ -1,5 +1,56 @@
 [
  {
+  "id": "reel_news_early-2027-01-02",
+  "image": "posts/20270102-0234-reel_news_early-2027-01-02.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20270102-023407-reel_news_early-2027-01-02.mp4",
+  "headline": "Inside Neetu Kapoor’s luxury properties; look inside her Rs. 250 cr Krishna Raj mansion",
+  "tag": "🎬 REEL · BOLLYWOOD",
+  "caption": "Neetu Kapoor ke parivaar ka Krishna Raj mansion 🏠\nReports ke mutabik Krishna Raj ki keemat Rs 250 crore hai.\nDecember 2026 mein Dubai ke ek gathering video par Neetu ki aalochana bhi hui thi.\nAapke sapno ka ghar kaisa hai? Ek word likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Times of India (link pinned in comments 👇)\n\n#NeetuKapoor #KrishnaRaj #KapoorFamily #Bollywood #reelsindia\n\n(Neetu Kapoor, Krishna Raj mansion, Neetu Kapoor house, Kapoor family bungalow, Neetu Kapoor Dubai video, Neetu Kapoor properties)",
+  "source": "Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-neetu-kapoors-luxury-properties-look-inside-her-rs-250-cr-krishna-raj-mansion-owns-rs-17-4-cr-bkc-apartment-features-six-storey-luxury-layout/articleshow/137237055.cms",
+  "pin_comment": "Apne Kapoor family fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Luxury",
+    "artist": "Cheema Y & Gur Sidhu",
+    "lang": "hindi",
+    "mood": "luxury ghar, luxury gaana"
+   },
+   {
+    "title": "Kya Baat Hai",
+    "artist": "Bintu Pabra, Manisha Sharma, Pranjal Dahiya",
+    "lang": "hindi",
+    "mood": "wah wala reaction"
+   },
+   {
+    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
+    "artist": "Himesh Reshammiya, Mayur Puri",
+    "lang": "new",
+    "mood": "halka family feel"
+   },
+   {
+    "title": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
+    "artist": "Bappi Lahiri, Vikram Montrose",
+    "lang": "new",
+    "mood": "retro shaan wali vibe"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The article describes only the Krishna Raj family residence, not several luxury properties of Neetu Kapoor.",
+    "Fact corrected to match the article: The article attributes the Rs 250 crore estimate to unnamed reports."
+   ],
+   "fixed": [
+    "Neetu Kapoor ki luxury properties aur Krishna Raj mansion → Neetu Kapoor ke parivaar ka Krishna Raj mansion",
+    "Times of India ke mutabik → Reports ke mutabik"
+   ]
+  },
+  "created_at": "2027-01-02T02:34:07+00:00"
+ },
+ {
   "id": "20260101-2000-reel_hanuman_rap_atulit_bal_dhama-2027-01-01",
   "image": "posts/20260101-2000-reel_hanuman_rap_atulit_bal_dhama-2027-01-01.jpg",
   "kind": "reel",
@@ -257,95 +308,5 @@
    "fixed": []
   },
   "created_at": "2027-01-01T04:34:18+00:00"
- },
- {
-  "id": "reel_news_early-2027-01-01",
-  "image": "posts/20270101-0233-reel_news_early-2027-01-01.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20270101-023320-reel_news_early-2027-01-01.mp4",
-  "headline": "Koffee With Karan Season 9 Finale: SRK, Vicky Kaushal And Diljit Dosanjh On One Couch? Here's What We Know",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Koffee With Karan Season 9 finale: Shah Rukh Khan, Vicky Kaushal aur Diljit Dosanjh saath? ☕\nFinale ko lekar in teeno ke naam ki charcha hai.\nFilhaal ise confirmed mat maaniye.\nKaran ki jagah aap SRK se kya poochhoge? Ek line 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: FilmiBeat (link pinned in comments 👇)\n\n#reelsindia #koffeewithkaran #shahrukhkhan #diljitdosanjh #bollywood\n\n(Koffee With Karan Season 9, Koffee With Karan finale, Shah Rukh Khan Koffee With Karan, Vicky Kaushal, Diljit Dosanjh, Karan Johar, SRK Diljit Vicky)",
-  "source": "FilmiBeat",
-  "source_url": "https://www.filmibeat.com/bollywood/news/2026/koffee-with-karan-season-9-finale-srk-vicky-kaushal-and-diljit-dosanjh-on-one-couch-heres-what-w-542797.html",
-  "pin_comment": "Apne SRK fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "His Aura Hits You",
-    "artist": "Ravi Basrur, Vishal Mishra",
-    "lang": "hindi",
-    "mood": "star entry swag = SRK"
-   },
-   {
-    "title": "Thumkeshwari",
-    "artist": "Sachin-Jigar, Divya Kumar",
-    "lang": "hindi",
-    "mood": "party vibe for fun couch"
-   },
-   {
-    "title": "Golmaal 5 Title Track (From \"Golmaal 5\")",
-    "artist": "Lijo George-Dj Chetas, Mohsin Shaikh",
-    "lang": "new",
-    "mood": "masti wala finale energy"
-   },
-   {
-    "title": "Wo Ladki - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar, Anu Malik",
-    "lang": "new",
-    "mood": "SRK ki fresh KING vibe"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2027-01-01T02:33:20+00:00"
- },
- {
-  "id": "reel_break_night-2026-12-31",
-  "image": "posts/20261231-1334-reel_break_night-2026-12-31.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20261231-133438-reel_break_night-2026-12-31.mp4",
-  "headline": "Karan Johar to return to direction in 2027, bids goodbye to Koffee With Karan: 'I'll miss it'",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Karan Johar ne Koffee With Karan host ke roop mein goodbye aur 2027 direction comeback par likha ☕🎬\nShow se kaafi kuch mila, \"a fair share of trouble\" bhi\n2027 mein phir director ki kursi sambhalenge\nLikha: debutant jaisa excited aur nervous hoon\nKoffee With Karan miss karoge? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: India TV News (link pinned in comments 👇)\n\n#reelsindia #karanjohar #koffeewithkaran #bollywood #bollywoodnews\n\n(Karan Johar, Koffee With Karan, Koffee With Karan goodbye, Karan Johar Koffee With Karan trouble, Karan Johar director comeback 2027, Karan Johar note, Rocky Aur Rani Kii Prem Kahaani, Dharma Productions)",
-  "source": "India TV News",
-  "source_url": "https://www.indiatvnews.com/entertainment/news/karan-johar-to-return-to-direction-in-2027-bids-goodbye-to-koffee-with-karan-2026-12-31-1063315",
-  "pin_comment": "Apne Karan Johar fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Tera Hoke Rahoon",
-    "artist": "Arijit Singh",
-    "lang": "hindi",
-    "mood": "soft farewell feel"
-   },
-   {
-    "title": "Zamaana Lage (From \"Metro ... In Dino\")",
-    "artist": "Pritam, Arijit Singh",
-    "lang": "hindi",
-    "mood": "nostalgic, show ki yaadein"
-   },
-   {
-    "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-    "artist": "Vishal Mishra, Raj Shekhar",
-    "lang": "new",
-    "mood": "pyaara show, dil se judav"
-   },
-   {
-    "title": "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Kumaar",
-    "lang": "new",
-    "mood": "emotional goodbye vibe"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2026-12-31T13:34:38+00:00"
  }
 ]
