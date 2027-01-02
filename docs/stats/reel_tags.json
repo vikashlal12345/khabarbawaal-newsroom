@@ -9513,5 +9513,33 @@
   "photos": 2,
   "short": true,
   "flow": 1
+ },
+ {
+  "id": "reel_break_night-2027-01-02",
+  "key": "salmankhaneyeinjurymonsterrehearsalmeinlagichotreport",
+  "kind": "reel_break_night",
+  "secs": 15.3,
+  "at": "2027-01-02T13:34:26+00:00",
+  "type": "breaking",
+  "bar": 6,
+  "pool": [
+   "(under 1 h ago) Salman Khan-Nayanthara To Ranveer Singh-Kalyani Priyada",
+   "(under 1 h ago) Salman Khan sustains eye and forehead injuries while re",
+   "(2 h ago) Shraddha Kapoor declares, 'Mera new year 3rd March se s",
+   "(2 h ago) Salman Khan suffers eye and forehead injuries while reh"
+  ],
+  "n_stories": 4,
+  "strength": 9,
+  "pick_no": 2,
+  "age_h": -2.1,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "rating",
+  "hook_rule": "detail1",
+  "hook": "name_first",
+  "viral_photo": 3,
+  "cover": "window",
+  "sharp": 25
  }
 ]

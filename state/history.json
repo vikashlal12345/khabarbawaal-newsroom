@@ -519,7 +519,8 @@
   "f1429a41d4fa",
   "ec5c4fb750fe",
   "2aa25d831086",
-  "0e84d44e8d89"
+  "0e84d44e8d89",
+  "c1e77531d3c9"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -673,7 +674,7 @@
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
-  "reel_break_night": "2027-01-01"
+  "reel_break_night": "2027-01-02"
  },
  "inbox_since": "Q7ElOSwkaULm",
  "used_otps": [
@@ -1070,7 +1071,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/abhishek-bachchan-jokingly-warns-fans-against-whistling-at-suhana-khan-in-king-shah-rukh-khan-requests-fans-for-no-spoilers-siddharth-anand-101797736949445.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchans-jalsa-under-dispute-former-sister-in-law-ramola-bachchan-challenges-jalsas-transfer-to-jaya-bachchan-claims-1993-gift-deed-was-unstamped-and-unwitnessed-and-later-regularised/articleshow/136893568.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html",
   "https://www.hindustantimes.com/entertainment/tv/yung-dsa-22-becomes-the-youngest-winner-ever-as-he-beats-qazi-touqeer-to-lift-bigg-boss-20s-trophy-101797790163690.html",
@@ -1149,7 +1149,8 @@
   "https://www.wionews.com/entertainment/bollywood/salman-khan-leaves-fans-concerned-with-latest-instagram-post-fans-ask-are-you-okay-1798857430157",
   "https://news.abplive.com/entertainment/movies/saturday-live-box-office-collection-mysaa-surpasses-rs-4-84-cr-king-collects-rs-284-09-cr-eetha-avengers-doomsday-1882634",
   "https://www.hindustantimes.com/entertainment/bollywood/prakash-belawadi-calls-ranveer-singh-not-such-a-good-actor-in-dhurandhar-2-bathroom-scene-with-gaurav-gera-says-he-fails-to-evoke-grief-and-sadness-101798868252794.html",
-  "https://www.tribuneindia.com/news/entertainment/scout-op-confirms-breakup-with-fiancee-kaashvi-hiranandani-after-bigg-boss-20/"
+  "https://www.tribuneindia.com/news/entertainment/scout-op-confirms-breakup-with-fiancee-kaashvi-hiranandani-after-bigg-boss-20/",
+  "https://www.bollywoodhungama.com/news/bollywood/salman-khan-sustains-eye-and-forehead-injuries-while-rehearsing-action-sequences-for-monster-report/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1366,10 +1367,6 @@
   }
  ],
  "songs_recent": [
-  "His Aura Hits You",
-  "Thumkeshwari",
-  "Golmaal 5 Title Track (From \"Golmaal 5\")",
-  "Wo Ladki - KING Version (From \"KING\")",
   "Azadi",
   "On Top",
   "Gabbar Singh (From \"Hero Ki Horrorine\")",
@@ -1405,7 +1402,11 @@
   "Bairan",
   "Kabhi Shaam Dhale",
   "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
+  "Narayan Mil Jayega",
+  "Raanjhan",
+  "Prince Theme (From \"KING\")",
+  "Mangal Rang (From \"Ramayana\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1496,6 +1497,10 @@
   {
    "title": "Scout OP confirms breakup with fiancée Kaashvi Hiranandani after Bigg Boss 20",
    "date": "2027-01-02"
+  },
+  {
+   "title": "Salman Khan sustains eye and forehead injuries while rehearsing action sequences for Monster: Report",
+   "date": "2027-01-02"
   }
  ],
  "claude_limit": {
@@ -1516,7 +1521,8 @@
   "18118758538818105",
   "18106911791015136",
   "18098117378161840",
-  "17913957120332776"
+  "17913957120332776",
+  "17928999177460807"
  ],
  "winner_followup_day": "2026-11-19",
  "aarti_photos_used": [
