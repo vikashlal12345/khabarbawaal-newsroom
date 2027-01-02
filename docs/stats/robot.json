@@ -11531,6 +11531,57 @@
      "tokens": 26422
     }
    }
+  },
+  "reel_news_pm": {
+   "posts": 0,
+   "requests": 12,
+   "input": 36,
+   "output": 10442,
+   "cache_read": 21143,
+   "cache_write": 380999,
+   "value_usd": 1.6305,
+   "by_purpose": {
+    "reel news pick": {
+     "requests": 1,
+     "tokens": 73800
+    },
+    "story strength": {
+     "requests": 1,
+     "tokens": 56455
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 24271
+    },
+    "quote video": {
+     "requests": 1,
+     "tokens": 55266
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 60003
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 56002
+    },
+    "viral photo": {
+     "requests": 1,
+     "tokens": 8544
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6474
+    },
+    "news story lines": {
+     "requests": 1,
+     "tokens": 56833
+    },
+    "proofreading": {
+     "requests": 1,
+     "tokens": 14972
+    }
+   }
   }
  }
 }

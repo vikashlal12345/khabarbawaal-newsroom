@@ -657,7 +657,7 @@
   "reel_news": "2026-10-18",
   "night_picture": "2026-10-15",
   "reel_devotion": "2026-12-04",
-  "reel_news_pm": "2027-01-01",
+  "reel_news_pm": "2027-01-02",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
   "reel_news_am": "2027-01-02",
@@ -1070,7 +1070,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vidyut-jammwal-comments-on-the-importance-of-preserving-sacred-scriptures-iski-pooja-karni-padegiisko-sadhna-padega/articleshow/136889534.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/abhishek-bachchan-jokingly-warns-fans-against-whistling-at-suhana-khan-in-king-shah-rukh-khan-requests-fans-for-no-spoilers-siddharth-anand-101797736949445.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchans-jalsa-under-dispute-former-sister-in-law-ramola-bachchan-challenges-jalsas-transfer-to-jaya-bachchan-claims-1993-gift-deed-was-unstamped-and-unwitnessed-and-later-regularised/articleshow/136893568.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/rakesh-roshan-calls-hrithik-roshan-untouchable-as-an-actor-says-he-is-not-getting-opportunities-bollywood-krrish-101797759948185.html",
@@ -1149,7 +1148,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-neetu-kapoors-luxury-properties-look-inside-her-rs-250-cr-krishna-raj-mansion-owns-rs-17-4-cr-bkc-apartment-features-six-storey-luxury-layout/articleshow/137237055.cms",
   "https://www.wionews.com/entertainment/bollywood/salman-khan-leaves-fans-concerned-with-latest-instagram-post-fans-ask-are-you-okay-1798857430157",
   "https://news.abplive.com/entertainment/movies/saturday-live-box-office-collection-mysaa-surpasses-rs-4-84-cr-king-collects-rs-284-09-cr-eetha-avengers-doomsday-1882634",
-  "https://www.hindustantimes.com/entertainment/bollywood/prakash-belawadi-calls-ranveer-singh-not-such-a-good-actor-in-dhurandhar-2-bathroom-scene-with-gaurav-gera-says-he-fails-to-evoke-grief-and-sadness-101798868252794.html"
+  "https://www.hindustantimes.com/entertainment/bollywood/prakash-belawadi-calls-ranveer-singh-not-such-a-good-actor-in-dhurandhar-2-bathroom-scene-with-gaurav-gera-says-he-fails-to-evoke-grief-and-sadness-101798868252794.html",
+  "https://www.tribuneindia.com/news/entertainment/scout-op-confirms-breakup-with-fiancee-kaashvi-hiranandani-after-bigg-boss-20/"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1366,10 +1366,6 @@
   }
  ],
  "songs_recent": [
-  "Tera Hoke Rahoon",
-  "Zamaana Lage (From \"Metro ... In Dino\")",
-  "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
   "His Aura Hits You",
   "Thumkeshwari",
   "Golmaal 5 Title Track (From \"Golmaal 5\")",
@@ -1405,7 +1401,11 @@
   "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
   "Gehra Hua",
   "Satya Hai (From \"Golmaal 5\")",
-  "Rehja Re 2.0 (From \"Golmaal 5\")"
+  "Rehja Re 2.0 (From \"Golmaal 5\")",
+  "Bairan",
+  "Kabhi Shaam Dhale",
+  "Dard-e-Dil Dard-e-Jigar (From \"Gunmaaster G9\")",
+  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1491,6 +1491,10 @@
   },
   {
    "title": "Prakash Belawadi calls Ranveer Singh 'not such a good actor' in Dhurandhar 2 bathroom scene with Gaurav Gera, says he fails to evoke grief and sadness",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Scout OP confirms breakup with fiancée Kaashvi Hiranandani after Bigg Boss 20",
    "date": "2027-01-02"
   }
  ],
