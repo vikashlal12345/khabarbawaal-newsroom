@@ -517,7 +517,8 @@
   "464883b915d7",
   "91805284cfa7",
   "f1429a41d4fa",
-  "ec5c4fb750fe"
+  "ec5c4fb750fe",
+  "2aa25d831086"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -658,7 +659,7 @@
   "reel_news_pm": "2027-01-01",
   "reel_top5": "2026-10-14",
   "reel_top5_am": "2026-10-15",
-  "reel_news_am": "2027-01-01",
+  "reel_news_am": "2027-01-02",
   "reel_news_noon": "2026-12-05",
   "reel_bachpan": "2026-10-18",
   "reel_news_aft": "2026-11-19",
@@ -1068,7 +1069,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-may-war-rest-in-peace-box-office-collection-day-16-salman-khans-film-earns-rs-9-lakh-on-saturday-worldwide-gross-at-rs-54-84-crore/articleshow/136888106.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/soha-ali-khan-says-she-wants-to-protect-daughter-inaaya-from-the-public-eye-in-the-age-of-ai-and-photo-morphing-on-social-media-101797735761489.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vidyut-jammwal-comments-on-the-importance-of-preserving-sacred-scriptures-iski-pooja-karni-padegiisko-sadhna-padega/articleshow/136889534.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/abhishek-bachchan-jokingly-warns-fans-against-whistling-at-suhana-khan-in-king-shah-rukh-khan-requests-fans-for-no-spoilers-siddharth-anand-101797736949445.html",
@@ -1147,7 +1147,8 @@
   "https://ianslive.in/varun-dhawan-shares-adorable-photos-with-daughter-lara-in-first-post-of-2027--20270101120603",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-shares-warm-hug-with-rumoured-girlfriend-iulia-vantur-days-after-her-the-only-monster-i-love-birthday-wish-picture-sets-the-internet-talking/articleshow/137222412.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-neetu-kapoors-luxury-properties-look-inside-her-rs-250-cr-krishna-raj-mansion-owns-rs-17-4-cr-bkc-apartment-features-six-storey-luxury-layout/articleshow/137237055.cms",
-  "https://www.wionews.com/entertainment/bollywood/salman-khan-leaves-fans-concerned-with-latest-instagram-post-fans-ask-are-you-okay-1798857430157"
+  "https://www.wionews.com/entertainment/bollywood/salman-khan-leaves-fans-concerned-with-latest-instagram-post-fans-ask-are-you-okay-1798857430157",
+  "https://news.abplive.com/entertainment/movies/saturday-live-box-office-collection-mysaa-surpasses-rs-4-84-cr-king-collects-rs-284-09-cr-eetha-avengers-doomsday-1882634"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1481,6 +1482,10 @@
   },
   {
    "title": "Salman Khan leaves fans concerned with latest Instagram post; fans ask 'Are you okay?'",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Saturday LIVE Box Office Collection: 'Mysaa' Surpasses Rs 4.84 Cr, 'King' Collects Rs 284.09 Cr",
    "date": "2027-01-02"
   }
  ],

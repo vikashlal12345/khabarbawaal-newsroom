@@ -1,5 +1,27 @@
 [
  {
+  "id": "reel_news_am-2027-01-02",
+  "image": "posts/20270102-0636-reel_news_am-2027-01-02.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20270102-063609-reel_news_am-2027-01-02.mp4",
+  "headline": "Saturday LIVE Box Office Collection: 'Mysaa' Surpasses Rs 4.84 Cr, 'King' Collects Rs 284.09 Cr",
+  "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
+  "caption": "Saturday LIVE Box Office Collection: 'Mysaa' Surpasses Rs 4.84 Cr, 'King' Collects Rs 284.09 Cr\nSaturday's box office update brings fresh figures for Mysaa, King, Eetha and Avengers: Doomsday.\nThe Tamil version added Rs 1 lakh from 77 shows.\nPasand aaya? Comment karo YES ya NO 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: ABP Live (link pinned in comments 👇)\n\n#reelsindia #bollywood #trending #india #entertainment",
+  "source": "ABP Live",
+  "source_url": "https://news.abplive.com/entertainment/movies/saturday-live-box-office-collection-mysaa-surpasses-rs-4-84-cr-king-collects-rs-284-09-cr-eetha-avengers-doomsday-1882634",
+  "pin_comment": "Kisi dost ko bhejo jo ye jaanna chahta hai 👇",
+  "songs": [],
+  "proof": {
+   "state": "check",
+   "fixed": [],
+   "issues": [
+    "⚙️ AUTO MODE: the planned AI Reel could not be made this time (no usable story with enough photos / a readable article), so this simple card was made WITHOUT AI. Claude's limit is NOT the reason. The words are copied from the article and nothing was fact-checked or reworded: please read it before posting."
+   ]
+  },
+  "created_at": "2027-01-02T06:36:09+00:00"
+ },
+ {
   "id": "reel_break_am-2027-01-02",
   "image": "posts/20270102-0433-reel_break_am-2027-01-02.jpg",
   "kind": "reel",
@@ -257,101 +279,5 @@
    ]
   },
   "created_at": "2027-01-01T08:33:42+00:00"
- },
- {
-  "id": "reel_news_am-2027-01-01",
-  "image": "posts/20270101-0635-reel_news_am-2027-01-01.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20270101-063512-reel_news_am-2027-01-01.mp4",
-  "headline": "Hrithik Roshan goes ‘wow’ seeing Suhana Khan practise martial arts in intense action training for King",
-  "tag": "🎬 REEL · BOLLYWOOD",
-  "caption": "Suhana Khan ki King action training par Hrithik Roshan ka reaction 🔥\nVideo mein Suhana martial arts aur stunts practise karti dikhi.\nFilm King ke action sequences ki taiyari thi.\nHrithik ne fire emoji se react kiya.\nSuhana ke action ko 10 mein se kitne? Number likho 👇\n\nFollow @khabarbawaal: roz ki viral khabar, sabse pehle 🔥\nSource: Hindustan Times (link pinned in comments 👇)\n\n#reelsindia #SuhanaKhan #HrithikRoshan #King #bollywoodnews\n\n(Suhana Khan, Hrithik Roshan, Suhana Khan action training, King movie Suhana Khan, Suhana Khan martial arts, Shah Rukh Khan King)",
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/hrithik-roshan-goes-wow-seeing-suhana-khan-practise-martial-arts-in-intense-action-training-for-king-101798772042415.html",
-  "pin_comment": "Apne SRK fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Antidote",
-    "artist": "Karan Aujla",
-    "lang": "hindi",
-    "mood": "training wali high energy"
-   },
-   {
-    "title": "For A Reason",
-    "artist": "Karan Aujla & Ikky",
-    "lang": "hindi",
-    "mood": "mehnat wali swag vibe"
-   },
-   {
-    "title": "Wo Ladki - KING Version (From \"KING\")",
-    "artist": "Sachin-Jigar, Anu Malik",
-    "lang": "new",
-    "mood": "King ka hi gaana"
-   },
-   {
-    "title": "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
-    "artist": "Harshavardhan Rameshwar, Raqueeb Alam",
-    "lang": "new",
-    "mood": "rise, jeet wali feel"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The article only says Hrithik responded with a fire emoji. It does not say he said 'wow'.",
-    "Fact corrected to match the article: The 'wow' quote is not in the article. Only the fire emoji is supported."
-   ],
-   "fixed": [
-    "Hrithik bole wow → Hrithik ka fire emoji",
-    "Hrithik ne 'wow' kaha aur fire emoji diya. → Hrithik ne fire emoji se react kiya."
-   ]
-  },
-  "created_at": "2027-01-01T06:35:13+00:00"
- },
- {
-  "id": "reel_break_am-2027-01-01",
-  "image": "posts/20270101-0434-reel_break_am-2027-01-01.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20270101-043418-reel_break_am-2027-01-01.mp4",
-  "headline": "Hina Khan On Qazi Touqeer's 'Bigg Boss 20' Defeat: 'How Hypocritical Is That'",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Hina Khan on Qazi Touqeer ki Bigg Boss 20 haar aur J&K support 👀\nHina ke mutabik unke paas 500 se zyada awards, par J&K se ek bhi appreciation letter nahi.\nNarrative tha ki Qazi Kashmiri pehchaan ki wajah se haare.\nHina ne kaha: Kashmiri artists, khaaskar mahilaon ko apne hi support nahi karte.\nHina ki baat sahi? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: ABP Live (link pinned in comments 👇)\n\n#hinakhan #qazitouqeer #jammukashmir #kashmir #reelsindia\n\n(Hina Khan, Qazi Touqeer, Hina Khan on Qazi Touqeer, Hina Khan 500 awards, Hina Khan J&K, Bigg Boss 20, Kashmiri artists, Kashmiri women support)",
-  "source": "ABP Live",
-  "source_url": "https://news.abplive.com/entertainment/celebrities/hina-khan-on-qazi-touqeer-s-bigg-boss-20-defeat-how-hypocritical-is-that-1882525",
-  "pin_comment": "Apne Hina Khan fan dost ko bhejo 👇",
-  "songs": [
-   {
-    "title": "Azadi",
-    "artist": "Dub Sharma, DIVINE",
-    "lang": "hindi",
-    "mood": "khul kar bolne wala tone"
-   },
-   {
-    "title": "On Top",
-    "artist": "Karan Aujla",
-    "lang": "hindi",
-    "mood": "bold jawab wali energy"
-   },
-   {
-    "title": "Gabbar Singh (From \"Hero Ki Horrorine\")",
-    "artist": "Vikram Montrose, Raamlaxman",
-    "lang": "new",
-    "mood": "reality show drama"
-   },
-   {
-    "title": "Rise Song (From \"Slum Dog 33 Temple Road - Hindi\")",
-    "artist": "Harshavardhan Rameshwar, Raqueeb Alam",
-    "lang": "new",
-    "mood": "haar ke baad uthna"
-   }
-  ],
-  "proof": {
-   "state": "ok",
-   "issues": [],
-   "fixed": []
-  },
-  "created_at": "2027-01-01T04:34:18+00:00"
  }
 ]

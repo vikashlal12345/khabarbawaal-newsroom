@@ -9428,5 +9428,26 @@
   "hook": "name_first",
   "cover": "window",
   "sharp": 22
+ },
+ {
+  "id": "reel_news_am-2027-01-02",
+  "key": "saturdayliveboxofficecollectionmysaasurpassesrs484crkingcoll",
+  "kind": "reel_news_am",
+  "secs": 16.2,
+  "at": "2027-01-02T06:36:09+00:00",
+  "type": "news",
+  "bar": 0,
+  "pool": [
+   "(under 1 h ago) Some of my actions have affected us: Bigg Boss 20's Sco",
+   "(under 1 h ago) Saturday LIVE Box Office Collection: 'Mysaa' Surpasses ",
+   "(under 1 h ago) Prakash Belawadi calls Ranveer Singh 'not such a good a",
+   "(1 h ago) 'Bigg Boss 19' Fame Farrhana Bhatt 'Saddened' By Gurez ",
+   "(1 h ago) Farah Khan recalls 13 FIRs on her, reveals her and Bhar",
+   "(3 h ago) Prakash Belawadi reviews 'Dhurandhar' and 'Dhurandhar 2",
+   "(under 1 h ago) Nitesh Tiwari shares heartfelt New Year note for Ramaya",
+   "(1 h ago) Kartik's return delayed as Naagzilla gets postponed"
+  ],
+  "n_stories": 8,
+  "strength": 6
  }
 ]
