@@ -11480,6 +11480,57 @@
      "tokens": 65973
     }
    }
+  },
+  "reel_break_noon": {
+   "posts": 0,
+   "requests": 13,
+   "input": 40,
+   "output": 13902,
+   "cache_read": 29176,
+   "cache_write": 390788,
+   "value_usd": 1.705,
+   "by_purpose": {
+    "breaking pick": {
+     "requests": 1,
+     "tokens": 74826
+    },
+    "story strength": {
+     "requests": 1,
+     "tokens": 56526
+    },
+    "photo check": {
+     "requests": 3,
+     "tokens": 26726
+    },
+    "breaking card write": {
+     "requests": 1,
+     "tokens": 60460
+    },
+    "hook contest": {
+     "requests": 1,
+     "tokens": 60464
+    },
+    "hook meaning": {
+     "requests": 1,
+     "tokens": 56354
+    },
+    "viral photo": {
+     "requests": 1,
+     "tokens": 7658
+    },
+    "cover photo": {
+     "requests": 1,
+     "tokens": 6553
+    },
+    "card sync": {
+     "requests": 1,
+     "tokens": 57917
+    },
+    "proofreading": {
+     "requests": 2,
+     "tokens": 26422
+    }
+   }
   }
  }
 }

@@ -1,5 +1,54 @@
 [
  {
+  "id": "reel_break_noon-2027-01-02",
+  "image": "posts/20270102-0833-reel_break_noon-2027-01-02.jpg",
+  "kind": "reel",
+  "media": "reel",
+  "video": "posts/20270102-083359-reel_break_noon-2027-01-02.mp4",
+  "headline": "Prakash Belawadi calls Ranveer Singh 'not such a good actor' in Dhurandhar 2 bathroom scene with Gaurav Gera, says he fails to evoke grief and sadness",
+  "tag": "🎬 REEL · ⚡ BREAKING CARD",
+  "caption": "Ranveer Singh Dhurandhar 2 bathroom scene par Prakash Belawadi ka take 🎬\nBelawadi ke mutabik us scene mein dukh mehsoos nahi hua.\nUnhone maana ki ye act kaafi complex tha.\nDirector Aditya Dhar ki unhone tareef ki.\nRanveer ki acting sahi thi? HAAN ya NA likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Hindustan Times (link pinned in comments 👇)\n\n#ranveersingh #dhurandhar2 #prakashbelawadi #adityadhar #reelsindia\n\n(Ranveer Singh, Dhurandhar 2, Dhurandhar 2 bathroom scene, Prakash Belawadi, Aditya Dhar, Ranveer Singh acting, Gaurav Gera, Prakash Belawadi podcast)",
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/entertainment/bollywood/prakash-belawadi-calls-ranveer-singh-not-such-a-good-actor-in-dhurandhar-2-bathroom-scene-with-gaurav-gera-says-he-fails-to-evoke-grief-and-sadness-101798868252794.html",
+  "pin_comment": "Apne Ranveer Singh fan dost ko bhejo 👇",
+  "songs": [
+   {
+    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+    "artist": "Shashwat Sachdev, Shahzad Ali",
+    "lang": "hindi",
+    "mood": "Dhurandhar ka apna gaana"
+   },
+   {
+    "title": "Gehra Hua",
+    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
+    "lang": "hindi",
+    "mood": "gehre emotion wali bahas"
+   },
+   {
+    "title": "Satya Hai (From \"Golmaal 5\")",
+    "artist": "Yashraj Mukhate, Alok Ranjan Srivastava",
+    "lang": "new",
+    "mood": "kadva sach wali vibe"
+   },
+   {
+    "title": "Rehja Re 2.0 (From \"Golmaal 5\")",
+    "artist": "Vishal & Shekhar, Tanishk Bagchi",
+    "lang": "new",
+    "mood": "naya chart topper, light beat"
+   }
+  ],
+  "proof": {
+   "state": "check",
+   "issues": [
+    "Fact corrected to match the article: The quote in the article is \"he's not such a good actor then\", said about that particular scene. The slide drops \"a\" and \"then\"."
+   ],
+   "fixed": [
+    "'NOT SUCH GOOD ACTOR' → 'NOT SUCH A GOOD ACTOR THEN'"
+   ]
+  },
+  "created_at": "2027-01-02T08:33:59+00:00"
+ },
+ {
   "id": "reel_news_am-2027-01-02",
   "image": "posts/20270102-0636-reel_news_am-2027-01-02.jpg",
   "kind": "reel",
@@ -230,54 +279,5 @@
    "fixed": []
   },
   "created_at": "2027-01-01T10:33:41+00:00"
- },
- {
-  "id": "reel_break_noon-2027-01-01",
-  "image": "posts/20270101-0833-reel_break_noon-2027-01-01.jpg",
-  "kind": "reel",
-  "media": "reel",
-  "video": "posts/20270101-083342-reel_break_noon-2027-01-01.mp4",
-  "headline": "Spirit Pre-Teaser: Prabhas and Triptii Dimri's romance takes centre stage in Sandeep Reddy Vanga's cop flick glimpse",
-  "tag": "🎬 REEL · ⚡ BREAKING CARD",
-  "caption": "Prabhas Triptii Dimri Spirit pre-teaser: 'Dhadkan Teri' gaana 🎶\nVishal Mishra ki awaaz mein Prabhas-Triptii ka romance.\nIs jhalak mein action nahi, nazdeekiyon par focus.\nFilm 29 October 2027 ko release hogi.\nPrabhas ka romantic andaaz 10 mein kitna? Number likho 👇\n\nFollow @khabarbawaal: roz ki breaking khabar, sabse pehle ⚡\nSource: Bollywood Hungama (link pinned in comments 👇)\n\n#reelsindia #prabhas #spirit #triptiidimri #dhadkanteri\n\n(Prabhas, Triptii Dimri, Spirit movie, Prabhas Spirit romance, Dhadkan Teri song, Vishal Mishra, Spirit pre teaser, Spirit release date 2027)",
-  "source": "Bollywood Hungama",
-  "source_url": "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/",
-  "pin_comment": "Apne Prabhas fan dost ko Spirit ka romance bhejo 👇",
-  "songs": [
-   {
-    "title": "Ishq",
-    "artist": "Faheem Abdullah, Rauhan Malik",
-    "lang": "hindi",
-    "mood": "romance wali jhalak par fit"
-   },
-   {
-    "title": "Tere Liye",
-    "artist": "Sachin Gupta, Atif Aslam, Shreya Ghoshal, Sameer Anjaan",
-    "lang": "hindi",
-    "mood": "jodi ke liye romantic vibe"
-   },
-   {
-    "title": "Saawan Aaya Hai (From \"Yeh Prem Mol Liya\")",
-    "artist": "Himesh Reshammiya, Mayur Puri",
-    "lang": "new",
-    "mood": "naya romantic mood"
-   },
-   {
-    "title": "Baliye (From \"Moonwalk\")",
-    "artist": "A R Rahman",
-    "lang": "new",
-    "mood": "pyaar wala fresh track"
-   }
-  ],
-  "proof": {
-   "state": "check",
-   "issues": [
-    "Fact corrected to match the article: The article says only this pre-teaser focuses on romance instead of action. The film itself is expected to include action."
-   ],
-   "fixed": [
-    "Prabhas ki Spirit mein action nahi, romance kyun? → Spirit ki jhalak mein action nahi, romance kyun?"
-   ]
-  },
-  "created_at": "2027-01-01T08:33:42+00:00"
  }
 ]

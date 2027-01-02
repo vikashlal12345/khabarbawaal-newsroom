@@ -518,7 +518,8 @@
   "91805284cfa7",
   "f1429a41d4fa",
   "ec5c4fb750fe",
-  "2aa25d831086"
+  "2aa25d831086",
+  "0e84d44e8d89"
  ],
  "recent_headlines": [
   "[DELHI RIOTS] Umar Khalid, accused in 2020 Delhi riots conspiracy case under UAPA, back in news",
@@ -668,7 +669,7 @@
   "reel_news_early": "2027-01-02",
   "reel_rotate": "2026-10-22",
   "reel_break_am": "2027-01-02",
-  "reel_break_noon": "2027-01-01",
+  "reel_break_noon": "2027-01-02",
   "reel_break_aft": "2026-11-17",
   "reel_news_night": "2026-11-07",
   "reel_flash": "2026-11-01",
@@ -1069,7 +1070,6 @@
   "https://www.news9live.com/india/abhijeet-dipke-says-instagram-crackdown-by-centre-many-posts-blocked-claims-cjp-3019861"
  ],
  "reel_news_used": [
-  "https://www.hindustantimes.com/entertainment/bollywood/soha-ali-khan-says-she-wants-to-protect-daughter-inaaya-from-the-public-eye-in-the-age-of-ai-and-photo-morphing-on-social-media-101797735761489.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vidyut-jammwal-comments-on-the-importance-of-preserving-sacred-scriptures-iski-pooja-karni-padegiisko-sadhna-padega/articleshow/136889534.cms",
   "https://www.hindustantimes.com/entertainment/bollywood/abhishek-bachchan-jokingly-warns-fans-against-whistling-at-suhana-khan-in-king-shah-rukh-khan-requests-fans-for-no-spoilers-siddharth-anand-101797736949445.html",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchans-jalsa-under-dispute-former-sister-in-law-ramola-bachchan-challenges-jalsas-transfer-to-jaya-bachchan-claims-1993-gift-deed-was-unstamped-and-unwitnessed-and-later-regularised/articleshow/136893568.cms",
@@ -1148,7 +1148,8 @@
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-shares-warm-hug-with-rumoured-girlfriend-iulia-vantur-days-after-her-the-only-monster-i-love-birthday-wish-picture-sets-the-internet-talking/articleshow/137222412.cms",
   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-neetu-kapoors-luxury-properties-look-inside-her-rs-250-cr-krishna-raj-mansion-owns-rs-17-4-cr-bkc-apartment-features-six-storey-luxury-layout/articleshow/137237055.cms",
   "https://www.wionews.com/entertainment/bollywood/salman-khan-leaves-fans-concerned-with-latest-instagram-post-fans-ask-are-you-okay-1798857430157",
-  "https://news.abplive.com/entertainment/movies/saturday-live-box-office-collection-mysaa-surpasses-rs-4-84-cr-king-collects-rs-284-09-cr-eetha-avengers-doomsday-1882634"
+  "https://news.abplive.com/entertainment/movies/saturday-live-box-office-collection-mysaa-surpasses-rs-4-84-cr-king-collects-rs-284-09-cr-eetha-avengers-doomsday-1882634",
+  "https://www.hindustantimes.com/entertainment/bollywood/prakash-belawadi-calls-ranveer-singh-not-such-a-good-actor-in-dhurandhar-2-bathroom-scene-with-gaurav-gera-says-he-fails-to-evoke-grief-and-sadness-101798868252794.html"
  ],
  "devotion_images_used": [
   "Godess Durga painting.JPG",
@@ -1365,10 +1366,6 @@
   }
  ],
  "songs_recent": [
-  "Khat",
-  "Teri Meri Kahaani",
-  "Tum Jeene Ki Wajah Ho (From \"Yeh Prem Mol Liya\")",
-  "O Ragho (From \"Ramayana\")",
   "Tera Hoke Rahoon",
   "Zamaana Lage (From \"Metro ... In Dino\")",
   "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
@@ -1404,7 +1401,11 @@
   "Humnava Mere",
   "Sahiba",
   "Dhadkan Teri (From \"SPIRIT\") [Hindi]",
-  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")"
+  "Madirapan (From \"Maatrubhumi: May War Rest in Peace\")",
+  "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+  "Gehra Hua",
+  "Satya Hai (From \"Golmaal 5\")",
+  "Rehja Re 2.0 (From \"Golmaal 5\")"
  ],
  "poll_recent": [
   "apps: WhatsApp Guest Calling launch: which video call app wins, Zoom, Meet, Teams or WhatsApp?",
@@ -1486,6 +1487,10 @@
   },
   {
    "title": "Saturday LIVE Box Office Collection: 'Mysaa' Surpasses Rs 4.84 Cr, 'King' Collects Rs 284.09 Cr",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Prakash Belawadi calls Ranveer Singh 'not such a good actor' in Dhurandhar 2 bathroom scene with Gaurav Gera, says he fails to evoke grief and sadness",
    "date": "2027-01-02"
   }
  ],

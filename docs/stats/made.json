@@ -977,6 +977,11 @@
    "tag": "🎬 REEL · ⚙️ AUTO MODE (no AI)",
    "at": "2027-01-02T06:36:09+00:00",
    "auto": true
+  },
+  "reel_break_noon-2027-01-02": {
+   "tag": "🎬 REEL · ⚡ BREAKING CARD",
+   "at": "2027-01-02T08:33:59+00:00",
+   "auto": false
   }
  }
 }

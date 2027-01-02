@@ -9449,5 +9449,33 @@
   ],
   "n_stories": 8,
   "strength": 6
+ },
+ {
+  "id": "reel_break_noon-2027-01-02",
+  "key": "ranveersinghdhurandhar2bathroomsceneparprakashbelawadikatake",
+  "kind": "reel_break_noon",
+  "secs": 15.6,
+  "at": "2027-01-02T08:33:59+00:00",
+  "type": "breaking",
+  "bar": 5,
+  "pool": [
+   "(under 1 h ago) From meeting through gaming streams to getting engaged ",
+   "(under 1 h ago) ‘Government Doctor’: Suriya’s next with TJ Gnanavel get",
+   "(2 h ago) Prakash Belawadi calls Ranveer Singh 'not such a good a",
+   "(under 1 h ago) Farah says 13 FIRs filed over years; jokes sparked Punj",
+   "(3 h ago) Farah Khan recalls 13 FIRs on her, reveals her and Bhar"
+  ],
+  "n_stories": 5,
+  "strength": 6,
+  "pick_no": 3,
+  "age_h": 2.4,
+  "photos": 2,
+  "topic": "gossip",
+  "kw": 8,
+  "relate": "verdict",
+  "hook_rule": "detail1",
+  "hook": "question",
+  "cover": "window",
+  "sharp": 21
  }
 ]
